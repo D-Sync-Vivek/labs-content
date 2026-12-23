@@ -1,0 +1,33 @@
+{
+  "slug": "plant-tissues-for-growth-support-and-transport-c9",
+  "title": "Plant Tissues for Growth, Support and Transport",
+  "description": "Open a stem and lift out its tissues. Find the places where a plant grows, see which tissues keep a stem upright, follow dyed water up through the xylem and learn how phloem carries food down to the roots.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Tissues in Action",
+    "topicNo": 2,
+    "topic": "Plant Tissues for Growth, Support and Transport"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Plant Tissues Explorer",
+    "description": "Demonstrate your understanding of meristematic tissue for growth, supporting tissues, and xylem and phloem for transport in plants.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Open a stem and identify its tissues",
+    "Find the meristems where a plant grows",
+    "Explore how supporting tissues keep a stem upright",
+    "Follow dyed water up through the xylem to the leaves",
+    "Understand how phloem carries food to the roots",
+    "See what happens when a ring is cut into a tree's bark",
+    "Answer challenge questions on plant tissues"
+  ]
+}

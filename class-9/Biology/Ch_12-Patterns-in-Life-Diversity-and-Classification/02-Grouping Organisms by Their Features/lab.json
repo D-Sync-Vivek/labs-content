@@ -1,0 +1,33 @@
+{
+  "slug": "grouping-organisms-by-their-features-c9",
+  "title": "Grouping Organisms by Their Features",
+  "description": "Sort living beings by one or two features, find out which features make good groups, send animals through a yes or no key, fill the five kingdoms and look inside cells to see what they tell us about each group.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Patterns in Life: Diversity and Classification",
+    "topicNo": 2,
+    "topic": "Grouping Organisms by Their Features"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Grouping Organisms Explorer",
+    "description": "Demonstrate your understanding of how organisms are grouped by their features, how to use a key and how the five kingdoms are formed.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sort living beings by one or two features",
+    "Decide which features make good groups",
+    "Use a yes or no key to find the group of an animal",
+    "Find the four features that make the five kingdoms",
+    "Sort organisms into the five kingdoms",
+    "Look inside cells to learn which group an organism belongs to",
+    "Answer challenge questions on grouping organisms"
+  ]
+}

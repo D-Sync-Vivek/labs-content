@@ -1,0 +1,34 @@
+{
+  "slug": "how-structure-relates-to-function-c9",
+  "title": "How Structure Relates to Function",
+  "description": "Meet cells with special shapes and find out how each shape suits its job. Squeeze a red blood cell through a narrow vessel, race nerve signals, grow a root hair to take up more water and open a leaf pore with guard cells.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Cell: The Building Block of Life",
+    "topicNo": 5,
+    "topic": "How Structure Relates to Function"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "How Structure Relates to Function Explorer",
+    "description": "Demonstrate your understanding of how the shape and structure of specialised cells help them do their jobs.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Match six specialised cells to the jobs they do",
+    "Understand why a red blood cell is a flexible disc",
+    "Squeeze a red blood cell through a narrow blood vessel",
+    "Explore how a long nerve cell carries signals quickly",
+    "Understand how a root hair increases water uptake",
+    "Explore how guard cells open and close a leaf pore",
+    "Relate the structure of a cell to its function",
+    "Answer challenge questions on structure and function"
+  ]
+}

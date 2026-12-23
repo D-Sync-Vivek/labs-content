@@ -1,0 +1,34 @@
+{
+  "slug": "plant-and-animal-cells-compared-c9",
+  "title": "Plant and Animal Cells Compared",
+  "description": "Open a plant cell and an animal cell side by side to find what is the same and what is different. Build your own cell, test how the cell wall gives strength, see how the vacuole stores water and find out how each cell gets its food.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Cell: The Building Block of Life",
+    "topicNo": 4,
+    "topic": "Plant and Animal Cells Compared"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Plant and Animal Cells Compared Explorer",
+    "description": "Demonstrate your understanding of the similarities and differences between plant and animal cells, including the cell wall, vacuole and chloroplasts.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare a plant cell and an animal cell side by side",
+    "Identify the parts shared by plant and animal cells",
+    "Build a plant or animal cell from its parts",
+    "Test how the cell wall gives a plant cell strength",
+    "Understand how the large vacuole stores water and keeps a plant upright",
+    "Explore how chloroplasts let plant cells make their own food",
+    "Understand how animal cells get their food",
+    "Answer challenge questions on plant and animal cells"
+  ]
+}

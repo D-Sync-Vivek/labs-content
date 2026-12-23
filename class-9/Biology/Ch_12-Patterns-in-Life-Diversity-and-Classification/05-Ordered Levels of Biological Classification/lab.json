@@ -1,0 +1,32 @@
+{
+  "slug": "ordered-levels-of-biological-classification-c9",
+  "title": "Ordered Levels of Biological Classification",
+  "description": "Follow the tiger from its huge kingdom down to one species, compare the classification addresses of twelve life forms, put the seven levels in order, see how groups shrink at each level and write scientific names correctly.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Patterns in Life: Diversity and Classification",
+    "topicNo": 5,
+    "topic": "Ordered Levels of Biological Classification"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Levels of Biological Classification Explorer",
+    "description": "Demonstrate your understanding of the seven levels of biological classification, from kingdom to species, and how scientific names are written.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Follow the tiger through the seven levels from kingdom to species",
+    "Compare how close two life forms are by their shared levels",
+    "Put the seven levels of classification in order",
+    "Count how the groups shrink at each level",
+    "Write scientific names using the binomial system",
+    "Answer challenge questions on the levels of classification"
+  ]
+}

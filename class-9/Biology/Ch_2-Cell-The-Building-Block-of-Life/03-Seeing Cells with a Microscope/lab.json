@@ -1,0 +1,34 @@
+{
+  "slug": "seeing-cells-with-a-microscope-c9",
+  "title": "Seeing Cells with a Microscope",
+  "description": "Get to know the parts of a light microscope, prepare an onion peel slide, focus and adjust the light for a sharp picture, work out magnification and discover the smallest things we can see with light and electron microscopes.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Cell: The Building Block of Life",
+    "topicNo": 3,
+    "topic": "Seeing Cells with a Microscope"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Seeing Cells with a Microscope Explorer",
+    "description": "Demonstrate your understanding of the parts of a microscope, preparing a slide, focusing, magnification and the limits of what microscopes can show.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify the parts of a light microscope and their functions",
+    "Prepare an onion peel slide step by step",
+    "Stain cells with iodine to make them easier to see",
+    "Use focus and light controls to get a sharp, clear picture",
+    "Calculate total magnification from eyepiece and objective lenses",
+    "Compare how large cells look at different magnifications",
+    "Explore the smallest things light and electron microscopes can show",
+    "Answer challenge questions on using a microscope"
+  ]
+}

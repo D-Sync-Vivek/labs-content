@@ -1,0 +1,33 @@
+{
+  "slug": "what-a-tissue-is-c9",
+  "title": "What a Tissue Is",
+  "description": "Find out what happens when cells team up. Take real tissues apart, test which groups of cells form a tissue, see why a muscle needs many cells, learn how joined cells keep germs out and watch heart cells beat in step.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Tissues in Action",
+    "topicNo": 1,
+    "topic": "What a Tissue Is"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "What a Tissue Is Explorer",
+    "description": "Demonstrate your understanding of tissues as groups of similar cells that work together to do a particular job.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand a tissue as a group of similar cells doing one job",
+    "Explore six real tissues and the cells they are made of",
+    "Decide which groups of cells form a tissue",
+    "Test why a muscle needs many cells working together",
+    "Explore how joined cells form a barrier against germs",
+    "Watch heart muscle cells beat in step",
+    "Answer challenge questions on tissues"
+  ]
+}

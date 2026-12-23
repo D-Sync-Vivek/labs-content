@@ -1,0 +1,33 @@
+{
+  "slug": "how-tissues-support-body-functions-c9",
+  "title": "How Tissues Support Body Functions",
+  "description": "See how different tissues work as a team to do the body's jobs. Lift a heel, take in food, steer the blood, keep the body warm and heal a cut, and find out which tissues each job needs.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Tissues in Action",
+    "topicNo": 4,
+    "topic": "How Tissues Support Body Functions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "How Tissues Support Body Functions Explorer",
+    "description": "Demonstrate your understanding of how several tissues work together to carry out body functions such as movement, digestion, blood flow, keeping warm and healing.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the tissues that work together to lift your heel",
+    "Explore the foot as a lever moved by muscle, tendon and bone",
+    "Follow how food passes into the blood",
+    "Explore how tissues steer blood to the organs that need it",
+    "Understand how tissues keep the body at 37 °C",
+    "Watch how skin tissues heal a cut",
+    "Answer challenge questions on tissues working as a team"
+  ]
+}

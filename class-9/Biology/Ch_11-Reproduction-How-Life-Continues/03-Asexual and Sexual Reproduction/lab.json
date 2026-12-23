@@ -1,0 +1,33 @@
+{
+  "slug": "asexual-and-sexual-reproduction-c9",
+  "title": "Asexual and Sexual Reproduction",
+  "description": "New life can come from one parent or from two. Watch a hydra bud, compare copying with mixing, follow a blossom as it becomes an apple, learn how a human life begins and find out why a field of identical copies can be wiped out at once.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Reproduction: How Life Continues",
+    "topicNo": 3,
+    "topic": "Asexual and Sexual Reproduction"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Asexual and Sexual Reproduction Explorer",
+    "description": "Demonstrate your understanding of asexual and sexual reproduction, how each works, and why variation from sexual reproduction helps a species survive.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Watch a hydra reproduce by budding",
+    "Compare reproduction from one parent and from two parents",
+    "Follow how a flower becomes a fruit after pollination and fertilisation",
+    "Understand how a human life begins",
+    "Explore why identical copies can all be lost to one disease",
+    "Understand how variation helps a species survive",
+    "Answer challenge questions on asexual and sexual reproduction"
+  ]
+}
