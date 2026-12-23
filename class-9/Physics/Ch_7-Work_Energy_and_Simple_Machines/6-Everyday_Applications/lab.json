@@ -1,0 +1,30 @@
+{
+  "slug": "everyday-applications-c9",
+  "title": "Everyday applications",
+  "description": "Interactive 3D lab on everyday applications.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 6,
+    "topic": "Everyday applications"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Everyday Engineer",
+    "description": "Demonstrate your understanding of everyday applications.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Levers at home",
+    "Explore: Well",
+    "Explore: Watermill",
+    "Explore: Missions"
+  ]
+}

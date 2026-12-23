@@ -1,0 +1,30 @@
+{
+  "slug": "frequency-amplitude-wavelength-c9",
+  "title": "Frequency, amplitude, wavelength",
+  "description": "Interactive 3D lab on frequency, amplitude, wavelength.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 3,
+    "topic": "Frequency, amplitude, wavelength"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wave Reader",
+    "description": "Demonstrate your understanding of frequency, amplitude, wavelength.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Frequency",
+    "Explore: Amplitude",
+    "Explore: Wavelength",
+    "Explore: Missions"
+  ]
+}

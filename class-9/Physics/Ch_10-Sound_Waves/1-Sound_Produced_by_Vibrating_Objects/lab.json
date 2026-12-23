@@ -1,0 +1,30 @@
+{
+  "slug": "sound-from-vibrations-c9",
+  "title": "Sound from vibrations",
+  "description": "Interactive 3D lab on sound from vibrations.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 1,
+    "topic": "Sound from vibrations"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Vibration Finder",
+    "description": "Demonstrate your understanding of sound from vibrations.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Tuning fork",
+    "Explore: Drum",
+    "Explore: String",
+    "Explore: Missions"
+  ]
+}

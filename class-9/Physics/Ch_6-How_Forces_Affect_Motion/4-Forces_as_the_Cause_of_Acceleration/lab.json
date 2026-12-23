@@ -1,0 +1,30 @@
+{
+  "slug": "forces-as-the-cause-of-acceleration-c9",
+  "title": "Forces as the Cause of Acceleration (F = ma)",
+  "description": "Investigate how net force and mass decide the acceleration of an object.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "How Forces Affect Motion",
+    "topicNo": 4,
+    "topic": "Forces as the Cause of Acceleration (F = ma)"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Force Law Finder",
+    "description": "Demonstrate your understanding of F = ma.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Relate force, mass and acceleration with a speed-time graph",
+    "Race two masses under the same force",
+    "Plot acceleration against force to find the law",
+    "Use F = ma to complete five missions"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "energy-c9",
+  "title": "Energy",
+  "description": "Interactive 3D lab on energy.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 2,
+    "topic": "Energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Energy Explorer",
+    "description": "Demonstrate your understanding of energy.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Kinetic",
+    "Explore: Potential",
+    "Explore: Conservation",
+    "Explore: Missions"
+  ]
+}

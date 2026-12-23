@@ -1,0 +1,30 @@
+{
+  "slug": "distance-time-and-velocity-time-graphs-c9",
+  "title": "Distance-Time and Velocity-Time Graphs",
+  "description": "Draw and read distance-time and velocity-time graphs, and connect slope and area to speed, acceleration and distance.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Describing Motion Around Us",
+    "topicNo": 5,
+    "topic": "Distance-Time and Velocity-Time Graphs"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Motion Graph Explorer",
+    "description": "Demonstrate your understanding of distance-time and velocity-time graphs, their slopes and the area under them.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Draw and interpret distance-time graphs",
+    "Find acceleration from the slope and distance from the area of a velocity-time graph",
+    "Read the parts of a journey from both graphs",
+    "Match a velocity-time graph by choosing initial velocity and acceleration"
+  ]
+}

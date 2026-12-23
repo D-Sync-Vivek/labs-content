@@ -1,0 +1,30 @@
+{
+  "slug": "sound-needs-a-medium-c9",
+  "title": "Sound needs a medium",
+  "description": "Interactive 3D lab on sound needs a medium.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 2,
+    "topic": "Sound needs a medium"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Medium Master",
+    "description": "Demonstrate your understanding of sound needs a medium.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Bell jar",
+    "Explore: Race",
+    "Explore: String phone",
+    "Explore: Missions"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "balanced-and-unbalanced-forces-c9",
+  "title": "Balanced and Unbalanced Forces",
+  "description": "Investigate how balanced and unbalanced forces affect the motion of an object.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "How Forces Affect Motion",
+    "topicNo": 3,
+    "topic": "Balanced and Unbalanced Forces"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Net Force Navigator",
+    "description": "Demonstrate your understanding of balanced and unbalanced forces.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Run a tug of war and read the net force",
+    "Add forces in the same and opposite directions",
+    "Find the push needed to overcome friction",
+    "Set two forces to complete five motion missions"
+  ]
+}
