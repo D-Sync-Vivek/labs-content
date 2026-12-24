@@ -1,0 +1,30 @@
+{
+  "slug": "angular-velocity-and-angular-acceleration-c11",
+  "title": "Angular velocity and angular acceleration",
+  "description": "Ride a merry-go-round, speed up an engine wheel, and link gears directly or by a chain.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 6,
+    "topic": "Angular velocity and angular acceleration"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Spin Master",
+    "description": "Can use angular velocity and angular acceleration, and relate them to linear speed.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Merry-go-round: same ω, different v",
+    "Engine wheel: α and the number of turns",
+    "Gears and chain: linked wheels",
+    "Missions: five challenges"
+  ]
+}

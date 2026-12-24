@@ -1,0 +1,30 @@
+{
+  "slug": "the-law-of-inertia-c11",
+  "title": "The law of inertia",
+  "description": "Repeat Galileo's double slope, pull a card from under a coin, and watch a free ball inside a truck.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 2,
+    "topic": "The law of inertia"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Inertia Investigator",
+    "description": "Can state the law of inertia and use it to explain rest, motion and sudden starts and stops.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Galileo's slopes: the ball remembers its height",
+    "Coin and card: pull fast and the coin stays",
+    "Ball in a truck: road view and truck view",
+    "Missions: five challenges"
+  ]
+}

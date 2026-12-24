@@ -1,0 +1,30 @@
+{
+  "slug": "measurement-of-temperature-c11",
+  "title": "Measurement of temperature",
+  "description": "Read one bath on three scales, correct a wrong thermometer, and measure a furnace with a platinum wire.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 10,
+    "chapter": "Thermal Properties of Matter",
+    "topicNo": 2,
+    "topic": "Measurement of temperature"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Scale Master",
+    "description": "Can convert temperature scales and use the fixed points.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Three scales: Celsius, Fahrenheit, kelvin",
+    "A wrong thermometer: ice and steam",
+    "Platinum wire: resistance thermometer",
+    "Missions: five challenges"
+  ]
+}

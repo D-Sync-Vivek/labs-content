@@ -1,0 +1,30 @@
+{
+  "slug": "dimensional-formulae-and-equations-c11",
+  "title": "Dimensional formulae and dimensional equations",
+  "description": "Derive dimensional formulae for constants such as G and h, check an equation term by term, and test what may go inside a sine.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Units and Measurement",
+    "topicNo": 5,
+    "topic": "Dimensional formulae and dimensional equations"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Formula Architect",
+    "description": "Can derive dimensional formulae and apply the principle of homogeneity.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Derive a dimensional formula by cancelling blocks",
+    "Term by term: homogeneity of s = ut + ½at²",
+    "Inside a sine: arguments must be dimensionless",
+    "Missions: five challenges"
+  ]
+}

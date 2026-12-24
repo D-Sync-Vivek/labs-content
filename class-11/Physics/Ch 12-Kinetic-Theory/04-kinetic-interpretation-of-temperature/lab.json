@@ -1,0 +1,30 @@
+{
+  "slug": "kinetic-temperature-c11",
+  "title": "Kinetic interpretation of temperature",
+  "description": "Let five molecules race, study the spread of speeds, and see which planets can keep their air.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 12,
+    "chapter": "Kinetic Theory",
+    "topicNo": 4,
+    "topic": "Kinetic interpretation of temperature"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Speed Reader",
+    "description": "Can explain temperature as mean kinetic energy and find molecular speeds.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "The great race: same energy, different speed",
+    "Speeds for everyone: the Maxwell distribution",
+    "Escape into space: why the Moon has no air",
+    "Missions: five challenges"
+  ]
+}

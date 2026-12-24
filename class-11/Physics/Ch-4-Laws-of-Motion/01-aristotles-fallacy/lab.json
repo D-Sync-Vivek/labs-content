@@ -1,0 +1,30 @@
+{
+  "slug": "aristotles-fallacy-c11",
+  "title": "Aristotle's fallacy",
+  "description": "Let go of a sliding box, balance a push against friction, and drop light and heavy bodies with and without air.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 1,
+    "topic": "Aristotle's fallacy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Fallacy Finder",
+    "description": "Can explain why motion does not need a force and how friction misled Aristotle.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Push and let go: what happens when the push ends",
+    "Steady speed: a push only cancels friction",
+    "Heavy and light: falling with and without air",
+    "Missions: five challenges"
+  ]
+}

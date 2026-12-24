@@ -1,0 +1,30 @@
+{
+  "slug": "specific-heat-of-gases-c11",
+  "title": "Specific heat capacity of gases",
+  "description": "Heat four gases, mix two of them, and find γ from the speed of sound.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 12,
+    "chapter": "Kinetic Theory",
+    "topicNo": 6,
+    "topic": "Specific heat capacity of gases"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Gamma Finder",
+    "description": "Can predict Cv, Cp and γ of gases and of mixtures.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Same heat, four gases",
+    "Mix two gases: Cv and γ of a mixture",
+    "Listen to γ: speed of sound",
+    "Missions: five challenges"
+  ]
+}

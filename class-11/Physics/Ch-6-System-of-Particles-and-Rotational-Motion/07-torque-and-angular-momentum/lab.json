@@ -1,0 +1,30 @@
+{
+  "slug": "torque-and-angular-momentum-c11",
+  "title": "Torque and angular momentum",
+  "description": "Loosen a nut with a spanner, follow the angular momentum of a sliding puck, and drive a heavy wheel.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 7,
+    "topic": "Torque and angular momentum"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Torque Titan",
+    "description": "Can calculate torque and angular momentum and link them by dL/dt = τ.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Stubborn nut: force, distance, angle",
+    "Straight-line L: angular momentum of a puck",
+    "Torque changes L: drive, run, brake",
+    "Missions: five challenges"
+  ]
+}

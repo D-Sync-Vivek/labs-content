@@ -1,0 +1,30 @@
+{
+  "slug": "escape-speed-c11",
+  "title": "Escape speed",
+  "description": "Fire probes from three worlds, test which gases a planet can hold, and squeeze a star until light is caught.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Gravitation",
+    "topicNo": 6,
+    "topic": "Escape speed"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sky Breaker",
+    "description": "Can calculate escape speeds and explain what they mean for probes and atmospheres.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fire it upwards: return or not",
+    "Who keeps its air: gases and worlds",
+    "Squeeze a star: up to a black hole",
+    "Missions: five challenges"
+  ]
+}

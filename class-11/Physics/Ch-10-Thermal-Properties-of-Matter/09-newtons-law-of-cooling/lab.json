@@ -1,0 +1,30 @@
+{
+  "slug": "newtons-law-of-cooling-c11",
+  "title": "Newton's law of cooling",
+  "description": "Watch tea cool, find out what sets the speed, and solve the puzzle of milk now or later.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 10,
+    "chapter": "Thermal Properties of Matter",
+    "topicNo": 9,
+    "topic": "Newton's law of cooling"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Cooling Champion",
+    "description": "Can use Newton's law of cooling to predict temperatures and times.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Cooling tea: fast at first, then slower",
+    "What sets the speed? Water, surface and wind",
+    "Milk now or later? A coffee puzzle",
+    "Missions: five challenges"
+  ]
+}

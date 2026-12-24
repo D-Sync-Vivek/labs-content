@@ -1,0 +1,30 @@
+{
+  "slug": "universal-law-of-gravitation-c11",
+  "title": "Universal law of gravitation",
+  "description": "Measure the pull between two spheres, add the pulls of three masses, and go inside a shell and a solid ball.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Gravitation",
+    "topicNo": 2,
+    "topic": "Universal law of gravitation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Gravity Finder",
+    "description": "Can calculate gravitational forces between bodies and add them as vectors.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Two spheres: masses and distance",
+    "Add the pulls: forces as vectors",
+    "Shell and ball: outside and inside",
+    "Missions: five challenges"
+  ]
+}

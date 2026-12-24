@@ -1,0 +1,30 @@
+{
+  "slug": "motion-of-the-centre-of-mass-c11",
+  "title": "Motion of the centre of mass",
+  "description": "Burst a shell in flight, pull two blocks joined by a spring, and throw a tumbling hammer.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 3,
+    "topic": "Motion of the centre of mass"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Path Predictor",
+    "description": "Can predict the path of the centre of mass from outside forces alone.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Firework shell: the burst changes nothing",
+    "Wobbling pair: a smooth centre",
+    "Thrown hammer: a clean parabola",
+    "Missions: five challenges"
+  ]
+}

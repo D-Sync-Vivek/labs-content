@@ -1,0 +1,30 @@
+{
+  "slug": "equation-of-state-c11",
+  "title": "Thermodynamic state variables and equation of state",
+  "description": "Walk over the surface of all states, cut a gas in pieces, and see where the ideal gas fails.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 6,
+    "topic": "Thermodynamic state variables and equation of state"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "State Navigator",
+    "description": "Can use state variables and the equation of state.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "The state surface: every state is a point",
+    "Cut it in pieces: extensive and intensive",
+    "Real gas: when PV = RT fails",
+    "Missions: five challenges"
+  ]
+}

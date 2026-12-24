@@ -1,0 +1,30 @@
+{
+  "slug": "potential-energy-and-the-potential-energy-of-a-spring-c11",
+  "title": "Potential energy and the potential energy of a spring",
+  "description": "Lift a box three ways, stretch and squeeze a spring, and stop a car with a spring bumper.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Work, Energy and Power",
+    "topicNo": 5,
+    "topic": "Potential energy and the potential energy of a spring"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Spring Keeper",
+    "description": "Can calculate gravitational and spring potential energy and explain conservative forces.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Three ways up: the path does not matter",
+    "Stretch a spring: energy as a triangle",
+    "Spring bumper: a crash test",
+    "Missions: five challenges"
+  ]
+}

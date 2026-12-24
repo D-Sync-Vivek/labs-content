@@ -1,0 +1,30 @@
+{
+  "slug": "simple-pendulum-c11",
+  "title": "The simple pendulum",
+  "description": "Test length, mass and gravity, swing by large angles, and take a pendulum into a lift.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 13,
+    "chapter": "Oscillations",
+    "topicNo": 7,
+    "topic": "The simple pendulum"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Pendulum Pilot",
+    "description": "Can predict the period of a pendulum and say when the formula holds.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "What sets the time? Length and gravity",
+    "Large swings: when the simple formula fails",
+    "Pendulum in a lift",
+    "Missions: five challenges"
+  ]
+}

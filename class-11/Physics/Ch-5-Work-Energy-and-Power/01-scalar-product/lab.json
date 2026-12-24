@@ -1,0 +1,30 @@
+{
+  "slug": "scalar-product-c11",
+  "title": "Scalar product",
+  "description": "Turn one vector around another, multiply components, and find the work of a slanting pull.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Work, Energy and Power",
+    "topicNo": 1,
+    "topic": "Scalar product"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Dot Detective",
+    "description": "Can calculate a scalar product from lengths and angle or from components, and use it to find work.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Two arrows: multiply lengths and cos θ",
+    "Use components: no angle needed",
+    "Work of a pull: a scalar product at work",
+    "Missions: five challenges"
+  ]
+}

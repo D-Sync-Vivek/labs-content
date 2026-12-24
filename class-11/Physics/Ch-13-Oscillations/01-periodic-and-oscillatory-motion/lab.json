@@ -1,0 +1,30 @@
+{
+  "slug": "periodic-and-oscillatory-motion-c11",
+  "title": "Periodic and oscillatory motion",
+  "description": "Sort motions, measure a period with a slow thumb, and find out when a sum of two rhythms repeats.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 13,
+    "chapter": "Oscillations",
+    "topicNo": 1,
+    "topic": "Periodic and oscillatory motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Rhythm Finder",
+    "description": "Can tell periodic from oscillatory motion and measure period and frequency.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Does it repeat? Periodic, oscillating, or neither",
+    "Time it well: count many oscillations",
+    "Add two rhythms: when does the sum repeat?",
+    "Missions: five challenges"
+  ]
+}

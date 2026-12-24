@@ -1,0 +1,30 @@
+{
+  "slug": "need-for-measurement-c11",
+  "title": "Need for measurement",
+  "description": "Measure one cloth with different units, separate accuracy from precision, and shrink the uncertainty in g by timing many swings.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Units and Measurement",
+    "topicNo": 1,
+    "topic": "Need for measurement"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Measurement Master",
+    "description": "Can explain why standard units are needed, tell accuracy from precision, and combine uncertainties.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Body units: one cloth, many answers",
+    "Accuracy and precision: systematic and random errors",
+    "Better timing: how repeated swings shrink the uncertainty in g",
+    "Missions: five challenges"
+  ]
+}

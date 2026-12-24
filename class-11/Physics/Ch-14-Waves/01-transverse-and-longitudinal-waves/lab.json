@@ -1,0 +1,30 @@
+{
+  "slug": "transverse-and-longitudinal-waves-c11",
+  "title": "Transverse and longitudinal waves",
+  "description": "Compare both kinds of wave, locate an earthquake, and look under the surface of water waves.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 14,
+    "chapter": "Waves",
+    "topicNo": 1,
+    "topic": "Transverse and longitudinal waves"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wave Spotter",
+    "description": "Can tell transverse from longitudinal waves and say where each can travel.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Two kinds of wave: across and along",
+    "Earthquake detective: P and S waves",
+    "Water does both: circles under the waves",
+    "Missions: five challenges"
+  ]
+}

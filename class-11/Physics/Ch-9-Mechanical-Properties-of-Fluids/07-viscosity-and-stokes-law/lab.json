@@ -1,0 +1,30 @@
+{
+  "slug": "viscosity-and-stokes-law-c11",
+  "title": "Viscosity and Stokes' law",
+  "description": "Slide layers of liquid, drop balls into oil, and follow a drop of fog until its speed stays constant.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 9,
+    "chapter": "Mechanical Properties of Fluids",
+    "topicNo": 7,
+    "topic": "Viscosity and Stokes' law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Viscosity Expert",
+    "description": "Can calculate viscous forces and terminal velocities.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sliding layers: friction in a liquid",
+    "Falling ball: terminal velocity",
+    "Drops of fog: why clouds stay up",
+    "Missions: five challenges"
+  ]
+}

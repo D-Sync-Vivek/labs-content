@@ -1,0 +1,30 @@
+{
+  "slug": "international-system-of-units-si-c11",
+  "title": "The international system of units (SI)",
+  "description": "Meet the seven SI base units and their defining constants, choose good prefixes from a proton to the Sun, and see what a radian is.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Units and Measurement",
+    "topicNo": 2,
+    "topic": "The international system of units (SI)"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "SI Navigator",
+    "description": "Can name the seven base units, use prefixes and orders of magnitude, and explain the radian.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Seven base units and the constants that fix them",
+    "Prefixes: from a proton to the Sun",
+    "Radian: angle as a ratio of lengths",
+    "Missions: five challenges"
+  ]
+}

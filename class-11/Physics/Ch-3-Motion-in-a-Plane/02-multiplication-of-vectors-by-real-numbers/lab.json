@@ -1,0 +1,30 @@
+{
+  "slug": "multiplication-of-vectors-by-real-numbers-c11",
+  "title": "Multiplication of vectors by real numbers",
+  "description": "Stretch, shrink and reverse an arrow, turn velocity into displacement, and build unit vectors.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Motion in a Plane",
+    "topicNo": 2,
+    "topic": "Multiplication of vectors by real numbers"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Vector Stretcher",
+    "description": "Can multiply a vector by a positive, negative or zero number and write its unit vector.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Stretch and flip a vector with λ",
+    "Velocity × time gives displacement",
+    "Unit vector: keep the direction, make the length 1",
+    "Missions: five challenges"
+  ]
+}

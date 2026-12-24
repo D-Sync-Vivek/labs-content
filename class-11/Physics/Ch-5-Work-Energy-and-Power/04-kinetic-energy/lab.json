@@ -1,0 +1,30 @@
+{
+  "slug": "kinetic-energy-c11",
+  "title": "Kinetic energy",
+  "description": "Brake two cars, climb a ladder of energies, and compare equal time with equal distance.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Work, Energy and Power",
+    "topicNo": 4,
+    "topic": "Kinetic energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Speed Scholar",
+    "description": "Can calculate kinetic energy, compare it across scales and relate it to momentum.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Braking race: speed counts twice",
+    "Energy ladder: from a molecule to a car",
+    "Time or distance: momentum or energy",
+    "Missions: five challenges"
+  ]
+}

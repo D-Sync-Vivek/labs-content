@@ -1,0 +1,30 @@
+{
+  "slug": "second-law-c11",
+  "title": "Second law of thermodynamics",
+  "description": "Try to build a perfect engine, make heat flow uphill, and wait for a gas to return to its corner.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 8,
+    "topic": "Second law of thermodynamics"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Arrow of Time",
+    "description": "Can state the second law in the forms of Kelvin–Planck and Clausius.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Perfect engine? Not all heat becomes work",
+    "Refrigerator: heat uphill costs work",
+    "One-way street: why gas never goes back",
+    "Missions: five challenges"
+  ]
+}

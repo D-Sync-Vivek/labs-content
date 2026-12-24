@@ -1,0 +1,30 @@
+{
+  "slug": "thermal-equilibrium-c11",
+  "title": "Thermal equilibrium",
+  "description": "Put two gases side by side, change the wall between them, and see when nothing changes any more.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 1,
+    "topic": "Thermal equilibrium"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Balance Finder",
+    "description": "Can explain thermal equilibrium and the kinds of walls and systems.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "The wall decides: copper or foam",
+    "What can get out? Open, closed, isolated",
+    "A wall that moves: pressure and temperature",
+    "Missions: five challenges"
+  ]
+}

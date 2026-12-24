@@ -1,0 +1,30 @@
+{
+  "slug": "displacement-relation-c11",
+  "title": "Displacement relation in a progressive wave",
+  "description": "Build the equation of a wave, compare two places on it, and surf on a crest.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 14,
+    "chapter": "Waves",
+    "topicNo": 2,
+    "topic": "Displacement relation in a progressive wave"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wave Writer",
+    "description": "Can read amplitude, wavelength, period and speed from a wave equation.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build the equation of a wave",
+    "Two places: phase difference",
+    "Surf the crest: speed of the phase",
+    "Missions: five challenges"
+  ]
+}

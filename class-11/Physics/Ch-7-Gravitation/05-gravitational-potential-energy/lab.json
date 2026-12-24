@@ -1,0 +1,30 @@
+{
+  "slug": "gravitational-potential-energy-c11",
+  "title": "Gravitational potential energy",
+  "description": "Lift a load far from the Earth, bring masses together to a square, and shoot a probe from one planet to another.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Gravitation",
+    "topicNo": 5,
+    "topic": "Gravitational potential energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Energy Climber",
+    "description": "Can use gravitational potential energy beyond the range of mgh.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Lift it to space: beyond mgh",
+    "Build a square: energy of pairs",
+    "Between two worlds: the neutral point",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "kinematic-equations-for-uniformly-accelerated-motion-c11",
+  "title": "Kinematic equations for uniformly accelerated motion",
+  "description": "Build the three equations from one shape, throw a ball on three worlds, and work out stopping distances.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Motion in a Straight Line",
+    "topicNo": 3,
+    "topic": "Kinematic equations for uniformly accelerated motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Kinematics Master",
+    "description": "Can derive and apply the kinematic equations, including free fall and stopping distance.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build the equations from the area under a v–t graph",
+    "Throw and fall: Earth, Mars and Moon",
+    "Stopping distance: can the driver stop in time?",
+    "Missions: five challenges"
+  ]
+}

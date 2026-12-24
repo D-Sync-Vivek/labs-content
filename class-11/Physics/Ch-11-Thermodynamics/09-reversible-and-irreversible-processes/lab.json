@@ -1,0 +1,30 @@
+{
+  "slug": "reversible-irreversible-c11",
+  "title": "Reversible and irreversible processes",
+  "description": "Expand and compress a gas in steps, open the door to a vacuum, and play films backwards.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 9,
+    "topic": "Reversible and irreversible processes"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Way-Back Expert",
+    "description": "Can tell reversible from irreversible processes and explain the loss.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Step by step: small steps lose less",
+    "Into the vacuum: free expansion",
+    "Film backwards: can you tell the direction?",
+    "Missions: five challenges"
+  ]
+}

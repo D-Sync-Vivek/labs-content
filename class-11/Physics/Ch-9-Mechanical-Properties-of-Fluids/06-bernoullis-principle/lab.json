@@ -1,0 +1,30 @@
+{
+  "slug": "bernoullis-principle-c11",
+  "title": "Bernoulli's principle",
+  "description": "Read the pressure in a Venturi tube, find the best hole in a tank, and lift a plane with a difference of speed.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 9,
+    "chapter": "Mechanical Properties of Fluids",
+    "topicNo": 6,
+    "topic": "Bernoulli's principle"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Bernoulli Pilot",
+    "description": "Can use Bernoulli's equation for pipes, tanks and wings.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Venturi tube: fast water presses less",
+    "Hole in a tank: Torricelli's law",
+    "Wing of a plane: lift",
+    "Missions: five challenges"
+  ]
+}

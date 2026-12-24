@@ -1,0 +1,30 @@
+{
+  "slug": "the-gravitational-constant-c11",
+  "title": "The gravitational constant",
+  "description": "Measure G with a twisting wire and a light spot, find the mass of a planet, and see what another value of G would do.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Gravitation",
+    "topicNo": 3,
+    "topic": "The gravitational constant"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Balance Keeper",
+    "description": "Can explain how G is measured and use it to find the mass of a planet.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Cavendish balance: measure G",
+    "Weigh a planet: from g and R to M",
+    "Change G: a different universe",
+    "Missions: five challenges"
+  ]
+}

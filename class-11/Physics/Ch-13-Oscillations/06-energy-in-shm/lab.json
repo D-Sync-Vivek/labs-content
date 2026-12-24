@@ -1,0 +1,30 @@
+{
+  "slug": "energy-in-shm-c11",
+  "title": "Energy in simple harmonic motion",
+  "description": "See energy flow between spring and motion, read it from a valley, and drop a block on a moving cart.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 13,
+    "chapter": "Oscillations",
+    "topicNo": 6,
+    "topic": "Energy in simple harmonic motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Energy Swapper",
+    "description": "Can calculate kinetic, potential and total energy in SHM.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Energy goes to and fro: two tanks",
+    "The energy valley: energy at place x",
+    "Drop a block on the moving cart",
+    "Missions: five challenges"
+  ]
+}

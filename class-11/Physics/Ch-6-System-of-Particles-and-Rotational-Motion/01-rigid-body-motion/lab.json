@@ -1,0 +1,30 @@
+{
+  "slug": "rigid-body-motion-c11",
+  "title": "Rigid body motion",
+  "description": "Slide and turn a plate, follow a mark on a rolling wheel, and compare a fan with a spinning top.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 1,
+    "topic": "Rigid body motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Motion Mixer",
+    "description": "Can describe the motion of a rigid body as sliding, turning or both.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Slide or turn: two basic motions",
+    "Rolling wheel: many speeds in one body",
+    "What stays fixed: axis or point",
+    "Missions: five challenges"
+  ]
+}
