@@ -1,0 +1,30 @@
+{
+  "slug": "pressure-and-pascals-law-c11",
+  "title": "Pressure and Pascal's law",
+  "description": "Press a crate into foam, turn a probe under water, and push a piston on a closed vessel.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 9,
+    "chapter": "Mechanical Properties of Fluids",
+    "topicNo": 1,
+    "topic": "Pressure and Pascal's law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Pressure Finder",
+    "description": "Can calculate pressure and explain Pascal's law.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Press on foam: force and area",
+    "Every direction: a turning probe",
+    "Pascal's law: pressure passed on",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "common-forces-in-mechanics-friction-c11",
+  "title": "Common forces in mechanics, friction",
+  "description": "Compare four supporting forces, push a crate until it slips, and measure friction with a tilting board.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 9,
+    "topic": "Common forces in mechanics, friction"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Friction Fighter",
+    "description": "Can use static and kinetic friction, tension, normal and spring forces in problems.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Force gallery: tension, spring, normal, buoyancy",
+    "Push the crate: static and kinetic friction",
+    "Tilt until it slips: the angle of repose",
+    "Missions: five challenges"
+  ]
+}

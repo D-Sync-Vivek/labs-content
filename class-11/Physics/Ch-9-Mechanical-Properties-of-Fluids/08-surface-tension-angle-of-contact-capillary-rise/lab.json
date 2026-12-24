@@ -1,0 +1,30 @@
+{
+  "slug": "surface-tension-capillary-rise-c11",
+  "title": "Surface tension, angle of contact, capillary rise",
+  "description": "Balance a load on a soap film, change the angle of contact of a drop, and let liquids climb in thin tubes.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 9,
+    "chapter": "Mechanical Properties of Fluids",
+    "topicNo": 8,
+    "topic": "Surface tension, angle of contact, capillary rise"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Surface Master",
+    "description": "Can explain surface tension and angle of contact and calculate capillary rise.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Film on a frame: a skin that pulls",
+    "Shape of a drop: angle of contact",
+    "Capillary rise: liquids that climb",
+    "Missions: five challenges"
+  ]
+}

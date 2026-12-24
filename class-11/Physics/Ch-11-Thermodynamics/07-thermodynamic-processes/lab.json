@@ -1,0 +1,30 @@
+{
+  "slug": "thermodynamic-processes-c11",
+  "title": "Thermodynamic processes: isothermal, adiabatic, isochoric, isobaric",
+  "description": "Lead a gas through the four famous processes and around a closed loop.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 7,
+    "topic": "Thermodynamic processes: isothermal, adiabatic, isochoric, isobaric"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Process Pilot",
+    "description": "Can calculate work and heat for the four processes and for a cycle.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Four processes: keep one thing constant",
+    "Slow against fast: isotherm and adiabat",
+    "Round trip: the area is the work",
+    "Missions: five challenges"
+  ]
+}

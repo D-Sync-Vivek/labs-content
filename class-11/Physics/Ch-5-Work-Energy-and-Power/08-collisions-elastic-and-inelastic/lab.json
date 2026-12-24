@@ -1,0 +1,30 @@
+{
+  "slug": "collisions-elastic-and-inelastic-c11",
+  "title": "Collisions — elastic and inelastic",
+  "description": "Change the bounciness of a hit, pass energy to a target, and play an off-centre billiard shot.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Work, Energy and Power",
+    "topicNo": 8,
+    "topic": "Collisions — elastic and inelastic"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Collision Captain",
+    "description": "Can solve elastic and inelastic collisions in one and two dimensions.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "How bouncy: from elastic to sticking",
+    "Hand over energy: choose the target",
+    "Billiards: an elastic hit in two dimensions",
+    "Missions: five challenges"
+  ]
+}

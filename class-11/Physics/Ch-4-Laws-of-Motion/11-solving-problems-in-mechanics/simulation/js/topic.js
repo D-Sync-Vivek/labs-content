@@ -1,0 +1,64 @@
+/* Unit 11: Solving problems in mechanics */
+(function () {
+  const C = C7, { F, M, T, K, range, choice, add, num, G, D } = C;
+  C.activity({
+    nav: 'Lift', title: 'What does a scale in a lift read?', env: 'lab', cam: { w: 8.4, h: 5.4, target: [.4, 2.1, 0], dir: [.1, .1, 1] },
+    explain: 'Isolate the person: only two forces act, the weight and the push N of the scale. Write N − mg = ma. The scale shows N, not the weight.',
+    params: [range('m', 'Mass of the person', 40, 80, 5, 60, 'kg'), choice('a', 'Acceleration (up is +)', [[-9.8, 'Cable cut'], [-2, '−2 m/s²'], [0, '0'], [2, '+2 m/s²'], [4, '+4 m/s²']], 2), choice('d', 'The lift is moving', [[1, 'Upwards'], [-1, 'Downwards']], 1)],
+    reads: { n: 'Push of the scale N', w: 'Weight mg', k: 'Scale shows', v: 'Velocity now' },
+    steps: ['Compare +2, 0 and −2 m/s².', 'Keep the acceleration and reverse the direction of motion. What changes?', 'Cut the cable.'],
+    remember: ['Step 1: draw the body alone. Step 2: draw every force on it. Step 3: choose axes and write F = ma.', 'N = m(g + a), with a positive upwards.', 'Only the acceleration matters, not the direction of motion.', 'Free fall: N = 0. The person still has weight, but nothing pushes back.'],
+    note: 'Background stripes show how fast the lift moves. The clip lasts 2 s.',
+    auto: [[{ m: 60, a: 2, d: 1 }, 'Speeding up while going up: the scale reads more.'], [{ m: 60, a: 2, d: -1 }, 'Going down but braking: the same reading.'], [{ m: 60, a: -2, d: 1 }, 'Acceleration downwards: it reads less.'], [{ m: 60, a: -9.8, d: -1 }, 'Cable cut: the scale reads zero.']],
+    make(root) {
+      const bg = C.group(root); for (let i = -30; i <= 30; i++) add(bg, K.box(3.6, .12, .05), M.satin(i % 2 ? 0x2f7df0 : 0xe0a92e), [0, i * 1.2, -1.15]); const mask = [add(root, K.box(3.9, 60, .04), M.satin(0x4a5568), [0, 30, -1.2])]; const g = C.group(root); add(g, K.rbox(3, .14, 2, .03), M.metal(0x8d99a6, .4), [0, .1, 0]); add(g, K.rbox(3, .14, 2, .03), M.metal(0x8d99a6, .4), [0, 3.5, 0]); for (const x of [-1.42, 1.42]) for (const z of [-.92, .92]) add(g, K.box(.1, 3.4, .1), M.metal(0x8d99a6, .4), [x, 1.8, z]); add(g, K.rbox(.9, .12, .7, .03), M.paint(0xd9483b), [0, .23, 0]); const cb = C.stick(root, M.dark(), .04), man = C.person(root, 'observer'), bd = C.board(root, 1.7, .8, { legs: false }), f1 = C.force(root, 0xffc22e, () => 'mg ' + F(S.W, 0) + ' N', .055), f2 = C.force(root, 0x5ab0ff, () => 'N ' + F(S.N, 0) + ' N', .055), f3 = C.force(root, 0xff5fd2, 'a', .045); bd.position && bd.position.set(3, 1.6, .3); let S = { W: 0, N: 0 };
+      return { dur: () => 2.4, draw(t, P) { const q = Math.min(t, 2), N = P.m * (G + P.a), v0 = P.a === -9.8 ? 0 : P.d * 4, v = v0 + P.a * q, y = v0 * q + .5 * P.a * q * q; S = { N, W: P.m * G, v }; bg.position.y = -((y % 2.4) + 2.4) % 2.4; man.put(0, .29, 0, { face: -Math.PI / 2, arms: P.a === -9.8 ? .8 : 0 }); man.walk(0, 0); cb.to([0, 3.55, 0], P.a === -9.8 ? [.2, 4.1, 0] : [0, 12, 0]); const k = .0017; f1.put(-.55, 1.5, .5, 0, -S.W * k); f2.put(.55, .5, .5, 0, N * k || .001); f3.put(1.9, 2.6, .5, 0, P.a * .16 || .001); bd.set([['scale', .16, '#9db0ce'], [F(N / G, 1) + ' kg', .3, '#ffd24a']]); },
+        read: (t, P) => [{ n: F(S.N, 0) + ' N', w: F(S.W, 0) + ' N', k: F(S.N / G, 1) + ' kg', v: num(S.v, 1) + ' m/s' }, P.a ? 'motion' : 'rest', P.a === -9.8 ? 'Free fall: the scale reads 0' : !P.a ? 'Constant velocity: normal reading' : P.a > 0 ? 'Reads more than normal' : 'Reads less than normal', `N = ${P.m} × (9.8 ${P.a < 0 ? '−' : '+'} ${F(Math.abs(P.a), 1)}) = ${F(S.N, 0)} N.`],
+        labels: [f1.lab('amber', 3, -14), f2.lab('cyan', 3, 8), f3.lab(undefined, 2, 8)] };
+    }
+  });
+
+  const cal = P => { const a = Math.max(0, (P.m - P.u * P.M) * G / (P.m + P.M)); return { a, T: a ? P.m * (G - a) : P.m * G, f: a ? P.u * P.M * G : P.m * G }; }, pul = {
+    nav: 'Block and trolley', title: 'Two bodies, one string', env: 'workshop', cam: { w: 9.8, h: 5.4, target: [0, 1.75, 0], dir: [.08, .16, 1] },
+    explain: 'A hanging block pulls a trolley across a table by a string over a pulley. Isolate each body, write F = ma for each, and add the equations to remove the tension.',
+    params: [range('M', 'Mass of the trolley', 5, 20, 1, 20, 'kg'), range('m', 'Mass of the hanging block', 1, 6, 1, 3, 'kg'), range('u', 'Friction coefficient μ', 0, .3, .02, .04, '', 2)],
+    reads: { a: 'Acceleration of both', t: 'Tension', w: 'Weight of the block', f: 'Friction on the trolley' },
+    steps: ['Solve on paper: M = 20, m = 3, μ = 0.04.', 'Compare the tension with the weight of the block.', 'Raise μ until nothing moves.'],
+    remember: ['Block: mg − T = ma. Trolley: T − μMg = Ma.', 'Add them: a = (m − μM)g/(m + M).', 'A light string has the same tension at both ends, and both bodies have the same size of a.', 'While the block accelerates downwards, T is less than mg.'],
+    note: 'Textbook values are the default: a = 0.96 m/s², T = 27 N (with g = 10). Here g = 9.8. Static and kinetic μ are taken as equal.',
+    auto: [[{ M: 20, m: 3, u: .04 }, 'Textbook case: 0.94 m/s² with g = 9.8.'], [{ M: 20, m: 3, u: 0 }, 'No friction: faster.'], [{ M: 5, m: 5, u: 0 }, 'Equal masses, no friction: half of g.'], [{ M: 20, m: 3, u: .2 }, 'Too much friction: it stays at rest.']],
+    make(root) {
+      const H = 2, xe = 1.9; add(root, K.rbox(5.4, .14, 1.4, .03), M.wood(), [-.8, H - .07, 0]); for (const x of [-3.2, 1.5]) for (const z of [-.5, .5]) add(root, K.cyl(.07, .07, H - .1, 14), M.wood(), [x, H / 2 - .05, z]); const T1 = C.group(root); T1.position.y = H; const c = C.cart(T1, 0x2f7df0, 1.2, .8), ld = add(c, K.rbox(.8, 1, .55, .03), M.satin(0x93a1b1)), pu = C.group(root); pu.position.set(xe + .28, H + .14, 0); add(pu, K.cyl(.18, .18, .1, 32), M.metal(0xe3b64a, .3), null, [Math.PI / 2, 0, 0]); add(pu, K.box(.3, .03, .12), M.dark()); C.stick(root, M.dark(), .035).to([xe, H - .05, .12], [xe + .28, H + .14, .12]); const s1 = C.stick(root, M.satin(0xf4f1ea), .014), s2 = C.stick(root, M.satin(0xf4f1ea), .014), w = C.kg(root, 0xd9483b), t1 = C.force(root, 0x3ee08a, () => 'T ' + F(S.T, 1) + ' N', .045), t2 = C.force(root, 0x3ee08a, 'T', .045), mg = C.force(root, 0xffc22e, 'mg', .05), fr = C.force(root, 0xff5a4a, 'friction', .045), graph = C.graph('Acceleration against hanging mass'); let S = { T: 0 }, P0 = null, x = 0;
+      const end = P => { const a = cal(P).a; return a ? Math.min(5, Math.sqrt(2 * 1.15 / a)) : 2.5; };
+      return { chart: graph, dur: P => .5 + end(P) * (end(P) < 1.2 ? 1.6 : 1) + .4, draw(t, P) { P0 = P; S = cal(P); const e = end(P), sl = e < 1.2 ? 1.6 : 1, q = K.clamp((t - .5) / sl, 0, e); x = .5 * S.a * q * q; const X = -1.5 + x; c.go(X, 0); ld.scale.y = P.M * .035; ld.position.y = .4 + P.M * .0175; const ty = H + .32; s1.to([X + .6, ty, 0], [xe + .28, ty, 0]); const y = 1.75 - x; s2.to([xe + .46, H + .14, 0], [xe + .46, y, 0]); w.position.set(xe + .46, y - .1, 0); w.size(P.m); pu.rotation.z = -x / .18; const k = .017; t1.put(X + .6, ty, .3, S.T * k, 0); t2.put(xe + .46, y - .1, .3, 0, S.T * k); mg.put(xe + .46, y - .3, .35, 0, -P.m * G * k); fr.put(X - .6, H + .1, .45, -S.f * k || -.001, 0); if (!P.u) fr.off();
+          graph.draw({ x0: 0, x1: 6, y0: 0, y1: 6, nx: 6, ny: 6, xl: 'hanging mass (kg)', yl: 'a (m/s²)', lines: [[m => Math.max(0, (m - P.u * P.M) * G / (m + P.M)), '#3ee0c4', 'a']], dots: [[P.m, S.a, '#ffffff']] }); },
+        read: (t, P) => [{ a: F(S.a, 2) + ' m/s²', t: F(S.T, 1) + ' N', w: F(P.m * G, 1) + ' N', f: P.u ? F(S.f, 1) + ' N' : '0' }, S.a ? 'motion' : 'rest', S.a ? `Both accelerate at ${F(S.a, 2)} m/s²` : 'Stays at rest', S.a ? `a = (${P.m} − ${F(P.u, 2)} × ${P.M}) × 9.8 ÷ ${P.m + P.M} = ${F(S.a, 2)} m/s². T = ${P.m} × (9.8 − ${F(S.a, 2)}) = ${F(S.T, 1)} N.` : `The pull of ${F(P.m * G, 1)} N does not exceed the friction limit of ${F(P.u * P.M * G, 1)} N.`],
+        labels: [t1.lab(undefined, 3, 10), t2.lab(undefined, 2, 8), mg.lab('amber', 3, -14), fr.lab('amber', 2, 10), C.label(() => P0.M + ' kg', () => [-1.5 + x, H + .45 + P0.M * .035, .3], undefined, 1, 16)] };
+    }
+  };
+  C.activity(pul);
+
+  C.activity({
+    nav: 'Choose the system', title: 'Cut the picture in the right place', env: 'site', cam: { w: 10.4, h: 5, target: [0, 1.5, 0], dir: C.SIDE },
+    explain: 'You push two boxes that touch. How hard does box A push on box B? Choose which body to isolate. Forces inside the chosen system disappear from the diagram.',
+    params: [range('F', 'Your push', 20, 120, 10, 60, 'N'), range('a', 'Mass of box A', 2, 10, 1, 4, 'kg'), range('b', 'Mass of box B', 2, 10, 1, 8, 'kg'), choice('s', 'Isolate', [[0, 'A and B together'], [1, 'Only A'], [2, 'Only B']], 0)],
+    reads: { a: 'Acceleration', c: 'Contact force between A and B', n: 'Net force on the chosen body', e: 'Equation' },
+    steps: ['Isolate both together to get a.', 'Isolate B alone. It gives the contact force in one step.', 'Swap the two masses. Does the contact force stay the same?'],
+    remember: ['Choose the system that makes the unknown force external.', 'Together: F = (mA + mB)a. B alone: contact force = mB a.', 'A alone: F − contact force = mA a. All three agree.', 'Always check the direction of each force and use the third law at the contact.'],
+    note: 'Smooth floor. Only horizontal forces are drawn.',
+    auto: [[{ F: 60, a: 4, b: 8, s: 0 }, 'Both together: 60 N moves 12 kg.'], [{ F: 60, a: 4, b: 8, s: 2 }, 'Only B: the contact force is 40 N.'], [{ F: 60, a: 4, b: 8, s: 1 }, 'Only A: 60 N forward, 40 N back.'], [{ F: 60, a: 8, b: 4, s: 2 }, 'Swapped: now only 20 N reach B.']],
+    make(root) {
+      add(root, K.box(40, .05, 2.6), M.satin(0x6f7f92), [0, 0, 0]); const A = C.crate(root, 1, 0xd9483b), B = C.crate(root, 1, 0x2f7df0), man = C.person(root, 'student'), f = C.force(root, 0x3ee08a, () => 'push ' + P0.F + ' N', .055), c1 = C.force(root, 0xffc22e, () => 'by A: ' + F(S.c, 0) + ' N', .055), c2 = C.force(root, 0xffc22e, () => 'by B: ' + F(S.c, 0) + ' N', .055), ed = C.dots(root, 160, 0x3ee0c4, .022), net = C.force(root, 0xff5fd2, 'net', .045); let P0 = null, S = {}, X = 0; const s = .55;
+      return { dur: () => 3, draw(t, P) { P0 = P; const a = P.F / (P.a + P.b), c = P.b * a, q = K.clamp(t - .4, 0, 2.4), sa = .62 + P.a * .05, sb = .62 + P.b * .05; S = { a, c }; X = -2.6 + .5 * a * q * q * Math.min(s, 3.4 / (.5 * a * 5.76)); A.scale.setScalar(sa); B.scale.setScalar(sb); A.position.set(X + sa / 2, .03, 0); B.position.set(X + sa + sb / 2 + .01, .03, 0); man.walk((X + 2.6) * .8, q > 0 && q < 2.39 ? 1 : 0); C.work(man, { at: [X, .72, 0], face: 0, spread: .2, effort: .1 }); const k = .013, y = .42; f.off(); c1.off(); c2.off(); const n = P.s === 2 ? P.b * a : P.s === 1 ? P.a * a : P.F; if (P.s < 2) f.put(X - P.F * k * 0, y, .75, P.F * k, 0); if (P.s === 2) c1.put(X + sa, y, .75, c * k, 0); if (P.s === 1) c2.put(X + sa, y + .42, .75, -c * k, 0); const x0 = P.s === 2 ? X + sa + .01 : X - .02, x1 = P.s === 1 ? X + sa : X + sa + sb + .03, h = (P.s === 1 ? sa : P.s === 2 ? sb : Math.max(sa, sb)) + .1; net.put((x0 + x1) / 2, h + .3, .4, n * k || .001, 0); const w = x1 - x0, per = 2 * (w + h); ed.set(120, i => { let u = i / 120 * per; const z = .72; if (u < w) return [x0 + u, .05, z]; u -= w; if (u < h) return [x1, .05 + u, z]; u -= h; if (u < w) return [x1 - u, .05 + h, z]; return [x0, .05 + h - (u - w), z]; }); S.n = n; },
+        read: (t, P) => [{ a: F(S.a, 2) + ' m/s²', c: F(S.c, 1) + ' N', n: F(S.n, 1) + ' N', e: [`${P.F} = ${P.a + P.b} a`, `${P.F} − C = ${P.a} a`, `C = ${P.b} a`][P.s] }, 'motion', ['System: A and B', 'System: A alone', 'System: B alone'][P.s], ['The contact forces are inside the system and cancel. You get a at once.', `Two forces act along the floor on A: ${P.F} N forward and ${F(S.c, 1)} N back from B.`, `Only the contact force pushes B: ${P.b} × ${F(S.a, 2)} = ${F(S.c, 1)} N.`][P.s]],
+        labels: [f.lab('cyan', 3, 10), c1.lab('amber', 3, 10), c2.lab('amber', 3, 10), net.lab(undefined, 2, 8), C.label(() => 'A ' + P0.a + ' kg', () => [A.position.x, .03, .8], undefined, 1, -24), C.label(() => 'B ' + P0.b + ' kg', () => [B.position.x, .03, .8], undefined, 1, -24)] };
+    }
+  });
+  C.missions(pul, [
+    ['Set the textbook case: 20 kg trolley, 3 kg block, μ = 0.04.', P => P.M === 20 && P.m === 3 && P.u === .04, { M: 20, m: 3, u: .04 }],
+    ['Make both bodies accelerate at half of g.', P => P.u === 0 && P.M === P.m, { M: 5, m: 5, u: 0 }],
+    ['With M = 15 kg and no friction, get a = 2.45 m/s².', P => P.M === 15 && P.m === 5 && P.u === 0, { M: 15, m: 5, u: 0 }],
+    ['M = 10 kg and μ = 0.3: hang the heaviest block that does not move it.', P => P.M === 10 && P.u === .3 && P.m === 3, { M: 10, m: 3, u: .3 }],
+    ['Get the greatest acceleration possible here.', P => P.M === 5 && P.m === 6 && P.u === 0, { M: 5, m: 6, u: 0 }]
+  ], { defs: { M: 12, m: 2, u: .1 } });
+})();

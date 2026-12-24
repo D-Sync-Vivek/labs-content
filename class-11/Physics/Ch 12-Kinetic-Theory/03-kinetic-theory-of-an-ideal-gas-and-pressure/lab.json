@@ -1,0 +1,30 @@
+{
+  "slug": "kinetic-theory-pressure-c11",
+  "title": "Kinetic theory of an ideal gas and pressure",
+  "description": "Count the kicks of one molecule, build the pressure of a gas from them, and add two gases.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 12,
+    "chapter": "Kinetic Theory",
+    "topicNo": 3,
+    "topic": "Kinetic theory of an ideal gas and pressure"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Pressure Drummer",
+    "description": "Can derive and use P = ⅓ n m v² and the law of partial pressures.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "One molecule: every bounce is a kick",
+    "The whole crowd: from kicks to pressure",
+    "Two gases, one box: Dalton's law",
+    "Missions: five challenges"
+  ]
+}

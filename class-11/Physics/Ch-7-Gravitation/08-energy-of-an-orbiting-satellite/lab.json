@@ -1,0 +1,30 @@
+{
+  "slug": "energy-of-an-orbiting-satellite-c11",
+  "title": "Energy of an orbiting satellite",
+  "description": "Compare the energies of a satellite, lift it to a new orbit with two burns, and watch it sink through thin air.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Gravitation",
+    "topicNo": 8,
+    "topic": "Energy of an orbiting satellite"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Orbit Engineer",
+    "description": "Can calculate the energy of a satellite and the energy needed to change its orbit.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Energy of an orbit: K, U and E",
+    "Change the orbit: two burns",
+    "Air drag: braked and yet faster",
+    "Missions: five challenges"
+  ]
+}

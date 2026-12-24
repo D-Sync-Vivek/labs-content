@@ -1,0 +1,30 @@
+{
+  "slug": "acceleration-due-to-gravity-height-and-depth-c11",
+  "title": "Acceleration due to gravity and its variation with height and depth",
+  "description": "Take a traveller up and down, build planets for a jumping student, and fall through a tunnel in the Earth.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Gravitation",
+    "topicNo": 4,
+    "topic": "Acceleration due to gravity and its variation with height and depth"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Depth Diver",
+    "description": "Can calculate g above, on and below the surface of a planet.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Up or down: g at every distance",
+    "Build a planet: mass and radius",
+    "Tunnel ride: falling through the Earth",
+    "Missions: five challenges"
+  ]
+}

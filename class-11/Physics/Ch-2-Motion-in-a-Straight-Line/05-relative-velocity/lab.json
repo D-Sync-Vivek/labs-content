@@ -1,0 +1,30 @@
+{
+  "slug": "relative-velocity-c11",
+  "title": "Relative velocity",
+  "description": "Watch two cars from three points of view, time passing trains, and follow a run on a moving walkway.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Motion in a Straight Line",
+    "topicNo": 5,
+    "topic": "Relative velocity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Frame Shifter",
+    "description": "Can find relative velocity with signs and use it for meeting, overtaking and passing problems.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Two cars: sit in one, watch the other",
+    "Passing trains: how long until they are clear?",
+    "Moving belt: ground view and belt view",
+    "Missions: five challenges"
+  ]
+}

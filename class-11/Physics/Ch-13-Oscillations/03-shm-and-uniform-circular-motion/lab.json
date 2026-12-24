@@ -1,0 +1,30 @@
+{
+  "slug": "shm-and-circular-motion-c11",
+  "title": "Simple harmonic motion and uniform circular motion",
+  "description": "Watch the shadow of a turning ball, read times from a circle, and follow the moons of Jupiter.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 13,
+    "chapter": "Oscillations",
+    "topicNo": 3,
+    "topic": "Simple harmonic motion and uniform circular motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Circle Reader",
+    "description": "Can use the circle of reference to solve problems in SHM.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Shadow play: the shadow of a turning ball",
+    "How long is the way? Read times from the circle",
+    "Moons of Jupiter: what Galileo saw",
+    "Missions: five challenges"
+  ]
+}

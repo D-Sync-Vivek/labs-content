@@ -1,0 +1,30 @@
+{
+  "slug": "keplers-laws-c11",
+  "title": "Kepler's laws",
+  "description": "Follow a planet on an ellipse, compare equal slices of its orbit, and find how distance sets the length of a year.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Gravitation",
+    "topicNo": 1,
+    "topic": "Kepler's laws"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Orbit Reader",
+    "description": "Can use the three laws of Kepler to describe and calculate planetary motion.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Law of orbits: ellipse and foci",
+    "Law of areas: fast and slow",
+    "Law of periods: T² and a³",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "power-c11",
+  "title": "Power",
+  "description": "Climb stairs against the clock, choose a motor for a lift, and drive a car at full power.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Work, Energy and Power",
+    "topicNo": 7,
+    "topic": "Power"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Power Pro",
+    "description": "Can calculate average and instantaneous power and explain top speed.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Up the stairs: same work, different power",
+    "Lift motor: force times speed",
+    "Car at full power: why speed has a limit",
+    "Missions: five challenges"
+  ]
+}

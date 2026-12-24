@@ -1,0 +1,30 @@
+{
+  "slug": "carnot-engine-c11",
+  "title": "Carnot engine",
+  "description": "Run the Carnot cycle, compare real power stations with the limit, and heat a house with a heat pump.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 10,
+    "topic": "Carnot engine"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Carnot Champion",
+    "description": "Can describe the Carnot cycle and calculate its efficiency.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Four strokes: the best engine there can be",
+    "Real power stations: how close to the limit?",
+    "Engine backwards: heat a house from the cold",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "thermal-expansion-c11",
+  "title": "Thermal expansion",
+  "description": "Heat a rod, slip a hot iron ring on a wheel, and see why a lake freezes from the top.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 10,
+    "chapter": "Thermal Properties of Matter",
+    "topicNo": 4,
+    "topic": "Thermal expansion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Expansion Expert",
+    "description": "Can calculate thermal expansion and explain the behaviour of water at 4 °C.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Longer when hot: a rod that grows",
+    "Iron ring: the blacksmith's trick",
+    "Lake in winter: water at 4 °C",
+    "Missions: five challenges"
+  ]
+}

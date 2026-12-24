@@ -1,0 +1,30 @@
+{
+  "slug": "force-law-for-shm-c11",
+  "title": "Force law for simple harmonic motion",
+  "description": "Pull a cart on a spring, hang loads on three worlds, and combine two springs.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 13,
+    "chapter": "Oscillations",
+    "topicNo": 5,
+    "topic": "Force law for simple harmonic motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Spring Tamer",
+    "description": "Can use F = −kx and find the period of loads on springs.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "The spring pulls back: F = −kx",
+    "Hanging load: gravity moves the middle",
+    "Two springs: side by side and end to end",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "position-time-and-velocity-time-graphs-c11",
+  "title": "Position–time and velocity–time graphs",
+  "description": "Draw x–t and v–t graphs by walking, add thin strips to find displacement, and spot impossible graphs.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Motion in a Straight Line",
+    "topicNo": 4,
+    "topic": "Position–time and velocity–time graphs"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Graph Detective",
+    "description": "Can read slope and area on motion graphs and recognise graphs that cannot represent motion.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Walk the graph: draw x–t and v–t with your steps",
+    "Area in strips: why area gives displacement",
+    "Possible or not: spot graphs no object can follow",
+    "Missions: five challenges"
+  ]
+}

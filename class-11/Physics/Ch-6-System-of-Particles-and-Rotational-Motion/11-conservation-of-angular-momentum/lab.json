@@ -1,0 +1,30 @@
+{
+  "slug": "conservation-of-angular-momentum-c11",
+  "title": "Conservation of angular momentum",
+  "description": "Spin with dumbbells, drop one disc onto another, and swing a door with a small steel ball.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 11,
+    "topic": "Conservation of angular momentum"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Spin Keeper",
+    "description": "Can use conservation of angular momentum in turning and collision problems.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pull in your arms: smaller I, larger ω",
+    "Drop a disc: a turning collision",
+    "Hit the door: a straight-moving ball",
+    "Missions: five challenges"
+  ]
+}

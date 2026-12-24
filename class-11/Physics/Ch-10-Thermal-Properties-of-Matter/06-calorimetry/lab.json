@@ -1,0 +1,30 @@
+{
+  "slug": "calorimetry-c11",
+  "title": "Calorimetry",
+  "description": "Mix hot and cold water, drop a hot metal ball into a calorimeter, and measure the energy in food.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 10,
+    "chapter": "Thermal Properties of Matter",
+    "topicNo": 6,
+    "topic": "Calorimetry"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Balance Keeper",
+    "description": "Can use the principle of calorimetry to find temperatures and heat capacities.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Mix hot and cold: heat lost is heat gained",
+    "Hot metal: the method of mixtures",
+    "Burn a peanut: energy in food",
+    "Missions: five challenges"
+  ]
+}

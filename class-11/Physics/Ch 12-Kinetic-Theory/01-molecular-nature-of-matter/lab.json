@@ -1,0 +1,30 @@
+{
+  "slug": "molecular-nature-of-matter-c11",
+  "title": "Molecular nature of matter",
+  "description": "Zoom into a solid, a liquid and a gas, watch a grain dance, and measure a molecule with a ruler.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 12,
+    "chapter": "Kinetic Theory",
+    "topicNo": 1,
+    "topic": "Molecular nature of matter"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Molecule Scout",
+    "description": "Can describe matter as molecules and give evidence for them.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Zoom into matter: solid, liquid, gas",
+    "Dancing grain: Brownian motion",
+    "Measure a molecule with a drop of oil",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "specific-heat-capacity-c11",
+  "title": "Specific heat capacity",
+  "description": "Give equal heat to five substances, identify a metal with an electric heater, and explain the wind at the beach.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 10,
+    "chapter": "Thermal Properties of Matter",
+    "topicNo": 5,
+    "topic": "Specific heat capacity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Capacity Finder",
+    "description": "Can calculate and measure specific heat capacity.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Same heat: who gets hot quickly?",
+    "Measure it: find the unknown metal",
+    "Beach day: hot sand, cool sea",
+    "Missions: five challenges"
+  ]
+}

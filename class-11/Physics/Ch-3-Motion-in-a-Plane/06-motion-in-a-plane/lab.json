@@ -1,0 +1,30 @@
+{
+  "slug": "motion-in-a-plane-c11",
+  "title": "Motion in a plane",
+  "description": "Turn average velocity into the tangent, differentiate a drone flight, and see how acceleration points on a bend.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Motion in a Plane",
+    "topicNo": 6,
+    "topic": "Motion in a plane"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Path Tracer",
+    "description": "Can find position, velocity and acceleration vectors for motion in a plane.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Shrink Δt: velocity becomes the tangent",
+    "From r to v to a: a drone flight by formula",
+    "Turning and speeding: the angle between v and a",
+    "Missions: five challenges"
+  ]
+}

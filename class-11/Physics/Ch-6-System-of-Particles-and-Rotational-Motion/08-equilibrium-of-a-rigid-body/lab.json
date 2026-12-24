@@ -1,0 +1,30 @@
+{
+  "slug": "equilibrium-of-a-rigid-body-c11",
+  "title": "Equilibrium of a rigid body",
+  "description": "Level a seesaw, share a load between two supports, and keep a ladder from slipping.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 8,
+    "topic": "Equilibrium of a rigid body"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Steady Builder",
+    "description": "Can apply force and torque balance to bodies at rest.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Seesaw: principle of moments",
+    "Bar on two edges: sharing a load",
+    "Leaning ladder: will it slip?",
+    "Missions: five challenges"
+  ]
+}

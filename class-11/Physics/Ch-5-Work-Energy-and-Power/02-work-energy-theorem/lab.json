@@ -1,0 +1,30 @@
+{
+  "slug": "work-energy-theorem-c11",
+  "title": "Work–energy theorem",
+  "description": "Push a moving trolley, send a ball through wood, and find the work of the air on a raindrop.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Work, Energy and Power",
+    "topicNo": 2,
+    "topic": "Work–energy theorem"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Theorem Tracker",
+    "description": "Can use the work–energy theorem to find speeds, distances and unknown work.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Push a trolley: work in, kinetic energy up",
+    "Through a block: speed left over",
+    "Falling raindrop: find unknown work",
+    "Missions: five challenges"
+  ]
+}

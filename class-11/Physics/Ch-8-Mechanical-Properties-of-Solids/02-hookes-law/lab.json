@@ -1,0 +1,30 @@
+{
+  "slug": "hookes-law-c11",
+  "title": "Hooke's law",
+  "description": "Load wires of three metals, join springs in two ways, and see how bonds between atoms lead to Hooke's law.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 8,
+    "chapter": "Mechanical Properties of Solids",
+    "topicNo": 2,
+    "topic": "Hooke's law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Spring Keeper",
+    "description": "Can use Hooke's law and explain where it comes from and where it ends.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Load a wire: equal steps",
+    "Join springs: end to end, side by side",
+    "Look inside: forces between atoms",
+    "Missions: five challenges"
+  ]
+}

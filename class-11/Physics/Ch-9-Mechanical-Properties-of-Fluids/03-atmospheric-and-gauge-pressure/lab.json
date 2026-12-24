@@ -1,0 +1,30 @@
+{
+  "slug": "atmospheric-and-gauge-pressure-c11",
+  "title": "Atmospheric and gauge pressure",
+  "description": "Carry a barometer up a mountain, measure a gas with a manometer, and try to pull the hemispheres of Magdeburg apart.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 9,
+    "chapter": "Mechanical Properties of Fluids",
+    "topicNo": 3,
+    "topic": "Atmospheric and gauge pressure"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Air Reader",
+    "description": "Can read a barometer and a manometer and tell gauge from absolute pressure.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Barometer: mercury held by the air",
+    "Manometer: gauge pressure of a gas",
+    "Pull them apart: hemispheres of Magdeburg",
+    "Missions: five challenges"
+  ]
+}

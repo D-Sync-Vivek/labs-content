@@ -1,0 +1,30 @@
+{
+  "slug": "impulse-c11",
+  "title": "Impulse",
+  "description": "Catch a fast ball, hit one straight back, and bounce one off a wall at an angle.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 6,
+    "topic": "Impulse"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Impulse Pro",
+    "description": "Can calculate impulse with signs and read it as the area under a force and time graph.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Soft hands: same impulse, smaller force",
+    "Hit it back: a double change of momentum",
+    "Bounce off a wall: only one part changes",
+    "Missions: five challenges"
+  ]
+}

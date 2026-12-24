@@ -1,0 +1,30 @@
+{
+  "slug": "centre-of-mass-c11",
+  "title": "Centre of mass",
+  "description": "Balance a rod, combine three particles, and find the centre of mass of cut-out plates with a thread.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 2,
+    "topic": "Centre of mass"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Balance Finder",
+    "description": "Can calculate and find by experiment the centre of mass of simple bodies.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Balance point: two masses on a rod",
+    "Three particles: step by step",
+    "Hang it up: the plumb-line method",
+    "Missions: five challenges"
+  ]
+}

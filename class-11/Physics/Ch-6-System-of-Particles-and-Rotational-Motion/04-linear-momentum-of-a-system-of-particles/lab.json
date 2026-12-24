@@ -1,0 +1,30 @@
+{
+  "slug": "linear-momentum-of-a-system-of-particles-c11",
+  "title": "Linear momentum of a system of particles",
+  "description": "Add momenta as vectors, split a moving nucleus, and watch a double star drift through space.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 4,
+    "topic": "Linear momentum of a system of particles"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "System Navigator",
+    "description": "Can find the total momentum of a system and use the centre-of-mass view.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Add the momenta: P = M × V",
+    "Splitting nucleus: choose your view",
+    "Double star: loops and a straight line",
+    "Missions: five challenges"
+  ]
+}

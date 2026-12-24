@@ -1,0 +1,30 @@
+{
+  "slug": "heat-internal-energy-work-c11",
+  "title": "Heat, internal energy and work",
+  "description": "Warm water by a flame and by a paddle, take different roads on the P–V diagram, and stop a moving gas.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 3,
+    "topic": "Heat, internal energy and work"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Energy Insider",
+    "description": "Can tell internal energy from heat and work.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Heat or work: two ways, one result",
+    "Different roads: same change, different heat",
+    "Gas on a trolley: moving is not hotter",
+    "Missions: five challenges"
+  ]
+}

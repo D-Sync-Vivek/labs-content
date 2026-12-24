@@ -1,0 +1,30 @@
+{
+  "slug": "uniform-circular-motion-c11",
+  "title": "Uniform circular motion",
+  "description": "Ride a merry-go-round with its arrows showing, build v²/R from two velocities, and compare two riders.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Motion in a Plane",
+    "topicNo": 9,
+    "topic": "Uniform circular motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Circle Champion",
+    "description": "Can use angular speed, period and centripetal acceleration for uniform circular motion.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Merry-go-round: v and a on a circle",
+    "Where a = v²/R comes from",
+    "Same spin or same speed: who accelerates more?",
+    "Missions: five challenges"
+  ]
+}

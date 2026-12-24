@@ -1,0 +1,30 @@
+{
+  "slug": "solving-problems-in-mechanics-c11",
+  "title": "Solving problems in mechanics",
+  "description": "Weigh a person in a lift, solve two connected bodies, and choose which body to isolate.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 11,
+    "topic": "Solving problems in mechanics"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Diagram Detective",
+    "description": "Can draw a free-body diagram for a chosen system and solve it with F = ma.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Lift: what the scale reads",
+    "Block and trolley: two bodies, one string",
+    "Choose the system: isolate the right body",
+    "Missions: five challenges"
+  ]
+}

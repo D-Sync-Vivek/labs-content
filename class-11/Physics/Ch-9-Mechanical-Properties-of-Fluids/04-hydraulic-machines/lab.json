@@ -1,0 +1,30 @@
+{
+  "slug": "hydraulic-machines-c11",
+  "title": "Hydraulic machines",
+  "description": "Lift a car with a small force, brake a wheel through fluid, and pump up a jack.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 9,
+    "chapter": "Mechanical Properties of Fluids",
+    "topicNo": 4,
+    "topic": "Hydraulic machines"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Force Multiplier",
+    "description": "Can calculate forces and paths in hydraulic lifts, brakes and jacks.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Car lift: small force, large force",
+    "Car brakes: from pedal to wheel",
+    "Pump the jack: stroke by stroke",
+    "Missions: five challenges"
+  ]
+}

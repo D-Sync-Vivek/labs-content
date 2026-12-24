@@ -1,0 +1,30 @@
+{
+  "slug": "simple-harmonic-motion-c11",
+  "title": "Simple harmonic motion",
+  "description": "Let a pen draw the curve of an oscillation, shift its phase, and find the one valley that keeps the time.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 13,
+    "chapter": "Oscillations",
+    "topicNo": 2,
+    "topic": "Simple harmonic motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Harmony Maker",
+    "description": "Can describe SHM by amplitude, angular frequency and phase.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "The pen draws it: amplitude, period and phase",
+    "In step or not: phase difference",
+    "The magic valley: only one shape keeps the time",
+    "Missions: five challenges"
+  ]
+}

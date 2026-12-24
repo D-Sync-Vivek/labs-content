@@ -1,0 +1,30 @@
+{
+  "slug": "kinematics-and-dynamics-of-rotation-about-a-fixed-axis-c11",
+  "title": "Kinematics and dynamics of rotation about a fixed axis",
+  "description": "Brake a wheel next to a car, speed up a flywheel with a cord, and lift loads with a winch.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 10,
+    "topic": "Kinematics and dynamics of rotation about a fixed axis"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Flywheel Pilot",
+    "description": "Can solve problems with angular equations of motion, torque, work and power.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Brake a wheel: equations of rotation",
+    "Cord on a flywheel: torque and energy",
+    "Winch motor: power of a torque",
+    "Missions: five challenges"
+  ]
+}

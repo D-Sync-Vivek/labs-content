@@ -1,0 +1,30 @@
+{
+  "slug": "resolution-of-vectors-c11",
+  "title": "Resolution of vectors",
+  "description": "See components as shadows, find the useful part of a pull, and split weight along a slope.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Motion in a Plane",
+    "topicNo": 4,
+    "topic": "Resolution of vectors"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Component Finder",
+    "description": "Can resolve a vector along any two perpendicular axes and rebuild it from its components.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Shadows: two lamps show two components",
+    "Pull a sledge: the useful part of a force",
+    "Tilted axes: weight on a slope",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "stress-strain-curve-c11",
+  "title": "Stress-strain curve",
+  "description": "Pull a bar until it breaks, compare steel, glass and rubber, and follow the loop of a rubber band.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 8,
+    "chapter": "Mechanical Properties of Solids",
+    "topicNo": 3,
+    "topic": "Stress-strain curve"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Curve Expert",
+    "description": "Can read a stress-strain curve and name yield point, ultimate strength and breaking point.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pull until it breaks: five stages",
+    "Three characters: steel, glass, rubber",
+    "Rubber loop: energy turned into heat",
+    "Missions: five challenges"
+  ]
+}

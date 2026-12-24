@@ -1,0 +1,30 @@
+{
+  "slug": "vector-product-c11",
+  "title": "Vector product",
+  "description": "Turn two vectors, count signed areas, and find the velocity of a point on a turning disc.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 5,
+    "topic": "Vector product"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Right-Hand Ruler",
+    "description": "Can calculate a vector product and find its direction with the right-hand rule.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Right-hand rule: a third vector appears",
+    "Use components: area with a sign",
+    "v = ω × r: inside every wheel",
+    "Missions: five challenges"
+  ]
+}

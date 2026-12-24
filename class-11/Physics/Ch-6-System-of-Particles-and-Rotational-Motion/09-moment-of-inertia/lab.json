@@ -1,0 +1,30 @@
+{
+  "slug": "moment-of-inertia-c11",
+  "title": "Moment of inertia",
+  "description": "Slide masses along a rod, race a ring against a disc and a ball, and compare seven bodies and axes.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "System of Particles and Rotational Motion",
+    "topicNo": 9,
+    "topic": "Moment of inertia"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Inertia Expert",
+    "description": "Can calculate moments of inertia and explain why shape and axis matter.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Move the masses: distance counts twice",
+    "Rolling race: ring, disc and ball",
+    "Choose the axis: seven standard bodies",
+    "Missions: five challenges"
+  ]
+}

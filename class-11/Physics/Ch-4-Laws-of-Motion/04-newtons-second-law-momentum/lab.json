@@ -1,0 +1,30 @@
+{
+  "slug": "newtons-second-law-momentum-c11",
+  "title": "Newton's second law, momentum",
+  "description": "Stop two trolleys with the same force, measure F = ma, and change the direction of a rolling ball.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 4,
+    "topic": "Newton's second law, momentum"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Momentum Master",
+    "description": "Can use F = dp/dt and F = ma as vector equations.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Hard to stop: momentum and stopping time",
+    "F = ma: force, mass and acceleration",
+    "Kick sideways: force adds a vector",
+    "Missions: five challenges"
+  ]
+}

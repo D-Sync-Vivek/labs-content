@@ -1,0 +1,30 @@
+{
+  "slug": "scalars-and-vectors-c11",
+  "title": "Scalars and vectors",
+  "description": "Find a hidden box with distance and direction, compare path length with displacement, and test when two vectors are equal.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Motion in a Plane",
+    "topicNo": 1,
+    "topic": "Scalars and vectors"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Vector Scout",
+    "description": "Can tell scalars from vectors, find displacement, and recognise equal and opposite vectors.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the box: why a distance alone is not enough",
+    "Path length and displacement on many routes",
+    "Equal vectors: slide one arrow onto another",
+    "Missions: five challenges"
+  ]
+}

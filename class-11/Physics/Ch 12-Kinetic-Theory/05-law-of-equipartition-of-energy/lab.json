@@ -1,0 +1,30 @@
+{
+  "slug": "equipartition-of-energy-c11",
+  "title": "Law of equipartition of energy",
+  "description": "Count how a molecule can move, watch energy being shared, and wake up frozen motions.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 12,
+    "chapter": "Kinetic Theory",
+    "topicNo": 5,
+    "topic": "Law of equipartition of energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Fair Sharer",
+    "description": "Can count degrees of freedom and use the law of equipartition.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Ways to move: degrees of freedom",
+    "Fair sharing: collisions share the energy",
+    "Frozen motions: why cold hydrogen is like helium",
+    "Missions: five challenges"
+  ]
+}

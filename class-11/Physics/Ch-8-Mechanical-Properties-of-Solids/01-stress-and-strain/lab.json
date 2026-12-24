@@ -1,0 +1,30 @@
+{
+  "slug": "stress-and-strain-c11",
+  "title": "Stress and strain",
+  "description": "Pull and press a steel rod, deform a foam block in four ways, and look at the stress on a slanted cut.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 8,
+    "chapter": "Mechanical Properties of Solids",
+    "topicNo": 1,
+    "topic": "Stress and strain"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Stress Reader",
+    "description": "Can calculate stress and strain and tell the three kinds apart.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pull a rod: force and area",
+    "Three kinds: longer, slanted, smaller",
+    "Slanted cut: pull and shear",
+    "Missions: five challenges"
+  ]
+}

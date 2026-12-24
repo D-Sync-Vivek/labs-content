@@ -1,0 +1,30 @@
+{
+  "slug": "elastic-moduli-c11",
+  "title": "Elastic moduli: Young's modulus, shear modulus, bulk modulus",
+  "description": "Stretch a copper and a steel wire in one line, shear a metal slab, and squeeze a cube as in the deep sea.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 8,
+    "chapter": "Mechanical Properties of Solids",
+    "topicNo": 4,
+    "topic": "Elastic moduli: Young's modulus, shear modulus, bulk modulus"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Modulus Master",
+    "description": "Can calculate with Young's modulus, shear modulus and bulk modulus.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Young's modulus: two wires in line",
+    "Shear modulus: a leaning slab",
+    "Bulk modulus: pressure from all sides",
+    "Missions: five challenges"
+  ]
+}

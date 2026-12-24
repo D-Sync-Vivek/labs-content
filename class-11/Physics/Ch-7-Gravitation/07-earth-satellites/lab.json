@@ -1,0 +1,30 @@
+{
+  "slug": "earth-satellites-c11",
+  "title": "Earth satellites",
+  "description": "Shoot a ball round the Earth, choose heights and periods, and compare geostationary and polar satellites.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Gravitation",
+    "topicNo": 7,
+    "topic": "Earth satellites"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Orbit Pilot",
+    "description": "Can calculate speed and period of satellites and describe their main orbits.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Newton's cannon: fall round the Earth",
+    "Choose the orbit: height, speed, period",
+    "Still or polar: what satellites see",
+    "Missions: five challenges"
+  ]
+}

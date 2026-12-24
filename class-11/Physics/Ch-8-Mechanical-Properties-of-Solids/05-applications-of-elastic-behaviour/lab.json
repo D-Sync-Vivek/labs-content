@@ -1,0 +1,30 @@
+{
+  "slug": "applications-of-elastic-behaviour-c11",
+  "title": "Applications of elastic behaviour of materials",
+  "description": "Choose a safe crane rope, design a beam that hardly sags, and find out how high a mountain can be.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 8,
+    "chapter": "Mechanical Properties of Solids",
+    "topicNo": 5,
+    "topic": "Applications of elastic behaviour of materials"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Safe Designer",
+    "description": "Can use elastic properties to design ropes and beams and to estimate limits.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Crane rope: thickness and safety",
+    "Beam of a bridge: width or depth",
+    "Highest mountain: limit of rock",
+    "Missions: five challenges"
+  ]
+}

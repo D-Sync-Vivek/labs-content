@@ -1,0 +1,30 @@
+{
+  "slug": "conservation-of-momentum-c11",
+  "title": "Conservation of momentum",
+  "description": "Fire two trolleys apart, let them collide, and walk along a floating boat.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 7,
+    "topic": "Conservation of momentum"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Momentum Guardian",
+    "description": "Can apply conservation of momentum to recoil, collisions and motion on a free platform.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Spring apart: from zero to zero",
+    "Collide: stick or bounce",
+    "Walk on a boat: forward and back",
+    "Missions: five challenges"
+  ]
+}
