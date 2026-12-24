@@ -1,0 +1,33 @@
+{
+  "slug": "similarities-and-differences-among-life-forms-c9",
+  "title": "Similarities and Differences Among Life Forms",
+  "description": "Open six life forms - a dolphin, a reef shark, a flying fox, a pigeon, a human arm and a Venus flytrap - and click every part to compare what is alike, what is different and why.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Patterns in Life: Diversity and Classification",
+    "topicNo": 3,
+    "topic": "Similarities and Differences Among Life Forms"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Similarities and Differences Explorer",
+    "description": "Demonstrate your understanding of the similarities and differences among life forms and what they tell us about how organisms are related.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the body of a dolphin and why it is a mammal",
+    "Compare a reef shark with a dolphin",
+    "Explore the wings and body of a flying fox",
+    "Compare the wings of a pigeon with those of a flying fox",
+    "Compare the bones of a human arm with other limbs",
+    "Explore how a Venus flytrap catches food",
+    "Identify what is alike and what is different among life forms"
+  ]
+}

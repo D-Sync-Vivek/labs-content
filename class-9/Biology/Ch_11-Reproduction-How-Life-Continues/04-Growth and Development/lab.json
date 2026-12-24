@@ -1,0 +1,33 @@
+{
+  "slug": "growth-and-development-c9",
+  "title": "Growth and Development",
+  "description": "Every living being begins small. Watch a tadpole become a frog, see how a plant bends towards light, measure how a tree grows, follow the nine months before birth and find out why young people grow at different rates.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Reproduction: How Life Continues",
+    "topicNo": 4,
+    "topic": "Growth and Development"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Growth and Development Explorer",
+    "description": "Demonstrate your understanding of the difference between growth and development and how plants, animals and humans grow and change.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare growth in size with development in shape as a tadpole becomes a frog",
+    "Explore how a plant bends towards light without muscles",
+    "Find out where a tree grows taller",
+    "Follow how a baby develops in the nine months before birth",
+    "Explore why young people grow at different rates",
+    "Tell growth and development apart",
+    "Answer challenge questions on growth and development"
+  ]
+}

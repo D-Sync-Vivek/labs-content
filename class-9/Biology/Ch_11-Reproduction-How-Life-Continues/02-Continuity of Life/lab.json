@@ -1,0 +1,33 @@
+{
+  "slug": "continuity-of-life-c9",
+  "title": "Continuity of Life",
+  "description": "Every living being dies, but life goes on. Find out what is passed from parents to offspring, see the DNA that carries the plan of life, watch how a dividing cell shares it, count the chromosomes when two halves join and discover how long seeds can wait.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Reproduction: How Life Continues",
+    "topicNo": 2,
+    "topic": "Continuity of Life"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Continuity of Life Explorer",
+    "description": "Demonstrate your understanding of how DNA carries the plan of life, how it is copied and shared, and how life continues from one generation to the next.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand how life continues across generations like a relay",
+    "Extract and see the DNA that carries the plan of life",
+    "Explore how a dividing cell gives each new cell the whole plan",
+    "Count chromosomes when an egg and a sperm join",
+    "Understand why only one sperm enters the egg",
+    "Discover how long seeds can wait before they grow",
+    "Answer challenge questions on the continuity of life"
+  ]
+}

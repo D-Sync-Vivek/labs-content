@@ -1,0 +1,34 @@
+{
+  "slug": "the-idea-of-the-cell-c9",
+  "title": "The Idea of the Cell",
+  "description": "Discover how cells were first seen through Hooke's microscope, learn that every living thing is made of one or many cells, compare the sizes of real cells, see how cells build tissues, organs and a whole body, and find out that new cells come only from existing cells.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Cell: The Building Block of Life",
+    "topicNo": 1,
+    "topic": "The Idea of the Cell"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "The Idea of the Cell Explorer",
+    "description": "Demonstrate your understanding of the discovery of cells, single-celled and multicellular organisms, cell sizes, how cells build a body, and where new cells come from.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Look at cork cells through Hooke's microscope",
+    "Understand that every living thing is made of cells",
+    "Compare single-celled and multicellular organisms",
+    "Compare the sizes of real cells",
+    "Explore how cells build tissues, organs and a whole body",
+    "Understand that new cells come from existing cells",
+    "Explore Pasteur's experiment",
+    "Answer challenge questions like a cell scientist"
+  ]
+}

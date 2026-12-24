@@ -1,0 +1,33 @@
+{
+  "slug": "animal-tissues-epithelial-muscular-nervous-connective-c9",
+  "title": "Animal Tissues: Epithelial, Muscular, Nervous, Connective",
+  "description": "Look inside an arm to find the four kinds of animal tissue. Test the linings of the body, compare the three kinds of muscle, follow a nerve signal and press or pull bone, cartilage, tendon and fat to see how connective tissues differ.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Tissues in Action",
+    "topicNo": 3,
+    "topic": "Animal Tissues: Epithelial, Muscular, Nervous, Connective"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Animal Tissues Explorer",
+    "description": "Demonstrate your understanding of epithelial, muscular, nervous and connective tissues and the jobs they do in the body.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify the tissues inside a human arm",
+    "Explore how epithelial tissues line and protect the body",
+    "Compare skeletal, smooth and cardiac muscle",
+    "Follow a nerve signal and test your reaction time",
+    "Compare bone, cartilage, tendon and fat as connective tissues",
+    "Match each kind of tissue to the job it does",
+    "Answer challenge questions on animal tissues"
+  ]
+}
