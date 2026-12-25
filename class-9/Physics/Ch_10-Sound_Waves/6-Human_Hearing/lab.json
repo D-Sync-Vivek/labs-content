@@ -1,0 +1,30 @@
+{
+  "slug": "human-hearing-c9",
+  "title": "Human hearing",
+  "description": "Interactive 3D lab on human hearing.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 6,
+    "topic": "Human hearing"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Good Listener",
+    "description": "Demonstrate your understanding of human hearing.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: The ear",
+    "Explore: Who hears it?",
+    "Explore: Loudness",
+    "Explore: Missions"
+  ]
+}
