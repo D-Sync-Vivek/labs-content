@@ -1,0 +1,30 @@
+{
+  "slug": "force-as-a-push-or-a-pull-c9",
+  "title": "Force as a Push or a Pull",
+  "description": "Identify pushes and pulls, see the effects of a force, and describe it by size in newtons and direction.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "How Forces Affect Motion",
+    "topicNo": 1,
+    "topic": "Force as a Push or a Pull"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Push and Pull Explorer",
+    "description": "Demonstrate your understanding of force as a push or a pull with size and direction.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Classify everyday actions as push or pull",
+    "See how a force changes motion or shape",
+    "Measure force in newtons and show its direction",
+    "Choose size and direction of a force to reach a target"
+  ]
+}

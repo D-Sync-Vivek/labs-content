@@ -1,0 +1,30 @@
+{
+  "slug": "power-c9",
+  "title": "Power",
+  "description": "Interactive 3D lab on power.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 3,
+    "topic": "Power"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Power Pro",
+    "description": "Demonstrate your understanding of power.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Stair race",
+    "Explore: Motor",
+    "Explore: kWh",
+    "Explore: Missions"
+  ]
+}

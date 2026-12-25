@@ -1,0 +1,30 @@
+{
+  "slug": "simple-machines-c9",
+  "title": "Simple machines",
+  "description": "Interactive 3D lab on simple machines.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 4,
+    "topic": "Simple machines"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Machine Builder",
+    "description": "Demonstrate your understanding of simple machines.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Lever",
+    "Explore: Pulley",
+    "Explore: Inclined plane",
+    "Explore: Missions"
+  ]
+}

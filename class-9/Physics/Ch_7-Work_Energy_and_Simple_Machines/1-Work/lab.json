@@ -1,0 +1,30 @@
+{
+  "slug": "work-c9",
+  "title": "Work",
+  "description": "Interactive 3D lab on work.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 1,
+    "topic": "Work"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Work Master",
+    "description": "Demonstrate your understanding of work.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: W = F \u00d7 s",
+    "Explore: Angle",
+    "Explore: Lift and carry",
+    "Explore: Missions"
+  ]
+}

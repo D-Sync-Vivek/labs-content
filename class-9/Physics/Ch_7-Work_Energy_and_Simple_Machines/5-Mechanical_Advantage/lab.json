@@ -1,0 +1,30 @@
+{
+  "slug": "mechanical-advantage-c9",
+  "title": "Mechanical advantage",
+  "description": "Interactive 3D lab on mechanical advantage.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 5,
+    "topic": "Mechanical advantage"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Force Multiplier",
+    "description": "Demonstrate your understanding of mechanical advantage.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Lever",
+    "Explore: Inclined plane",
+    "Explore: Pulley",
+    "Explore: Missions"
+  ]
+}

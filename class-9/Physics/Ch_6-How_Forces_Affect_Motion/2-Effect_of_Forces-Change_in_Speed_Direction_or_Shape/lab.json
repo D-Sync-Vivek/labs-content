@@ -1,0 +1,30 @@
+{
+  "slug": "effect-of-forces-speed-direction-shape-c9",
+  "title": "Effect of Forces: Change in Speed, Direction or Shape",
+  "description": "Investigate how a force changes the speed, direction or shape of an object.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "How Forces Affect Motion",
+    "topicNo": 2,
+    "topic": "Effect of Forces: Change in Speed, Direction or Shape"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Force Effects Explorer",
+    "description": "Demonstrate your understanding of how forces change speed, direction and shape.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Speed a ball up and slow it down and read its speed-time graph",
+    "Turn a moving ball with a hit at an angle",
+    "Compare elastic and non-elastic changes of shape",
+    "Choose the direction and strength of a hit to complete missions"
+  ]
+}

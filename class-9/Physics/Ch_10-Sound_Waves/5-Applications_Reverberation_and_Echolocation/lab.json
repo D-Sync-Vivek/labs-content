@@ -1,0 +1,30 @@
+{
+  "slug": "reverberation-and-echolocation-c9",
+  "title": "Reverberation and echolocation",
+  "description": "Interactive 3D lab on reverberation and echolocation.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 5,
+    "topic": "Reverberation and echolocation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Echo Expert",
+    "description": "Demonstrate your understanding of reverberation and echolocation.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Echo",
+    "Explore: Reverberation",
+    "Explore: SONAR",
+    "Explore: Missions"
+  ]
+}

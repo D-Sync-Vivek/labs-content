@@ -1,0 +1,30 @@
+{
+  "slug": "the-wave-relation-v-f-c9",
+  "title": "The wave relation v = fλ",
+  "description": "Interactive 3D lab on the wave relation v = fλ.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 4,
+    "topic": "The wave relation v = fλ"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Speed Solver",
+    "description": "Demonstrate your understanding of the wave relation v = fλ.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore: Slinky",
+    "Explore: v = f λ",
+    "Explore: Thunder",
+    "Explore: Missions"
+  ]
+}
