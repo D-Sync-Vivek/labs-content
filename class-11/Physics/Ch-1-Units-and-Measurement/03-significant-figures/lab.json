@@ -1,0 +1,30 @@
+{
+  "slug": "significant-figures-c11",
+  "title": "Significant figures",
+  "description": "Read a rod with three instruments, scan numbers for significant digits, and round calculated results correctly.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Units and Measurement",
+    "topicNo": 3,
+    "topic": "Significant figures"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Precision Keeper",
+    "description": "Can read a vernier and a screw gauge, count significant figures, and round results correctly.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Instruments: metre scale, vernier calliper, screw gauge",
+    "Counting: which digits are significant",
+    "Calculating: how many digits to keep",
+    "Missions: five challenges"
+  ]
+}

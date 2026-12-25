@@ -1,0 +1,30 @@
+{
+  "slug": "heat-transfer-c11",
+  "title": "Heat transfer: conduction, convection, radiation",
+  "description": "Send heat along a bar, through moving water, and as radiation from a glowing wire.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 10,
+    "chapter": "Thermal Properties of Matter",
+    "topicNo": 8,
+    "topic": "Heat transfer: conduction, convection, radiation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Heat Courier",
+    "description": "Can tell the three ways of heat transfer apart and calculate heat flow.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Conduction: heat walks along a bar",
+    "Convection: warm water goes for a walk",
+    "Radiation: heat that needs no material",
+    "Missions: five challenges"
+  ]
+}

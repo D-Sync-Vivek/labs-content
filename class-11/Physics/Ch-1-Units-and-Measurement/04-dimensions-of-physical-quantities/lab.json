@@ -1,0 +1,30 @@
+{
+  "slug": "dimensions-of-physical-quantities-c11",
+  "title": "Dimensions of physical quantities",
+  "description": "Build quantities from mass, length and time blocks, see how powers scale, and explore a 3D map of dimensions.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Units and Measurement",
+    "topicNo": 4,
+    "topic": "Dimensions of physical quantities"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Dimension Explorer",
+    "description": "Can write the dimensions of mechanical quantities and recognise quantities that share them.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build a quantity from M, L and T",
+    "Scale it: what a power of L means",
+    "Find it: a 3D map of quantities",
+    "Missions: five challenges"
+  ]
+}

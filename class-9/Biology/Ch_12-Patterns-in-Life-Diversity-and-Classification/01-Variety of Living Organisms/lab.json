@@ -1,0 +1,33 @@
+{
+  "slug": "variety-of-living-organisms-c9",
+  "title": "Variety of Living Organisms",
+  "description": "Meet six very different living beings: a bacterium, a paramecium, a mushroom, a hibiscus, a butterfly and a rohu fish. Turn each model, open it, watch it live and click every part to learn what it does.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Patterns in Life: Diversity and Classification",
+    "topicNo": 1,
+    "topic": "Variety of Living Organisms"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Variety of Living Organisms Explorer",
+    "description": "Demonstrate your understanding of the great variety of living organisms, from single-celled microbes to plants, fungi and animals.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore a bacterium and its parts",
+    "Explore how a paramecium lives as a single cell",
+    "Look inside a mushroom and learn how fungi feed",
+    "Explore the parts of a hibiscus plant and flower",
+    "Explore the body parts of a butterfly",
+    "Explore the body parts of a rohu fish",
+    "Compare the variety of life from microbes to animals"
+  ]
+}

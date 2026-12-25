@@ -1,0 +1,30 @@
+{
+  "slug": "conservation-of-mechanical-energy-c11",
+  "title": "Conservation of mechanical energy",
+  "description": "Drop a ball, swing a bob round a full circle, and send a car over two hills.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Work, Energy and Power",
+    "topicNo": 6,
+    "topic": "Conservation of mechanical energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Energy Guardian",
+    "description": "Can use conservation of mechanical energy and say when it does not hold.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Falling ball: V turns into K",
+    "Loop on a string: the least speed",
+    "Roller coaster: with and without friction",
+    "Missions: five challenges"
+  ]
+}

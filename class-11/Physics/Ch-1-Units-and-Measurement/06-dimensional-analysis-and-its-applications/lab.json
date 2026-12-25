@@ -1,0 +1,30 @@
+{
+  "slug": "dimensional-analysis-and-its-applications-c11",
+  "title": "Dimensional analysis and its applications",
+  "description": "Weigh both sides of equations, deduce the pendulum law from dimensions, and convert between systems of units.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Units and Measurement",
+    "topicNo": 6,
+    "topic": "Dimensional analysis and its applications"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Dimensional Analyst",
+    "description": "Can check equations, deduce relations and convert units using dimensions, and state the limits of the method.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Check: weigh both sides of an equation",
+    "Deduce: find the law of the pendulum",
+    "Convert: change the system of units",
+    "Missions: five challenges"
+  ]
+}

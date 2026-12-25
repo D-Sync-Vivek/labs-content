@@ -1,0 +1,30 @@
+{
+  "slug": "equilibrium-of-a-particle-c11",
+  "title": "Equilibrium of a particle",
+  "description": "Pull a hanging load aside, hang a sign from two strings, and hold a trolley on a ramp.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 8,
+    "topic": "Equilibrium of a particle"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Equilibrium Expert",
+    "description": "Can solve for unknown forces on a particle in equilibrium.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pull it sideways: three forces on a knot",
+    "Two strings: flatter strings pull harder",
+    "Held on a slope: rope, ramp and weight",
+    "Missions: five challenges"
+  ]
+}

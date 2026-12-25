@@ -1,0 +1,30 @@
+{
+  "slug": "change-of-state-and-latent-heat-c11",
+  "title": "Change of state and latent heat",
+  "description": "Heat ice until it is steam, cool a drink with ice, and boil water on a mountain and in a pressure cooker.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 10,
+    "chapter": "Thermal Properties of Matter",
+    "topicNo": 7,
+    "topic": "Change of state and latent heat"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "State Changer",
+    "description": "Can read a heating curve and calculate with latent heat.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Ice to steam: heat without getting hotter",
+    "Ice in a drink: how far does ice cool?",
+    "Boiling point: mountain and pressure cooker",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "projectile-motion-c11",
+  "title": "Projectile motion",
+  "description": "Launch a ball at any angle, race a dropped ball against a thrown one, and hit a falling target.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Motion in a Plane",
+    "topicNo": 8,
+    "topic": "Projectile motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Projectile Pro",
+    "description": "Can find range, height and time of flight and explain why the two parts of the motion are independent.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Launch angle: range, height and time",
+    "Drop or throw: which ball lands first?",
+    "Aim at a falling target",
+    "Missions: five challenges"
+  ]
+}

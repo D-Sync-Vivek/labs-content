@@ -1,0 +1,32 @@
+{
+  "slug": "levels-of-organisation-from-cells-to-organ-systems-c9",
+  "title": "Levels of Organisation: From Cells to Organ Systems",
+  "description": "Zoom from one cell to a whole living being. Take apart the wall of the stomach to see why it is an organ, find which organs form a system, follow how organ systems work as a team to keep cells alive and discover why a big body needs so many levels.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Tissues in Action",
+    "topicNo": 5,
+    "topic": "Levels of Organisation: From Cells to Organ Systems"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Levels of Organisation Explorer",
+    "description": "Demonstrate your understanding of the levels of organisation in living things, from cells to tissues, organs, organ systems and the whole organism.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Zoom through the levels from a cell to a whole organism",
+    "Take apart the stomach wall to see the tissues in an organ",
+    "Identify which organs work together in each organ system",
+    "Explore how organ systems work as a team to keep cells alive",
+    "Understand why a large body needs organ systems",
+    "Answer challenge questions on the levels of organisation"
+  ]
+}

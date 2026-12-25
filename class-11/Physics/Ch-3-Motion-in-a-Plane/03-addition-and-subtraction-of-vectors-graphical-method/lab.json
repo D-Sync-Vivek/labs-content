@@ -1,0 +1,30 @@
+{
+  "slug": "addition-and-subtraction-of-vectors-graphical-method-c11",
+  "title": "Addition and subtraction of vectors — graphical method",
+  "description": "Add vectors by walking them, subtract them to find how rain seems to fall, and pull a barge with two tugboats.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Motion in a Plane",
+    "topicNo": 3,
+    "topic": "Addition and subtraction of vectors — graphical method"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Triangle Builder",
+    "description": "Can add and subtract vectors with the triangle and parallelogram laws and state the limits of a resultant.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Tip to tail: triangle and parallelogram laws",
+    "Subtract vectors to hold an umbrella correctly",
+    "Two tugboats: limits of the resultant",
+    "Missions: five challenges"
+  ]
+}

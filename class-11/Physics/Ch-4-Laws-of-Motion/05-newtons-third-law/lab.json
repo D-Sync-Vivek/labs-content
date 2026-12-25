@@ -1,0 +1,30 @@
+{
+  "slug": "newtons-third-law-c11",
+  "title": "Newton's third law",
+  "description": "Push off on ice, test which forces form a true pair, and find out why a cart moves.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 5,
+    "topic": "Newton's third law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Pair Spotter",
+    "description": "Can identify action and reaction pairs and explain why they do not cancel.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Two skaters: one pushes, both feel it",
+    "Find the pair: equal and opposite is not enough",
+    "Pull a cart: why it moves at all",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "cell-structure-membrane-cytoplasm-nucleus-organelles-c9",
+  "title": "Cell Structure: Membrane, Cytoplasm, Nucleus, Organelles",
+  "description": "Open a cell and explore its parts. Learn how the cell membrane controls what enters and leaves, watch water move by osmosis, discover the nucleus and its chromosomes, and see how organelles in the cytoplasm work together to keep the cell alive.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Cell: The Building Block of Life",
+    "topicNo": 2,
+    "topic": "Cell Structure: Membrane, Cytoplasm, Nucleus, Organelles"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Cell Structure Explorer",
+    "description": "Demonstrate your understanding of the cell membrane, cytoplasm, nucleus and organelles, and how they work together to keep a cell alive.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Take a tour of the cell and identify its parts",
+    "Understand the cell membrane as a selectively permeable gatekeeper",
+    "Test which substances can pass through the cell membrane",
+    "Observe osmosis and why a cell swells or shrinks in water",
+    "Explore the nucleus as the control centre and its chromosomes",
+    "Understand the role of the cytoplasm",
+    "See how organelles like mitochondria, ribosomes and chloroplasts work",
+    "Answer challenge questions on cell structure"
+  ]
+}

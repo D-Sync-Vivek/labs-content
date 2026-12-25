@@ -1,0 +1,30 @@
+{
+  "slug": "streamline-flow-c11",
+  "title": "Streamline flow",
+  "description": "Follow water through a narrow pipe, measure the stream of a tap, and see with dye when a flow becomes turbulent.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 9,
+    "chapter": "Mechanical Properties of Fluids",
+    "topicNo": 5,
+    "topic": "Streamline flow"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Flow Watcher",
+    "description": "Can use the equation of continuity and tell streamline from turbulent flow.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Narrow pipe: equation of continuity",
+    "Water from a tap: thinner and faster",
+    "Calm or wild: Reynolds number",
+    "Missions: five challenges"
+  ]
+}

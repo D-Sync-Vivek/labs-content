@@ -1,0 +1,30 @@
+{
+  "slug": "specific-heat-capacity-gases-c11",
+  "title": "Specific heat capacity",
+  "description": "Heat a gas with a locked and a free piston, and compare solids atom by atom.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 5,
+    "topic": "Specific heat capacity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Capacity Captain",
+    "description": "Can explain Cp, Cv and the molar heat capacity of solids.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Locked or free: Cv and Cp",
+    "Cp minus Cv: the price of lifting",
+    "Count the atoms: 3R for solids",
+    "Missions: five challenges"
+  ]
+}

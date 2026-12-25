@@ -1,0 +1,30 @@
+{
+  "slug": "vector-addition-analytical-method-c11",
+  "title": "Vector addition — analytical method",
+  "description": "Add vectors by their components, steer a boat across a river, and balance three forces on a ring.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Motion in a Plane",
+    "topicNo": 5,
+    "topic": "Vector addition — analytical method"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "River Navigator",
+    "description": "Can add vectors by components and use the method for river crossing and balanced forces.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Add the parts: x with x, y with y",
+    "Cross a river: heading, drift and time",
+    "Force table: balance three pulls",
+    "Missions: five challenges"
+  ]
+}

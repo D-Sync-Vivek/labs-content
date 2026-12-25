@@ -1,0 +1,30 @@
+{
+  "slug": "first-law-c11",
+  "title": "First law of thermodynamics",
+  "description": "Keep the energy account of a gas, turn water into steam, and pump until the air gets hot.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 4,
+    "topic": "First law of thermodynamics"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "First Law Keeper",
+    "description": "Can use the first law with the correct signs.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Energy account: in and out",
+    "Water to steam: where latent heat goes",
+    "Bicycle pump: why it gets hot",
+    "Missions: five challenges"
+  ]
+}

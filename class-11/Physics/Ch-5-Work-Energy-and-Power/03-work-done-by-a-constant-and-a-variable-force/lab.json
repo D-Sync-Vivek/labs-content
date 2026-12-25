@@ -1,0 +1,30 @@
+{
+  "slug": "work-done-by-a-constant-and-a-variable-force-c11",
+  "title": "Work done by a constant and a variable force",
+  "description": "Find the work of four forces, follow a push that fades, and add thin strips under a curve.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Work, Energy and Power",
+    "topicNo": 3,
+    "topic": "Work done by a constant and a variable force"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Area Artist",
+    "description": "Can find the work of constant and variable forces from an F–x graph.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Constant force: four forces, who does the work",
+    "Tired pusher: work as an area",
+    "Slice the area: from strips to an integral",
+    "Missions: five challenges"
+  ]
+}

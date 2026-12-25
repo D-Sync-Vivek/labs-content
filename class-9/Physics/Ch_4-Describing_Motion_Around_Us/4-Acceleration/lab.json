@@ -1,7 +1,7 @@
 {
   "slug": "acceleration-c9",
   "title": "Acceleration",
-  "description": "Explore acceleration as the rate of change of velocity: speeding up, slowing down, direction and sign, and uniform and non-uniform acceleration.",
+  "description": "Understand acceleration as the rate of change of velocity with time. Explore how an object's velocity changes, learn about positive and negative acceleration, and solve basic numerical problems involving acceleration.",
   "subject": "Physics",
   "class": 9,
   "curriculum": {
@@ -17,14 +17,16 @@
   },
   "badge": {
     "name": "Acceleration Explorer",
-    "description": "Demonstrate your understanding of how velocity changes with time, including slowing down and uniform and non-uniform acceleration.",
+    "description": "Demonstrate your understanding of acceleration, change in velocity, time, and positive and negative acceleration.",
     "viewerFolder": "badge",
     "entry": "index.html"
   },
   "activities": [
-    "Understand acceleration as the change in velocity per unit time",
-    "Relate the direction of acceleration to speeding up and slowing down",
-    "Differentiate between uniform, non-uniform and zero acceleration",
-    "Calculate acceleration using a = (v - u) / t"
+    "Understand acceleration as the rate of change of velocity with time",
+    "Calculate acceleration using initial velocity, final velocity, and time",
+    "Differentiate between positive and negative acceleration",
+    "Explore how an object's velocity changes during speeding up and slowing down",
+    "Understand uniform and non-uniform acceleration",
+    "Solve simple numerical problems involving acceleration and its SI unit"
   ]
 }

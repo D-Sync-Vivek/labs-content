@@ -1,0 +1,30 @@
+{
+  "slug": "ideal-gas-equation-c11",
+  "title": "Ideal gas equation and absolute temperature",
+  "description": "Press and heat a gas, follow its pressure down to absolute zero, and let a warm gas lift a piston.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 10,
+    "chapter": "Thermal Properties of Matter",
+    "topicNo": 3,
+    "topic": "Ideal gas equation and absolute temperature"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Gas Commander",
+    "description": "Can use PV = μRT and explain absolute zero.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Gas in a cylinder: three controls, one pressure",
+    "Pressure and cold: absolute zero",
+    "Free piston: same pressure, growing volume",
+    "Missions: five challenges"
+  ]
+}

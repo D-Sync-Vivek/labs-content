@@ -1,0 +1,30 @@
+{
+  "slug": "temperature-and-heat-c11",
+  "title": "Temperature and heat",
+  "description": "Let a hot and a cold block meet, heat two pots equally, and look at the atoms behind temperature.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 10,
+    "chapter": "Thermal Properties of Matter",
+    "topicNo": 1,
+    "topic": "Temperature and heat"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Heat Detective",
+    "description": "Can tell heat, temperature and internal energy apart.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Hot meets cold: heat flows until both are equal",
+    "Same heat, two pots: equal heat, unequal temperature",
+    "Look at the atoms: hotter or more energy?",
+    "Missions: five challenges"
+  ]
+}

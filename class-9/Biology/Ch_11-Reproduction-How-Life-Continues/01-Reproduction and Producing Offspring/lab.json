@@ -1,0 +1,33 @@
+{
+  "slug": "reproduction-and-producing-offspring-c9",
+  "title": "Reproduction and Producing Offspring",
+  "description": "Every living being comes from parents. Find out how new life begins from one or two parents, how parents care for their young, how seeds travel to find a place of their own and why no species can last without reproduction.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Reproduction: How Life Continues",
+    "topicNo": 1,
+    "topic": "Reproduction and Producing Offspring"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Reproduction and Producing Offspring Explorer",
+    "description": "Demonstrate your understanding of how living beings produce offspring, how the young survive and why reproduction is needed for a species to continue.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore how one living being can become two",
+    "Understand how new life begins from two parents",
+    "Explore how parents care for their young",
+    "Test why an egg must be kept warm",
+    "Follow how seeds spread to find a place to grow",
+    "Understand why a species dies out without offspring",
+    "Answer challenge questions on reproduction"
+  ]
+}

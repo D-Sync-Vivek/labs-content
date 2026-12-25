@@ -1,0 +1,30 @@
+{
+  "slug": "mean-free-path-c11",
+  "title": "Mean free path",
+  "description": "Follow a molecule through a crowd, climb to the space station, and time the smell of perfume.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 12,
+    "chapter": "Kinetic Theory",
+    "topicNo": 7,
+    "topic": "Mean free path"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Zigzag Navigator",
+    "description": "Can explain and calculate the mean free path.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Zigzag flight: how far until the next hit?",
+    "Up into space: from crowd to loneliness",
+    "Smell takes time: diffusion",
+    "Missions: five challenges"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "superposition-of-waves-c11",
+  "title": "The principle of superposition of waves",
+  "description": "Let pulses meet, add two waves with a phase difference, and find calm lanes in a ripple tank.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 14,
+    "chapter": "Waves",
+    "topicNo": 4,
+    "topic": "The principle of superposition of waves"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wave Adder",
+    "description": "Can add waves and predict constructive and destructive interference.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pulses that meet: they add up and go on",
+    "Two waves, one rope: interference",
+    "Ripple tank: calm lanes between two sources",
+    "Missions: five challenges"
+  ]
+}

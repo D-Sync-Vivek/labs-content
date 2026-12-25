@@ -1,0 +1,30 @@
+{
+  "slug": "acceleration-c11",
+  "title": "Acceleration",
+  "description": "Use signs to tell speeding up from slowing down, feel acceleration in a metro coach, and measure it in a bounce.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Motion in a Straight Line",
+    "topicNo": 2,
+    "topic": "Acceleration"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Acceleration Ace",
+    "description": "Can use the signs of v and a correctly and calculate average acceleration for any change of velocity.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Signs: does minus mean slowing down?",
+    "Metro ride: a bob that feels acceleration",
+    "Bounce: tiny time, giant acceleration",
+    "Missions: five challenges"
+  ]
+}

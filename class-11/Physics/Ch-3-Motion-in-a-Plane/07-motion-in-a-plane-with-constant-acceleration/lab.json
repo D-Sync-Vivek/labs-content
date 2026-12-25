@@ -1,0 +1,30 @@
+{
+  "slug": "motion-in-a-plane-with-constant-acceleration-c11",
+  "title": "Motion in a plane with constant acceleration",
+  "description": "Split a curved path into two straight-line motions, solve a textbook problem, and add ut and ½at² as arrows.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Motion in a Plane",
+    "topicNo": 7,
+    "topic": "Motion in a plane with constant acceleration"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Plane Solver",
+    "description": "Can solve plane motion with constant acceleration by treating x and y separately.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Two motions in one: x and y beads",
+    "Solve with time: the jet and the gate",
+    "Tilted table: ut plus ½at²",
+    "Missions: five challenges"
+  ]
+}

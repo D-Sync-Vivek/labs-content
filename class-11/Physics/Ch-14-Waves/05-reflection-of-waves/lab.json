@@ -1,0 +1,30 @@
+{
+  "slug": "reflection-of-waves-c11",
+  "title": "Reflection of waves",
+  "description": "Send pulses to a clamp, a ring and a knot, and trap one between two ends.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 14,
+    "chapter": "Waves",
+    "topicNo": 5,
+    "topic": "Reflection of waves"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Echo Expert",
+    "description": "Can predict how a wave is reflected at rigid, free and joined ends.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Clamp or ring: how a pulse comes back",
+    "Thin meets thick: part goes back, part goes on",
+    "There and back: a trapped pulse",
+    "Missions: five challenges"
+  ]
+}

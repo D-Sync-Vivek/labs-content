@@ -1,0 +1,33 @@
+{
+  "slug": "variation-and-continuity-of-populations-c9",
+  "title": "Variation and Continuity of Populations",
+  "description": "No two living beings are the same. Sort beans to see variation, breed maize from wild grass, find out which finches survive a drought, learn how much fish can be caught without emptying the sea and see how a green bridge helps deer populations go on.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Reproduction: How Life Continues",
+    "topicNo": 5,
+    "topic": "Variation and Continuity of Populations"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Variation and Continuity of Populations Explorer",
+    "description": "Demonstrate your understanding of variation within a species, how it changes a population over time and what a population needs to continue.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sort 100 beans and see how individuals vary",
+    "Explore how selective breeding turned a wild grass into maize",
+    "Find out which finches survive when only hard seeds are left",
+    "Explore how much fish can be caught without emptying the sea",
+    "See how a green bridge joins two deer populations",
+    "Understand what a population needs to continue",
+    "Answer challenge questions on variation and populations"
+  ]
+}

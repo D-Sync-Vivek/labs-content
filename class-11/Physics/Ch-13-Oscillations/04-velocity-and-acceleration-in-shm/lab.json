@@ -1,0 +1,30 @@
+{
+  "slug": "velocity-acceleration-shm-c11",
+  "title": "Velocity and acceleration in simple harmonic motion",
+  "description": "Follow the arrows of velocity and acceleration, measure speed at any place, and make a coin jump.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 13,
+    "chapter": "Oscillations",
+    "topicNo": 4,
+    "topic": "Velocity and acceleration in simple harmonic motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Shake Master",
+    "description": "Can find velocity and acceleration at any point of an SHM.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Two arrows: velocity and acceleration",
+    "Speed gate: speed at any place",
+    "The jumping coin: when acceleration beats gravity",
+    "Missions: five challenges"
+  ]
+}

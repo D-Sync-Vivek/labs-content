@@ -1877,7 +1877,7 @@
     ctl.addEventListener('change', () => { E.dirty = true; });
     const two = R.capabilities.isWebGL2;
     rt = new (two ? T.WebGLMultisampleRenderTarget : T.WebGLRenderTarget)(4, 4, { type: T.HalfFloatType, minFilter: T.LinearFilter, magFilter: T.LinearFilter, format: T.RGBAFormat });
-    bloom = new T.UnrealBloomPass(new T.Vector2(64, 64), .16, .45, 1.7);
+    bloom = new T.UnrealBloomPass(new T.Vector2(64, 64), .07, .4, 1.9);
     [bloom.renderTargetBright].concat(bloom.renderTargetsHorizontal, bloom.renderTargetsVertical).forEach(t => { t.texture.type = T.HalfFloatType; });
     Object.assign(bloom.materialCopy, { blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor, blendSrcAlpha: T.ZeroFactor, blendDstAlpha: T.OneFactor }); // glow must not hide the backdrop
     quad = new T.FullScreenQuad(new T.ShaderMaterial({
@@ -2084,76 +2084,6 @@
   };
 })();
 
-/* ===== models/vehicles ===== */
-/* Car and train coach, built to real proportions (metres). Vehicles face +x. */
-(function () {
-  const K = LAB.kit, S = LAB.sdf, M = K.mat, T = THREE;
-  const lowP = S.poly([[-2.06, .3], [-2.1, .55], [-2.05, .88], [-1.75, .97], [.95, .95], [1.62, .83], [1.98, .68], [2.08, .46], [2.02, .24], [-2.0, .24]]);
-  const topP = S.poly([[-1.98, .9], [-1.62, 1.33], [-1.15, 1.44], [-.1, 1.46], [.3, 1.41], [1.1, .9]]);
-  const w1 = S.poly([[.9, 1.0], [.26, 1.355], [-.17, 1.38], [-.17, 1.0]]), w2 = S.poly([[-.25, 1.0], [-.25, 1.38], [-1.02, 1.36], [-1.36, 1.2], [-1.48, 1.0]]);
-  const fr = S.poly([[-.66, 1.0], [-.5, 1.37], [.5, 1.37], [.66, 1.0]]);
-  const halfW = (x, y) => .885 - .13 * Math.pow(Math.abs(x) / 2.1, 5) - .1 * Math.pow((y - .6) / .42, 2) * .55;
-  const cabin = (x, y, z, inset) => S.smax(topP(x, y) + inset, (Math.abs(z) - (.79 - (y - .92) * .44) + inset) * .92, .1);
-  const WB = 1.29, WR = .325;
-  const shell = (x, y, z) => {
-    const az = Math.abs(z); let d = S.smax(lowP(x, y) - .03, az - halfW(x, y), .11);
-    d = S.smin(d, cabin(x, y, z, 0), .035);
-    for (const wx of [-WB, WB]) { const r = Math.hypot(x - wx, y - WR); d = S.smin(d, S.smax(S.smax(r - .435, Math.abs(az - .8) - .085, .05), .27 - y, .03), .05); d = S.smax(d, -Math.max(r - .375, .56 - az), .02); }
-    return d;
-  };
-  const car = (x, y, z) => {
-    let d = shell(x, y, z); if (y < .5) return d;
-    const az = Math.abs(z);
-    d = Math.max(d, -Math.max(cabin(x, y, z, .05), .86 - y));
-    d = Math.max(d, -S.box(x, y, z, -.28, .8, 0, 1.12, .3, .68, .05));
-    d = S.smax(d, -Math.max(Math.min(w1(x, y), w2(x, y)), .5 - az), .02);
-    return S.smax(d, -Math.max(fr(z, y), .3 - Math.abs(x + .35)), .02);
-  };
-  const decal = (lo, hi, reg, out = .007, h = .016) => S.mesh((x, y, z) => S.smax(shell(x, y, z) - out, reg(x, y, z), .012), lo, hi, h);
-  const carGeo = () => K.once('car', () => ({
-    body: S.mesh(car, [-2.2, .12, -1.0], [2.2, 1.56, 1.0], .03),
-    glass: S.mesh((x, y, z) => S.smax(cabin(x, y, z, .018), .95 - y, .01), [-2.05, .85, -.85], [1.2, 1.52, .85], .04),
-    head: decal([1.3, .5, -.95], [2.15, .85, .95], (x, y, z) => S.box(x, y, Math.abs(z), 1.86, .655, .66, .32, .045, .15, .03)),
-    tail: decal([-2.2, .6, -.95], [-1.6, .98, .95], (x, y, z) => S.box(x, y, Math.abs(z), -2.0, .8, .68, .3, .05, .17, .03)),
-    grille: decal([1.6, .25, -.75], [2.2, .62, .75], (x, y, z) => S.box(x, y, z, 2.0, .42, 0, .3, .085, .56, .05)),
-    skirt: decal([-1.0, .1, -.95], [1.0, .4, .95], (x, y, z) => S.box(x, y, z, 0, .25, 0, .88, .06, 1, .02), .006, .025),
-    seam: (() => { const zAt = (x, y) => { let z = .95; for (let i = 0; i < 30; i++) z -= shell(x, y, z) * .8; return z + .001; }, ln = p => { const q = []; for (let i = 0; i < p.length - 1; i++) for (let k = 0; k < 6; k++) { const x = K.lerp(p[i][0], p[i + 1][0], k / 6), y = K.lerp(p[i][1], p[i + 1][1], k / 6); q.push([x, y, zAt(x, y)]); } return K.tube(q, .0045, 60, 5); };
-      const rim = (v, at) => { const q = []; v.forEach((p, i) => { const n = v[(i + 1) % v.length], c = Math.max(2, Math.round(Math.hypot(n[0] - p[0], n[1] - p[1]) / .06)); for (let k = 0; k < c; k++) q.push(at(K.lerp(p[0], n[0], k / c), K.lerp(p[1], n[1], k / c))); }); return K.tube(q, .013, 150, 6, true); };
-      const xAt = (z, y) => { let x = 1.4; for (let i = 0; i < 40; i++) x -= cabin(x, y, z, 0) * .7; return x; };
-      return [rim([[.9, 1.0], [.26, 1.355], [-.17, 1.38], [-.17, 1.0]], (x, y) => [x, y, zAt(x, y) - .006]), rim([[-.25, 1.0], [-.25, 1.38], [-1.02, 1.36], [-1.36, 1.2], [-1.48, 1.0]], (x, y) => [x, y, zAt(x, y) - .006]), rim([[-.66, 1.0], [-.5, 1.37], [.5, 1.37], [.66, 1.0]], (z, y) => [xAt(z, y) - .004, y, z]), ln([[.86, .93], [.82, .5], [.76, .34], [-.2, .34], [-.21, .6], [-.21, .93]]), ln([[-.24, .34], [-.8, .34], [-.98, .6], [-1.2, .75], [-1.32, .93]])]; })()
-  }));
-  function wheelGeo() {
-    return K.once('wheel', () => {
-      const tire = K.lathe([[.2, -.09], [.235, -.105], [.29, -.105], [.315, -.092], [.325, -.06], [.325, .06], [.315, .092], [.29, .105], [.235, .105], [.2, .09]], 48); tire.rotateX(Math.PI / 2);
-      const rim = K.lathe([[.19, -.085], [.222, -.1], [.218, -.07], [.195, -.03], [.195, .07], [.222, .1], [.19, .085]], 48); rim.rotateX(Math.PI / 2);
-      const b = new K.Batch(), sp = K.extrude([[-.028, .03], [.028, .03], [.017, .2], [-.017, .2]], .03, .006);
-      for (let i = 0; i < 10; i++) b.add(sp, M.metal(0xc9ced2, .25), [0, 0, .07], [0, 0, i * Math.PI / 5 + (i % 2 ? -.1 : .1)]);
-      b.add(rim, M.metal(0xc9ced2, .25)); b.add(tire, M.rubber()); const hub = K.cyl(.05, .055, .05, 24); hub.rotateX(Math.PI / 2); b.add(hub, M.metal(0xc9ced2, .25), [0, 0, .07]);
-      const disc = K.cyl(.145, .145, .012, 32); disc.rotateX(Math.PI / 2); b.add(disc, M.metal(0x7d8489, .4), [0, 0, 0]);
-      const bk = K.cyl(.19, .19, .02, 32); bk.rotateX(Math.PI / 2); b.add(bk, M.dark(), [0, 0, -.05]);
-      return b;
-    });
-  }
-  LAB.car = (color, driver) => {
-    const g = new T.Group(), geo = carGeo(), wheels = [], b = new K.Batch();
-    g.add(K.mesh(geo.body, M.paint(color)));
-    b.add(geo.head, M.glow(0xfff0d0, 1.5)).add(geo.tail, M.glow(0xd01812, .9)).add(geo.grille, M.dark()).add(geo.skirt, M.dark());
-    for (const s of [1, -1]) {
-      for (const q of geo.seam) b.add(q, M.dark(), [0, 0, 0], s < 0 ? [0, 0, 0] : [0, 0, 0], [1, 1, s]);
-      b.add(K.rbox(.15, .11, .17, .04, 3), M.paint(color), [.72, 1.03, s * .93]).add(K.rbox(.05, .03, .14, .01), M.dark(), [.74, .99, s * .84]);
-      for (const x of [-.12, -1.08]) b.add(K.rbox(.17, .024, .02, .009), M.metal(0xc9ced2, .25), [x, .8, s * .875]);
-      for (const x of [.15, -.85]) { b.add(K.rbox(.46, .14, .46, .05), M.satin(0x2a2e33), [x, .62, s * .34]).add(K.rbox(.13, .56, .44, .05), M.satin(0x2a2e33), [x - .24, .88, s * .34], [0, 0, .16]).add(K.rbox(.08, .15, .24, .035), M.satin(0x2a2e33), [x - .3, 1.24, s * .34]); }
-    }
-    b.add(K.box(2.3, .05, 1.36), M.dark(), [-.25, .52, 0]).add(K.rbox(.3, .2, 1.34, .06), M.dark(), [.76, .9, 0]);
-    b.add(K.box(3.4, .12, 1.1), M.dark(), [0, .24, 0]);
-    const st = new T.TorusGeometry(.17, .014, 10, 32); b.add(st, M.dark(), [.5, .97, -.34], [0, Math.PI / 2, 0]);
-    b.build(g); g.add(K.mesh(geo.glass, M.glass(0x5d7078, .34), null, null, false));
-    if (driver) { const p = driver(); p.sit(.42); p.g.position.set(.1, .15, -.34); p.g.scale.setScalar(.85); p.arms.forEach(a => { a.up.rotation.z = .75; a.fo.rotation.z = .65; }); p.g.traverse(o => { o.castShadow = false; }); g.add(p.g); }
-    for (const x of [-WB, WB]) for (const s of [1, -1]) { const w = new T.Group(), i = wheelGeo().build(new T.Group()); if (s < 0) i.rotation.y = Math.PI; w.add(i); w.position.set(x, WR, s * .775); g.add(w); wheels.push(w); }
-    return { g, roll: x => wheels.forEach(w => { w.rotation.z = -x / WR; }) };
-  };
-})();
-
 /* ===== models/scenery ===== */
 /* Trees, street furniture, buildings and roads. */
 (function () {
@@ -2207,327 +2137,737 @@
   };
 })();
 
-/* ===== models/path-tools ===== */
-/* Paths, path ribbons, the displacement arrow, and the park and bench props used in this lab. */
+/* ===== models/tools ===== */
+/* Lofted hulls, aerofoils, trusses, clipping and scrolling for the moving-ground scenes, and the timing helper. */
 (function () {
   const K = LAB.kit, M = K.mat, T = THREE;
-  K.PATH = 0xdc143c; K.DISP = 0x0b4fb3;
-  /* A path on the ground, resampled at equal steps of arc length. pts: [x, z]. */
-  K.path = (pts, step = .05) => {
-    const cum = [0]; for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
-    const L = cum[cum.length - 1], raw = d => { let a = 0, b = cum.length - 1; d = K.clamp(d, 0, L); while (b - a > 1) { const m = a + b >> 1; if (cum[m] <= d) a = m; else b = m; } const u = (d - cum[a]) / (cum[b] - cum[a] || 1); return [K.lerp(pts[a][0], pts[b][0], u), K.lerp(pts[a][1], pts[b][1], u)]; };
-    const n = Math.max(2, Math.ceil(L / step)), q = []; for (let i = 0; i <= n; i++) q.push(raw(L * i / n));
-    return { L, n, pts: q, at: raw, heading: (d, e = .25) => { const a = raw(d - e), b = raw(d + e); return Math.atan2(a[1] - b[1], b[0] - a[0]); } };
+  K.ACC = 0xdc143c; K.VEL = 0x1f74d6;
+  /* Skin through a list of rings (arrays of [x, y, z] with equal length). Faces are turned outwards automatically. */
+  K.loft = (rings, cap = true, uvOf) => {
+    const m = rings.length, n = rings[0].length, P = [], U = [], I = [];
+    rings.forEach((r, i) => { for (let j = 0; j <= n; j++) { const p = r[j % n]; P.push(p[0], p[1], p[2]); const q = uvOf ? uvOf(i, j / n) : [i / (m - 1), j / n]; U.push(q[0], q[1]); } });
+    for (let i = 0; i < m - 1; i++) for (let j = 0; j < n; j++) { const a = i * (n + 1) + j, b = a + n + 1; I.push(a, b, a + 1, b, b + 1, a + 1); }
+    let vol = 0; for (let k = 0; k < I.length; k += 3) { const [a, b, c] = [I[k] * 3, I[k + 1] * 3, I[k + 2] * 3]; vol += P[a] * (P[b + 1] * P[c + 2] - P[b + 2] * P[c + 1]) - P[a + 1] * (P[b] * P[c + 2] - P[b + 2] * P[c]) + P[a + 2] * (P[b] * P[c + 1] - P[b + 1] * P[c]); }
+    const flip = vol < 0; if (flip) for (let k = 0; k < I.length; k += 3) { const q = I[k]; I[k] = I[k + 1]; I[k + 1] = q; }
+    const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(P, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(U, 2)); g.setIndex(I); g.computeVertexNormals();
+    const N = g.attributes.normal, v = new T.Vector3(), w = new T.Vector3();
+    for (let i = 0; i < m; i++) { const a = i * (n + 1), b = a + n; v.fromBufferAttribute(N, a).add(w.fromBufferAttribute(N, b)).normalize(); N.setXYZ(a, v.x, v.y, v.z); N.setXYZ(b, v.x, v.y, v.z); }
+    if (!cap) return g;
+    const q = g.toNonIndexed(), p2 = Array.from(q.attributes.position.array), n2 = Array.from(q.attributes.normal.array), u2 = Array.from(q.attributes.uv.array);
+    for (const e of [0, m - 1]) {
+      const r = rings[e], c = [0, 1, 2].map(k => r.reduce((s, p) => s + p[k], 0) / n), o = rings[e ? m - 2 : 1], oc = [0, 1, 2].map(k => o.reduce((s, p) => s + p[k], 0) / n), out = new T.Vector3(c[0] - oc[0], c[1] - oc[1], c[2] - oc[2]).normalize();
+      for (let j = 0; j < n; j++) { let a = r[j], b = r[(j + 1) % n]; v.set(a[0] - c[0], a[1] - c[1], a[2] - c[2]).cross(w.set(b[0] - c[0], b[1] - c[1], b[2] - c[2])); if (v.dot(out) < 0) [a, b] = [b, a]; for (const p of [c, a, b]) { p2.push(...p); n2.push(out.x, out.y, out.z); u2.push(e ? 1 : 0, .5); } }
+    }
+    const f = new T.BufferGeometry(); f.setAttribute('position', new T.Float32BufferAttribute(p2, 3)); f.setAttribute('normal', new T.Float32BufferAttribute(n2, 3)); f.setAttribute('uv', new T.Float32BufferAttribute(u2, 2)); return f;
   };
-  K.spline = (pts, n = 600) => { const c = new T.CatmullRomCurve3(pts.map(p => new T.Vector3(p[0], 0, p[1])), false, 'centripetal'); return c.getPoints(n).map(p => [p.x, p.z]); };
-  /* Flexible strip or cord with an oval section, for path ribbons and the measuring thread. */
-  K.cord = (N, hw, hh, mat) => {
-    const S = 8, g = new T.BufferGeometry(), P = new Float32Array((N + 1) * S * 3), Q = new Float32Array(P.length), ix = [];
-    for (let i = 0; i < N; i++) for (let k = 0; k < S; k++) { const a = i * S + k, b = i * S + (k + 1) % S; ix.push(a, a + S, b, b, a + S, b + S); }
-    g.setAttribute('position', new T.BufferAttribute(P, 3)); g.setAttribute('normal', new T.BufferAttribute(Q, 3)); g.setIndex(ix);
-    const m = K.mesh(g, mat, null, null, false); m.frustumCulled = false;
-    m.set = (pt, n) => {
-      for (let i = 0; i <= n; i++) {
-        const a = pt(Math.max(0, i - 1)), b = pt(Math.min(n, i + 1)), c = pt(i), l = Math.hypot(b[0] - a[0], b[2] - a[2]) || 1, sx = -(b[2] - a[2]) / l, sz = (b[0] - a[0]) / l;
-        for (let k = 0; k < S; k++) { const w = k / S * Math.PI * 2, u = Math.cos(w), v = Math.sin(w), o = (i * S + k) * 3; P[o] = c[0] + sx * u * hw; P[o + 1] = c[1] + v * hh; P[o + 2] = c[2] + sz * u * hw; const nl = Math.hypot(u / hw, v / hh); Q[o] = sx * u / hw / nl; Q[o + 1] = v / hh / nl; Q[o + 2] = sz * u / hw / nl; }
-      }
-      g.attributes.position.needsUpdate = g.attributes.normal.needsUpdate = true; m.n = n; m.part(1);
+  /* Smooth body along x. Station: [x, centre y, half width, height above centre, depth below centre, squareness (2 = ellipse), centre z].
+     Texture u runs along x. Texture v runs round the section: 0 underside, 0.25 the +z side, 0.5 top, 0.75 the -z side. */
+  K.hull = (st, o = {}) => {
+    const M0 = o.along || 90, N = o.round || 48, f = st[0].length, rings = [], n = st.length, x0 = st[0][0], x1 = st[n - 1][0];
+    const cr = (a, b, c, d, h0, h1, h2, t) => { // cubic with slopes limited so the skin never bulges between stations
+      const s0 = (b - a) / h0, s1 = (c - b) / h1, s2 = (d - c) / h2, m1 = s0 * s1 <= 0 ? 0 : 2 * s0 * s1 / (s0 + s1), m2 = s1 * s2 <= 0 ? 0 : 2 * s1 * s2 / (s1 + s2), t2 = t * t, t3 = t2 * t;
+      return (2 * t3 - 3 * t2 + 1) * b + (t3 - 2 * t2 + t) * h1 * m1 + (3 * t2 - 2 * t3) * c + (t3 - t2) * h1 * m2;
     };
-    m.part = f => { const c = Math.round(K.clamp(f, 0, 1) * (m.n || 0)); g.setDrawRange(0, c * S * 6); m.visible = c > 0; };
-    return m;
+    for (let i = 0; i <= M0; i++) {
+      let u = i / M0; if (o.ends) u = K.lerp(u, .5 - .5 * Math.cos(Math.PI * u), o.ends);
+      const x = K.lerp(x0, x1, u); let k = 0; while (k < n - 2 && Math.abs(x - x0) > Math.abs(st[k + 1][0] - x0)) k++;
+      const A = st[Math.max(0, k - 1)], B = st[k], C = st[k + 1], D = st[Math.min(n - 1, k + 2)], h1 = C[0] - B[0], h0 = k ? B[0] - A[0] : h1, h2 = k < n - 2 ? D[0] - C[0] : h1, t = (x - B[0]) / h1, q = [x];
+      for (let j = 1; j < f; j++) q.push(cr(k ? A[j] : 2 * B[j] - C[j], B[j], C[j], k < n - 2 ? D[j] : 2 * C[j] - B[j], h0, h1, h2, t));
+      const e = 2 / (q[5] || 2), r = [];
+      for (let j = 0; j < N; j++) { const a = -Math.PI / 2 + j / N * 2 * Math.PI, c = Math.cos(a), s = Math.sin(a), y = Math.sign(s) * Math.pow(Math.abs(s), e); r.push([x, q[1] + y * (s > 0 ? q[3] : q[4]), (q[6] || 0) + Math.sign(c) * Math.pow(Math.abs(c), e) * q[2]]); }
+      rings.push(r);
+    }
+    const g = K.loft(rings, o.cap !== false, (i, v) => [(rings[i][0][0] - Math.min(x0, x1)) / Math.abs(x1 - x0), v]); return g;
   };
-  K.ribbon = (color, path, y, hw = .09, max) => { const r = K.cord(max || path.n, hw, .022, M.glow(color, .75)); r.lay = p => r.set(i => [p.pts[i][0], y, p.pts[i][1]], p.n); r.lay(path); return r; };
-  /* Straight arrow from the start point to the present position. */
-  K.dispArrow = (y, r = .055) => {
-    const g = new T.Group(), a = K.arrow(K.DISP, r); g.add(a);
-    g.set = (x0, z0, x1, z1) => { const L = Math.hypot(x1 - x0, z1 - z0); g.position.set(x0, y, z0); g.rotation.y = L > 1e-6 ? Math.atan2(z0 - z1, x1 - x0) : 0; a.setLen(L); };
-    return g;
+  /* Tapered wing with a rounded aerofoil section. The leading edge points to +x; the span runs along ±z (or up with o.up). */
+  K.wing = o => {
+    const N = 14, pr = []; for (let i = 0; i <= N; i++) { const x = .5 - .5 * Math.cos(Math.PI * i / N), y = 5 * (.2969 * Math.sqrt(x) - .126 * x - .3516 * x * x + .2843 * x ** 3 - .1036 * x ** 4); pr.push([x, y]); }
+    const sec = [...pr.map(p => [p[0], p[1]]), ...pr.slice(1, -1).reverse().map(p => [p[0], -p[1]])], R = [], S = o.steps || 6;
+    for (let i = 0; i <= S; i++) { const u = i / S, c = K.lerp(o.c0, o.c1, u), z = u * o.span, th = K.lerp(o.t0 || .12, o.t1 || o.t0 || .12, u) * c, le = -(o.sweep || 0) * u, d = (o.dih || 0) * u, cam = o.camber || 0;
+      R.push(sec.map(([x, y]) => { const yy = y * th + cam * c * 4 * x * (1 - x), xx = -x * c, a = o.pitch || 0, X = le + xx * Math.cos(a) - yy * Math.sin(a), Y = xx * Math.sin(a) + yy * Math.cos(a); return o.up ? [X, z, Y] : [X, Y + d, z * (o.side || 1)]; })); }
+    return K.loft(R);
   };
-  K.spot = (color, r = .3) => K.mesh(K.lathe([[r, 0], [r * .96, r * .06], [r * .74, r * .06], [r * .72, 0]], 48), M.glow(color, .8), null, null, false);
-  K.compass = (r = .75) => K.mesh(new T.CircleGeometry(r, 48).rotateX(-Math.PI / 2), new T.MeshStandardMaterial({ color: 0x9a9a9a, roughness: .8, map: K.canvasTex(256, 256, (g, w) => {
-    g.fillStyle = '#f4f6f9'; g.fillRect(0, 0, w, w); g.translate(128, 128); g.strokeStyle = '#002147'; g.lineWidth = 6; g.beginPath(); g.arc(0, 0, 120, 0, 7); g.stroke();
-    for (let i = 0; i < 4; i++) { g.fillStyle = i ? '#002147' : '#dc143c'; g.beginPath(); g.moveTo(0, -62); g.lineTo(15, 0); g.lineTo(-15, 0); g.fill(); g.rotate(Math.PI / 2); }
-    g.font = '700 50px system-ui,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; [['N', 0, -88], ['E', 90, 2], ['S', 0, 91], ['W', -88, 2]].forEach(([t, x, y], i) => { g.fillStyle = i ? '#002147' : '#dc143c'; g.fillText(t, x, y); });
-  }) }), null, null, false);
-  /* Compass direction in words. e = metres east, n = metres north. */
-  LAB.bearing = (e, n) => { if (Math.hypot(e, n) < .005) return 'none (zero)'; const a = Math.round(Math.atan2(Math.abs(n), Math.abs(e)) * 180 / Math.PI), ns = n > 0 ? 'north' : 'south', ew = e > 0 ? 'east' : 'west'; return a === 0 ? ew : a === 90 ? ns : `${a}° ${ns} of ${ew}`; };
-  LAB.busStop = (b, x, y, z) => {
-    const m = M.satin(0x20344c), f = M.metal(0xb4bbc0, .3);
-    for (const s of [-1.1, 1.1]) for (const d of [-.45, .45]) b.add(K.rbox(.07, 2.3, .07, .02), m, [x + s, y + 1.15, z + d]);
-    b.add(K.rbox(2.6, .09, 1.3, .035), m, [x, y + 2.34, z]).add(K.rbox(2.62, .03, 1.32, .01), M.satin(0xffc20e), [x, y + 2.28, z]);
-    b.add(K.box(2.1, 1.7, .015), M.glass(0xbfe0ea, .2), [x, y + 1.25, z - .45]).add(K.box(.015, 1.7, .82), M.glass(0xbfe0ea, .2), [x + 1.1, y + 1.25, z]);
-    b.add(K.rbox(1.6, .06, .34, .02), M.wood(), [x, y + .46, z - .22]); for (const s of [-.6, .6]) b.add(K.rbox(.05, .44, .28, .015), f, [x + s, y + .22, z - .22]);
-    b.add(K.cyl(.03, .03, 2.5, 16), f, [x - 1.55, y + 1.25, z + .4]).add(K.rbox(.05, .5, .5, .02), M.satin(0x1f74d6), [x - 1.55, y + 2.45, z + .4], [0, Math.PI / 2, 0]).add(K.rbox(.3, .2, .02, .008), M.satin(0xffffff), [x - 1.55, y + 2.47, z + .43]);
+  K.rod = (b, mat, p, q, r = .02, s = 8) => { const a = new T.Vector3(...p), c = new T.Vector3(...q), d = c.clone().sub(a), L = d.length(), e = new T.Euler().setFromQuaternion(new T.Quaternion().setFromUnitVectors(new T.Vector3(0, 1, 0), d.normalize())); a.add(c).multiplyScalar(.5); b.add(new T.CylinderGeometry(r, r, L, s), mat, a.toArray(), [e.x, e.y, e.z]); };
+  /* Square lattice tower standing on (x, y, z) */
+  K.truss = (b, mat, x, y, z, w, h, bays, r = .03) => {
+    const h2 = w / 2, c = [[-h2, -h2], [h2, -h2], [h2, h2], [-h2, h2]];
+    c.forEach(p => b.add(K.box(r * 2.4, h, r * 2.4), mat, [x + p[0], y + h / 2, z + p[1]]));
+    for (let i = 0; i <= bays; i++) for (let k = 0; k < 4; k++) { const p = c[k], q = c[(k + 1) % 4], y0 = y + h * i / bays, y1 = y + h * (i + 1) / bays; K.rod(b, mat, [x + p[0], y0, z + p[1]], [x + q[0], y0, z + q[1]], r, 6); if (i < bays) K.rod(b, mat, i % 2 ? [x + p[0], y0, z + p[1]] : [x + q[0], y0, z + q[1]], i % 2 ? [x + q[0], y1, z + q[1]] : [x + p[0], y1, z + p[1]], r * .75, 6); }
   };
-  /* Six-wheeled teaching rover, 0.7 m long, facing +x. */
-  LAB.rover = () => {
-    const g = new T.Group(), b = new K.Batch(), wh = [], al = M.metal(0xc3c9cd, .28), dk = M.dark();
-    b.add(K.rbox(.56, .13, .34, .035, 3), M.paint(0xe8e4da), [0, .235, 0]).add(K.rbox(.5, .05, .3, .015), dk, [0, .165, 0]).add(K.rbox(.12, .09, .28, .025, 3), M.paint(0xd9601f), [.27, .22, 0]);
-    b.add(K.rbox(.36, .014, .4, .005), dk, [-.09, .32, 0]); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) b.add(K.rbox(.078, .006, .088, .002), K.once('cell', () => new T.MeshPhysicalMaterial({ color: 0x15356b, roughness: .18, metalness: .5, clearcoat: 1 })), [-.216 + i * .084, .33, -.144 + j * .096]);
-    b.add(K.cyl(.016, .02, .3, 20), al, [.17, .44, 0]).add(K.rbox(.085, .085, .19, .022, 3), M.paint(0xe8e4da), [.18, .62, 0]);
-    for (const s of [-.05, .05]) { const c = K.cyl(.026, .03, .035, 24); c.rotateZ(Math.PI / 2); b.add(c, dk, [.232, .625, s]).add(new T.SphereGeometry(.019, 16, 12), M.glass(0x6fb7ff, .8), [.244, .625, s]); }
-    b.add(K.cyl(.005, .005, .3, 10), al, [-.24, .47, .12]).add(new T.SphereGeometry(.013, 14, 10), M.glow(0xdc143c, 1.2), [-.24, .625, .12]);
-    for (const s of [-1, 1]) { b.add(K.tube([[.25, .1, s * .2], [.12, .2, s * .2], [-.02, .19, s * .2], [-.12, .1, s * .2]], .014, 30, 10), al).add(K.tube([[-.02, .19, s * .2], [-.16, .18, s * .2], [-.26, .1, s * .2]], .014, 20, 10), al); b.add(K.rbox(.02, .04, .06, .008), M.glow(0xfff0d0, 1.4), [.327, .235, s * .09]); }
-    b.build(g);
-    const w = K.once('rwheel', () => { const q = new K.Batch(), t = K.lathe([[.045, -.035], [.085, -.045], [.095, -.03], [.095, .03], [.085, .045], [.045, .035]], 32); t.rotateX(Math.PI / 2); q.add(t, M.rubber()); const h = K.cyl(.055, .055, .06, 24); h.rotateX(Math.PI / 2); q.add(h, al); for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; q.add(K.rbox(.014, .012, .084, .003), M.rubber(), [Math.cos(a) * .096, Math.sin(a) * .096, 0], [0, 0, a + Math.PI / 2]); } for (let i = 0; i < 5; i++) { const a = i * Math.PI * .4; q.add(K.cyl(.009, .009, .066, 10).rotateX(Math.PI / 2), dk, [Math.cos(a) * .032, Math.sin(a) * .032, 0]); } return q; });
-    for (const x of [-.25, 0, .25]) for (const s of [-1, 1]) { const o = w.build(new T.Group()); o.position.set(x, .1, s * .235); g.add(o); wh.push(o); }
-    return { g, roll: d => wh.forEach(o => { o.rotation.z = -d / .1; }) };
+  const ZX = g => { g.rotateX(Math.PI / 2); return g; };
+  K.zcyl = (r1, r2, h, s = 32) => ZX(K.cyl(r1, r2, h, s));
+  K.zlathe = (p, s) => ZX(K.lathe(p, s));
+  K.xlathe = (p, s) => { const g = K.lathe(p, s); g.rotateZ(-Math.PI / 2); return g; }; // profile axis along +x
+  /* Paint with a drawn livery on a K.hull body */
+  K.livery = (w, h, draw, o = {}) => new T.MeshPhysicalMaterial(Object.assign({ map: K.canvasTex(w, h, draw), metalness: .15, roughness: .32, clearcoat: 1, clearcoatRoughness: .06, envMapIntensity: .8 }, o));
+  /* Cuts everything in a group at x = ±half, the ends of the display base. */
+  K.clip = (g, half) => {
+    LAB.engine.renderer.localClippingEnabled = true;
+    const pl = [new T.Plane(new T.Vector3(1, 0, 0), half), new T.Plane(new T.Vector3(-1, 0, 0), half)];
+    g.traverse(o => { if (o.isMesh) o.material = K.once('clip' + half + o.material.uuid, () => { const m = o.material.clone(); m.clippingPlanes = pl; m.clipShadows = true; return m; }); }); return g;
   };
-})();
-
-/* ===== models/speed-tools ===== */
-/* Shared timing helper, speedometer, traffic light and air-track apparatus. */
-(function () {
-  const K = LAB.kit, M = K.mat, T = THREE;
-  /* Gives a scene a clock that runs from 0 to s.tmax seconds. */
+  /* Moving-ground scenery: the view travels with the vehicle, so the ground passes by exactly the distance travelled. */
+  LAB.roller = (root, half) => {
+    const it = [], tx = [];
+    return {
+      /* period P: the object returns every P metres. No period: it stands at one place, x0 metres ahead of the start. */
+      add(g, x0, P) { K.clip(g, half); root.add(g); it.push({ g, x0, P }); return g; },
+      /* make(): one stretch of scenery, len metres long and centred on x = 0. Two copies take turns, so the row never ends. */
+      tile(make, len) { for (const k of [0, 1]) { const g = make(k); g.userData.r = len / 2; this.add(g, k * len, 2 * len); } },
+      tex(t, P) { t.wrapS = T.RepeatWrapping; tx.push({ t, P }); return t; },
+      set(s) { for (const o of it) { let x = (o.g.userData.x0 === undefined ? o.x0 : o.g.userData.x0) - s; if (o.P) x = ((x + o.P / 2) % o.P + o.P) % o.P - o.P / 2; o.g.position.x = x; o.g.visible = Math.abs(x) < half + (o.g.userData.r || 8); } for (const o of tx) o.t.offset.x = (s / o.P) % 1; }
+    };
+  };
+  /* Flat ground strip with a drawn texture that repeats every P metres along x. */
+  K.strip = (L, D, P, w, h, draw, mat = {}) => {
+    const t = K.canvasTex(w, h, draw, { repeat: [1, 1] }); t.wrapT = T.ClampToEdgeWrapping; const g = new T.PlaneGeometry(L, D).rotateX(-Math.PI / 2), u = g.attributes.uv; for (let i = 0; i < u.count; i++) u.setX(i, (u.getX(i) - .5) * L / P);
+    const m = K.mesh(g, new T.MeshStandardMaterial(Object.assign({ map: t, roughness: .92 }, mat)), null, null, false); m.tex = t; return m;
+  };
+  K.noise = (g, w, h, n, seed, a = .1) => { const r = K.rng(seed); for (let i = 0; i < n; i++) { const v = r() > .5 ? 255 : 0; g.fillStyle = `rgba(${v},${v},${v},${r() * a})`; const s = 1 + r() * 2; g.fillRect(r() * w, r() * h, s, s); } };
   LAB.timed = (s, after) => {
     const end = () => { s.done = s.t >= s.tmax - 1e-6; if (after) after(); };
     s.t = 0; s.done = false; s.restart = () => { s.t = 0; s.done = false; };
-    s.seek = t => { s.t = t > s.tmax - .05 ? s.tmax : t; end(); }; // the last slider step always reaches the end
+    s.seek = t => { s.t = t > s.tmax - .05 * (s.fine || 1) ? s.tmax : t; end(); }; // the last slider step always reaches the end
     s.step = dt => { s.t = Math.min(s.tmax, s.t + dt); end(); };
     return s;
   };
-  /* Speed that changes in straight-line steps. knots: [time, speed]. Distance is the exact area under each step. */
-  K.profile = knots => {
-    const cum = [0]; for (let i = 1; i < knots.length; i++) cum.push(cum[i - 1] + (knots[i][1] + knots[i - 1][1]) / 2 * (knots[i][0] - knots[i - 1][0]));
-    const at = t => { let i = 1; while (i < knots.length - 1 && t > knots[i][0]) i++; const [t0, v0] = knots[i - 1], [t1, v1] = knots[i], h = t1 - t0, u = K.clamp(t - t0, 0, h), a = h ? (v1 - v0) / h : 0; return { v: v0 + a * u, s: cum[i - 1] + v0 * u + a * u * u / 2, trend: Math.sign(a) }; };
-    return { at, T: knots[knots.length - 1][0], S: cum[cum.length - 1] };
-  };
-  /* Free-standing speedometer, 0 to 60 km/h. */
-  LAB.speedometer = () => {
-    const g = new T.Group(), b = new K.Batch(), R = 1.25, A0 = Math.PI * 7 / 6, SW = Math.PI * 4 / 3, up = 1.95;
-    const face = K.canvasTex(512, 512, (c, w) => {
-      c.fillStyle = '#ffffff'; c.fillRect(0, 0, w, w); c.translate(w / 2, w / 2); c.fillStyle = c.strokeStyle = '#002147'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '700 46px system-ui,sans-serif';
-      for (let i = 0; i <= 60; i += 2) { const a = A0 - SW * i / 60, x = Math.cos(a), y = -Math.sin(a), big = i % 10 === 0; c.lineWidth = big ? 8 : 3; c.beginPath(); c.moveTo(x * 232, y * 232); c.lineTo(x * (big ? 198 : 214), y * (big ? 198 : 214)); c.stroke(); if (big) c.fillText(i, x * 160, y * 160); }
-      c.fillStyle = '#63758b'; c.font = '600 40px system-ui,sans-serif'; c.fillText('km/h', 0, 110);
+  const F = LAB.fmt; LAB.sg = (v, d = 1) => (+v.toFixed(d) > 0 ? '+' : '') + F(v, d);
+  K.base = (b, L, z0, z1, y, k = 1) => { const D = z1 - z0, z = (z0 + z1) / 2; b.add(K.rbox(L, .5 * k, D, .05 * k), M.satin(0x0a3058), [0, y - .25 * k, z]).add(K.box(L - .16 * k, .028 * k, .02 * k), M.glow(0xffc20e, .8), [0, y - .3 * k, z1 + .004 * k], [0, 0, 0], [1, 1, 1], true); };
+})();
+
+/* ===== models/race-car ===== */
+/* Open-wheel racing car, 5.5 m long, facing +x. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE;
+  const carbon = () => K.once('carbon', () => { const t = K.canvasTex(64, 64, (g, w) => { for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) { const a = (i + j) % 4 < 2; g.fillStyle = a ? '#1b1e22' : '#0e1013'; g.fillRect(i * 8, j * 8, 8, 8); } }, { repeat: [14, 14] }); return new T.MeshPhysicalMaterial({ map: t, roughness: .42, metalness: .3, clearcoat: 1, clearcoatRoughness: .1 }); });
+  const GOLD = '#ffb300', NAVY = '#0a2a5e';
+  const body = () => K.once('rc-body', () => K.livery(2048, 512, (g, w, h) => {
+    g.fillStyle = GOLD; g.fillRect(0, 0, w, h); const X = x => (x + 2.3) / 5.05 * w;
+    g.fillStyle = NAVY; for (const f of [0, 1]) { g.save(); if (f) { g.translate(0, h); g.scale(1, -1); } g.beginPath(); g.moveTo(0, h); g.lineTo(0, h * .66); g.bezierCurveTo(X(0), h * .66, X(1), h * .8, X(2.75), h * .78); g.lineTo(w, h); g.fill(); g.fillStyle = '#ffffff'; g.beginPath(); g.moveTo(0, h * .655); g.bezierCurveTo(X(0), h * .655, X(1), h * .795, X(2.75), h * .775); g.lineTo(w, h * .76); g.bezierCurveTo(X(1), h * .77, X(0), h * .635, 0, h * .635); g.fill(); g.restore(); g.fillStyle = NAVY; }
+    g.fillStyle = NAVY; g.fillRect(X(2.42), 0, w, h); g.fillStyle = '#fff'; g.fillRect(X(2.36), 0, 12, h);
+    g.fillStyle = '#ffffff'; g.beginPath(); g.ellipse(X(1.72), h * .5, 66, 58, 0, 0, 7); g.fill(); g.fillStyle = NAVY; g.font = '800 84px system-ui,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('9', X(1.72), h * .5 + 4);
+  }));
+  const pod = side => K.once('rc-pod' + side, () => K.livery(1024, 512, (g, w, h) => {
+    g.fillStyle = GOLD; g.fillRect(0, 0, w, h); g.fillStyle = NAVY; g.beginPath(); g.moveTo(0, h); g.lineTo(0, h * .72); g.bezierCurveTo(w * .4, h * .74, w * .7, h * .92, w, h * .9); g.lineTo(w, h); g.fill(); g.beginPath(); g.moveTo(0, 0); g.lineTo(0, h * .28); g.bezierCurveTo(w * .4, h * .26, w * .7, h * .08, w, h * .1); g.lineTo(w, 0); g.fill();
+    g.fillStyle = '#ffffff'; g.font = 'italic 800 104px system-ui,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.save(); g.translate(w * .6, side > 0 ? h * .745 : h * .255); if (side < 0) g.rotate(Math.PI); g.fillText('LAB 9', 0, 0); g.restore();
+  }));
+  function wheel(wd) {
+    return K.once('rc-wheel' + wd, () => {
+      const b = new K.Batch(), h = wd / 2, R = .345, al = M.metal(0x2b2f35, .32), hb = M.metal(0xc9a24a, .3);
+      b.add(K.zlathe([[.232, -h + .02], [.25, -h], [.315, -h + .004], [.336, -h + .028], [R, -h + .07], [R, h - .07], [.336, h - .028], [.315, h - .004], [.25, h], [.232, h - .02]], 64), M.rubber());
+      for (const s of [1, -1]) for (let i = 0; i < 4; i++) { const g = new T.RingGeometry(.268, .296, 18, 1, i * Math.PI / 2 + .25, .95); if (s < 0) g.rotateY(Math.PI); b.add(g, M.satin(0xffc20e), [0, 0, s * (h + .0015)], [0, 0, 0], [1, 1, 1], true); } // paint marks make the rotation visible
+      b.add(K.zlathe([[.225, -h + .015], [.238, -h + .012], [.236, 0], [.238, h - .012], [.225, h - .015], [.212, 0], [.225, -h + .015]], 56), al);
+      const sp = K.extrude([[-.013, .045], [.013, .045], [.02, .225], [-.02, .225]], .03, .005); for (let i = 0; i < 14; i++) for (const s of [1, -1]) b.add(sp, al, [0, 0, s * (h - .05)], [s * .12, 0, i * Math.PI / 7]);
+      b.add(K.zcyl(.18, .18, .03, 40), M.metal(0x6d6259, .45), [0, 0, 0]); for (const s of [1, -1]) b.add(K.zcyl(.05, .06, .05, 24), hb, [0, 0, s * (h - .035)]).add(K.zcyl(.024, .024, .03, 6), M.metal(0xdc143c, .4), [0, 0, s * (h - .005)]); return b;
     });
-    const ring = K.lathe([[R - .06, 0], [R + .08, 0], [R + .1, .08], [R + .06, .2], [R - .02, .2], [R - .06, .1]], 72); ring.rotateX(Math.PI / 2);
-    const back = K.cyl(R, R, .08, 64); back.rotateX(Math.PI / 2);
-    b.add(ring, M.metal(0xb9c0c6, .25), [0, up, 0]).add(back, M.satin(0x0a3058), [0, up, .02]).add(K.rbox(.16, .9, .12, .03), M.satin(0x20344c), [0, .42, -.03]).add(K.rbox(1.1, .1, .6, .04), M.satin(0x20344c), [0, .05, 0]); b.build(g);
-    g.add(K.mesh(new T.CircleGeometry(R - .03, 64), new T.MeshStandardMaterial({ map: face, color: 0xb0b0b0, roughness: .6 }), [0, up, .075], null, false));
-    const nd = new T.Group(), red = M.glow(0xdc143c, .8); nd.add(K.mesh(K.extrude([[-.2, -.05], [.95, -.014], [.95, .014], [-.2, .05]], .03, .004), red, null, null, false)); const cap = K.cyl(.11, .11, .07, 32); cap.rotateX(Math.PI / 2); nd.add(K.mesh(cap, M.dark(), null, null, false)); nd.position.set(0, up, .13); g.add(nd);
-    return { g, set: ms => { nd.rotation.z = A0 - SW * K.clamp(ms * 3.6 / 60, 0, 1); } };
+  }
+  LAB.raceCar = () => {
+    const g = new T.Group(), up = new T.Group(), b = new K.Batch(), cf = carbon(), gd = M.paint(0xffb300), nv = M.paint(0x0a2a5e), dk = M.dark(), wheels = []; g.add(up);
+    up.add(K.mesh(K.once('rc-mono', () => K.hull([[-2.3, .36, .07, .07, .08, 2.4], [-1.9, .36, .13, .13, .14, 2.6], [-1.2, .38, .27, .2, .24, 3], [-.6, .4, .35, .23, .29, 3.4], [-.1, .4, .36, .19, .3, 3.6], [.45, .4, .33, .2, .29, 3.6], [.75, .4, .29, .23, .25, 3.3], [1.3, .39, .22, .19, .17, 3], [1.9, .345, .165, .12, .1, 2.8], [2.4, .275, .125, .07, .06, 2.6], [2.68, .235, .09, .04, .04, 2.3], [2.75, .23, .05, .02, .02, 2]], { along: 150, round: 64 })), body()));
+    up.add(K.mesh(K.once('rc-cover', () => K.hull([[-2.25, .47, .025, .05, .1, 2], [-1.8, .53, .06, .1, .16, 2.2], [-1.2, .62, .12, .17, .25, 2.3], [-.75, .72, .15, .2, .3, 2.3], [-.45, .8, .125, .15, .3, 2.3], [-.36, .82, .115, .115, .25, 2.4]], { along: 70 })), gd));
+    b.add(K.hull([[-.4, .83, .088, .085, .08, 2.4], [-.345, .83, .09, .088, .085, 2.4]], { along: 2 }), dk).add(K.extrude([[-2.2, .5], [-.85, .88], [-.95, .93], [-2.05, .8]], .014, .004), nv);
+    for (const s of [1, -1]) {
+      up.add(K.mesh(K.once('rc-pod' + 'g' + s, () => K.hull([[-1.95, .28, .05, .09, .12, 2.4, s * .2], [-1.5, .31, .11, .14, .18, 2.8, s * .27], [-.9, .36, .22, .2, .24, 3.4, s * .42], [-.2, .4, .26, .22, .27, 4, s * .5], [.3, .41, .24, .2, .26, 5, s * .52], [.46, .42, .21, .165, .22, 5, s * .53]], { along: 80 })), pod(s)));
+      b.add(K.rbox(.03, .29, .36, .014, 3), dk, [.462, .395, s * .53]); for (let i = 0; i < 4; i++) b.add(K.rbox(.012, .012, .34, .004), cf, [.482, .3 + i * .06, s * .53]);
+      for (let i = 0; i < 5; i++) b.add(K.rbox(.075, .012, .2, .005), dk, [-.42 - i * .13, .602 - i * .012, s * .46], [s * .12, 0, -.35]); // cooling louvres
+      b.add(K.tube([[.3, .62, s * .3], [.34, .69, s * .42], [.34, .72, s * .5]], .011, 12, 8), cf).add(K.rbox(.05, .07, .17, .02, 3), gd, [.34, .735, s * .57]).add(K.box(.004, .05, .14), M.metal(0xdfe8ee, .05), [.313, .735, s * .57]);
+    }
+    // floor and diffuser
+    const fl = K.extrude([[.95, -.3], [.7, -.72], [-1.25, -.74], [-1.45, -.5], [-2.3, -.48], [-2.3, .48], [-1.45, .5], [-1.25, .74], [.7, .72], [.95, .3]], .03, .008); fl.rotateX(Math.PI / 2); b.add(fl, cf, [0, .085, 0]); b.add(K.rbox(.55, .02, .92, .006), cf, [-2.28, .16, 0], [0, 0, -.28]); for (let i = -3; i <= 3; i++) b.add(K.box(.5, .13, .012), cf, [-2.28, .13, i * .14]);
+    for (const s of [1, -1]) for (let i = 0; i < 3; i++) b.add(K.rbox(.3, .17 + i * .04, .012, .005), cf, [.62 - i * .13, .2 + i * .02, s * (.44 + i * .1)], [0, s * -.18, 0]);
+    // front wing: main plane and flaps, endplates
+    for (const s of [1, -1]) { const W = (c0, c1, span, x, y, p, sw, mt) => b.add(K.wing({ c0, c1, span, sweep: sw, side: s, t0: .11, camber: -.05, pitch: p }), mt, [x, y, 0]); W(.32, .28, .96, 2.86, .115, .06, .2, nv); W(.17, .16, .8, 2.62, .165, .28, .13, gd); W(.14, .13, .8, 2.5, .215, .45, .1, gd); b.add(K.rbox(.46, .2, .014, .006), nv, [2.48, .18, s * .965], [0, s * .1, 0]).add(K.rbox(.4, .012, .07, .005), cf, [2.48, .09, s * .94]).add(K.rbox(.12, .1, .014, .005), cf, [2.62, .17, s * .075]); }
+    // rear wing
+    for (const [c, x, y, p, m] of [[.34, -2.18, .845, .12, nv], [.2, -2.44, .93, .62, gd]]) { const w = K.wing({ c0: c, c1: c, span: 1.0, side: 1, t0: .12, camber: -.06, pitch: p }); b.add(w, m, [x, y, -.5]); } b.add(K.wing({ c0: .2, c1: .2, span: .9, t0: .1, pitch: .12 }), cf, [-2.22, .5, -.45]);
+    for (const s of [1, -1]) b.add(K.extrude([[-2.68, .4], [-2.16, .4], [-2.1, .62], [-2.1, .98], [-2.66, 1.02]], .016, .005), nv, [0, 0, s * .505]).add(K.box(.36, .028, .004), M.satin(0xffffff), [-2.38, .94, s * .515]); b.add(K.rbox(.1, .5, .02, .008), cf, [-2.2, .62, .05], [0, 0, .12]).add(K.rbox(.1, .5, .02, .008), cf, [-2.2, .62, -.05], [0, 0, .12]).add(K.rbox(.04, .09, .07, .012), M.glow(0xff1a10, 1.6), [-2.52, .3, 0]);
+    b.add(K.xlathe([[0, 0], [.03, 0], [.045, -.16], [.038, -.16], [.026, -.03]], 24), M.metal(0x8b7a6a, .35), [-2.36, .42, 0]);
+    // cockpit, driver and halo
+    b.add(K.hull([[-.42, .6, .19, .1, .12, 3], [-.2, .57, .24, .07, .12, 3], [.35, .565, .2, .045, .1, 3], [.48, .56, .1, .03, .06, 3]], { along: 24 }), dk).add(K.rbox(.2, .2, .4, .06, 3), M.cloth(0x1a1d21), [-.36, .7, 0]);
+    const hel = K.livery(512, 256, (c, w, h) => { c.fillStyle = '#f7f9fc'; c.fillRect(0, 0, w, h); c.fillStyle = '#dc143c'; c.fillRect(0, h * .1, w, h * .17); c.fillStyle = '#0a2a5e'; c.fillRect(0, h * .72, w, h * .28); }); b.add(new T.SphereGeometry(.135, 40, 28), hel, [-.13, .77, 0], [0, 0, 0], [1.12, 1.02, .92]).add(new T.SphereGeometry(.137, 32, 12, Math.PI * .72, Math.PI * .56, Math.PI * .36, Math.PI * .2), K.once('visor', () => new T.MeshPhysicalMaterial({ color: 0x101820, roughness: .06, metalness: .7, clearcoat: 1 })), [-.127, .77, 0], [0, 0, 0], [1.13, 1.03, .93]);
+    b.add(K.hull([[-.3, .56, .1, .09, .1, 2.4], [-.12, .56, .22, .08, .1, 2.6], [.04, .55, .16, .05, .1, 2.6]], { along: 16 }), M.cloth(0x0a2a5e)); for (const s of [1, -1]) b.add(K.tube([[-.08, .59, s * .17], [.12, .58, s * .19], [.3, .62, s * .1]], .038, 16, 10), M.cloth(0x0a2a5e)); b.add(K.rbox(.03, .11, .22, .012), dk, [.33, .63, 0], [0, 0, -.3]);
+    const ti = M.metal(0x23272c, .35); b.add(K.tube([[-.42, .66, .27], [-.3, .84, .28], [0, .9, .255], [.3, .91, .15], [.41, .905, 0], [.3, .91, -.15], [0, .9, -.255], [-.3, .84, -.28], [-.42, .66, -.27]], .027, 90, 14, false, .5), ti).add(K.tube([[.41, .905, 0], [.5, .8, 0], [.6, .6, 0]], .021, 16, 12), ti);
+    b.add(K.rbox(.06, .035, .1, .014, 3), M.paint(0x1f74d6), [-.42, .99, 0]).add(K.rbox(.02, .05, .02, .004), cf, [-.42, .96, 0]);
+    // suspension
+    for (const [x, zi, zo, y] of [[1.72, .17, .74, .345], [-1.72, .14, .68, .345]]) for (const s of [1, -1]) { for (const [dx, yi, yo] of [[.24, .44, .47], [-.2, .44, .47], [.24, .26, .22], [-.2, .26, .22]]) K.rod(b, cf, [x + dx, yi, s * zi], [x, yo, s * zo], .0125, 10); K.rod(b, cf, [x + .02, .5, s * zi], [x, .24, s * zo], .011, 10); b.add(K.rbox(.17, .34, .05, .02), dk, [x, y, s * (zo - .02)]); }
+    b.build(up);
+    for (const [x, w, z] of [[1.72, .3, .84], [-1.72, .39, .8]]) for (const s of [1, -1]) { const q = new T.Group(); wheel(w).build(q); q.position.set(x, .345, s * z); g.add(q); wheels.push(q); }
+    return { g, pose: (d, a) => { wheels.forEach(q => { q.rotation.z = -d / .345; }); up.rotation.z = a * .0009; } };
   };
-  LAB.signal = () => {
-    const g = new T.Group(), b = new K.Batch(), m = M.satin(0x20282b); b.add(K.lathe([[0, 0], [.17, 0], [.17, .06], [.06, .12], [.05, 1.9], [0, 1.9]], 24), m).add(K.rbox(.42, 1.12, .3, .06), M.satin(0x15191c), [0, 2.4, 0]);
-    const lit = [0xff2a22, 0xffb020, 0x1fd46a].map((c, i) => { const y = 2.75 - i * .35, h = new T.CylinderGeometry(.15, .15, .16, 24, 1, true, Math.PI / 2, Math.PI); h.rotateX(Math.PI / 2); b.add(h, M.dark(), [0, y, .2]); const o = new T.MeshStandardMaterial({ color: new T.Color(c).multiplyScalar(.035), emissive: c, emissiveIntensity: 0, roughness: .35 }); g.add(K.mesh(new T.SphereGeometry(.125, 24, 14), o, [0, y, .13], null, false)); return o; });
-    b.build(g); return { g, set: k => lit.forEach((o, i) => { o.emissiveIntensity = i === k ? 2.6 : 0; }) };
-  };
-  /* Air track with a glider. The track's base is y = 0 and its axis is x. */
-  LAB.airTrack = (b, L, y) => {
-    const al = M.metal(0x8f999f, .42), beam = K.extrude([[-.045, 0], [.045, 0], [0, .06]], L, .001); beam.rotateY(Math.PI / 2); b.add(beam, al, [0, y, 0]).add(K.rbox(L, .022, .1, .004), M.satin(0x2f4761), [0, y - .01, 0]);
-    for (const x of [-L / 2 + .12, 0, L / 2 - .12]) b.add(K.rbox(.05, y - .02, .13, .008), M.satin(0x20344c), [x, (y - .02) / 2, 0]).add(K.rbox(.07, .012, .18, .005), M.dark(), [x, .006, 0]);
-    const n = Math.floor(L / .03) - 2, h = new T.InstancedMesh(new T.CylinderGeometry(.0016, .0016, .0012, 8), M.dark(), n * 2), mx = new T.Matrix4(), q = new T.Quaternion(), one = new T.Vector3(1, 1, 1);
-    for (let i = 0; i < n * 2; i++) { const s = i % 2 ? 1 : -1; h.setMatrixAt(i, mx.compose(new T.Vector3(-L / 2 + .045 + (i >> 1) * .03, y + .03, s * .0231), q.setFromEuler(new T.Euler(s * .927, 0, 0)), one)); } h.frustumCulled = false; return h;
-  };
-  LAB.glider = () => {
-    const g = new T.Group(), b = new K.Batch(), v = K.extrude([[-.0465, .012], [0, .0745], [.0465, .012], [.0405, .009], [0, .063], [-.0405, .009]], .13, .001); v.rotateY(Math.PI / 2);
-    b.add(v, M.satin(0x7d0a1c)).add(K.rbox(.03, .012, .03, .003), M.dark(), [0, .078, 0]).add(K.box(.02, .056, .0016), M.matte(0x182c46), [0, .11, 0]); return b.build(g);
-  };
-  /* Light gate: an arch over the track. The beam crosses the track along z. */
-  LAB.gate = (color, y) => {
-    const g = new T.Group(), b = new K.Batch(), m = M.satin(0x20344c), h = y + .2; for (const s of [-1, 1]) b.add(K.rbox(.022, h, .016, .004), m, [0, h / 2, s * .098]).add(K.rbox(.034, .034, .022, .006), M.dark(), [0, y + .115, s * .087]).add(K.rbox(.08, .012, .05, .004), m, [0, .006, s * .098]);
-    b.add(K.rbox(.03, .022, .212, .006), M.paint(color), [0, h, 0]).add(K.box(.0015, .003, .2), M.glow(color, .8), [0, .003, .2]); b.build(g);
-    const r = K.cyl(.0018, .0018, 1, 8); r.rotateX(Math.PI / 2); const bm = K.mesh(r, M.glow(0xff2430, 2), [0, y + .115, 0], null, false); g.add(bm);
-    return { g, block: on => { bm.scale.z = on ? .077 : .154; bm.position.z = on ? .0385 : 0; } };
-  };
-  LAB.timerBox = () => {
-    const g = new T.Group(), b = new K.Batch(), c = document.createElement('canvas'), x = c.getContext('2d'); c.width = 512; c.height = 192; const tx = new T.CanvasTexture(c); tx.encoding = T.sRGBEncoding;
-    b.add(K.rbox(.4, .19, .13, .012), M.satin(0xe9edf2), [0, .1, 0]).add(K.rbox(.37, .15, .01, .004), M.dark(), [0, .103, .063]); for (const s of [-.14, .14]) b.add(K.cyl(.014, .016, .012, 16), M.dark(), [s, .004, .03]); b.build(g);
-    g.add(K.mesh(new T.PlaneGeometry(.35, .131), new T.MeshStandardMaterial({ color: 0, emissive: 0xffffff, emissiveMap: tx, roughness: .5 }), [0, .103, .0688], null, false)); let last = '';
-    return { g, set: s => { if (s === last) return; last = s; x.fillStyle = '#06131f'; x.fillRect(0, 0, 512, 192); x.fillStyle = '#ffc20e'; x.font = '700 128px ui-monospace,Menlo,Consolas,monospace'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(s, 256, 102); tx.needsUpdate = true; } };
+  /* Trackside scenery for the moving ground */
+  LAB.grandstand = L => {
+    const g = new T.Group(), b = new K.Batch(), st = M.satin(0x3a4658), r = K.rng(4), pts = [];
+    for (let i = 0; i < 5; i++) { b.add(K.rbox(L, .42, .8, .02), M.concrete(0x9aa1a8), [0, .3 + i * .4, -i * .75]); for (let x = -L / 2 + .3; x < L / 2 - .2; x += .5) if (r() < .86) pts.push([x + (r() - .5) * .12, .51 + i * .4, -i * .75 + .05, r()]); }
+    for (let x = -L / 2 + .2; x <= L / 2; x += (L - .4) / 4) { b.add(K.box(.12, 4.1, .12), st, [x, 2.05, -3.9]); K.rod(b, st, [x, 4.1, -3.9], [x, 4.5, .1], .05); K.rod(b, st, [x, 2.9, -3.9], [x, 4.3, -1.7], .035); } b.add(K.rbox(L + .4, .08, 4.6, .03), M.paint(0x1f5fa8), [0, 4.33, -1.8], [-.1, 0, 0]).add(K.box(L + .4, .24, .06), M.satin(0xffc20e), [0, 4.52, .5]).add(K.box(L, 1.0, .06), M.satin(0xe9edf2), [0, .5, .5]); b.build(g);
+    const bg = K.once('crowd-b', () => K.hull([[0, 0, .13, .1, .1, 2.4], [.2, 0, .17, .11, .1, 2.6], [.4, 0, .15, .09, .08, 2.4], [.5, 0, .05, .04, .04, 2]], { along: 8, round: 12 }).rotateZ(Math.PI / 2)), hg = K.once('crowd-h', () => new T.SphereGeometry(.105, 12, 10)), m = new T.Matrix4(), col = new T.Color();
+    const cb = new T.InstancedMesh(bg, new T.MeshStandardMaterial({ roughness: .9 }), pts.length), ch = new T.InstancedMesh(hg, new T.MeshStandardMaterial({ roughness: .7 }), pts.length), C = [0xd9483b, 0x1f74d6, 0xffc20e, 0xf4f6f9, 0x2e9e5b, 0x7a4fa3, 0xe08a00, 0x2f9db5], H = [0x8d5a3b, 0xe0ac86, 0x6b4229, 0xc98f66, 0xf0c4a2, 0x2a1a12];
+    pts.forEach((p, i) => { cb.setMatrixAt(i, m.makeTranslation(p[0], p[1], p[2])); cb.setColorAt(i, col.setHex(C[p[3] * 97 % 8 | 0])); ch.setMatrixAt(i, m.makeTranslation(p[0], p[1] + .6, p[2])); ch.setColorAt(i, col.setHex(H[p[3] * 53 % 6 | 0])); }); cb.frustumCulled = ch.frustumCulled = false; g.add(cb, ch); g.userData.r = L / 2 + 2; return g;
   };
 })();
 
-/* ===== acceleration lab: shared set and helpers ===== */
+/* ===== models/train ===== */
+/* High-speed electric train facing +x, station and railway. Real proportions in metres. */
 (function () {
-  const K = LAB.kit, M = K.mat, T = THREE, F = LAB.fmt;
-  const flat = (c, o) => new T.MeshStandardMaterial(Object.assign({ color: c, roughness: 1 }, o));
-  /* 360-degree desert proving ground at dusk: sky dome, sand, flat-topped hills all round. */
-  function world(root) {
-    const sky = K.canvasTex(8, 256, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); [[0, '#0b1d45'], [.3, '#28508c'], [.44, '#c9788a'], [.5, '#ffb866'], [.56, '#6b4a3a'], [1, '#4a3428']].forEach(s => gr.addColorStop(s[0], s[1])); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
-    root.add(K.mesh(new T.SphereGeometry(95, 32, 24), new T.MeshBasicMaterial({ map: sky, side: T.BackSide, depthWrite: false }), null, null, false));
-    root.add(K.mesh(new T.CircleGeometry(94, 64).rotateX(-Math.PI / 2), flat(0x74523a), [0, -.78, 0], null, false));
-    const r = K.rng(11), near = flat(0x6e4634), far = flat(0x835a55), b = new K.Batch();
-    for (let i = 0; i < 46; i++) { const a = i / 46 * Math.PI * 2 + r() * .1, d = 50 + r() * 28, h = 2 + r() * 6, w = 2.5 + r() * 5; b.add(K.cyl(w * .6, w, h, 7), d > 64 ? far : near, [Math.cos(a) * d, h / 2 - .8, Math.sin(a) * d], [0, r() * 3, 0], [1, 1, 1], true); }
-    for (let i = 0; i < 70; i++) { const a = r() * Math.PI * 2, d = 15 + r() * 30, s = .15 + r() * .6; b.add(new T.DodecahedronGeometry(s, 0), near, [Math.cos(a) * d, -.78 + s * .4, Math.sin(a) * d], [r(), r(), r()], [1, 1, 1], true); }
-    b.build(root);
+  const K = LAB.kit, M = K.mat, T = THREE, X0 = -30, X1 = 10;
+  LAB.train = () => {
+    const g = new T.Group(), b = new K.Batch(), wh = [], W = X1 - X0;
+    const st = [[X0, 2.3, 1.66, 1.5, 1.45, 4.2], [-6, 2.3, 1.66, 1.5, 1.45, 4.2], [0, 2.3, 1.66, 1.5, 1.45, 4], [2.6, 2.24, 1.64, 1.42, 1.4, 3.5], [4.6, 2.05, 1.56, 1.2, 1.22, 3.1], [6.4, 1.75, 1.42, .92, .95, 2.8], [8, 1.42, 1.18, .64, .68, 2.6], [9.2, 1.17, .85, .4, .46, 2.4], [9.8, 1.03, .5, .2, .28, 2.2], [10, 1, .16, .07, .12, 2]];
+    const lv = (glow) => (c, w, h) => {
+      const X = x => (x - X0) / W * w; c.fillStyle = glow ? '#000' : '#f4f7fa'; c.fillRect(0, 0, w, h);
+      for (const f of [0, 1]) { // f = 0: +z side (lower half of the canvas), f = 1: -z side
+        c.save(); if (f) { c.translate(0, h); c.scale(1, -1); } const Y = v => h * (1 - v); // v: position round the section
+        if (!glow) {
+          c.fillStyle = '#2b3440'; c.fillRect(0, Y(.115), w, h); c.fillStyle = '#0b4fb3'; c.beginPath(); c.moveTo(0, Y(.175)); c.lineTo(X(3), Y(.175)); c.bezierCurveTo(X(6), Y(.18), X(8), Y(.22), X(10), Y(.3)); c.lineTo(X(10), Y(.17)); c.bezierCurveTo(X(8), Y(.15), X(6), Y(.13), X(3), Y(.125)); c.lineTo(0, Y(.125)); c.fill();
+          c.fillStyle = '#ffc20e'; c.beginPath(); c.moveTo(0, Y(.188)); c.lineTo(X(3), Y(.188)); c.bezierCurveTo(X(6), Y(.195), X(8), Y(.24), X(10), Y(.32)); c.lineTo(X(10), Y(.3)); c.bezierCurveTo(X(8), Y(.22), X(6), Y(.18), X(3), Y(.175)); c.lineTo(0, Y(.175)); c.fill();
+          c.fillStyle = '#c9d2dc'; c.fillRect(0, Y(.5), w, h * .07);
+        }
+        for (let x = X0 + 1.2; x < 0; x += 1.75) { const k = ((x - X0) % 25); if (Math.abs(x + 4.4) < 1.3 || Math.abs(x + 24) < 1.2 || Math.abs(x + 16) < 1.4) continue; c.fillStyle = glow ? '#6a5a3c' : '#152231'; const y = Y(.312), hh = h * .082, ww = 1.25 / W * w; c.beginPath(); const r = 14; c.moveTo(X(x) + r, y); c.arcTo(X(x) + ww, y, X(x) + ww, y + hh, r); c.arcTo(X(x) + ww, y + hh, X(x), y + hh, r); c.arcTo(X(x), y + hh, X(x), y, r); c.arcTo(X(x), y, X(x) + ww, y, r); c.fill(); if (!glow) { c.fillStyle = 'rgba(160,200,230,.22)'; c.beginPath(); c.moveTo(X(x) + ww * .5, y); c.lineTo(X(x) + ww * .8, y); c.lineTo(X(x) + ww * .5, y + hh); c.lineTo(X(x) + ww * .2, y + hh); c.fill(); } }
+        for (const x of [-4.9, -24.6]) { if (glow) { c.fillStyle = '#6a5a3c'; c.fillRect(X(x + .3), Y(.315), .5 / W * w, h * .075); continue; } c.fillStyle = '#0b4fb3'; c.fillRect(X(x), Y(.335), 1.1 / W * w, h * .215); c.fillStyle = '#152231'; c.fillRect(X(x + .3), Y(.315), .5 / W * w, h * .075); c.strokeStyle = '#5b6774'; c.lineWidth = 3; c.strokeRect(X(x), Y(.335), 1.1 / W * w, h * .215); }
+        if (!glow) { c.strokeStyle = 'rgba(60,75,92,.55)'; c.lineWidth = 2; for (const x of [2.2, 5.2]) { c.beginPath(); c.moveTo(X(x), Y(.12)); c.lineTo(X(x), Y(.5)); c.stroke(); } c.fillStyle = '#152231'; c.beginPath(); c.moveTo(X(1.7), Y(.36)); c.lineTo(X(2.9), Y(.365)); c.lineTo(X(3.15), Y(.3)); c.lineTo(X(1.7), Y(.29)); c.fill(); }
+        // windscreen wraps over the top of the nose
+        c.fillStyle = glow ? '#000' : '#0d1722'; c.beginPath(); c.moveTo(X(4.0), Y(.505)); c.lineTo(X(4.0), Y(.43)); c.bezierCurveTo(X(4.6), Y(.375), X(5.6), Y(.375), X(6.5), Y(.42)); c.lineTo(X(6.9), Y(.505)); c.fill();
+        c.restore();
+      }
+      if (!glow) { c.fillStyle = '#2b3440'; c.fillRect(X(-15.25), 0, .5 / W * w, h); }
+    };
+    const mt = K.once('trainmat', () => K.livery(4096, 1024, lv(false), { emissive: 0xffffff, emissiveMap: K.canvasTex(1024, 256, lv(true)), emissiveIntensity: .7, metalness: .25, roughness: .28 }));
+    g.add(K.mesh(K.once('traingeo', () => K.hull(st, { along: 170, round: 72 })), mt));
+    for (const s of [1, -1]) { b.add(K.hull([[7.5, 1.32, .06, .05, .05, 2.4, s * 1.02], [8.3, 1.24, .13, .08, .06, 2.6, s * .92], [9.05, 1.12, .07, .04, .04, 2.2, s * .72]], { along: 24, round: 20 }), M.glow(0xfff1d0, 2.2)).add(K.rbox(5, .5, .06, .02), M.dark(), [-12.5, .72, s * 1.42]).add(K.rbox(4, .5, .06, .02), M.dark(), [1.6, .74, s * 1.4]); }
+    b.add(K.hull([[7.6, .62, 1.1, .26, .3, 3], [9.2, .6, .9, .22, .28, 3], [9.75, .6, .4, .14, .2, 2.4]], { along: 20 }), M.satin(0x2b3440)); // obstacle deflector
+    // roof equipment and pantograph
+    b.add(K.rbox(5, .18, 1.5, .06), M.satin(0xb9c3cd), [-9, 3.84, 0]).add(K.rbox(2, .14, 1.2, .05), M.satin(0xb9c3cd), [-21, 3.84, 0]); const pm = M.metal(0x4a525a, .4), px = -10.4; for (const s of [1, -1]) { K.rod(b, pm, [px - .6, 3.95, s * .42], [px + .55, 4.6, s * .22], .035); K.rod(b, pm, [px + .55, 4.6, s * .22], [px - .35, 5.28, s * .3], .025); b.add(K.cyl(.07, .1, .2, 16), M.satin(0x7d3f2f), [px - .6, 3.98, s * .42]); } b.add(K.rbox(.1, .05, 1.7, .02), pm, [px - .35, 5.31, 0]).add(K.rbox(.05, .05, .5, .02), pm, [px + .55, 4.6, 0]);
+    // bogies
+    for (const x of [-26.5, -18.5, -12, -2.6]) for (const s of [1, -1]) { b.add(K.rbox(3.1, .26, .16, .05), M.dark(), [x, .62, s * .98]); for (const d of [-1.05, 1.05]) b.add(K.rbox(.34, .34, .2, .05), M.satin(0x39424c), [x + d, .5, s * 1.02]).add(K.cyl(.1, .1, .3, 16), M.metal(0xb4bbc0, .35), [x + d * .55, .82, s * .98]); }
+    b.build(g);
+    const wg = K.once('trwheel', () => { const q = new K.Batch(), a = M.metal(0x9aa2a8, .3); for (const s of [1, -1]) { q.add(K.zlathe([[.06, -.06], [.12, -.05], [.36, -.035], [.4, -.065], [.46, -.065], [.46, .04], [.43, .065], [.36, .05], [.12, .06], [.06, .08]], 44), a, [0, 0, s * .76]); for (let i = 0; i < 5; i++) q.add(K.zcyl(.03, .03, .03, 12), M.dark(), [Math.cos(i * 1.257) * .24, Math.sin(i * 1.257) * .24, s * .81]); } q.add(K.zcyl(.07, .07, 1.6, 16), a); return q; });
+    for (const x of [-26.5, -18.5, -12, -2.6]) for (const d of [-1.05, 1.05]) { const o = wg.build(new T.Group()); o.position.set(x + d, .46, 0); g.add(o); wh.push(o); }
+    return { g, roll: d => wh.forEach(o => { o.rotation.z = -d / .46; }) };
+  };
+  /* One 40 m railway section: rails run the whole base; sleepers and masts repeat. */
+  LAB.railway = (b, L, z = 0) => { const st = M.metal(0x9aa2a8, .28); for (const s of [1, -1]) b.add(K.extrude([[-.07, -.16], [.07, -.16], [.07, -.13], [.012, -.11], [.012, -.045], [.036, -.03], [.036, 0], [-.036, 0], [-.036, -.03], [-.012, -.045], [-.012, -.11], [-.07, -.13]], L, .002).rotateY(Math.PI / 2), st, [0, 0, z + s * .76]); };
+  LAB.mast = () => { const g = new T.Group(), b = new K.Batch(), m = M.metal(0x8d969d, .45); K.truss(b, m, 0, -.2, -2.6, .3, 6.6, 9, .022); K.rod(b, m, [0, 6.1, -2.5], [0, 5.9, .3], .035); K.rod(b, m, [0, 5.0, -2.5], [0, 5.86, .1], .03); b.add(K.cyl(.05, .05, .3, 12), M.satin(0x7d3f2f), [0, 5.75, 0]); K.rod(b, m, [0, 5.6, 0], [0, 5.34, 0], .015); b.build(g); g.userData.r = 1; return g; };
+  /* Station: stop position is x = 0 of the group (the train's nose stops 1.2 m before the sign). */
+  LAB.station = () => {
+    const g = new T.Group(), b = new K.Batch(), L = 44, x0 = -19, fr = M.satin(0x20344c), wh = M.satin(0xe9edf2), gl = M.glass(0xaed8e8, .3), P = 1.02;
+    // far platform and hall
+    b.add(K.rbox(L, P + .35, 4.6, .04), M.concrete(0xb3b8bb), [x0, (P - .35) / 2, -4.25]).add(K.box(L, .012, .4), M.satin(0xffc20e), [x0, P + .004, -2.35]).add(K.box(L, .012, .08), M.satin(0xffffff), [x0, P + .004, -2.02]);
+    for (let i = 0; i < 9; i++) { const x = x0 - L / 2 + 2 + i * 5; b.add(K.cyl(.11, .13, 4.3, 20), wh, [x, P + 2.15, -4.6]); for (const d of [-1, 1]) K.rod(b, wh, [x, P + 3.1, -4.6], [x + d * 1.7, P + 4.55, -4.6], .05); b.add(K.tube([[x, P + 4.35, -6.6], [x, P + 5.0, -5.4], [x, P + 5.1, -4], [x, P + 4.7, -2.5]], .07, 24, 10), wh); }
+    const arc = []; for (let i = 0; i <= 10; i++) { const u = i / 10, z = -6.6 + u * 4.2; arc.push([z, P + 4.45 + Math.sin(Math.PI * (.16 + u * .72)) * .72]); } for (let i = 0; i < 10; i++) { const [z, y] = arc[i], [z2, y2] = arc[i + 1]; b.add(K.box(L, .03, Math.hypot(z2 - z, y2 - y) * .97), i > 2 && i < 8 ? gl : wh, [x0, (y + y2) / 2, (z + z2) / 2], [-Math.atan2(y2 - y, z2 - z), 0, 0]); }
+    b.add(K.rbox(L, .16, .12, .04), M.satin(0x0b4fb3), [x0, P + 4.72, -2.42]).add(K.box(L, 3.6, .1), gl, [x0, P + 1.9, -6.5]); for (let x = x0 - L / 2; x <= x0 + L / 2; x += 2.75) b.add(K.box(.07, 3.7, .13), fr, [x, P + 1.85, -6.5]); b.add(K.box(L, .08, .13), fr, [x0, P + 2.5, -6.5]);
+    for (const x of [-14.5, 1.2]) { b.add(K.rbox(3.4, .62, .12, .04), M.satin(0x0a3058), [x, P + 3.5, -3.9]).add(K.box(.04, .7, .04), fr, [x - 1.3, P + 4.1, -3.9]).add(K.box(.04, .7, .04), fr, [x + 1.3, P + 4.1, -3.9]); }
+    LAB.bench(b, -6, P, -5.6); LAB.bench(b, -16, P, -5.6); b.add(K.cyl(.22, .19, .85, 24), M.metal(0xb4bbc0, .35), [-3.4, P + .42, -5.7]);
+    // near platform, low enough to keep the train in view
+    b.add(K.rbox(L, P + .35, 2.6, .04), M.concrete(0xb3b8bb), [x0, (P - .35) / 2, 3.25]).add(K.box(L, .012, .4), M.satin(0xffc20e), [x0, P + .004, 2.35]).add(K.box(L, .012, .08), M.satin(0xffffff), [x0, P + .004, 2.02]);
+    b.add(K.cyl(.045, .05, 2.6, 16), fr, [1.2, P + 1.3, 2.9]).add(K.rbox(.08, .7, .7, .03), M.satin(0xffc20e), [1.2, P + 2.5, 2.9], [0, -.9, 0]); b.build(g);
+    const sg = K.canvasTex(512, 96, (c, w, h) => { c.fillStyle = '#0a3058'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.font = '700 54px system-ui,sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('Central Station', w / 2, h / 2 + 3); }); for (const x of [-14.5, 1.2]) g.add(K.mesh(new T.PlaneGeometry(3.2, .55), new T.MeshStandardMaterial({ map: sg, color: 0xc8c8c8, emissive: 0xffffff, emissiveMap: sg, emissiveIntensity: .25 }), [x, P + 3.5, -3.835], null, false));
+    const c = LAB.cast; [[c.student, -3.1, 3.3, 1.7], [c.observer, -4.2, 3.6, 1.4], [c.walker, -8.6, 3.2, 1.6], [c.passenger, .1, -4.6, -1.2], [c.friend, 2.3, -4.2, -1.6]].forEach(([f, x, z, r]) => { const p = f(); p.g.position.set(x, P, z); p.g.rotation.y = r; g.add(p.g); });
+    g.userData.r = 60; return g;
+  };
+})();
+
+/* ===== models/rocket ===== */
+/* Launch vehicle, service tower, exhaust flame and smoke. The rocket is 5 units tall with its base at y = 0. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE;
+  LAB.rocket = tone => {
+    const g = new T.Group(), b = new K.Batch(), R = .36, css = '#' + tone.toString(16).padStart(6, '0');
+    const skin = K.livery(1024, 2048, (c, w, h) => {
+      c.fillStyle = '#f3f6f9'; c.fillRect(0, 0, w, h); const Y = y => h * (1 - y / 5);
+      c.strokeStyle = 'rgba(70,85,105,.35)'; c.lineWidth = 2; for (let y = .7; y < 3.7; y += .27) { c.beginPath(); c.moveTo(0, Y(y)); c.lineTo(w, Y(y)); c.stroke(); }
+      c.fillStyle = 'rgba(70,85,105,.35)'; for (let y = .72; y < 3.7; y += .27) for (let x = 0; x < w; x += 16) c.fillRect(x, Y(y), 3, 3);
+      c.fillStyle = '#12171d'; c.fillRect(0, Y(2.72), w, h * .05); for (let i = 0; i < 4; i++) c.fillRect((i * 2) * w / 8, Y(.95), w / 8, h * .1);
+      c.fillStyle = css; c.fillRect(0, Y(3.72), w, h * .035); c.fillRect(0, Y(2.42), w, h * .012); for (const u of [.0, .25, .5, .75]) { c.save(); c.translate(w * (u + .0) + 64, Y(1.85)); c.rotate(-Math.PI / 2); c.font = '800 118px system-ui,sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(tone === 0x1f74d6 ? 'A' : 'B', 0, 0); c.restore(); }
+      K.noise(c, w, h, 5000, 3, .05);
+    }, { roughness: .36 });
+    const pr = [[.3, .28], [.34, .3], [R, .42], [R, 2.45], [R * .985, 2.46], [R * .985, 2.7], [R, 2.71], [R, 3.35], [.375, 3.42], [.42, 3.55], [.425, 3.62], [.425, 4.05]]; for (let i = 1; i <= 16; i++) { const u = i / 16; pr.push([.425 * Math.sqrt(1 - Math.pow(u, 1.75)) + .0001, 4.05 + u * .95]); }
+    const hg = K.lathe(pr, 72), uv = hg.attributes.uv, p = hg.attributes.position; for (let i = 0; i < uv.count; i++) uv.setY(i, p.getY(i) / 5); b.add(hg, skin);
+    b.add(K.cyl(.335, .335, .06, 40), M.dark(), [0, .29, 0]);
+    // engine bells
+    const bell = K.lathe([[.045, .2], [.05, .14], [.075, .07], [.105, 0], [.098, 0], [.068, .07], [.042, .14]], 32), bm = M.metal(0x8a6f58, .32); b.add(bell, bm, [0, .06, 0], [0, 0, 0], [1.25, 1.25, 1.25]); for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3; b.add(bell, bm, [Math.cos(a) * .21, .09, Math.sin(a) * .21]); b.add(new T.TorusGeometry(.068, .008, 6, 20), M.metal(0xb4bbc0, .3), [Math.cos(a) * .21, .17, Math.sin(a) * .21], [Math.PI / 2, 0, 0]); }
+    for (let i = 0; i < 4; i++) { // fins and grid fins
+      const a = Math.PI / 4 + i * Math.PI / 2, f = K.extrude([[.33, .3], [.78, .1], [.8, .36], [.33, 1.05]], .035, .012); b.add(f, M.paint(tone), [0, 0, 0], [0, a, 0]);
+      const c = Math.cos(a), s = Math.sin(a), m = M.metal(0x6d757c, .4); for (let k = 0; k < 4; k++) { b.add(K.box(.2, .02, .012), m, [c * .46, 2.5 + k * .055, -s * .46], [0, a, 0]).add(K.box(.012, .185, .02), m, [c * (.38 + k * .053), 2.583, -s * (.38 + k * .053)], [0, a, 0]); }
+    }
+    for (const a of [.1, Math.PI + .1]) b.add(K.rbox(.05, 2.0, .035, .012), M.satin(0xd5dce3), [Math.cos(a) * .365, 1.42, -Math.sin(a) * .365], [0, a, 0]);
+    for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; b.add(K.rbox(.06, .13, .1, .02), M.satin(0x20344c), [Math.cos(a) * .4, 3.5, -Math.sin(a) * .4], [0, a, 0]); }
+    b.add(K.cyl(.006, .012, .22, 10), M.metal(), [0, 5.08, 0]); return b.build(g);
+  };
+  LAB.launchPad = side => {
+    const g = new T.Group(), b = new K.Batch(), st = M.satin(0xb5412c), gy = M.satin(0x55616d), x = side * 1.75;
+    b.add(K.rbox(5.4, .3, 3.6, .04), M.concrete(0xa7acae), [side * .5, .12, 0]).add(K.rbox(1.7, .42, 1.7, .03), gy, [0, .42, 0]).add(K.cyl(.5, .5, .02, 40), M.dark(), [0, .635, 0]); for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; b.add(K.rbox(.16, .2, .1, .02), M.metal(0x7d8489, .4), [Math.cos(a) * .5, .7, Math.sin(a) * .5], [0, -a, 0]); }
+    for (let i = 0; i < 9; i++) b.add(K.box(.16, .008, .07), M.satin(i % 2 ? 0x15191c : 0xffc20e), [-.72 + i * .18, .636, .81]);
+    K.truss(b, st, x, .27, -.35, .85, 6.2, 9, .026); for (let i = 1; i < 9; i += 2) b.add(K.box(.95, .025, .95), gy, [x, .27 + i * 6.2 / 9, -.35]); b.add(K.box(.3, 5.9, .3), M.satin(0xd5dce3), [x + side * .12, 3.2, -.5]); K.rod(b, M.metal(), [x, 6.47, -.35], [x, 7.6, -.35], .02); b.add(K.box(.8, .1, .8), st, [x, 6.5, -.35]);
+    // propellant tanks, pipes, floodlights
+    const tx = side * 3.1; for (const z of [-.75, .55]) { b.add(new T.SphereGeometry(.44, 32, 24), M.paint(0xe9edf2), [tx, .98, z]); for (let i = 0; i < 4; i++) K.rod(b, gy, [tx + Math.cos(i * 1.57 + .8) * .36, .27, z + Math.sin(i * 1.57 + .8) * .36], [tx + Math.cos(i * 1.57 + .8) * .32, .85, z + Math.sin(i * 1.57 + .8) * .32], .025); b.add(new T.TorusGeometry(.445, .012, 8, 40), M.satin(0x1f74d6), [tx, .98, z], [Math.PI / 2, 0, 0]); } b.add(K.tube([[tx - side * .4, .5, .55], [side * 2.3, .36, .55], [side * 1.2, .36, .5], [side * .8, .4, .3]], .04, 30, 10), M.metal(0xb4bbc0, .3));
+    for (const z of [-1.5, 1.5]) { K.rod(b, gy, [side * -1.8, .27, z], [side * -1.8, 1.5, z], .03); b.add(K.rbox(.12, .18, .3, .03), M.dark(), [side * -1.8, 1.55, z]).add(K.box(.01, .13, .24), M.glow(0xfff1d0, 1.6), [side * -1.8 + side * .066, 1.55, z]); } b.build(g);
+    const arms = [2.9, 4.45].map(y => { const p = new T.Group(), q = new K.Batch(), L = 1.75 - .42 - .4; for (const d of [-.09, .09]) for (const e of [-.08, .08]) K.rod(q, st, [0, e, d], [-side * L, e, d], .018, 6); for (let i = 0; i < 5; i++) K.rod(q, st, [-side * L * i / 5, -.08, .09], [-side * L * (i + 1) / 5, .08, .09], .012, 6); q.add(K.rbox(.1, .26, .3, .03), gy, [-side * L, 0, 0]); q.build(p); p.position.set(x - side * .43, y + .63, 0); g.add(p); return p; });
+    return { g, swing: u => arms.forEach(a => { a.rotation.y = side * -1.5 * K.smooth(u); }) };
+  };
+  LAB.flame = () => {
+    const pr = []; for (let i = 0; i <= 28; i++) { const u = i / 28; pr.push([.3 * Math.pow(1 - u, .55) * (1 + .25 * Math.sin(u * 3.1)) + .002, -u]); } const geo = K.lathe(pr, 36), mk = (inner) => new T.ShaderMaterial({ uniforms: { t: { value: 0 }, k: { value: inner } }, transparent: true, depthWrite: false, side: T.FrontSide,
+      vertexShader: 'varying float h;varying vec3 n,w;varying float a;uniform float t;void main(){h=-position.y;a=atan(position.z,position.x);vec3 p=position;float q=sin(h*22.-t*46.+a*3.)*.5+sin(h*13.-t*31.-a*2.)*.5;p.xz*=1.+q*.1*h;n=normalize(normalMatrix*normal);vec4 m=modelViewMatrix*vec4(p,1.);w=-normalize(m.xyz);gl_Position=projectionMatrix*m;}',
+      fragmentShader: 'varying float h,a;varying vec3 n,w;uniform float t,k;void main(){float f=pow(abs(dot(normalize(n),normalize(w))),mix(1.3,.8,k));float s=.75+.25*sin(h*26.-t*52.+a*2.);vec3 c=mix(vec3(2.8,2.3,1.5),vec3(2.4,.72,.08),smoothstep(.0,.55,h+(1.-f)*.35*(1.-k)));c=mix(c,vec3(1.5,.16,.02),smoothstep(.45,1.,h)*(1.-k));c=mix(c,vec3(3.4,3.1,2.4),k*(1.-h));gl_FragColor=vec4(c*mix(1.,s,.35),f*(1.-smoothstep(.55,1.,h))*mix(.92,1.,k)*smoothstep(0.,.015,h));}' });
+    const g = new T.Group(), a = K.mesh(geo, mk(0), null, null, false), c = K.mesh(geo, mk(1), null, null, false); a.receiveShadow = c.receiveShadow = false; c.scale.set(.5, .55, .5); g.add(a, c);
+    g.set = (on, L, t) => { g.visible = on; g.scale.set(1, L, 1); a.material.uniforms.t.value = c.material.uniforms.t.value = t; }; return g;
+  };
+  /* Soft smoke. Every puff is a function of the clock, so scrubbing the time shows the same picture. */
+  LAB.smoke = N => {
+    const g = new T.BufferGeometry(), P = new Float32Array(N * 3), A = new Float32Array(N * 3); g.setAttribute('position', new T.BufferAttribute(P, 3)); g.setAttribute('q', new T.BufferAttribute(A, 3));
+    const m = new T.ShaderMaterial({ uniforms: { H: { value: 400 } }, transparent: true, depthWrite: false, vertexShader: 'attribute vec3 q;varying vec2 a;uniform float H;void main(){a=q.yz;vec4 m=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*m;gl_PointSize=q.x*projectionMatrix[1][1]*H/gl_Position.w;}', fragmentShader: 'varying vec2 a;void main(){vec2 p=gl_PointCoord-.5;float r=length(p)*2.;float d=1.-smoothstep(.1,1.,r);float l=.62+.3*(-p.y*1.3-p.x*.7);vec3 c=mix(vec3(l,l*1.01,l*1.03),vec3(1.5,.62,.2),a.y);gl_FragColor=vec4(c,d*a.x);}' });
+    const o = new T.Points(g, m), v = new T.Vector2(); o.frustumCulled = false; o.onBeforeRender = r => { r.getDrawingBufferSize(v); m.uniforms.H.value = v.y; };
+    o.puff = (i, x, y, z, s, a, hot) => { P[i * 3] = x; P[i * 3 + 1] = y; P[i * 3 + 2] = z; A[i * 3] = s; A[i * 3 + 1] = a; A[i * 3 + 2] = hot; }; o.done = () => { g.attributes.position.needsUpdate = g.attributes.q.needsUpdate = true; }; return o;
+  };
+})();
+
+/* ===== models/pod ===== */
+/* Magnetic levitation test pod, 4 m long, facing +x, with its guideway. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE;
+  LAB.pod = () => {
+    const g = new T.Group(), b = new K.Batch();
+    const sk = K.livery(2048, 1024, (c, w, h) => {
+      c.fillStyle = '#eef2f6'; c.fillRect(0, 0, w, h); for (const f of [0, 1]) { c.save(); if (f) { c.translate(0, h); c.scale(1, -1); } c.fillStyle = '#14324f'; c.fillRect(0, h * .875, w, h); c.fillStyle = '#e8590c'; c.beginPath(); c.moveTo(0, h * .84); c.bezierCurveTo(w * .3, h * .84, w * .6, h * .78, w, h * .7); c.lineTo(w, h * .74); c.bezierCurveTo(w * .6, h * .83, w * .3, h * .875, 0, h * .875); c.fill(); c.strokeStyle = 'rgba(40,60,85,.6)'; c.lineWidth = 3; c.beginPath(); c.moveTo(w * .42, h * .62); c.lineTo(w * .42, h * .87); c.lineTo(w * .62, h * .87); c.lineTo(w * .62, h * .6); c.stroke(); c.fillStyle = '#5b6774'; c.fillRect(w * .435, h * .73, 60, 10); c.restore(); }
+      c.fillStyle = '#14324f'; c.font = 'italic 800 74px system-ui,sans-serif'; c.textBaseline = 'middle'; c.textAlign = 'center'; c.fillText('MAG 04', w * .27, h * .745); c.save(); c.translate(w * .27, h * .255); c.rotate(Math.PI); c.fillText('MAG 04', 0, 0); c.restore();
+    });
+    // lower body with an open cabin; the glass canopy closes it
+    g.add(K.mesh(K.hull([[-2, .62, .16, .12, .14, 2.2], [-1.85, .62, .4, .28, .28, 2.6], [-1.3, .62, .62, .42, .38, 3], [-.7, .62, .68, .2, .4, 3.2], [.2, .62, .68, .16, .4, 3.2], [.9, .6, .62, .18, .38, 3], [1.5, .54, .46, .16, .32, 2.7], [1.88, .46, .24, .09, .2, 2.4], [2.02, .42, .06, .03, .06, 2]], { along: 110, round: 64 }), sk));
+    g.add(K.mesh(K.hull([[-1.32, .8, .3, .2, .1, 2.4], [-1.1, .76, .5, .52, .1, 2.6], [-.5, .74, .6, .76, .1, 2.6], [.1, .74, .6, .74, .1, 2.6], [.7, .72, .54, .46, .1, 2.5], [1.15, .7, .4, .2, .1, 2.4], [1.36, .68, .2, .06, .05, 2.2]], { along: 60, round: 48, cap: false }), M.glass(0x7fb4cc, .26), null, null, false));
+    const fr = M.satin(0x14324f); for (const [x, w0, h0] of [[-.95, .545, .625], [.12, .605, .745]]) { const q = []; for (let i = 0; i <= 14; i++) { const a = Math.PI * i / 14, e = 2 / 2.6, c = Math.cos(a), s = Math.sin(a); q.push([x, .74 + Math.pow(s, e) * h0, Math.sign(c) * Math.pow(Math.abs(c), e) * w0]); } b.add(K.tube(q, .026, 50, 8), fr); }
+    b.add(K.rbox(.5, .14, .9, .05, 3), M.cloth(0x2a3b4f), [-.5, .72, 0]).add(K.rbox(.14, .62, .9, .06, 3), M.cloth(0x2a3b4f), [-.82, 1.02, 0], [0, 0, .14]).add(K.rbox(.3, .12, .9, .04), fr, [.62, .84, 0], [0, 0, -.5]).add(K.rbox(.01, .13, .34, .004), M.glow(0x57c1ff, 1), [.52, .93, 0], [0, 0, -.5]);
+    // levitation skids and magnets
+    for (const s of [1, -1]) { b.add(K.rbox(3.1, .1, .16, .04, 3), M.satin(0x22303e), [-.05, .2, s * .52]).add(K.rbox(2.9, .26, .07, .025), M.satin(0x22303e), [-.05, .05, s * .64]); for (let i = 0; i < 9; i++) b.add(K.rbox(.24, .16, .02, .006), M.metal(0xb87333, .35), [-1.3 + i * .31, .05, s * .682]); b.add(K.box(2.9, .012, .02), M.glow(0x2f9bff, 1.4), [-.05, .13, s * .69], [0, 0, 0], [1, 1, 1], true).add(K.hull([[1.42, .56, .02, .02, .02, 2, s * .42], [1.6, .55, .055, .035, .03, 2.2, s * .36], [1.78, .52, .02, .02, .02, 2, s * .25]], { along: 12, round: 16 }), M.glow(0xfff1d0, 2)).add(K.rbox(.04, .05, .24, .015), M.glow(0xff2018, 1.3), [-1.9, .72, s * .2]); }
+    b.add(K.extrude([[-1.95, .8], [-1.25, 1.0], [-1.5, 1.42], [-1.85, 1.42]], .035, .012), M.paint(0xe8590c)); b.build(g);
+    const p = LAB.cast.passenger(); p.sit(.42); p.g.scale.setScalar(.72); p.g.position.set(-.52, .5, 0); p.g.traverse(o => { o.castShadow = false; }); g.add(p.g); return g;
+  };
+  LAB.guideway = (b, L, y) => {
+    const cc = M.concrete(0xb3b8bb), st = M.metal(0x9aa2a8, .3); b.add(K.extrude([[-.42, -.34], [.42, -.34], [.42, -.1], [.54, -.04], [.54, .02], [-.54, .02], [-.54, -.04], [-.42, -.1]], L, .008).rotateY(Math.PI / 2), cc, [0, y, 0]);
+    for (const s of [1, -1]) { b.add(K.box(L, .03, .12), st, [0, y + .035, s * .46]).add(K.box(L, .03, .008), M.glow(0x2f9bff, .7), [0, y - .16, s * .426], [0, 0, 0], [1, 1, 1], true); }
+    for (let x = -L / 2 + .25; x < L / 2; x += .36) b.add(K.rbox(.25, .03, .5, .01), M.metal(0xb87333, .4), [x, y + .032, 0]);
+    for (let x = -L / 2 + 1.5; x <= L / 2; x += (L - 3) / 4) b.add(K.extrude([[-.5, y - .34], [.5, y - .34], [.3, y - .56], [.24, 0], [-.24, 0], [-.3, y - .56]], .5, .02).rotateY(Math.PI / 2), cc, [x, 0, 0]).add(K.rbox(.8, .1, .9, .03), cc, [x, .04, 0]);
+    for (const s of [-1, 1]) b.add(K.rbox(.16, .62, 1.2, .04), M.satin(0xdc143c), [s * (L / 2 - .06), y + .3, 0]).add(K.rbox(.1, .24, .24, .05), M.rubber(), [s * (L / 2 - .2), y + .42, .3]).add(K.rbox(.1, .24, .24, .05), M.rubber(), [s * (L / 2 - .2), y + .42, -.3]);
+  };
+})();
+
+/* ===== models/jet ===== */
+/* Twin-engine passenger jet, 37 m long, facing +x, and airport scenery. Real proportions in metres. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE, X0 = -19.5, X1 = 17.5, R = 1.98, CY = 3.75;
+  LAB.jet = () => {
+    const g = new T.Group(), b = new K.Batch(), wt = M.paint(0xf1f4f8), bl = M.paint(0x0b4fb3), gr = M.metal(0xb9c2ca, .35), wheels = [], fans = [], spoil = [];
+    const skin = K.livery(4096, 1024, (c, w, h) => {
+      const X = x => (x - X0) / (X1 - X0) * w, Y = v => h * (1 - v); c.fillStyle = '#f6f8fb'; c.fillRect(0, 0, w, h);
+      for (const f of [0, 1]) {
+        c.save(); if (f) { c.translate(0, h); c.scale(1, -1); }
+        c.fillStyle = '#c3ccd6'; c.fillRect(0, Y(.14), w, h); c.fillStyle = '#0b4fb3'; c.beginPath(); c.moveTo(0, Y(.5)); c.lineTo(X(-12.5), Y(.5)); c.bezierCurveTo(X(-10), Y(.28), X(-5), Y(.17), X(9), Y(.165)); c.bezierCurveTo(X(0), Y(.13), X(-8), Y(.13), 0, Y(.12)); c.fill(); c.fillStyle = '#ffc20e'; c.beginPath(); c.moveTo(X(-12.5), Y(.5)); c.bezierCurveTo(X(-10), Y(.28), X(-5), Y(.17), X(9), Y(.165)); c.bezierCurveTo(X(-5), Y(.185), X(-9), Y(.3), X(-11.6), Y(.5)); c.fill();
+        c.strokeStyle = 'rgba(70,85,105,.28)'; c.lineWidth = 2; for (let x = -15; x < 15; x += 3) { c.beginPath(); c.moveTo(X(x), Y(0)); c.lineTo(X(x), Y(.5)); c.stroke(); }
+        for (let x = -12.6; x < 12; x += .53) { if ([[-12.9, 1.1], [.4, .7], [11.5, 1.4]].some(d => Math.abs(x - d[0]) < d[1])) continue; c.fillStyle = '#d5dce4'; c.beginPath(); c.ellipse(X(x), Y(.285), 18, 22, 0, 0, 7); c.fill(); c.fillStyle = '#16222f'; c.beginPath(); c.ellipse(X(x), Y(.285), 13, 17, 0, 0, 7); c.fill(); }
+        c.strokeStyle = '#6c7987'; c.lineWidth = 4; for (const x of [12.1, -13.2]) c.strokeRect(X(x - .42), Y(.335), .84 / 37 * w, h * .15); for (const x of [.1, .75]) c.strokeRect(X(x - .25), Y(.32), .5 / 37 * w, h * .08);
+        // cockpit windows
+        c.fillStyle = '#0d151e'; c.strokeStyle = '#8d99a6'; c.lineWidth = 5; for (const q of [[[14.05, .37], [14.6, .385], [14.72, .325], [14.05, .315]], [[14.72, .388], [15.2, .405], [15.35, .335], [14.84, .327]], [[15.32, .41], [15.72, .497], [16.1, .497], [15.5, .34]]]) { c.beginPath(); q.forEach((p, i) => c[i ? 'lineTo' : 'moveTo'](X(p[0]), Y(p[1]))); c.closePath(); c.fill(); c.stroke(); }
+        c.restore();
+      }
+      c.fillStyle = '#0b4fb3'; c.font = '800 88px system-ui,sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('SKYLAB', X(6.6), Y(.365)); c.save(); c.translate(X(6.6), Y(.635)); c.rotate(Math.PI); c.fillText('SKYLAB', 0, 0); c.restore();
+    });
+    g.add(K.mesh(K.hull([[X0, CY + 1.05, .16, .16, .16, 2], [-17.5, CY + .85, .6, .62, .68, 2], [-14.5, CY + .5, 1.2, 1.28, 1.3, 2], [-11, CY + .15, 1.72, 1.8, 1.8, 2], [-7.5, CY, R, R, R, 2], [11, CY, R, R, R, 2], [13.2, CY - .03, 1.84, 1.86, 1.9, 2], [15, CY - .2, 1.48, 1.42, 1.6, 2], [16.4, CY - .42, .98, .84, 1.08, 2], [17.2, CY - .56, .5, .4, .56, 2], [X1, CY - .62, .08, .07, .08, 2]], { along: 190, round: 72 }), skin));
+    b.add(K.hull([[-5, 2.35, .5, .3, .3, 2.6], [-3, 2.2, 1.7, .5, .55, 3], [1, 2.15, 1.95, .6, .6, 3], [4.5, 2.25, 1.6, .5, .5, 3], [6.5, 2.4, .4, .2, .2, 2.4]], { along: 30 }), M.paint(0xc3ccd6)); // wing box fairing
+    for (const s of [1, -1]) {
+      const sw = 8.7, sp = 15.6; b.add(K.wing({ c0: 6.6, c1: 1.6, span: sp, sweep: sw, dih: 1.35, t0: .125, t1: .1, side: s, steps: 10 }), M.satin(0xd7dee6), [4.4, 2.35, s * 1.2]);
+      b.add(K.wing({ c0: 1.6, c1: .6, span: 2.3, sweep: 1.5, t0: .09, up: true }), bl, [4.4 - sw, 2.35 + 1.33, s * (1.2 + sp)], [s * .22, 0, 0]);
+      const at = (u, k, dy) => [4.4 - sw * u - K.lerp(6.6, 1.6, u) * k, 2.35 + 1.35 * u + dy, s * (1.2 + sp * u)]; for (const u of [.3, .5, .68]) b.add(K.hull([[-1.5, 0, .02, .02, .03, 2], [-.4, 0, .14, .1, .18, 2], [.8, 0, .12, .08, .16, 2], [1.5, 0, .02, .02, .03, 2]], { along: 12, round: 14 }), M.satin(0xd7dee6), at(u, .85, -.18)); // flap track fairings
+      for (const [u0, u1] of [[.16, .32], [.34, .5], [.52, .66]]) { const p = at(u0, .62, .3), q = at(u1, .62, .19), L = Math.hypot(q[0] - p[0], q[2] - p[2]), o = new T.Group(), h = new T.Group(); o.position.set((p[0] + q[0]) / 2, (p[1] + q[1]) / 2, (p[2] + q[2]) / 2); o.rotation.y = Math.atan2(q[0] - p[0], q[2] - p[2]); h.add(K.mesh(K.rbox(.62, .05, L * .96, .02).translate(-.31, 0, 0), wt)); o.add(h); g.add(o); spoil.push(h); }
+      b.add(K.wing({ c0: 3.4, c1: 1.3, span: 5.4, sweep: 3.1, dih: .55, t0: .1, side: s }), M.satin(0xd7dee6), [-14.2, CY + 1.0, s * .7]);
+      // engine: nacelle, fan, spinner, exhaust, pylon
+      const ex = 6.6, ey = 1.95, ez = s * 5.6; b.add(K.xlathe([[.98, 0], [1.05, .1], [1.13, .08], [1.2, -.25], [1.24, -1.0], [1.18, -2.1], [1.0, -3.1], [.94, -3.1], [.98, -2.4], [.98, -.4], [.98, 0]], 56), wt, [ex, ey, ez]).add(K.xlathe([[.965, -.02], [1.03, .105], [1.09, .125], [1.145, .07], [1.17, -.1], [1.16, -.1], [1.05, -.02]], 56), M.metal(0xdfe5ea, .16), [ex, ey, ez]).add(K.xlathe([[0, -4.5], [.12, -4.35], [.42, -3.5], [.62, -2.9], [.72, -2.6], [.6, -2.4]], 40), M.metal(0x8b7a6a, .35), [ex, ey, ez]).add(K.xlathe([[.975, -.3], [.975, -.75], [0, -.76]], 40), M.dark(), [ex, ey, ez]);
+      b.add(K.extrude([[4.9, 2.95], [6.0, 3.1], [2.6, 3.35], [1.2, 3.0], [2.4, 2.7]], .3, .08), wt, [0, 0, ez]).add(new T.TorusGeometry(1.205, .018, 6, 60), M.satin(0x0b4fb3), [ex - .5, ey, ez], [0, Math.PI / 2, 0]);
+      const f = new T.Group(), fb = new K.Batch(), bd = K.loft([[.2, .35, .1], [.55, .3, .55], [.93, .3, .95]].map(([r, c, tw]) => [[-.5, -.02], [0, -.045], [.5, -.012], [.5, .012], [0, .02], [-.5, .02]].map(([a, t]) => { const x = a * c, z = t * c * 1.4; return [x * Math.cos(tw) - z * Math.sin(tw), r, x * Math.sin(tw) + z * Math.cos(tw)]; }))); for (let i = 0; i < 22; i++) fb.add(bd, M.metal(0x59636c, .3), [0, 0, 0], [i * Math.PI / 11, 0, 0]); fb.add(K.xlathe([[0, .55], [.1, .45], [.22, .18], [.27, -.1]], 32), M.dark()).add(K.tube([[.5, .06, 0], [.4, 0, .13], [.3, -.17, .02], [.2, 0, -.225]], .02, 24, 6), M.satin(0xffffff)); fb.build(f); f.position.set(ex - .45, ey, ez); g.add(f); fans.push(f);
+      // main landing gear
+      const mx = -1.5, mz = s * 3.3; K.rod(b, gr, [mx, 2.4, mz], [mx, .6, mz], .13, 16); K.rod(b, gr, [mx, 1.0, mz], [mx, 2.3, mz - s * 1.1], .06, 10); b.add(K.rbox(.1, 1.1, .9, .03), wt, [mx + .1, 1.75, mz + s * .3]); b.add(K.zcyl(.08, .08, .9, 12), gr, [mx, .57, mz]);
+      b.add(new T.SphereGeometry(.1, 12, 10), M.glow(s > 0 ? 0x18c060 : 0xff2018, 2), [4.4 - sw + .1, 3.72, s * (1.2 + sp)]);
+    }
+    b.add(K.wing({ c0: 5.6, c1: 2.1, span: 6.1, sweep: 4.9, t0: .1, up: true, steps: 8 }), bl, [-12.4, CY + 1.55, 0]).add(K.extrude([[-12.6, CY + 1.6], [-9.2, CY + 1.75], [-13.4, CY + 3.1]], .22, .08), bl).add(new T.TorusGeometry(.62, .13, 10, 40), M.satin(0xffc20e), [-16.7, CY + 4.7, 0]);
+    b.add(K.xlathe([[0, .1], [.12, .05], [.13, -.1]], 16), M.dark(), [X0, CY + 1.05, 0]);
+    // nose gear
+    K.rod(b, gr, [12.9, 2.1, 0], [13.1, .5, 0], .1, 14); K.rod(b, gr, [13, 1.1, 0], [12.1, 2.0, 0], .05, 10); b.add(K.zcyl(.06, .06, .5, 12), gr, [13.1, .42, 0]).add(K.rbox(.9, .8, .05, .02), wt, [12.8, 1.65, .42]).add(K.rbox(.9, .8, .05, .02), wt, [12.8, 1.65, -.42]).add(new T.SphereGeometry(.12, 14, 10), M.glow(0xfff1d0, 2.4), [13.2, 1.25, 0]);
+    b.build(g);
+    const tw = r => K.once('jw' + r, () => { const q = new K.Batch(); q.add(K.zlathe([[r * .5, -.17], [r * .85, -.2], [r, -.13], [r, .13], [r * .85, .2], [r * .5, .17]], 36), M.rubber()).add(K.zcyl(r * .5, r * .5, .3, 24), M.metal(0xc3c9cd, .35)); for (let i = 0; i < 6; i++) q.add(K.zcyl(r * .09, r * .09, .32, 10), M.dark(), [Math.cos(i * 1.047) * r * .32, Math.sin(i * 1.047) * r * .32, 0]); return q; });
+    for (const [x, z, r] of [[-1.5, 2.95, .57], [-1.5, 3.65, .57], [-1.5, -2.95, .57], [-1.5, -3.65, .57], [13.1, .24, .42], [13.1, -.24, .42]]) { const o = tw(r).build(new T.Group()); o.position.set(x, r, z); o.r = r; g.add(o); wheels.push(o); }
+    return { g, pose: (d, t, air) => { wheels.forEach(o => { o.rotation.z = -d / o.r; }); fans.forEach(o => { o.rotation.x = t * 5; }); spoil.forEach(o => { o.rotation.z = -.85 * air; }); } };
+  };
+  LAB.tower = () => {
+    const g = new T.Group(), b = new K.Batch(), c = M.concrete(0xc3c8cb), d = M.satin(0x20344c); b.add(K.lathe([[2.1, 0], [1.6, 3], [1.35, 10], [1.5, 13], [2.6, 14.6], [2.9, 15.2], [0, 15.2]], 40), c).add(K.cyl(3.3, 2.75, 2.1, 12, 1), M.glass(0x4f7f99, .72), [0, 16.3, 0]).add(K.lathe([[0, 1.1], [2, .75], [3.6, .3], [3.6, 0], [0, 0]], 12), d, [0, 17.35, 0]).add(K.cyl(3.0, 3.0, .15, 40), d, [0, 15.25, 0]); for (let i = 0; i < 12; i++) { const a = (i + .5) * Math.PI / 6; K.rod(b, d, [Math.cos(a) * 2.8, 15.3, Math.sin(a) * 2.8], [Math.cos(a) * 3.32, 17.35, Math.sin(a) * 3.32], .06, 6); } K.rod(b, d, [0, 18.3, 0], [0, 21.4, 0], .06); b.add(K.rbox(2.2, .5, .2, .08), M.satin(0xffffff), [0, 19.4, 0]).add(new T.SphereGeometry(.18, 14, 10), M.glow(0xff2018, 2), [0, 21.5, 0]);
+    for (let y = 2.5; y < 13; y += 2.6) b.add(K.rbox(.7, 1.1, .3, .05), M.glass(0x2d4a5e, .85), [0, y, 1.5 + (y < 6 ? .15 : 0)]); b.add(K.rbox(13, 3.4, 6, .12), M.concrete(0xd5d9dc), [6.5, 1.7, -.6]).add(K.box(12, 1.3, .1), M.glass(0x2d4a5e, .85), [6.6, 2, 2.45]).add(K.rbox(13.4, .3, 6.4, .1), d, [6.5, 3.5, -.6]); b.build(g); g.userData.r = 16; return g;
+  };
+  LAB.hangar = () => { const g = new T.Group(), b = new K.Batch(), p = [], N = 14; for (let i = 0; i <= N; i++) { const a = Math.PI * i / N; p.push([Math.cos(a) * 9, Math.sin(a) * 7.6]); } b.add(K.extrude(p, 11, .1), M.satin(0xb7c3ce), [0, 0, 0]).add(K.extrude(p.map(q => [q[0] * .86, q[1] * .84]), .2, .04), M.satin(0x20344c), [0, 0, 5.55]); for (let i = -4; i <= 4; i++) b.add(K.box(.08, Math.sqrt(Math.max(0, 1 - (i * 1.6 / 7.8) ** 2)) * 6.3, .1), M.satin(0x55697f), [i * 1.6, Math.sqrt(1 - (i * 1.6 / 7.8) ** 2) * 3.15, 5.7]); for (const z of [-3.6, 0, 3.6]) { const q = p.map(e => [e[0] * 1.012, e[1] * 1.012, z]); b.add(K.tube(q, .12, 40, 8), M.satin(0x8b99a7)); } b.build(g); g.userData.r = 11; return g; };
+})();
+
+/* ===== tabs/1-speeding-up ===== */
+/* Tab 1: a racing car gains velocity steadily. The board keeps one velocity arrow for every second. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE, F = LAB.fmt, HALF = 6.6, VS = .33, X0 = -4.75;
+  LAB.tabs.push({
+    nav: 'Speeding up', title: 'What is acceleration?', table: true, tableTitle: 'Velocity every second', hold: 3.5,
+    explain: 'Acceleration tells you how quickly velocity changes. It is the change in velocity divided by the time taken: a = (v − u) ÷ t.',
+    params: [
+      { key: 'u', type: 'range', label: 'Initial velocity, u', min: 0, max: 10, step: 2, dec: 0, unit: 'm/s', def: 0, physical: true },
+      { key: 'v', type: 'range', label: 'Final velocity, v', min: 10, max: 30, step: 2, dec: 0, unit: 'm/s', def: 24, physical: true },
+      { key: 'T', type: 'range', label: 'Time taken, t', min: 2, max: 6, step: 1, dec: 0, unit: 's', def: 4, physical: true },
+      { key: 'time', type: 'time', label: 'Clock (drag to scrub)', min: 0, max: 6, step: .05, dec: 2, unit: 's' }
+    ],
+    reads: [{ k: 'v', label: 'Velocity now', c: 'cyan' }, { k: 'd', label: 'Change since the start', c: 'amber' }, { k: 't', label: 'Time' }, { k: 'a', label: 'Acceleration', c: 'amber' }],
+    steps: ['Press Start and watch the blue velocity arrow grow.', 'Look at the board. The red part is the velocity gained in each second.', 'Keep u and v the same, but take more time. What happens to the acceleration?', 'Set u and v both to 10 m/s. The car is moving, but what is its acceleration?'],
+    remember: ['Acceleration = change in velocity ÷ time taken.', 'Its SI unit is metre per second squared, m/s².', '6 m/s² means the velocity changes by 6 m/s in every second.', 'Velocity includes direction, so a turning car also accelerates.'],
+    auto: [
+      { set: { u: 0, v: 24, T: 4 }, say: '24 m/s gained in 4 s: 6 m/s in every second.' },
+      { set: { u: 0, v: 24, T: 6 }, say: 'The same change in more time: the acceleration is smaller.' },
+      { set: { u: 10, v: 10, T: 4 }, say: 'Moving at a steady 10 m/s: no change in velocity, so zero acceleration.' }
+    ],
+    note: 'The view travels with the car. The acceleration is kept steady.',
+    build() {
+      const { scene, root } = LAB.engine.stage(15), b = new K.Batch(), rl = LAB.roller(root, HALF), L = HALF * 2, BL = 2.42, TX = -.92;
+      K.base(b, L, -9.4, 2.45, -.02); b.add(K.box(L, 1.2, .1), M.satin(0x0a3058), [0, -.62, 2.38]);
+      const road = K.strip(L, 5.6, 8, 1024, 716, (g, w, h) => { g.fillStyle = '#4a4f55'; g.fillRect(0, 0, w, h); K.noise(g, w, h, 26000, 2, .13); g.fillStyle = 'rgba(16,18,20,.28)'; g.fillRect(0, h * .34, w, h * .09); g.fillRect(0, h * .69, w, h * .09); g.fillStyle = '#e9edf0'; g.fillRect(0, h * .055, w, h * .02); g.fillRect(0, h * .925, w, h * .02); g.fillRect(0, h * .2, w * .4, h * .016); });
+      road.position.set(0, 0, -.35); root.add(road); rl.tex(road.tex, 8);
+      for (const z of [-3.42, 2.34]) { const q = K.strip(L, z < 0 ? .55 : .2, 4, 512, 64, (g, w, h) => { g.fillStyle = '#f2f4f6'; g.fillRect(0, 0, w, h); g.fillStyle = '#d0202e'; g.fillRect(0, 0, w / 2, h); }); q.position.set(0, .012, z); root.add(q); rl.tex(q.tex, 4); }
+      const gr = K.strip(L, 5.7, 12, 1024, 486, (g, w, h) => { g.fillStyle = '#55803f'; g.fillRect(0, 0, w, h); g.fillStyle = 'rgba(255,255,255,.07)'; g.fillRect(0, 0, w / 2, h); K.noise(g, w, h, 40000, 6, .16); }); gr.position.set(0, .004, -6.5); root.add(gr); rl.tex(gr.tex, 12); b.build(root);
+      rl.tile(() => { const g = new T.Group(), q = new K.Batch(), m = M.metal(0xb4bbc0, .38); for (const y of [.34, .62]) q.add(K.extrude([[-.03, -.11], [.02, -.11], [.05, -.05], [.02, 0], [.05, .05], [.02, .11], [-.03, .11]], 16, .004).rotateY(-Math.PI / 2), m, [0, y, -4.05]); for (let x = -7; x < 8; x += 2) q.add(K.box(.08, .8, .1), M.satin(0x55616d), [x, .4, -4.14]); return q.build(g); }, 16);
+      rl.add(LAB.grandstand(13), 4, 60).position.z = -5.9; rl.add(LAB.grandstand(13), 18, 60).position.z = -5.9;
+      const tr = LAB.trees([[-5, 0, -7.4, .95], [-1.4, 0, -6.4, .8], [2.5, 0, -7.6, 1], [6, 0, -6.6, .85]], 9); tr.userData.r = 9; rl.add(tr, -16, 60);
+      const tyres = new T.Group(), tb = new K.Batch(); for (let i = 0; i < 14; i++) for (let k = 0; k < 4; k++) tb.add(new T.TorusGeometry(.2, .1, 10, 20), k % 2 ? M.satin(0xd0202e) : M.satin(0xf2f4f6), [-3.9 + i * .6, .1 + k * .2, -4.62], [Math.PI / 2, 0, 0]); tb.build(tyres); rl.add(tyres, -16, 60);
+      // start gantry
+      const gt = new T.Group(), gb = new K.Batch(), dk = M.satin(0x20344c); K.truss(gb, dk, 0, 0, -3.8, .32, 4.1, 7, .02); gb.add(K.rbox(.5, .7, 3.6, .05), M.satin(0x0a3058), [0, 3.9, -2.1]).add(K.rbox(.52, .09, 3.62, .03), M.satin(0xffc20e), [0, 3.52, -2.1]); for (let i = 0; i < 5; i++) gb.add(K.rbox(.1, .3, .3, .05), M.dark(), [-.28, 3.92, -3.3 + i * .6]).add(new T.SphereGeometry(.1, 18, 12), M.glow(0x1fd46a, 1.8), [-.32, 3.92, -3.3 + i * .6]); gb.build(gt); gt.userData.r = 2;
+      const line = new T.Group(); line.add(K.mesh(new T.PlaneGeometry(.8, 5).rotateX(-Math.PI / 2), new T.MeshStandardMaterial({ roughness: .8, map: K.canvasTex(64, 400, (g, w, h) => { for (let i = 0; i < 4; i++) for (let j = 0; j < 25; j++) { g.fillStyle = (i + j) % 2 ? '#fff' : '#15191c'; g.fillRect(i * 16, j * 16, 16, 16); } }) }), [0, .01, -.35], null, false)); line.userData.r = 1; rl.add(gt, 3.3); rl.add(line, 3.3);
+      // board with one velocity arrow per second
+      const bd = new T.Group(), bt = K.canvasTex(3168, 580, (g, w, h) => {
+        const px = w / L, X = v => (X0 + v * VS + HALF) * px, Y = i => (BL / 2 - (.8 - i * .29)) / BL * h; g.fillStyle = '#ffffff'; g.fillRect(0, 0, w, h); g.textBaseline = 'middle';
+        for (let i = 0; i < 7; i++) { if (i % 2 === 0) { g.fillStyle = '#eef3f9'; g.fillRect(0, Y(i) - .145 * px, w, .29 * px); } g.fillStyle = '#002147'; g.font = '700 46px system-ui,sans-serif'; g.textAlign = 'right'; g.fillText(i + ' s', X(0) - 26, Y(i) + 2); }
+        for (let v = 0; v <= 30; v += 2) { g.fillStyle = v % 10 ? '#d5dee9' : '#8b9bb0'; g.fillRect(X(v) - 1.5, h * .12, 3, h * .88); } g.fillStyle = '#002147'; g.textAlign = 'center'; g.font = '700 44px system-ui,sans-serif'; for (let v = 0; v <= 30; v += 10) g.fillText(v + (v ? ' m/s' : ''), X(v), h * .062);
+      }); bd.add(K.mesh(new T.PlaneGeometry(L - .1, BL - .06), new T.MeshStandardMaterial({ map: bt, color: 0xb8b8b8, emissive: 0xffffff, emissiveMap: bt, emissiveIntensity: .12, roughness: .7 }), [0, 0, .031], null, false), K.mesh(K.rbox(L, BL, .06, .02), M.satin(0x0a3058)));
+      const rows = []; for (let i = 0; i < 7; i++) { const y = .8 - i * .29, bar = K.mesh(K.cyl(.045, .045, 1, 16).rotateZ(Math.PI / 2).translate(.5, 0, 0), M.glow(K.VEL, .7), [X0, y, .09], null, false), ar = K.arrow(K.ACC, .045); ar.position.set(X0, y, .09); bd.add(bar, ar); rows.push({ bar, ar }); }
+      bd.position.set(0, -.06 - Math.cos(TX) * BL / 2, 2.42 - Math.sin(TX) * BL / 2); bd.rotation.x = TX; root.add(bd);
+      const car = LAB.raceCar(), va = K.arrow(K.VEL, .065), aa = K.arrow(K.ACC, .065); va.position.set(-.3, 1.42, .2); aa.position.set(-.3, 1.82, .2); car.g.position.z = .25; root.add(car.g, va, aa);
+      const s = LAB.timed({
+        scene, root, cam: { target: [0, .12, .6], dir: [0, .47, 1], w: 13.9, h: 7.5, min: .3, max: 1.3, floor: -.3, wNarrow: 11 }, tmax: 4,
+        a: () => (s.P.v - s.P.u) / s.P.T, V: (t = s.t) => s.P.u + s.a() * t, S: () => s.P.u * s.t + s.a() * s.t * s.t / 2,
+        reset() { s.tmax = s.P.T; s.restart(); },
+        sync() {
+          const d = s.S(), a = s.a(); rl.set(d); car.pose(d, a); va.setLen(s.V() * .11); aa.setLen(a * .26);
+          rows.forEach((r, i) => { const on = i <= s.t + 1e-6 && i <= s.tmax, p = i ? s.V(i - 1) : s.P.u, dv = i ? a : 0; r.bar.visible = on && p > .01; r.bar.scale.x = Math.max(.001, p * VS); r.ar.position.x = X0 + p * VS; if (on) r.ar.setLen(dv * VS); else r.ar.visible = false; });
+        },
+        clock: () => 't = ' + F(s.t) + ' s',
+        read() {
+          const { u, v, T: TT } = s.P, a = s.a(), A = F(a, 2) + ' m/s²', rw = []; for (let i = 0; i <= s.tmax; i++) rw.push(i <= s.t + 1e-6 ? [i + ' s', F(s.V(i)) + ' m/s', i ? LAB.sg(a) + ' m/s' : '-'] : [i + ' s', '…', '…']);
+          return { r: { v: F(s.V()) + ' m/s', d: LAB.sg(s.V() - u) + ' m/s', t: F(s.t, 2) + ' s', a: A },
+            verdict: a === 0 ? ['rest', `(${v} − ${u}) ÷ ${TT} = 0 m/s²`, 'The car moves, but its velocity does not change. Its acceleration is zero.'] : ['info', `(${v} − ${u}) ÷ ${TT} = ${A}`, s.done ? `The velocity changed by ${v - u} m/s in ${TT} s.` : `The velocity grows by ${F(a, 2)} m/s in every second.`],
+            table: { head: ['Time', { t: 'Velocity', c: 'cyan' }, { t: 'Change in 1 s', c: 'amber' }], rows: rw } };
+        }
+      });
+      s.labels = [{ cls: 'cyan', text: () => 'v = ' + F(s.V()) + ' m/s', at: v => v.set(.95 + s.V() * .11, 1.42, .2), lift: -10, pr: 3 }, { cls: 'amber', text: () => s.a() ? 'a = ' + F(s.a(), 2) + ' m/s²' : 'a = 0', at: v => v.set(-.3 + s.a() * .13, 1.9, .2), lift: 8, pr: 4 }];
+      return s;
+    }
+  });
+})();
+
+/* ===== tabs/2-slowing-down ===== */
+/* Tab 2: a train brakes steadily and stops at the station sign. Acceleration points against the motion. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE, F = LAB.fmt, HALF = 15;
+  LAB.tabs.push({
+    nav: 'Slowing down', title: 'Negative acceleration', table: true, tableTitle: 'Velocity while braking', hold: 3.5,
+    explain: 'Slowing down is also a change in velocity. The train moves in the positive direction, so its velocity change and its acceleration are negative. This is often called deceleration.',
+    params: [
+      { key: 'u', type: 'range', label: 'Velocity when the brakes go on', min: 10, max: 30, step: 5, dec: 0, unit: 'm/s', def: 20, physical: true },
+      { key: 'T', type: 'range', label: 'Time taken to stop', min: 10, max: 30, step: 5, dec: 0, unit: 's', def: 20, physical: true },
+      { key: 'time', type: 'time', label: 'Clock (drag to scrub)', min: 0, max: 30, step: .1, unit: 's' }
+    ],
+    reads: [{ k: 'v', label: 'Velocity now', c: 'cyan' }, { k: 'd', label: 'Change since braking began', c: 'amber' }, { k: 't', label: 'Time' }, { k: 'a', label: 'Acceleration', c: 'amber' }],
+    steps: ['Press Start. Compare the directions of the two arrows.', 'Watch the blue arrow shrink while the red arrow stays the same.', 'Set a shorter time to stop. How does the red arrow change?', 'Set the largest velocity and the shortest time. This is the hardest braking here.'],
+    remember: ['Here, a negative sign means that the acceleration points against the motion.', 'When velocity and acceleration point in opposite directions, an object slows down.', 'Final velocity 0 means: change = 0 − u.'],
+    auto: [
+      { set: { u: 20, T: 20 }, say: 'From 20 m/s to rest in 20 s: −1 m/s in every second.' },
+      { set: { u: 20, T: 10 }, say: 'Half the time to stop: twice the size of the acceleration.' },
+      { set: { u: 30, T: 30 }, say: 'Faster at first, but with more time: the acceleration is −1 m/s² again.' }
+    ],
+    note: 'The view travels with the train. Playback is 2 times faster.',
+    build() {
+      const { scene, root } = LAB.engine.stage(34), b = new K.Batch(), rl = LAB.roller(root, HALF), L = HALF * 2;
+      K.base(b, L, -10.5, 5, -.42, 2.2); b.add(K.box(L, .2, 1.4), M.concrete(0x9aa1a5), [0, -.33, 4.2]); LAB.railway(b, L); for (const y of [5.34, 6.0]) b.add(K.cyl(.018, .018, L, 8).rotateZ(Math.PI / 2), M.dark(), [0, y, 0]); b.build(root);
+      const bal = K.strip(L, 4.4, 6, 1024, 750, (g, w, h) => { g.fillStyle = '#8a8580'; g.fillRect(0, 0, w, h); K.noise(g, w, h, 60000, 8, .34); for (let i = 0; i < 10; i++) { g.fillStyle = '#c3c5c4'; g.fillRect(i * w / 10 + 18, h * .2, 44, h * .6); g.fillStyle = 'rgba(0,0,0,.35)'; g.fillRect(i * w / 10 + 62, h * .2, 7, h * .6); g.fillStyle = '#4a5058'; for (const q of [.328, .672]) g.fillRect(i * w / 10 + 26, h * q - 26, 28, 52); } }); bal.position.set(0, -.16, 0); root.add(bal); rl.tex(bal.tex, 6);
+      const gr = K.strip(L, 8.4, 16, 1024, 512, (g, w, h) => { g.fillStyle = '#5b8745'; g.fillRect(0, 0, w, h); g.fillStyle = 'rgba(255,255,255,.06)'; g.fillRect(0, 0, w / 2, h); K.noise(g, w, h, 40000, 6, .16); }); gr.position.set(0, -.2, -6.35); root.add(gr); rl.tex(gr.tex, 16);
+      const fs = K.strip(L, 2.8, 10, 1024, 256, (g, w, h) => { g.fillStyle = '#6f9455'; g.fillRect(0, 0, w, h); K.noise(g, w, h, 30000, 9, .2); }); fs.position.set(0, -.19, 3.55); root.add(fs); rl.tex(fs.tex, 10);
+      const st = rl.add(LAB.station(), 0), masts = [0, 40].map(x => rl.add(LAB.mast(), x, 80));
+      const deco = [[LAB.trees([[-13, -.2, -8, 1.5], [-6, -.2, -6.6, 1.25], [1, -.2, -8.4, 1.6], [9, -.2, -7, 1.3], [15, -.2, -8.3, 1.5]], 9), 16, 80], [LAB.trees([[-12, -.2, -7, 1.4], [-3, -.2, -8.3, 1.55], [13, -.2, -7.4, 1.4]], 5), 56, 80]].map(([g, x, P]) => { g.userData.r = 19; return rl.add(g, x, P); });
+      const hs = new T.Group(), hb = new K.Batch(); LAB.house(hb, 4, -.2, -7.6); hb.build(hs); deco.push(rl.add(hs, 56, 80));
+      const tr = LAB.train(); K.clip(tr.g, HALF); root.add(tr.g); const va = K.arrow(K.VEL, .15), aa = K.arrow(K.ACC, .15); va.position.set(-1.5, 5.0, 1.75); aa.position.set(-1.5, 5.0, 1.75); root.add(va, aa);
+      const s = LAB.timed({
+        scene, root, tmax: 20, rate: () => 2, cam: { target: [0, 1.75, -.5], dir: [0, .4, 1], w: 31, h: 13.6, min: .3, max: 1.3, floor: 0, wNarrow: 25 },
+        a: () => -s.P.u / s.P.T, V: (t = s.t) => s.P.u + s.a() * t, S: () => s.P.u * s.t + s.a() * s.t * s.t / 2,
+        reset() { s.tmax = s.P.T; st.userData.x0 = 9.6 + s.P.u * s.P.T / 2; s.restart(); }, // braking distance = area under a steadily falling velocity
+        sync() {
+          const d = s.S(); rl.set(d); tr.roll(d); const p = st.position.x; for (const o of masts) if (o.position.x > p - 42.5 && o.position.x < p + 4) o.visible = false;
+          for (const o of deco) if (o.position.x + 19 > p - 41 && o.position.x - 19 < p + 3 && p < 60) o.visible = o.position.x - 19 > p + 3 || (p > HALF + 45);
+          va.setLen(s.done ? 0 : s.V() * .36); aa.setLen(s.done ? 0 : s.a() * 3.2);
+        },
+        clock: () => 't = ' + F(s.t) + ' s',
+        read() {
+          const { u, T: TT } = s.P, a = s.a(), A = F(a, 2) + ' m/s²', rw = []; for (let i = 0; i <= 5; i++) { const t = TT * i / 5; rw.push(t <= s.t + 1e-6 ? [F(t, 0) + ' s', F(s.V(t)) + ' m/s', i ? F(a * TT / 5) + ' m/s' : '-'] : [F(t, 0) + ' s', '…', '…']); }
+          return { r: { v: F(s.done ? 0 : s.V()) + ' m/s', d: F(s.done ? -u : s.V() - u) + ' m/s', t: F(s.t) + ' s', a: s.done ? '0 (stopped)' : A }, verdict: ['info', `(0 − ${u}) ÷ ${TT} = ${A}`, s.done ? 'The train is at rest. The braking is over, so the acceleration is now zero.' : 'Velocity points forward. Acceleration points backward, so the train slows down.'],
+            table: { head: ['Time', { t: 'Velocity', c: 'cyan' }, { t: `Change in ${TT / 5} s`, c: 'amber' }], rows: rw } };
+        }
+      });
+      s.labels = [{ cls: 'cyan', text: () => s.done ? 'At rest, v = 0' : 'Velocity ' + F(s.V()) + ' m/s', at: v => v.set(s.done ? 0 : 2.6, 5.2, 1.75), lift: 6, pr: 4 }, { cls: 'amber', text: () => s.done ? '' : 'Acceleration ' + F(s.a(), 2) + ' m/s²', at: v => v.set(-5.2, 5.2, 1.75), lift: 6, pr: 3 }];
+      return s;
+    }
+  });
+})();
+
+/* ===== tabs/3-measure ===== */
+/* Tab 3: a cart rolls down a ramp through two light gates. Gate readings give u, v and t. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE, F = LAB.fmt, LT = 1.72, PX = .86, PY = .078, XF = -1.5, G1 = -1.25, W = .05, STOP = -.1, JX = -1.52;
+  function rig(b2) { // track, in its own tilted frame: the running surface is y = 0 and +x points down the slope
+    const al = M.metal(0xb4bbc2, .55), prof = [[-.055, -.012], [-.055, .004], [-.048, .004], [-.044, 0], [-.024, 0], [-.022, -.003], [-.016, -.003], [-.014, 0], [.014, 0], [.016, -.003], [.022, -.003], [.024, 0], [.044, 0], [.048, .004], [.055, .004], [.055, -.012], [.03, -.014], [.03, -.034], [-.03, -.034], [-.03, -.014]];
+    b2.add(K.extrude(prof, LT, .0008).rotateY(Math.PI / 2), al, [-LT / 2 + .02, 0, 0]);
+    for (const x of [-LT + .012, .028]) b2.add(K.rbox(.018, .044, .114, .004), M.satin(0x20344c), [x, -.014, 0]);
+    b2.add(K.rbox(.022, .05, .07, .005), M.satin(0xdc143c), [-.02, .024, 0]).add(K.cyl(.011, .011, .03, 20).rotateZ(Math.PI / 2), M.rubber(), [-.044, .03, 0]); // stop with a rubber bumper
+    b2.add(K.rbox(.02, .06, .05, .005), M.satin(0x20344c), [-1.665, .03, 0]).add(K.cyl(.006, .006, .05, 14).rotateZ(Math.PI / 2), M.metal(), [-1.635, .032, 0]);
   }
-  /* Test track: plinth, asphalt, lane marks and a yellow start line. lanes = z positions. */
-  function track(span, lanes, x0) {
-    const st = LAB.engine.stage(21), b = new K.Batch(); world(st.root);
-    LAB.plinth(b, 19, 8, -.16, 0, .6); b.add(K.rbox(18.8, .12, 7.8, .02), M.asphalt(), [0, -.1, 0]);
-    for (const z of lanes) for (const s of [-.8, .8]) b.add(K.box(18.4, .006, .05), M.satin(0xdfe3e6), [0, -.035, z + s]);
-    for (const z of lanes) b.add(K.box(.12, .008, 1.6), M.glow(0xffc20e, .8), [x0, -.032, z]);
-    b.build(st.root); return st;
-  }
-  const car = (root, color, z) => { const c = LAB.car(color); c.g.scale.setScalar(.55); c.g.position.set(0, -.04, z); root.add(c.g); return c; };
-  /* Velocity columns: one per second, height proportional to speed. */
-  function columns(root, n, x, dx, z, color) {
-    const m = M.glow(color, .55), list = [];
-    for (let k = 0; k <= n; k++) { const o = K.mesh(K.box(.34, 1, .34), m, [x + k * dx, 0, z]); root.add(o); list.push(o); }
-    return { list, x: k => x + k * dx, set(vals, t) { list.forEach((o, k) => { const v = vals[k]; o.visible = v !== undefined && t >= k - 1e-6; if (o.visible) { const h = Math.max(.02, v * .16); o.scale.y = h; o.position.y = h / 2 - .03; } }); } };
-  }
-  const colLabels = (s, col, z, vals, pre) => col.list.map((o, k) => ({ cls: 'cyan', text: () => (k === 0 ? pre : '') + F(vals()[k] || 0) + ' m/s at ' + k + ' s', show: () => o.visible && (k % 2 === 0 || k === vals().length - 1), at: v => v.set(col.x(k), o.scale.y, z), lift: 4, pr: 1 }));
-  const dots = (root, n, z) => { const l = []; for (let k = 0; k < n; k++) { const d = K.spot(0xffffff, .14); d.position.z = z; root.add(d); l.push(d); } return l; };
-  const flag = (root, z) => { const g = new T.Group(), b = new K.Batch(); b.add(K.cyl(.025, .03, 1.3, 12), M.metal(), [0, .65, 0]).add(K.extrude([[0, 1.3], [.55, 1.12], [0, .94]], .02, .003), M.satin(0x2e9e5b)); b.build(g); g.position.z = z; root.add(g); return g; };
-  const CAM = { target: [0, 1.25, -.3], dir: [0, .27, 1], w: 20, h: 8.4, min: .3, max: 1.35, floor: 0, wNarrow: 17.5 };
-  const sign = v => (v > 1e-9 ? '+' : '') + F(v);
+  LAB.cart = () => {
+    const g = new T.Group(), b = new K.Batch(), dk = M.dark(), wh = []; b.add(K.rbox(.15, .02, .076, .006, 3), M.paint(0x1f5fa8), [0, .027, 0]).add(K.rbox(.13, .006, .066, .002), dk, [0, .0385, 0]);
+    for (const x of [-.042, .03]) b.add(K.rbox(.04, .016, .056, .003), M.metal(0xb9c0c6, .22), [x, .049, 0]); for (const s of [1, -1]) b.add(K.rbox(.01, .02, .07, .003), M.satin(0xffc20e), [s * .077, .028, 0]).add(K.cyl(.0055, .0055, .02, 16).rotateZ(Math.PI / 2), M.metal(), [s * .088, .029, 0]);
+    b.add(K.rbox(.056, .008, .012, .002), dk, [-.006, .06, 0]).add(K.box(W, .062, .0022), M.matte(0x182c46), [-.006, .092, 0]).add(K.box(W, .012, .0026), M.satin(0xffc20e), [-.006, .117, 0]); b.build(g);
+    const q = K.once('cartwheel', () => { const w = new K.Batch(); w.add(K.zlathe([[.004, -.004], [.0128, -.004], [.014, -.002], [.014, .002], [.0128, .004], [.004, .004]], 32), M.satin(0xf2f4f6)).add(K.zcyl(.0045, .0045, .0105, 16), M.metal(0xc9a24a, .3)); for (let i = 0; i < 5; i++) w.add(K.zcyl(.0016, .0016, .0088, 8), dk, [Math.cos(i * 1.257) * .0088, Math.sin(i * 1.257) * .0088, 0]); return w; });
+    for (const x of [-.05, .05]) for (const s of [1, -1]) { const o = q.build(new T.Group()); o.position.set(x, .014, s * .036); g.add(o); wh.push(o); }
+    return { g, roll: d => wh.forEach(o => { o.rotation.z = -d / .014; }) };
+  };
+  const gate = color => {
+    const g = new T.Group(), b = new K.Batch(), m = M.satin(0x20344c); for (const s of [1, -1]) b.add(K.rbox(.02, .19, .012, .003), m, [0, .065, s * .074]).add(K.rbox(.032, .03, .02, .005), M.dark(), [0, .092, s * .068]).add(K.zcyl(.006, .006, .012, 14), M.glow(s > 0 ? 0xff2430 : 0x402020, 1), [0, .092, s * .056]).add(K.rbox(.036, .018, .03, .003), m, [0, -.008, s * .068]).add(K.zcyl(.009, .009, .014, 16), M.metal(0xc9a24a, .3), [0, -.008, s * .09]);
+    b.add(K.rbox(.032, .02, .16, .005), M.paint(color), [0, .165, 0]).add(K.tube([[0, .165, -.08], [0, .12, -.13], [.02, -.02, -.17], [.05, -.1, -.24]], .0032, 24, 6), M.rubber()); b.build(g);
+    const bm = K.mesh(K.cyl(.0014, .0014, 1, 8).rotateX(Math.PI / 2), M.glow(0xff2430, 2), [0, .092, 0], null, false); g.add(bm); return { g, block: on => { bm.scale.z = on ? .056 : .112; bm.position.z = on ? .028 : 0; } };
+  };
+  const timer = () => {
+    const g = new T.Group(), b = new K.Batch(), c = document.createElement('canvas'), x = c.getContext('2d'); c.width = 768; c.height = 400; const tx = new T.CanvasTexture(c); tx.encoding = T.sRGBEncoding; tx.anisotropy = 8;
+    b.add(K.rbox(.52, .3, .13, .016, 3), M.satin(0xe9edf2), [0, .16, 0]).add(K.rbox(.49, .262, .01, .006), M.dark(), [0, .163, .063]); for (const s of [-.2, .2]) b.add(K.cyl(.014, .016, .012, 16), M.dark(), [s, .004, .03]); b.add(K.tube([[-.13, .3, -.02], [-.1, .345, -.02], [.1, .345, -.02], [.13, .3, -.02]], .007, 24, 10, false, .5), M.metal()); b.build(g);
+    g.add(K.mesh(new T.PlaneGeometry(.47, .245), new T.MeshStandardMaterial({ color: 0, emissive: 0xffffff, emissiveMap: tx, roughness: .5 }), [0, .163, .0688], null, false)); let last = '';
+    return { g, set: q => { const k = q.join(); if (k === last) return; last = k; x.fillStyle = '#06131f'; x.fillRect(0, 0, 768, 400); x.textBaseline = 'middle'; [['Gate 1  u', '#5ee08f'], ['Gate 2  v', '#7db8ff'], ['Time  t', '#ffc20e']].forEach(([n, col], i) => { const y = 74 + i * 128; x.fillStyle = '#c6d3e0'; x.font = '600 52px system-ui,sans-serif'; x.textAlign = 'left'; x.fillText(n, 30, y); x.fillStyle = col; x.font = '700 72px ui-monospace,Menlo,Consolas,monospace'; x.textAlign = 'right'; x.fillText(q[i], 744, y); }); tx.needsUpdate = true; } };
+  };
+  /* Lab jack: the crossed arms have a fixed length, so they swing as the height changes. */
+  const jack = () => {
+    const g = new T.Group(), b = new K.Batch(), al = M.metal(0xb9c0c6, .3), t = new T.Group(), tb = new K.Batch(), arms = [], A = .24; b.add(K.rbox(.26, .012, .17, .003), M.paint(0x1f5fa8), [0, .006, 0]).build(g); tb.add(K.rbox(.26, .012, .17, .003), M.paint(0x1f5fa8), [0, -.006, 0]).build(t); g.add(t);
+    for (const z of [1, -1]) for (const d of [1, -1]) { const a = new T.Group(), q = new K.Batch(); q.add(K.rbox(A, .014, .005, .002), al, [0, 0, 0]); for (const e of [-1, 0, 1]) q.add(K.zcyl(.006, .006, .012, 14), M.metal(0xc9a24a, .3), [e * A / 2, 0, 0]); q.build(a); a.position.z = z * .068 + d * .003; g.add(a); arms.push([a, d]); }
+    const sc = new T.Group(), sb = new K.Batch(); sb.add(K.cyl(.005, .005, .3, 12).rotateZ(Math.PI / 2), al, [-.03, 0, 0]).add(K.xlathe([[0, 0], [.024, 0], [.026, .008], [.024, .026], [0, .026]], 20), M.dark(), [-.2, 0, 0]).build(sc); g.add(sc);
+    return { g, set: h => { t.position.y = h; const q = h - .03, an = Math.asin(q / A); for (const [a, d] of arms) { a.position.y = .015 + q / 2; a.rotation.z = d * an; } sc.position.y = .015 + q / 2; } };
+  };
+  LAB.tabs.push({
+    nav: 'Measure', title: 'Measure an acceleration', table: true, tableTitle: 'Trial record', startLabel: 'Release cart', hold: 3.5,
+    explain: 'A cart rolls down a ramp and speeds up. Each light gate measures the velocity of the card as it passes. The timer measures the time between the two gates.',
+    params: [
+      { key: 'g', type: 'range', label: 'Angle of the ramp', min: 2, max: 8, step: 1, dec: 0, unit: '°', def: 5, physical: true, fmt: v => v + '°' },
+      { key: 'd', type: 'range', label: 'Distance between the gates', min: .4, max: 1, step: .1, dec: 1, unit: 'm', def: .8, physical: true },
+      { key: 'time', type: 'time', label: 'Step through the trial', min: 0, max: 3, step: .01, dec: 2, unit: 's' }
+    ],
+    reads: [{ k: 'u', label: 'Gate 1 velocity, u', c: 'cyan' }, { k: 'v', label: 'Gate 2 velocity, v', c: 'cyan' }, { k: 't', label: 'Time between gates, t' }, { k: 'a', label: 'Acceleration', c: 'amber' }],
+    steps: ['Choose an angle and press Release cart.', 'Read u, v and t on the timer. Work out (v − u) ÷ t.', 'Move gate 2 and repeat. Does the acceleration change?', 'Now make the ramp steeper. What changes?'],
+    remember: ['To find an acceleration, measure two velocities and the time between them.', 'Moving gate 2 changes v and t, but not the acceleration.', 'A steeper ramp gives a greater acceleration.'],
+    auto: [
+      { set: { g: 5, d: .8 }, say: 'Two velocities and one time give the acceleration.' },
+      { set: { g: 5, d: .4 }, say: 'Gates closer together: v and t change, the acceleration does not.' },
+      { set: { g: 8, d: .8 }, say: 'A steeper ramp: the velocity changes more quickly.' }
+    ],
+    note: 'Ideal ramp: no friction. Shown at half speed.',
+    build() {
+      const { scene, root } = LAB.engine.stage(2.9), b = new K.Batch(), tk = new T.Group(), tb = new K.Batch();
+      b.add(K.rbox(2.4, .05, .95, .012), M.wood(), [0, -.025, 0]).add(K.rbox(2.34, .08, .89, .01), M.satin(0x0a3058), [0, -.09, 0]).add(K.box(2.2, .004, .003), M.glow(0xffc20e, .9), [0, -.075, .446], [0, 0, 0], [1, 1, 1], true);
+      b.add(K.rbox(.05, .03, .16, .006), M.satin(0x20344c), [PX - .02, .015, 0]); for (const s of [1, -1]) b.add(K.rbox(.024, .066, .01, .003), M.satin(0x20344c), [PX - .02, .045, s * .066]).add(K.cyl(.012, .012, .014, 20), M.rubber(), [PX - .02, .004, s * .07]); b.add(K.zcyl(.007, .007, .16, 16), M.metal(0xc9a24a, .3), [PX - .02, PY - .018, 0]);
+      // notebook and pencil
+      b.add(K.rbox(.24, .012, .17, .003), M.satin(0x1f5fa8), [.76, .007, .3], [0, -.18, 0]).add(K.box(.225, .004, .158), M.satin(0xf7f9fc), [.762, .015, .3], [0, -.18, 0]).add(K.cyl(.0045, .0045, .15, 6).rotateZ(Math.PI / 2), M.satin(0xffc20e), [.76, .022, .31], [0, .35, 0]).add(K.xlathe([[.0045, 0], [0, .016]], 6), M.wood(), [.83, .022, .2845], [0, .35, 0]); b.build(root);
+      rig(tb); tb.build(tk); const rt = K.canvasTex(4096, 72, (g, w, h) => { g.fillStyle = '#ffe9ae'; g.fillRect(0, 0, w, h); g.fillStyle = '#182c46'; g.font = '700 34px system-ui,sans-serif'; g.textAlign = 'center'; const px = w / LT; for (let i = 0; i <= 160; i++) { const x = (i / 100 + .2) * px; if (x > w) break; const k = i % 10 === 0 ? 30 : i % 5 ? 12 : 20; g.fillRect(x - 1.5, 0, i % 10 ? 2 : 4, k); if (i % 10 === 0) g.fillText((i / 100).toFixed(1), x, 64); } });
+      tk.add(K.mesh(new T.PlaneGeometry(LT, .03).rotateX(-.5), new T.MeshStandardMaterial({ map: rt, color: 0xb0b0b0, roughness: .5 }), [-LT / 2 + .02, -.024, .064], null, false)); tk.position.set(PX, PY, 0); root.add(tk);
+      const cart = LAB.cart(), g1 = gate(0x2e9e5b), g2 = gate(0x1f74d6), jk = jack(), tm = timer(), span = K.dim(K.PATH || 0x63758b, .0028, .026); g1.g.position.x = G1; span.position.set(0, .012, .1); tk.add(cart.g, g1.g, g2.g, span); jk.g.position.x = PX + JX; tm.g.position.set(.06, .036, .37); tm.g.scale.setScalar(.82); tm.g.rotation.x = -.92; root.add(jk.g, tm.g);
+      const s = LAB.timed({
+        scene, root, tmax: 2, fine: .1, log: [], logged: false, rate: () => .5, cam: { target: [0, .16, 0], dir: [.05, .5, 1], w: 2.5, h: 1.12, min: .2, max: 1.35, floor: -.05, wNarrow: 2.1 },
+        A: () => 9.8 * Math.sin(s.P.g * Math.PI / 180), when: x => Math.sqrt(2 * Math.max(0, x - XF) / s.A()),
+        reset() {
+          const G2 = G1 + s.P.d, f = s.when; s.tm = [f(G1), f(G1 + W), f(G2), f(G2 + W)]; s.u = W / (s.tm[1] - s.tm[0]); s.v = W / (s.tm[3] - s.tm[2]); s.m1 = (s.tm[0] + s.tm[1]) / 2; s.m2 = (s.tm[2] + s.tm[3]) / 2; // a gate velocity belongs to the middle of the time the beam was cut
+          s.tmax = f(STOP); s.logged = false; s.restart(); g2.g.position.x = G2; span.set(G1, G2); const th = s.P.g * Math.PI / 180; tk.rotation.z = -th; jk.set(PY - .036 - JX * Math.sin(th) - .002);
+        },
+        clear() { s.log = []; }, manual() { s.log = []; }, x: () => s.A() * s.t * s.t / 2, gate: i => s.t >= s.tm[i] - 1e-9,
+        sync() { const d = s.x(), f = XF + d; cart.g.position.x = f - W / 2 + .006; cart.roll(d); g1.block(s.gate(0) && !s.gate(1)); g2.block(s.gate(2) && !s.gate(3)); const t = !s.gate(1) ? '-.---' : F(s.gate(3) ? s.m2 - s.m1 : Math.max(0, s.t - s.m1), 3); tm.set([s.gate(1) ? F(s.u, 3) : '-.---', s.gate(3) ? F(s.v, 3) : '-.---', t]); },
+        clock: () => !s.t ? 'ready' : !s.gate(0) ? 'before gate 1' : !s.gate(3) ? 'timer running' : 'measured',
+        read() {
+          const e = s.gate(3), o = s.gate(1), t = s.m2 - s.m1, a = (s.v - s.u) / t, A = F(a, 2) + ' m/s²';
+          return { r: { u: o ? F(s.u, 3) + ' m/s' : '…', v: e ? F(s.v, 3) + ' m/s' : '…', t: e ? F(t, 3) + ' s' : '…', a: e ? A : '…' },
+            verdict: !s.t ? ['info', 'Ready', 'The cart is held at rest at the top of the ramp.'] : !o ? ['info', 'Moving to gate 1', 'The card cuts the beam. Gate 1 measures u.'] : !e ? ['info', 'Timing', 'The cart is speeding up on its way through gate 2.'] : ['info', `(${F(s.v, 3)} − ${F(s.u, 3)}) ÷ ${F(t, 3)} = ${A}`, 'The change in velocity divided by the time between the gates.'],
+            table: { head: ['Ramp', 'Gates', 'v − u', 'Time', { t: 'a (m/s²)', c: 'amber' }], rows: s.log.length ? s.log : [['No trials yet', '', '', '', '']] } };
+        }
+      }, () => { if (s.gate(3) && !s.logged) { s.logged = true; const t = s.m2 - s.m1, r = [s.P.g + '°', F(s.P.d) + ' m', F(s.v - s.u, 2) + ' m/s', F(t, 2) + ' s', F((s.v - s.u) / t, 2)], k = r.join(); s.log = s.log.filter(q => q.join() !== k); s.log.unshift(r); s.log.length = Math.min(6, s.log.length); } });
+      const lp = (v, x, y, z = 0) => tk.localToWorld(v.set(x, y, z));
+      s.labels = [{ text: 'Cart', at: v => lp(v, cart.g.position.x, .125), lift: 10, pr: 2 }, { text: 'Gate 1', at: v => lp(v, G1, .175), pr: 3 }, { text: 'Gate 2', at: v => lp(v, G1 + s.P.d, .175), pr: 3 }, { cls: 'amber', text: () => 'Ramp ' + s.P.g + '°', at: v => v.set(PX - .3, .02, .1), lift: -26, pr: 4 }, { text: 'Lab jack', at: v => v.set(PX + JX, .02, .1), lift: -30, pr: 1 }];
+      return s;
+    }
+  });
+})();
 
-  /* ----- 1: speeding up ----- */
-  (function () {
-    const X0 = -7.2, SC = .28, N = 5, Z = 1.2;
-    LAB.tabs.push({
-      title: 'Speeding up', table: true, tableTitle: 'Velocity every second', hold: 3,
-      explain: 'Acceleration tells how much the velocity changes in each second. The car moves east and speeds up at a steady rate. Change its starting velocity and its acceleration.',
-      params: [
-        { key: 'u', type: 'range', label: 'Initial velocity, u', min: 0, max: 5, step: 1, dec: 0, unit: 'm/s', def: 0, physical: true },
-        { key: 'a', type: 'range', label: 'Acceleration, a', min: .5, max: 2, step: .5, unit: 'm/s²', def: 2, physical: true },
-        { key: 'time', type: 'time', label: 'Time (drag to scrub)', min: 0, max: N, step: .05, dec: 2, unit: 's' }
-      ],
-      reads: [{ k: 'u', label: 'Initial velocity, u', c: 'cyan' }, { k: 'v', label: 'Velocity now, v', c: 'cyan' }, { k: 'a', label: 'Acceleration, a', c: 'amber' }, { k: 's', label: 'Distance covered' }],
-      steps: ['Press Play or Step. Watch the blue columns grow.', 'How much taller is each column than the one before?', 'White dots mark the car every second. Why do the gaps grow?', 'Double the acceleration. What happens to the steps between columns?'],
-      remember: ['Acceleration = change in velocity ÷ time taken.', 'a = (v − u) ÷ t, so v = u + at.', 'The SI unit is metre per second squared (m/s²).'],
-      auto: [{ set: { u: 0, a: 2 }, say: 'From rest at 2 m/s²: the velocity rises by 2 m/s every second.' }, { set: { u: 4, a: 1 }, say: 'Starting at 4 m/s: the velocity rises by 1 m/s every second.' }],
-      note: 'Not to scale: the car is drawn larger than the road.',
-      build() {
-        const { scene, root } = track(21, [Z], X0), c = car(root, 0xd9601f, Z), col = columns(root, N, -5, 2, -1.9, K.DISP), dt = dots(root, N, Z + 1.05), fl = flag(root, Z - 1.1), vel = K.dispArrow(1.25, .05), acc = K.arrow(K.AMBER, .05);
-        root.add(vel, acc); let vals = [];
-        const s = LAB.timed({
-          scene, root, tmax: N, cam: CAM,
-          v: (t = s.t) => s.P.u + s.P.a * t, d: (t = s.t) => s.P.u * t + s.P.a * t * t / 2,
-          reset() { s.restart(); vals = []; for (let k = 0; k <= N; k++) vals.push(s.v(k)); dt.forEach((o, i) => { o.position.x = X0 + s.d(i + 1) * SC; }); fl.position.x = X0 + s.d(N) * SC; },
-          sync() { const x = X0 + s.d() * SC, v = s.v(); c.g.position.x = x; c.roll(s.d() * SC / .55); vel.set(x, Z, x + v * .2, Z); acc.position.set(x, 1.75, Z); acc.setLen(s.P.a * .8); col.set(vals, s.t); dt.forEach((o, i) => { o.visible = s.t >= i + 1 - 1e-6; }); },
-          clock: () => 't = ' + F(s.t) + ' s',
-          read() {
-            const { u, a } = s.P, v = s.v(), rows = vals.map((w, k) => s.t >= k - 1e-6 ? [k + ' s', F(w) + ' m/s', k ? '+' + F(a) + ' m/s' : 'start', F(s.d(k)) + ' m'] : [k + ' s', '…', '…', '…']);
-            const vd = s.t < .02 ? ['info', 'Ready', `The car starts at 0 m with a velocity of ${F(u)} m/s east.`] : s.done ? ['rest', `(${F(v)} − ${F(u)}) ÷ ${N} = ${F(a)} m/s²`, 'The velocity changed by the same amount each second: uniform acceleration.'] : ['info', `v = ${F(u)} + ${F(a)} × ${F(s.t)} = ${F(v)} m/s`, `Each second adds ${F(a)} m/s to the velocity.`];
-            return { r: { u: F(u) + ' m/s', v: F(v) + ' m/s', a: F(a) + ' m/s² east', s: F(s.d()) + ' m' }, verdict: vd, table: { head: ['Time', { t: 'Velocity', c: 'cyan' }, 'Change in 1 s', 'Distance'], rows } };
-          }
-        });
-        s.labels = [{ cls: 'cyan', text: () => 'v = ' + F(s.v()) + ' m/s →', at: v => v.set(c.g.position.x, 1.25, Z), lift: 2, pr: 4 }, { cls: 'amber', text: () => 'a = ' + F(s.P.a) + ' m/s² →', at: v => v.set(c.g.position.x, 1.8, Z), lift: 6, pr: 3 }, { text: 'Start', at: v => v.set(X0, 0, Z + 1.1), lift: -26, pr: 2 }, { text: 'Position at 5 s', at: v => v.set(fl.position.x, 1.35, Z - 1.1), pr: 2, show: () => !s.done }, ...colLabels(s, col, -1.9, () => vals, '')];
-        return s;
-      }
-    });
-  })();
+/* ===== tabs/4-uniform ===== */
+/* Tab 4: two rockets. A keeps a steady acceleration. B burns fuel at a steady rate and gets lighter, so its acceleration grows. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE, F = LAB.fmt, SC = 1 / 75, TM = 10, G = 9.8, C = 13.938, XR = 3.9, Y0 = .74, KB = { low: .02, mid: .04, high: .05 };
+  LAB.tabs.push({
+    nav: 'Uniform or not', title: 'Uniform and non-uniform', table: true, tableTitle: 'Change in velocity every 2 s', hold: 4, startLabel: 'Launch both',
+    explain: 'With uniform acceleration, velocity changes by equal amounts in equal times. Rocket A does this. Rocket B gets lighter as it burns fuel, so its acceleration keeps growing.',
+    params: [
+      { key: 'a', type: 'range', label: 'Rocket A: steady acceleration', min: 4, max: 9, step: 1, dec: 0, unit: 'm/s²', def: 8, physical: true },
+      { key: 'b', type: 'choice', label: 'Rocket B: fuel burned per second', def: 'mid', physical: true, options: [{ v: 'low', label: 'Low' }, { v: 'mid', label: 'Medium' }, { v: 'high', label: 'High' }] },
+      { key: 'time', type: 'time', label: 'Clock (drag to scrub)', min: 0, max: 10, step: .05, dec: 1, unit: 's' }
+    ],
+    reads: [{ k: 'va', label: 'A: velocity' }, { k: 'vb', label: 'B: velocity' }, { k: 'aa', label: 'A: acceleration now', c: 'amber' }, { k: 'ab', label: 'B: acceleration now', c: 'amber' }],
+    steps: ['Press Launch both. Compare the two red acceleration arrows.', 'Read the table. Which rocket gains the same velocity in every 2 s?', 'Set A to 8 m/s² and B to Medium. Compare the velocities at 5 s and at 10 s.', 'Change the fuel burned by B. How does its acceleration change?'],
+    remember: ['Uniform acceleration: equal changes in velocity in equal times.', 'Non-uniform acceleration: unequal changes in equal times.', '(v − u) ÷ t gives the average acceleration over the whole time.'],
+    auto: [
+      { set: { a: 8, b: 'mid' }, say: 'Both reach 80 m/s at 10 s, but only A gains velocity evenly.' },
+      { set: { a: 5, b: 'high' }, say: 'B starts gently, then its acceleration grows quickly.' }
+    ],
+    note: 'Simplified: no air resistance. Rockets are drawn larger than the height scale.',
+    build() {
+      const { scene, root } = LAB.engine.stage(23), b = new K.Batch(), rk = [], N = 230;
+      K.base(b, 17.4, -4, 4, -.06, 1.4); b.add(K.rbox(17.1, .1, 7.7, .03), M.grass(), [0, -.05, 0]).add(K.rbox(2.6, .06, 7.7, .02), M.asphalt(), [0, .01, 0]); b.build(root);
+      const mast = K.canvasTex(256, 2048, (g, w, h) => { g.fillStyle = '#0a3058'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; g.font = '700 76px system-ui,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; for (let m = 0; m <= 475; m += 25) { const y = h - 60 - m / 500 * (h - 60), k = m % 100 === 0 ? 46 : 24; g.fillRect(0, y - 3, k, 6); g.fillRect(w - k, y - 3, k, 6); if (m % 100 === 0) g.fillText(m, w / 2, y); } }), mh = 500 * SC * 2048 / 1988, my = Y0 - 60 / 2048 * mh; // 0 m is the launch position of the engines
+      root.add(K.mesh(K.rbox(.72, mh, .14, .03), M.satin(0x20344c), [0, my + mh / 2, 0]), K.mesh(new T.PlaneGeometry(.66, mh - .02), new T.MeshStandardMaterial({ map: mast, color: 0xb8b8b8, emissive: 0xffffff, emissiveMap: mast, emissiveIntensity: .15, roughness: .7 }), [0, my + mh / 2, .078], null, false), K.mesh(K.rbox(1.3, .7, .9, .05), M.concrete(), [0, .3, 0]));
+      const rnd = K.rng(11), R = []; for (let i = 0; i < N; i++) R.push([rnd(), rnd(), rnd(), rnd()]);
+      [[-1, K.VEL], [1, 0xe8590c]].forEach(([sd, col], i) => {
+        const pad = LAB.launchPad(sd), r = LAB.rocket(col), fl = LAB.flame(), sm = LAB.smoke(N), aa = K.arrow(K.ACC, .075), va = K.arrow(K.VEL, .075), ag = new T.Group(), vg = new T.Group(), dots = []; pad.g.position.x = r.position.x = sd * XR; r.rotation.y = -.35; fl.position.set(0, .1, 0); r.add(fl);
+        ag.add(aa); vg.add(va); ag.rotation.z = vg.rotation.z = Math.PI / 2; ag.position.x = sd * (XR - 1.15); vg.position.x = sd * (XR - 1.55); for (const q of [aa, va]) q.traverse(m => { if (m.isMesh) { m.material.transparent = true; m.renderOrder = 3; } }); root.add(pad.g, r, sm, ag, vg);
+        for (let k = 0; k <= TM; k++) { const d = K.mesh(new T.SphereGeometry(.09, 20, 14), M.glow(col, .8), [sd * .5, 0, .06], null, false); root.add(d); dots.push(d); } rk.push({ sd, pad, r, fl, sm, aa, va, ag, vg, dots });
+      });
+      const s = LAB.timed({
+        scene, root, tmax: TM, cam: { target: [0, 5.75, 0], dir: [.04, .16, 1], w: 16.6, h: 12.7, min: .3, max: 1.25, floor: .5, wNarrow: 13.6, maxPolar: 1.54 },
+        reset() { s.tmax = TM; s.restart(); },
+        q(i, t = s.t) { if (!i) { const a = s.P.a; return { a, v: a * t, h: a * t * t / 2, th: (a + G) * (1 - .04 * t) }; } const k = KB[s.P.b], m = 1 - k * t, l = Math.log(m); return { a: C / m - G, v: -C / k * l - G * t, h: C / k * (t + m * l / k) - G * t * t / 2, th: C }; }, // B: constant thrust, falling mass
+        sync() {
+          rk.forEach((o, i) => {
+            const q = s.q(i), y = Y0 + q.h * SC, on = s.t > 0 && !s.done; o.r.position.y = y; o.pad.swing(s.t / .9); o.fl.set(s.t > 0, Math.min(q.th * .115, y - .3), s.t); const A = s.t > 0 ? q.a : 0; o.ag.position.y = o.vg.position.y = y + .5; o.aa.setLen(A * .2); o.va.setLen(q.v * .045);
+            o.dots.forEach((d, k) => { d.visible = k <= s.t + 1e-6; d.position.y = Y0 + s.q(i, k).h * SC; });
+            for (let k = 0; k < N; k++) {
+              const t0 = k / N * TM, age = s.t - t0, w = R[(k * 7 + i * 31) % N], y0 = Y0 + s.q(i, t0).h * SC, low = y0 < 2.6, life = low ? 4.2 : 1.7, u = age / life; if (u < 0 || u >= 1) { o.sm.puff(k, 0, -50, 0, 0, 0, 0); continue; }
+              const an = w[0] * 6.283, rad = low ? (.75 + 2.2 * (1 - Math.exp(-age * 1.3))) * (.6 + w[1] * .5) : (.08 + age * .3) * w[1], yy = low ? .4 + w[2] * .25 + age * .16 * (1 + w[3]) : y0 - .9 - w[2] * 1.1 - age * .35;
+              o.sm.puff(k, o.sd * XR + Math.cos(an) * rad, yy, Math.sin(an) * rad * .8, (low ? .5 + 1.2 * Math.sqrt(u) : .4 + 1.0 * Math.sqrt(u)) * (.75 + w[3] * .5), (low ? .4 : .34) * Math.pow(1 - u, 1.3) * Math.min(1, age * 6), Math.max(0, 1 - age * 2.2) * .8);
+            } o.sm.done();
+          });
+        },
+        clock: () => 't = ' + F(s.t) + ' s',
+        read() {
+          const p = s.q(0), q = s.q(1), on = s.t > 0, rw = [], ch = (i, t) => LAB.sg(s.q(i, t).v - s.q(i, t - 2).v) + ' m/s'; for (let t = 2; t <= TM; t += 2) rw.push(t <= s.t + 1e-6 ? [`${t - 2} to ${t} s`, ch(0, t), ch(1, t)] : [`${t - 2} to ${t} s`, '…', '…']);
+          return { r: { va: F(p.v) + ' m/s', vb: F(q.v) + ' m/s', aa: on ? F(p.a) + ' m/s²' : '0.0 m/s²', ab: on ? F(q.a) + ' m/s²' : '0.0 m/s²' },
+            verdict: !on ? ['info', 'Ready for launch', 'Both rockets are at rest.'] : s.done ? ['info', 'A: uniform · B: non-uniform', `Average acceleration over 10 s: A ${F(p.v / TM)} m/s², B ${F(q.v / TM)} m/s². For B, the acceleration at one moment can be quite different from the average.`] : ['info', q.a < p.a ? 'B gains velocity more slowly than A' : 'B gains velocity more quickly than A', 'A reduces its engine power as it gets lighter, to keep its acceleration steady. B keeps full power.'],
+            table: { head: ['Time', { t: 'Rocket A' }, { t: 'Rocket B' }], rows: rw } };
+        }
+      });
+      s.labels = rk.map((o, i) => ({ text: () => 'AB'[i] + ': ' + F(s.q(i).v) + ' m/s', at: v => v.set(o.sd * XR, o.r.position.y + 5.2, 0), lift: 4, pr: 3 })).concat(rk.map((o, i) => ({ cls: 'amber', text: () => s.t > 0 ? F(s.q(i).a) + ' m/s²' : '', at: v => v.set(o.sd * (XR - 1.15), o.ag.position.y + s.q(i).a * .2, 0), lift: 4, pr: 2 })), [{ text: 'Height (m)', at: v => v.set(0, my + mh, 0), lift: 4, pr: 1 }]);
+      return s;
+    }
+  });
+})();
 
-  /* ----- 2: slowing down ----- */
-  (function () {
-    const SC = .35, Z = .8;
-    LAB.tabs.push({
-      title: 'Slowing down', table: true, tableTitle: 'Braking record', hold: 3,
-      explain: 'A moving car brakes until it stops. Its velocity changes, so it is accelerating. Here the acceleration points opposite to the motion. East is positive (+) and west is negative (−).',
-      params: [
-        { key: 'u', type: 'range', label: 'Speed before braking', min: 4, max: 12, step: 2, dec: 0, unit: 'm/s', def: 10, physical: true },
-        { key: 'b', type: 'range', label: 'Braking: velocity lost each second', min: 2, max: 5, step: 1, dec: 0, unit: 'm/s', def: 2, physical: true },
-        { key: 'dir', type: 'choice', label: 'Car is moving', def: 1, physical: true, options: [{ v: 1, label: 'East →' }, { v: -1, label: '← West' }] },
-        { key: 'time', type: 'time', label: 'Time (drag to scrub)', min: 0, max: 6, step: .05, dec: 2, unit: 's' }
-      ],
-      reads: [{ k: 'v', label: 'Velocity now', c: 'cyan' }, { k: 'a', label: 'Acceleration', c: 'amber' }, { k: 's', label: 'Braking distance so far' }, { k: 'm', label: 'Motion' }],
-      steps: ['Press Play. Compare the directions of the two arrows.', 'Press Step to see the velocity after each second.', 'Brake harder. What happens to the stopping distance?', 'Drive west. What is the sign of the acceleration now?'],
-      remember: ['Slowing down means the acceleration is opposite to the velocity.', 'Slowing down is often called retardation or deceleration.', 'A negative acceleration does not always mean slowing down. The sign shows direction.'],
-      auto: [{ set: { u: 10, b: 2, dir: 1 }, say: 'Moving east and braking: the acceleration points west.' }, { set: { u: 10, b: 5, dir: 1 }, say: 'Harder braking: the car stops sooner and in a shorter distance.' }, { set: { u: 10, b: 2, dir: -1 }, say: 'Moving west and braking: the acceleration is positive.' }],
-      note: 'Braking is taken as steady. The driver\'s reaction time is not included.',
-      build() {
-        const st = LAB.engine.stage(21), b = new K.Batch(); world(st.root);
-        LAB.plinth(b, 19, 8, -.16, 0, .6); b.add(K.rbox(18.8, .12, 7.8, .02), M.asphalt(), [0, -.1, 0]); for (const z of [0, 1.6]) b.add(K.box(18.4, .006, .05), M.satin(0xdfe3e6), [0, -.035, z]); b.build(st.root);
-        const { scene, root } = st, c = car(root, 0x1f74d6, Z), col = columns(root, 6, -6, 2, -1.9, K.DISP), line = K.mesh(K.box(.12, .008, 1.6), M.glow(0xffc20e, .8), [0, -.032, Z], null, false), fl = flag(root, Z - 1.1), vel = K.dispArrow(1.25, .05), acc = K.arrow(K.AMBER, .06);
-        root.add(line, vel, acc); let vals = [], x0 = 0;
-        const s = LAB.timed({
-          scene, root, tmax: 5, cam: CAM,
-          v: (t = s.t) => Math.max(0, s.P.u - s.P.b * t), d: (t = s.t) => { const q = Math.min(t, s.P.u / s.P.b); return s.P.u * q - s.P.b * q * q / 2; },
-          reset() { s.tmax = s.P.u / s.P.b; s.restart(); x0 = -6.3 * s.P.dir; line.position.x = x0; fl.position.x = x0 + s.P.dir * s.d(s.tmax) * SC; vals = []; for (let k = 0; k <= Math.floor(s.tmax + 1e-6); k++) vals.push(s.v(k)); },
-          sync() { const D = s.P.dir, x = x0 + D * s.d() * SC, v = s.v(); c.g.position.x = x; c.g.rotation.y = D > 0 ? 0 : Math.PI; c.roll(s.d() * SC / .55); vel.set(x, Z, x + D * v * .24, Z); acc.position.set(x, 1.8, Z); acc.setLen(s.done ? 0 : -D * s.P.b * .5); col.set(vals, s.t); },
-          clock: () => 't = ' + F(s.t) + ' s',
-          read() {
-            const { u, b: br, dir: D } = s.P, v = s.v(), a = -D * br, way = D > 0 ? 'east' : 'west';
-            const vd = s.t < .02 ? ['info', 'Ready', `The car is moving ${way} at ${F(u)} m/s. The brakes go on at the yellow line.`] : s.done ? ['rest', `a = (0 − (${sign(D * u)})) ÷ ${F(s.tmax)} = ${sign(a)} m/s²`, `The car stopped after ${F(s.tmax)} s, ${F(s.d())} m from the yellow line. A stopped car has zero velocity.`] : ['info', `a = ${sign(a)} m/s²`, `The car moves ${way}, but its acceleration points ${D > 0 ? 'west' : 'east'}, so it slows down.`];
-            return { r: { v: sign(D * v) + ' m/s', a: s.done ? '0.0 m/s² (stopped)' : sign(a) + ' m/s²', s: F(s.d()) + ' m', m: s.done ? 'stopped' : s.t > 0 ? 'slowing down' : 'ready' }, verdict: vd,
-              table: { head: ['Time', { t: 'Velocity', c: 'cyan' }, 'Distance'], rows: vals.map((w, k) => s.t >= k - 1e-6 ? [k + ' s', sign(D * w) + ' m/s', F(s.d(k)) + ' m'] : [k + ' s', '…', '…']) } };
-          }
-        });
-        s.labels = [{ cls: 'cyan', text: () => { const v = s.v(); return v > .01 ? 'velocity ' + F(v) + ' m/s ' + (s.P.dir > 0 ? '→' : '←') : 'Stopped'; }, at: v => v.set(c.g.position.x, 1.25, Z), lift: 2, pr: 4 }, { cls: 'amber', text: () => 'a ' + (s.P.dir > 0 ? '← ' : '→ ') + F(s.P.b) + ' m/s²', show: () => !s.done, at: v => v.set(c.g.position.x, 1.85, Z), lift: 6, pr: 3 }, { text: 'Brakes on', at: v => v.set(x0, 0, Z + .9), lift: -26, pr: 2 }, { text: 'Stopping point', at: v => v.set(fl.position.x, 1.35, Z - 1.1), pr: 2 }, ...colLabels(s, col, -1.9, () => vals, '')];
-        return s;
-      }
-    });
-  })();
+/* ===== tabs/5-direction ===== */
+/* Tab 5: any mix of positive and negative velocity and acceleration on a straight guideway. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE, F = LAB.fmt, E = 7, TM = 8, Y = 1.0;
+  LAB.tabs.push({
+    nav: 'Direction', title: 'Signs and direction', table: true, tableTitle: 'What the signs tell you', hold: 3,
+    explain: 'On a straight track, call one direction positive. Here it is to the right. Velocity and acceleration can each be positive or negative. Together, their signs tell you if the pod speeds up or slows down.',
+    params: [
+      { key: 'u', type: 'range', label: 'Initial velocity', min: -4, max: 4, step: 1, dec: 0, unit: 'm/s', def: 4, physical: true, fmt: v => LAB.sg(v, 0) + ' m/s' },
+      { key: 'a', type: 'range', label: 'Acceleration', min: -1.5, max: 1.5, step: .5, dec: 1, unit: 'm/s²', def: -1, physical: true, fmt: v => LAB.sg(v) + ' m/s²' },
+      { key: 'time', type: 'time', label: 'Clock (drag to scrub)', min: 0, max: 8, step: .05, dec: 1, unit: 's' }
+    ],
+    reads: [{ k: 'v', label: 'Velocity now', c: 'cyan' }, { k: 'a', label: 'Acceleration', c: 'amber' }, { k: 's', label: 'Speed now' }, { k: 'd', label: 'Moving' }],
+    steps: ['Give velocity and acceleration the same sign. Watch the speed.', 'Now give them opposite signs. What happens first, and what happens later?', 'Find a case where the acceleration is negative but the pod speeds up.', 'Drag the clock to the turning point. Is the acceleration zero there?'],
+    remember: ['Same signs: speeding up. Opposite signs: slowing down.', 'A negative acceleration does not always mean slowing down.', 'At the turning point the velocity is zero, but the acceleration is not.'],
+    auto: [
+      { set: { u: 4, a: -1 }, say: 'Slows down, stops for a moment, then speeds up to the left.' },
+      { set: { u: -1, a: -1 }, say: 'Negative acceleration, but the pod speeds up: both signs are negative.' },
+      { set: { u: 1, a: 1 }, say: 'Both positive: the pod speeds up to the right.' },
+      { set: { u: 2, a: 0 }, say: 'Zero acceleration: the velocity stays the same.' }
+    ],
+    note: 'The dots mark the position of the pod every second.',
+    build() {
+      const { scene, root } = LAB.engine.stage(26), b = new K.Batch(), L = 19.2; K.base(b, 20.4, -5.6, 3.6, -.06, 1.5);
+      b.add(K.rbox(20, .1, 4.4, .03), M.grass(), [0, -.05, -3.2]).add(K.rbox(20, .1, 4.4, .03), M.concrete(0xaab0b4), [0, -.05, 1.25]).add(K.rbox(20, .14, .14, .02), M.concrete(0xd0d4d6), [0, -.03, -.98]); LAB.guideway(b, L, Y);
+      // control building
+      b.add(K.rbox(6.4, 2.3, 2, .08), M.paint(0xe3e8ed), [5.6, 1.15, -4.1]).add(K.box(5.8, .95, .05), M.glass(0x2d4a5e, .85), [5.6, 1.45, -3.09]).add(K.rbox(6.9, .16, 2.5, .06), M.satin(0x0a3058), [5.6, 2.38, -4.0]).add(K.box(6.7, .05, .03), M.glow(0x57b4ff, 1), [5.6, 2.3, -2.76], [0, 0, 0], [1, 1, 1], true); for (let i = 0; i <= 6; i++) b.add(K.box(.06, .95, .09), M.satin(0x0a3058), [2.75 + i * .95, 1.45, -3.09]); K.rod(b, M.metal(), [7.6, 2.4, -4.3], [7.6, 3.9, -4.3], .03); b.add(K.lathe([[0, 0], [.2, .03], [.42, .14], [.55, .28], [.53, .28], [.4, .16], [.18, .06], [0, .04]], 32), M.satin(0xf2f4f6), [6.6, 2.72, -4.2], [.7, 0, .5]).add(K.cyl(.05, .08, .4, 14), M.satin(0x55616d), [6.6, 2.62, -4.25]); LAB.lamp(b, -8.7, 0, -2, 1, 3.1); LAB.lamp(b, .4, 0, -2, 1, 3.1); b.build(root); root.add(LAB.trees([[-7.2, 0, -4.2, .95], [-4.4, 0, -3.8, .8], [-1.6, 0, -4.4, .95], [9.3, 0, -3.8, .8]], 9));
+      const sc = K.scale(9, '#0a3058', { h: .62 }); sc.position.set(0, .01, 2.6); root.add(sc); for (const [x, c] of [[1, 1], [-1, -1]]) { const t = K.canvasTex(512, 96, g => { g.fillStyle = '#aab4bd'; g.font = '700 58px system-ui,sans-serif'; g.fillStyle = '#ffffff'; g.fillRect(0, 0, 512, 96); g.fillStyle = '#002147'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(c > 0 ? 'positive (+) →' : '← negative (−)', 256, 52); }); root.add(K.mesh(new T.PlaneGeometry(3.4, .64).rotateX(-Math.PI / 2), new T.MeshStandardMaterial({ map: t, color: 0xb8b8b8, roughness: .8 }), [x * 6.2, .012, 2.1], null, false)); }
+      const pod = LAB.pod(), va = K.arrow(K.VEL, .1), aa = K.arrow(K.ACC, .1), dots = []; pod.position.y = Y + .1; root.add(pod, va, aa); for (let i = 0; i <= TM; i++) { const d = K.mesh(new T.SphereGeometry(.13, 24, 16), M.glow(0xffb300, .75), [0, .14, 1.35], null, false); root.add(d); dots.push(d); }
+      const s = LAB.timed({
+        scene, root, cam: { target: [0, 1.45, -.3], dir: [0, .42, 1], w: 20.4, h: 8.6, min: .24, max: 1.3, floor: 0, wNarrow: 18.6 }, tmax: 8,
+        x: (t = s.t) => s.x0 + s.P.u * t + s.P.a * t * t / 2, v: (t = s.t) => s.P.u + s.P.a * t,
+        reset() { const { u, a } = s.P, q = Math.sign(u || a); s.x0 = -E * q; let t = 0; while (t < TM && Math.abs(s.x(t + .01)) <= E + 1e-6) t += .01; if (t < TM - .005) { let lo = t, hi = t + .01; for (let i = 0; i < 30; i++) { const m = (lo + hi) / 2; if (Math.abs(s.x(m)) <= E) lo = m; else hi = m; } t = lo; } s.edge = t < TM - .005; s.tmax = s.edge ? t : TM; s.restart(); },
+        sync() { const x = s.x(), v = s.v(); pod.position.x = x; va.position.set(x, 3.0, 0); aa.position.set(x, 3.42, 0); va.setLen(v * .62); aa.setLen(s.P.a * 1.5); dots.forEach((d, i) => { d.visible = i <= s.t + 1e-6 && i <= s.tmax; d.position.x = s.x(i); d.position.z = 1.35 + (s.P.u * s.P.a < 0 && i > -s.P.u / s.P.a ? .3 : 0); }); }, // the way back gets its own row
+        clock: () => 't = ' + F(s.t) + ' s',
+        read() {
+          const v = s.v(), a = s.P.a, z = Math.abs(v) < .03, k = z || !a ? -1 : v > 0 ? a > 0 ? 0 : 1 : a > 0 ? 2 : 3, row = (i, p, q, r) => [(k === i ? '● ' : '') + p, q, k === i ? r + ' now' : r];
+          const vd = !a ? z ? ['rest', 'At rest', 'Velocity and acceleration are both zero.'] : ['rest', 'Constant velocity', 'The acceleration is zero, so the velocity does not change.'] : z ? ['info', 'Velocity is zero for a moment', `The acceleration is still ${LAB.sg(a)} m/s², so the velocity is changing.`] : v * a > 0 ? ['info', 'Speeding up', 'Velocity and acceleration point in the same direction.'] : ['info', 'Slowing down', 'Velocity and acceleration point in opposite directions.'];
+          return { r: { v: (z ? '0.0' : LAB.sg(v)) + ' m/s', a: LAB.sg(a) + ' m/s²', s: F(z ? 0 : Math.abs(v)) + ' m/s', d: z ? 'not moving' : v > 0 ? 'to the right' : 'to the left' }, verdict: vd, table: { head: [{ t: 'Velocity', c: 'cyan' }, { t: 'Acceleration', c: 'amber' }, 'Speed'], rows: [row(0, 'positive', 'positive', 'increases'), row(1, 'positive', 'negative', 'decreases'), row(2, 'negative', 'positive', 'decreases'), row(3, 'negative', 'negative', 'increases')] } };
+        }
+      });
+      s.labels = [{ cls: 'cyan', text: () => Math.abs(s.v()) < .03 ? 'v = 0' : 'v = ' + LAB.sg(s.v()) + ' m/s', at: v => v.set(pod.position.x + s.v() * .62 + Math.sign(s.v()) * 1.1, 3.0, 0), lift: -10, pr: 3 }, { cls: 'amber', text: () => s.P.a ? 'a = ' + LAB.sg(s.P.a) + ' m/s²' : 'a = 0', at: v => v.set(pod.position.x + s.P.a * .75, 3.5, 0), lift: 8, pr: 4 }];
+      return s;
+    }
+  });
+})();
 
-  /* ----- 3: uniform and non-uniform ----- */
-  (function () {
-    const X0 = -7.2, SC = .3, N = 6, ZA = .5, ZB = 2.4;
-    const A = K.profile([[0, 0], [6, 12]]), B = { uneven: K.profile([[0, 0], [1, 5], [3, 7], [4, 7], [6, 12]]), same: A, steady: K.profile([[0, 6], [6, 6]]) };
-    LAB.tabs.push({
-      title: 'Uniform or not?', table: true, tableTitle: 'Change in velocity', hold: 3.5,
-      explain: 'In uniform acceleration the velocity changes by equal amounts in equal times. Car A is always uniform. Choose how car B moves and compare their velocity columns.',
-      params: [
-        { key: 'k', type: 'choice', label: 'Motion of car B', def: 'uneven', physical: true, options: [{ v: 'uneven', label: 'Uneven' }, { v: 'same', label: 'Same as A' }, { v: 'steady', label: 'Steady velocity' }] },
-        { key: 'time', type: 'time', label: 'Time (drag to scrub)', min: 0, max: N, step: .05, dec: 2, unit: 's' }
-      ],
-      reads: [{ k: 'va', label: 'Velocity of A', c: 'cyan' }, { k: 'aa', label: 'Acceleration of A', c: 'amber' }, { k: 'vb', label: 'Velocity of B', c: 'cyan' }, { k: 'ab', label: 'Acceleration of B', c: 'amber' }],
-      steps: ['Press Step six times. Read the change in each second.', 'Compare the column heights of A (back row) and B (middle row).', 'Do A and B reach the same final velocity? Did they get there the same way?', 'Choose Steady velocity. What is its acceleration?'],
-      remember: ['Uniform: equal changes of velocity in equal times.', 'Non-uniform: unequal changes of velocity in equal times.', 'Constant velocity means zero acceleration.', 'Average acceleration = total change in velocity ÷ total time.'],
-      auto: [{ set: { k: 'uneven' }, say: 'A and B both reach 12 m/s in 6 s, but B gets there unevenly.' }, { set: { k: 'same' }, say: 'Both uniform: the columns rise in equal steps.' }, { set: { k: 'steady' }, say: 'B keeps the same velocity, so its acceleration is zero.' }],
-      note: 'Changes in B\'s acceleration are treated as instant. Cars are not to scale.',
-      build() {
-        const { scene, root } = track(21, [ZA, ZB], X0), ca = car(root, 0xd9601f, ZA), cb = car(root, 0x2e9e5b, ZB), colA = columns(root, N, -6, 2, -2.9, K.PATH), colB = columns(root, N, -6, 2, -1.3, 0x2e9e5b);
-        let va = [], vb = [];
-        const s = LAB.timed({
-          scene, root, tmax: N, cam: Object.assign({}, CAM, { dir: [0, .42, 1], h: 9 }), B: () => B[s.P.k],
-          reset() { s.restart(); va = []; vb = []; for (let k = 0; k <= N; k++) { va.push(A.at(k).v); vb.push(s.B().at(k).v); } },
-          sync() { [[ca, A], [cb, s.B()]].forEach(([c, p]) => { const q = p.at(s.t); c.g.position.x = X0 + q.s * SC; c.roll(q.s * SC / .55); }); colA.set(va, s.t); colB.set(vb, s.t); },
-          clock: () => 't = ' + F(s.t) + ' s',
-          read() {
-            const p = s.B(), t = s.t, q = p.at(t), k = Math.min(N - 1, Math.floor(t + 1e-6)), ab = s.done ? p.at(N).v - p.at(N - 1).v : p.at(k + 1).v - p.at(k).v;
-            const rows = []; for (let i = 1; i <= N; i++) rows.push(t >= i - 1e-6 ? [`${i - 1} to ${i} s`, '+' + F(va[i] - va[i - 1]) + ' m/s', sign(vb[i] - vb[i - 1]) + ' m/s'] : [`${i - 1} to ${i} s`, '…', '…']);
-            const end = { uneven: ['Same average, different motion', 'Both changed by 12 m/s in 6 s, so each average acceleration is 2.0 m/s². Only A is uniform.'], same: ['Both are uniform', 'Each car gained 2.0 m/s in every second.'], steady: ['B has zero acceleration', 'B kept moving at 6.0 m/s. Moving fast or slow is not the same as accelerating.'] }[s.P.k];
-            return { r: { va: F(A.at(t).v) + ' m/s', aa: '2.0 m/s²', vb: F(q.v) + ' m/s', ab: F(ab) + ' m/s²' }, verdict: t < .02 ? ['info', 'Ready', 'Both cars start at the yellow line.'] : s.done ? ['rest', ...end] : ['info', `Second number ${k + 1}`, `In this second A gains 2.0 m/s and B gains ${F(ab)} m/s.`],
-              table: { head: ['Time', 'Car A', 'Car B'], rows } };
-          }
-        });
-        s.labels = [{ cls: 'amber', text: () => 'A: ' + F(A.at(s.t).v) + ' m/s', at: v => v.set(ca.g.position.x, 1, ZA), pr: 5 }, { text: () => 'B: ' + F(s.B().at(s.t).v) + ' m/s', at: v => v.set(cb.g.position.x, 1, ZB), pr: 4 }, { cls: 'amber', text: 'A columns', at: v => v.set(-7, .1, -2.9), pr: 3 }, { text: 'B columns', at: v => v.set(-7, .1, -1.3), pr: 3 }, { text: 'Start', at: v => v.set(X0, 0, ZB + .9), lift: -26, pr: 2 }];
-        return s;
-      }
-    });
-  })();
-
-  /* ----- 4: missions ----- */
-  (function () {
-    const X0 = -7.2, SC = .14, Z = .8;
-    const MIS = { 1: [0, 10, 5], 2: [3, 12, 6], 3: [12, 0, 4], 4: [10, 4, 3], 5: [8, 8, 5] }, got = new Set(); // [u, target v, time]
-    LAB.tabs.push({
-      title: 'Acceleration missions', pips: 5, startLabel: 'Drive', hold: 3,
-      explain: 'Choose the acceleration that gives the car the target velocity exactly on time. The car moves east. Choose a negative value to push the acceleration west.',
-      params: [
-        { key: 'm', type: 'choice', label: 'Mission', def: 1, physical: true, options: [1, 2, 3, 4, 5].map(v => ({ v, label: String(v) })) },
-        { key: 'a', type: 'range', label: 'Your acceleration', min: -4, max: 4, step: .5, unit: 'm/s²', def: .5, physical: true },
-        { key: 'time', type: 'time', label: 'Time (drag to scrub)', min: 0, max: 6, step: .05, dec: 2, unit: 's' }
-      ],
-      reads: [{ k: 'u', label: 'Initial velocity, u', c: 'cyan' }, { k: 'g', label: 'Target velocity', c: 'cyan' }, { k: 'T', label: 'Time allowed' }, { k: 'v', label: 'Velocity now', c: 'cyan' }],
-      steps: ['Read u, the target velocity and the time.', 'Work out a = (target − u) ÷ time.', 'Set your acceleration and press Drive.', 'If you miss, use the final velocity to correct your value.'],
-      remember: ['a = (v − u) ÷ t.', 'A negative answer means the acceleration is opposite to the positive direction.', 'If velocity does not change, a = 0.'],
-      auto: [{ set: { m: 1, a: 2 }, say: '(10 − 0) ÷ 5 = 2 m/s².' }, { set: { m: 3, a: -3 }, say: '(0 − 12) ÷ 4 = −3 m/s².' }, { set: { m: 5, a: 0 }, say: '(8 − 8) ÷ 5 = 0 m/s².' }],
-      note: 'The car cannot reverse here: the run ends if it stops early.',
-      build() {
-        const { scene, root } = track(21, [Z], X0), c = car(root, 0x7a4fa3, Z), dial = LAB.speedometer(), acc = K.arrow(K.AMBER, .06), fl = flag(root, Z - 1.1);
-        dial.g.scale.setScalar(.95); dial.g.position.set(0, -.04, -2.4); root.add(dial.g, acc);
-        const s = LAB.timed({
-          scene, root, tmax: 5, cam: CAM, res: null, passed: () => got,
-          m: () => MIS[s.P.m], v: (t = s.t) => Math.max(0, s.m()[0] + s.P.a * t), d: (t = s.t) => s.m()[0] * t + s.P.a * t * t / 2,
-          reset() { const [u, , T0] = s.m(); s.tmax = s.P.a < 0 ? Math.min(T0, u / -s.P.a) : T0; s.res = null; s.restart(); fl.position.x = X0 + s.d(s.tmax) * SC; fl.visible = false; },
-          manual() { s.P.a = s.m()[1] === s.m()[0] ? 1 : 0; s.reset(); },
-          sync() { const x = X0 + s.d() * SC; c.g.position.x = x; c.roll(s.d() * SC / .55); dial.set(s.v()); acc.position.set(x, 1.55, Z); acc.setLen(s.P.a * .4); fl.visible = s.done; },
-          clock: () => 't = ' + F(s.t) + ' s',
-          read() {
-            const [u, g, T0] = s.m(), v = s.v();
-            const vd = s.res === null ? ['info', 'Mission ' + s.P.m, `Change the velocity from ${u} m/s to ${g} m/s in ${T0} s.`] : s.res ? ['rest', `Mission ${s.P.m} complete`, `a = (${g} − ${u}) ÷ ${T0} = ${F((g - u) / T0)} m/s².`] : ['info', 'Not yet', s.tmax < T0 - 1e-6 ? `The car stopped at ${F(s.tmax)} s, before the ${T0} s were over. Try a smaller braking value.` : `At ${T0} s the velocity is ${F(v)} m/s. The target is ${g} m/s.`];
-            return { r: { u: u + ' m/s', g: g + ' m/s', T: T0 + ' s', v: F(v) + ' m/s' }, verdict: vd };
-          }
-        }, () => { s.res = null; if (s.done) { const [, g, T0] = s.m(); s.res = s.tmax >= T0 - 1e-6 && Math.abs(s.v() - g) < .01; if (s.res && LAB.app.mode === 'manual') got.add(s.P.m); } });
-        s.labels = [{ cls: 'cyan', text: () => F(s.v()) + ' m/s', at: v => v.set(c.g.position.x, 1, Z), pr: 4 }, { cls: 'amber', text: () => 'a = ' + F(s.P.a) + ' m/s²', at: v => v.set(c.g.position.x, 1.6, Z), lift: 8, pr: 3 }, { text: 'Speedometer (km/h)', at: v => v.set(0, 3.1, -2.4), lift: 4, pr: 1 }, { text: 'Start', at: v => v.set(X0, 0, Z + .9), lift: -26, pr: 2 }, { text: 'End of run', show: () => s.done, at: v => v.set(fl.position.x, 1.35, Z - 1.1), pr: 2 }];
-        return s;
-      }
-    });
-  })();
+/* ===== tabs/6-challenge ===== */
+/* Tab 6: choose the acceleration that brings the jet to the target velocity on time. The answer is judged from the run. */
+(function () {
+  const K = LAB.kit, M = K.mat, T = THREE, F = LAB.fmt, HALF = 29, XA = -17, VS = .46;
+  /* u, v: velocities in m/s. T: clock time at the target. w: seconds before the change begins. */
+  const MIS = {
+    1: { n: 'Take-off run', u: 0, v: 75, T: 30, w: 0, q: 'From rest, reach the take-off velocity of 75 m/s at 30 s.' },
+    2: { n: 'Landing', u: 70, v: 10, T: 20, w: 0, q: 'The jet has just landed at 70 m/s. Slow it to 10 m/s at 20 s.' },
+    3: { n: 'Rolling start', u: 5, v: 20, T: 10, w: 0, q: 'The jet already moves at 5 m/s. Reach 20 m/s at 10 s.' },
+    4: { n: 'Wait for clearance', u: 0, v: 60, T: 25, w: 5, q: 'The jet waits at rest for 5 s. Reach 60 m/s when the clock shows 25 s.' },
+    5: { n: 'Steady taxi', u: 15, v: 15, T: 10, w: 0, q: 'The jet moves at 15 m/s. Keep it at exactly 15 m/s until 10 s.' }
+  };
+  const got = new Set();
+  LAB.tabs.push({
+    nav: 'Challenge', title: 'Runway missions', startLabel: 'Run mission', pips: 5, hold: 3,
+    explain: 'Choose the acceleration of the jet, so that the blue velocity arrow is exactly as long as the green target arrow when the time is up.',
+    params: [
+      { key: 'm', type: 'choice', label: 'Mission', def: 1, physical: true, options: [1, 2, 3, 4, 5].map(v => ({ v, label: String(v) })) },
+      { key: 'a', type: 'range', label: 'Acceleration', min: -4, max: 4, step: .5, dec: 1, unit: 'm/s²', def: 1, physical: true, fmt: v => LAB.sg(v) + ' m/s²' },
+      { key: 'go', type: 'pad', label: 'Continue', options: [{ v: 'next', label: 'Next mission' }] }
+    ],
+    reads: [{ k: 'v', label: 'Velocity now', c: 'cyan' }, { k: 'g', label: 'Target velocity' }, { k: 't', label: 'Clock' }, { k: 'a', label: 'Your acceleration', c: 'amber' }],
+    steps: ['Read the mission in Live readings.', 'Work out a = (v − u) ÷ t. Check the sign.', 'Set the acceleration and press Run mission.', 'If you miss, use the measured velocity to correct your answer.'],
+    remember: ['First find the change in velocity: final minus initial.', 'Divide by the time during which the velocity changes.', 'No change in velocity means zero acceleration.'],
+    auto: [
+      { set: { m: 1, a: 2.5 }, say: 'Mission 1: (75 − 0) ÷ 30 = 2.5 m/s².' }, { set: { m: 2, a: -3 }, say: 'Mission 2: (10 − 70) ÷ 20 = −3.0 m/s².' }, { set: { m: 3, a: 2 }, say: 'A miss: (20 − 5) ÷ 10 = 1.5 m/s² is needed, not 2.0 m/s².' }, { set: { m: 4, a: 3 }, say: 'Mission 4: only 20 s are left, so 60 ÷ 20 = 3.0 m/s².' }, { set: { m: 5, a: 0 }, say: 'Mission 5: the velocity must not change, so a = 0.' }
+    ],
+    note: 'The view travels with the jet. Playback is 3 times faster. The acceleration is kept steady.',
+    build() {
+      const { scene, root } = LAB.engine.stage(64), b = new K.Batch(), rl = LAB.roller(root, HALF), L = HALF * 2; K.base(b, L, -30, 20.5, -.1, 4.5); b.build(root);
+      const rw = K.strip(L, 36, 50, 2048, 1474, (g, w, h) => { const Y = z => (z + 18) / 36 * h, m = w / 50; g.fillStyle = '#565b61'; g.fillRect(0, 0, w, h); for (let i = 0; i < 10; i++) { g.fillStyle = `rgba(${i % 2 ? '255,255,255' : '0,0,0'},.035)`; g.fillRect(i * w / 10, 0, w / 10, h); } K.noise(g, w, h, 60000, 2, .12); g.fillStyle = 'rgba(15,17,19,.3)'; for (const z of [-3.3, 3.3]) g.fillRect(0, Y(z - .9), w, 1.8 * h / 36); g.fillStyle = '#eef1f3'; g.fillRect(0, Y(-.4), 30 * m, .8 * h / 36); for (const z of [-16.4, 15.7]) g.fillRect(0, Y(z), w, .7 * h / 36); });
+      rw.position.y = 0; root.add(rw); rl.tex(rw.tex, 50);
+      for (const [z, D] of [[-23.95, 11.9], [19.2, 2.4]]) { const q = K.strip(L, D, 60, 2048, z < 0 ? 420 : 84, (g, w, h) => { g.fillStyle = '#5b8745'; g.fillRect(0, 0, w, h); g.fillStyle = 'rgba(255,255,255,.07)'; g.fillRect(0, 0, w / 2, h); K.noise(g, w, h, z < 0 ? 40000 : 9000, 6, .18); }); q.position.set(0, .01, z); root.add(q); rl.tex(q.tex, 60); }
+      rl.tile(() => { const g = new T.Group(), q = new K.Batch(); for (let x = -22.5; x < 30; x += 15) for (const z of [-17.2, 17.3]) q.add(K.lathe([[0, 0], [.34, 0], [.3, .12], [.12, .2], [.12, .4], [0, .4]], 16), M.satin(0xffc20e), [x, 0, z]).add(new T.SphereGeometry(.2, 14, 10), M.glow(0xfff1d0, 2.4), [x, .5, z]); return q.build(g); }, 60);
+      const tw = rl.add(LAB.tower(), 12, 240); tw.position.z = -24; tw.scale.setScalar(.72); [[70, 0], [95, 0], [190, 0]].forEach(([x]) => { const h = rl.add(LAB.hangar(), x, 240); h.position.z = -25; h.scale.setScalar(.8); });
+      for (const x of [-22, 40, 130, 160]) { const t = LAB.trees([[-8, 0, -26, 1.7], [-2, 0, -24, 1.5], [5, 0, -26.5, 1.8], [11, 0, -24.5, 1.5]], 9); t.userData.r = 15; rl.add(t, x, 240); }
+      const ws = new T.Group(), wb = new K.Batch(); wb.add(K.cyl(.08, .1, 5, 14), M.satin(0xf2f4f6), [0, 2.5, -19.5]); for (let i = 0; i < 5; i++) wb.add(K.xlathe([[.62 - i * .09, -i * .75], [.62 - (i + 1) * .09, -(i + 1) * .75], [.6 - (i + 1) * .09, -(i + 1) * .75], [.6 - i * .09, -i * .75]], 24), M.satin(i % 2 ? 0xffffff : 0xe8590c), [0, 5, -19.5], [0, 0, .12]); wb.build(ws); ws.userData.r = 5; rl.add(ws, -8, 240); // the wind blows against the direction of take-off
+      const jet = LAB.jet(), va = K.arrow(K.VEL, .34), ta = K.arrow(0x2e9e5b, .34), aa = K.arrow(K.ACC, .34); va.position.set(XA, 13.0, 0); ta.position.set(XA, 14.7, 0); aa.position.set(4, 9.6, 0); root.add(jet.g, va, ta, aa); const goal = K.mesh(K.box(.16, 3.4, .16), M.glow(0x2e9e5b, .8), [0, 13.8, 0], null, false); root.add(goal);
+      const s = LAB.timed({
+        scene, root, res: null, passed: () => got, rate: () => 3, cam: { target: [0, 4.4, -2], dir: [0, .47, 1], w: 60, h: 31, min: .25, max: 1.25, floor: .5, wNarrow: 48 }, mis: () => MIS[s.P.m],
+        go(t = s.t) { const m = s.mis(), a = s.P.a, k = Math.max(0, t - m.w), z = a < 0 ? m.u / -a : 1e9, q = Math.min(k, z); return { v: k >= z ? 0 : m.u + a * k, d: m.u * Math.min(t, m.w) + m.u * q + a * q * q / 2, on: t >= m.w && k < z, stop: k >= z && a < 0 }; }, // brakes cannot push the jet backwards
+        reset() { s.res = null; s.tmax = s.mis().T; s.restart(); ta.setLen(s.mis().v * VS); goal.position.x = XA + s.mis().v * VS; },
+        manual() { s.P.a = -.5; s.reset(); }, // do not hand over the demonstrated answer
+        action() { s.P.m = s.P.m % 5 + 1; s.reset(); return 'stop'; },
+        sync() { const g = s.go(); rl.set(g.d); jet.pose(g.d, s.t, s.P.a < 0 && g.on && s.t > 0 ? K.clamp(s.t / 1.2, 0, 1) : 0); va.setLen(g.v * VS); aa.setLen(g.on ? s.P.a * 3.6 : 0); },
+        clock: () => 'clock ' + F(s.t) + ' s',
+        read() {
+          const g = s.go(), m = s.mis(), n = m.T - m.w, calc = `(${m.v} − ${m.u}) ÷ ${n} = ${F((m.v - m.u) / n)} m/s²`;
+          return { r: { v: F(g.v) + ' m/s', g: m.v + ' m/s at ' + m.T + ' s', t: F(s.t) + ' s', a: LAB.sg(s.P.a) + ' m/s²' }, verdict: s.res === null ? ['info', `Mission ${s.P.m}: ${m.n}`, m.q] : s.res ? ['rest', `Mission ${s.P.m} complete`, `${calc}.${m.w ? ' The 5 s of waiting do not count.' : ''}`] : ['info', 'Not yet', `At ${m.T} s the velocity is ${F(g.v)} m/s, but the target is ${m.v} m/s. ${m.q}`] };
+        }
+      }, () => { s.res = null; if (s.done) { s.res = Math.abs(s.go().v - s.mis().v) < .02; if (s.res && LAB.app.mode === 'manual') got.add(s.P.m); } });
+      s.labels = [{ text: () => 'Target ' + s.mis().v + ' m/s at ' + s.mis().T + ' s', at: v => v.set(XA + s.mis().v * VS, 15.3, 0), lift: 6, pr: 4 }, { cls: 'cyan', text: () => 'v = ' + F(s.go().v) + ' m/s', at: v => v.set(XA, 13.0, 0), lift: -10, pr: 3 }, { cls: 'amber', text: () => s.go().on && s.P.a ? 'a = ' + LAB.sg(s.P.a) + ' m/s²' : 'a = 0', at: v => v.set(4 + s.P.a * 1.8, 9.9, 0), lift: 6, pr: 2 }];
+      return s;
+    }
+  });
 })();
 
 /* ===== app ===== */
@@ -2535,7 +2875,7 @@
 (function () {
   const E = LAB.engine, K = LAB.kit, $ = id => document.getElementById(id), el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h !== undefined) e.textContent = h; return e; };
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const PAGES = ['speedup', 'braking', 'uniform', 'missions'];
+  const PAGES = ['speeding', 'slowing', 'measure', 'uniform', 'direction', 'challenge'];
   const A = LAB.app = { i: -1, tab: null, sim: null, mode: 'auto', playing: false, sc: 0, hold: 0, busy: false, cache: [] };
   let ui = {}, lastUi = 0, visible = true;
 
@@ -2548,7 +2888,7 @@
     document.querySelectorAll('.panel').forEach(x => { x.textContent = ''; x.removeAttribute('id'); }); p.id = 'panel'; ui = { p: {}, v: {} };
     const btn = (id, label, cls, fn) => { const b = el('button', 'btn' + (cls ? ' ' + cls : ''), label); b.type = 'button'; if (id) b.id = id; b.addEventListener('click', fn); return b; };
     const c = card(p, t.title, 'ctl'); c.append(el('p', '', t.explain));
-    const ac = el('div', 'action'); ac.append(btn('play', 'Start', 'primary', A.play), btn('step', 'Step 1 s', '', A.stepOne), btn('reset', 'Reset', '', A.reset), btn('rate', 'Playback ' + A.rate + '×', '', A.cycleRate), btn('mAuto', 'Auto', '', () => setMode('auto')), btn('mManual', 'Manual', '', () => setMode('manual'))); c.append(ac);
+    const ac = el('div', 'action'); ac.append(btn('play', 'Start', 'primary', A.play), btn('reset', 'Reset', '', A.reset), btn('mAuto', 'Auto', '', () => setMode('auto')), btn('mManual', 'Manual', '', () => setMode('manual'))); c.append(ac);
     for (const q of t.params) {
       const r = el('div', 'control row'), id = 'p-' + q.key;
       if (q.type === 'range' || q.type === 'time') {
@@ -2580,7 +2920,7 @@
     if (r.table) { const key = JSON.stringify(r.table); if (ui.tk !== key) { ui.tk = key; const tb = el('table'), h = el('thead'), hr = el('tr'); r.table.head.forEach(x => { const e = el('th', CLS[x.c] || '', x.t === undefined ? x : x.t); e.scope = 'col'; hr.append(e); }); h.append(hr); const b = el('tbody'); r.table.rows.forEach(w => { const tr = el('tr'); w.forEach((x, i) => { const e = el(i ? 'td' : 'th', '', x); if (!i) e.scope = 'row'; tr.append(e); }); b.append(tr); }); tb.append(h, b); ui.tw.replaceChildren(tb); } }
     if (ui.pips) { const g = s.passed(); [...ui.pips.children].forEach((e, i) => { e.className = g.has(i + 1) ? 'ok' : ''; }); ui.pips.setAttribute('aria-label', g.size + ' of ' + t.pips + ' missions completed'); }
     set($('stateText'), (A.mode === 'auto' ? 'Auto' : 'Manual') + ', ' + (A.playing ? 'running' : s.done ? 'finished' : s.t > 0 ? 'paused' : 'ready') + ' · ' + s.clock());
-    set($('play'), A.playing ? 'Pause' : s.done && A.mode === 'manual' ? 'Play again' : s.t > 0 ? 'Resume' : A.mode === 'manual' && t.startLabel || 'Play'); $('step').disabled = s.done;
+    set($('play'), A.playing ? 'Pause' : s.done && A.mode === 'manual' ? 'Run again' : s.t > 0 ? 'Resume' : A.mode === 'manual' && t.startLabel || 'Start');
     $('mAuto').setAttribute('aria-pressed', A.mode === 'auto'); $('mManual').setAttribute('aria-pressed', A.mode === 'manual');
     set($('caption'), A.mode === 'auto' ? t.auto[A.sc].say : '');
   }
@@ -2596,9 +2936,6 @@
     refresh();
   }
   A.play = () => { const s = A.sim; if (A.playing) A.playing = false; else { if (s.done) { if (A.mode === 'auto') scenario(A.sc + 1); else s.reset(); } A.playing = true; } refresh(); };
-  A.stepOne = () => { const s = A.sim; A.playing = false; A.hold = 0; if (!s.done) s.seek(Math.min(s.tmax, Math.floor(s.t + 1e-6) + 1)); refresh(); };
-  A.rate = 1; // playback only: the physics and the readings are unchanged
-  A.cycleRate = () => { A.rate = A.rate === 1 ? .5 : A.rate === .5 ? .25 : A.rate === .25 ? 2 : 1; $('rate').textContent = 'Playback ' + A.rate + '×'; };
   A.reset = () => { A.hold = 0; A.playing = false; if (A.mode === 'auto') scenario(0); else { A.sim.reset(); A.sim.clear && A.sim.clear(); } refresh(); };
 
   /* ---------- tabs ---------- */
@@ -2617,7 +2954,7 @@
   A.tick = dt => {
     const s = A.sim; if (!s) return;
     if (A.playing && !A.busy) {
-      if (!s.done) { s.step(dt * A.rate * (s.rate ? s.rate() : 1)); s.sync(); E.dirty = true; }
+      if (!s.done) { s.step(dt * (s.rate ? s.rate() : 1)); s.sync(); E.dirty = true; }
       if (s.done) { if (A.mode === 'manual') { A.playing = false; syncUI(); } else { A.hold += dt; if (A.hold > (A.tab.hold || 2.4)) veil(() => { if (A.mode === 'auto' && A.playing) scenario(A.sc + 1); }); } }
     }
     if (s.ease && s.ease(reduced.matches ? 9 : dt)) { s.sync(); E.dirty = true; }
@@ -2639,11 +2976,6 @@
     $('tabs').addEventListener('keydown', e => { const n = LAB.tabs.length, d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; let i = d ? (A.i + d + n) % n : e.key === 'Home' ? 0 : e.key === 'End' ? n - 1 : -1; if (i < 0) return; e.preventDefault(); A.select(i); $('tabs').children[i].focus(); });
     try { E.init($('gl'), $('stage'), $('labels')); } catch (err) { console.warn(err); const m = $('msg'); m.hidden = false; m.textContent = 'This lab needs WebGL to draw in 3D. Turn on hardware acceleration in your browser settings, or open the lab in a recent version of Chrome, Edge, Firefox or Safari.'; return; }
     $('zin').onclick = () => E.zoom(.8); $('zout').onclick = () => E.zoom(1.25); $('home').onclick = () => E.home();
-    const press = (b, on) => b.setAttribute('aria-pressed', String(on));
-    $('lbt').onclick = e => { const on = $('labels').style.visibility === 'hidden'; $('labels').style.visibility = on ? '' : 'hidden'; press(e.currentTarget, on); };
-    const full = $('full'); if (!document.fullscreenEnabled) full.hidden = true;
-    full.onclick = () => { if (document.fullscreenElement) document.exitFullscreen(); else $('stage').requestFullscreen(); };
-    document.addEventListener('fullscreenchange', () => { full.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen'; E.dirty = true; });
     $('gl').addEventListener('keydown', e => { const f = { ArrowLeft: () => E.orbit(-.12, 0), ArrowRight: () => E.orbit(.12, 0), ArrowUp: () => E.orbit(0, -.08), ArrowDown: () => E.orbit(0, .08), '+': () => E.zoom(.8), '=': () => E.zoom(.8), '-': () => E.zoom(1.25), '0': () => E.home(), ' ': A.play }[e.key]; if (f) { e.preventDefault(); f(); } });
     new IntersectionObserver(x => { visible = x[x.length - 1].isIntersecting; E.dirty = true; }).observe($('stage'));
     document.addEventListener('visibilitychange', () => { E.dirty = true; });

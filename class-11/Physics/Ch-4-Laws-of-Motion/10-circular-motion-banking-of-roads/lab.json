@@ -1,0 +1,30 @@
+{
+  "slug": "circular-motion-banking-of-roads-c11",
+  "title": "Circular motion, banking of roads",
+  "description": "Take a level bend on dry, wet and icy roads, drive a banked curve, and swing a ball in a circle.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 10,
+    "topic": "Circular motion, banking of roads"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Bend Boss",
+    "description": "Can find safe speeds on level and banked roads and identify the centripetal force.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Level bend: friction turns the car",
+    "Banked road: let the road do the turning",
+    "Conical pendulum: one string, two jobs",
+    "Missions: five challenges"
+  ]
+}

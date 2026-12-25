@@ -1,0 +1,30 @@
+{
+  "slug": "zeroth-law-c11",
+  "title": "Zeroth law of thermodynamics",
+  "description": "Send a small body from A to B, catch a cheating thermometer, and find out why metal feels cold.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 11,
+    "chapter": "Thermodynamics",
+    "topicNo": 2,
+    "topic": "Zeroth law of thermodynamics"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Zero Hero",
+    "description": "Can state the zeroth law and explain why thermometers work.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "The messenger: compare without touching",
+    "Thermometer cheats: measuring changes the sample",
+    "Cold metal? Your hand is no thermometer",
+    "Missions: five challenges"
+  ]
+}

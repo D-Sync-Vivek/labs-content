@@ -1,0 +1,33 @@
+{
+  "slug": "observing-structural-traits-c9",
+  "title": "Observing Structural Traits",
+  "description": "Look closely at the structure of living things. Test body symmetry with a mirror, compare two plant plans part by part, find out what holds a body up, watch water drops on different surfaces and test beaks as tools.",
+  "subject": "Biology",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Patterns in Life: Diversity and Classification",
+    "topicNo": 4,
+    "topic": "Observing Structural Traits"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Observing Structural Traits Explorer",
+    "description": "Demonstrate your understanding of structural traits such as symmetry, body support, skin surfaces and beak shapes, and what they tell us about organisms.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Test the symmetry of living things with a mirror",
+    "Compare the parts of two plant plans",
+    "Find out whether a body is held up by bones, shell or water",
+    "Observe how water behaves on different leaf and skin surfaces",
+    "Test which beak shape cracks which seed",
+    "Relate a structure to what it tells us about an organism",
+    "Answer challenge questions on structural traits"
+  ]
+}

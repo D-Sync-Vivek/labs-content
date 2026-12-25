@@ -1,0 +1,30 @@
+{
+  "slug": "newtons-first-law-of-motion-c11",
+  "title": "Newton's first law of motion",
+  "description": "Leave a spaceship, let a car settle at a steady speed, and cut the string of a circling ball.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Laws of Motion",
+    "topicNo": 3,
+    "topic": "Newton's first law of motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Balance Keeper",
+    "description": "Can use the first law to link zero net force with constant velocity.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Let go in space: no force, no change",
+    "Cruising car: engine on, no acceleration",
+    "Cut the string: leaving along the tangent",
+    "Missions: five challenges"
+  ]
+}

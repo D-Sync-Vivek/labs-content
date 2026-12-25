@@ -1,0 +1,30 @@
+{
+  "slug": "instantaneous-velocity-and-speed-c11",
+  "title": "Instantaneous velocity and speed",
+  "description": "Shrink a time interval to reach the velocity at an instant, compare speed with velocity, and read velocity from the tangent.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Motion in a Straight Line",
+    "topicNo": 1,
+    "topic": "Instantaneous velocity and speed"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Instant Tracker",
+    "description": "Can find instantaneous velocity from a limit, a derivative or a tangent, and tell it from speed.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Shrink Δt: from average to instantaneous velocity",
+    "Speed or velocity: the speedometer never shows a minus",
+    "Slope is velocity: a lift that draws its own graph",
+    "Missions: five challenges"
+  ]
+}
