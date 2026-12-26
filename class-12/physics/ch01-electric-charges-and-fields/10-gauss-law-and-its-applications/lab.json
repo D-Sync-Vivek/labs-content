@@ -1,0 +1,30 @@
+{
+  "slug": "10-gauss-law-and-its-applications-c12",
+  "title": "Gauss’s law and its applications",
+  "description": "Stretch an imaginary surface around a charge, compare the fields of a wire, a sheet and a ball, and walk inside a charged shell.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 10,
+    "topic": "Gauss's law and its applications (infinite wire, plane sheet, spherical shell)"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Gauss Guru",
+    "description": "Can use Gauss’s law to find the field of a wire, a sheet and a shell.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Change the surface",
+    "Wire and sheet",
+    "Inside a shell"
+  ]
+}

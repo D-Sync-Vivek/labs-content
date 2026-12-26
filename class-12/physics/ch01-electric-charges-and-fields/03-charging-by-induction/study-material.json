@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Charge it without touching",
+    "content": "Touch a charged rod to a metal ball and the ball gets charged. No surprise.\n\nBut you can also charge it while the rod **stays away**. The rod loses *nothing*, so you can do it a hundred times. This trick is called **induction**. 🪄"
+  },
+  {
+    "title": "Step one: the great shuffle",
+    "content": "Bring a positive rod near a neutral metal ball. Free electrons in the ball are attracted, so they crowd on the side near the rod.\n\n- Near side: **negative**\n- Far side: **positive**\n- Total: still **zero**\n\nTake the rod away and the electrons spread out again. Nothing has changed... unless you act while the rod is there!"
+  },
+  {
+    "title": "Step two: open a door",
+    "content": "While the rod is near, touch the ball with your finger. You are now connected to the Earth.\n\n1. Rod near: charges separate.\n2. Finger on: electrons come up from the Earth.\n3. **Finger off first.**\n4. Then take the rod away.\n\nThe ball keeps the extra electrons. A **positive** rod has left it **negative**."
+  },
+  {
+    "title": "Contact or induction?",
+    "content": "| | Contact | Induction |\n|---|---|---|\n| Does the rod touch? | Yes | No |\n| Sign you get | Same as the rod | Opposite to the rod |\n| Does the rod lose charge? | Yes | No |\n| Need the Earth? | No | Yes, for one object |\n\n**Example:** A rod of −40 nC is used to charge a ball to +6 nC by induction. The charge left on the rod is still **−40 nC**."
+  },
+  {
+    "title": "Two for the price of one",
+    "content": "Let two metal balls touch and hold a positive rod near ball A. Electrons gather on A. Now pull the balls apart, *then* remove the rod.\n\n**Example:** If A has −5.7 nC, what is on B?\n\n$$q_A + q_B = 0 \\Rightarrow q_B = +5.7\\ nC$$\n\nCharge is conserved, as always."
+  },
+  {
+    "title": "Why neutral paper jumps",
+    "content": "A charged comb pulls bits of neutral paper. Paper is an insulator, so its electrons cannot run across. But inside each molecule they **shift a tiny bit**.\n\nUnlike charges end up a little closer to the comb than like charges. Closer means stronger, so the pull wins.\n\n**In the lab:** rub a plastic sheet once and collect five sparks. Where does the energy come from?"
+  }
+]

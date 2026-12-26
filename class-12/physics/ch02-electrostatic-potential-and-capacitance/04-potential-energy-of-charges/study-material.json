@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The invisible spring",
+    "content": "Squeeze a spring and it stores energy. Let go and it jumps.\n\nPush two positive charges together and you feel the same thing. Your work is **stored** between them as **potential energy**. Let go and it turns into motion! 🚀"
+  },
+  {
+    "title": "Two charges",
+    "content": "$$U = \\frac{kq_1q_2}{r}$$\n\n- **Like** charges: $U$ is positive. You had to push.\n- **Unlike** charges: $U$ is negative. They pulled themselves in, and you must *add* energy to part them.\n- Very far apart: $U = 0$.\n\n**Example:** two 100 nC charges, 9 cm apart.\n\n$$U = \\frac{9 \\times 10^9 \\times (10^{-7})^2}{0.09} = 10^{-3}\\ J = 1\\ mJ$$"
+  },
+  {
+    "title": "A whole group",
+    "content": "For many charges, count **every pair once** and add.\n\n| Charges | Pairs |\n|---|---|\n| 2 | 1 |\n| 3 | 3 |\n| 4 | 6 |\n\nThree charges:\n\n$$U = k\\left(\\frac{q_1q_2}{r_{12}} + \\frac{q_2q_3}{r_{23}} + \\frac{q_1q_3}{r_{13}}\\right)$$\n\nBring them in any order you like. The steps are different, but the **total is always the same**."
+  },
+  {
+    "title": "In someone else’s field",
+    "content": "A charge $q$ at a place with potential $V$ has the energy\n\n$$U = qV$$\n\nA dipole in an even field has\n\n$$U = -pE\\cos\\theta$$\n\nIt is lowest when the dipole points along the field ($\\theta = 0$). That is why dipoles like to line up. At $\\theta = 180°$ it is highest, ready to flip."
+  },
+  {
+    "title": "The electron volt",
+    "content": "Atoms are tiny, so a joule is far too big for them. We use the **electron volt**, the energy an electron gains when it crosses 1 volt.\n\n$$1\\ eV = 1.6 \\times 10^{-19}\\ J$$\n\n**Example:** an electron crosses 1000 V. It gains 1000 eV, or 1 keV. Its speed:\n\n$$v = \\sqrt{\\frac{2eV}{m}} = 1.9 \\times 10^7\\ m/s$$\n\nThat is 6 % of the speed of light, from a battery-sized idea!"
+  },
+  {
+    "title": "Same energy, different speed",
+    "content": "Send an electron and a proton through the same voltage. Both gain the **same energy**, because their charges are equal in size.\n\nBut the proton is 1836 times heavier, so it moves about **43 times slower** ($\\sqrt{1836} \\approx 43$).\n\n**In the lab:** let a light puck and a heavy puck fly apart. Guess how the energy is shared before you look."
+  }
+]

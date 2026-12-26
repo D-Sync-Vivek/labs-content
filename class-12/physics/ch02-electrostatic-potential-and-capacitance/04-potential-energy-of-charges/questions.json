@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Two like charges have potential energy 6 mJ at some distance. At half that distance it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 mJ"
+        },
+        {
+          "label": "B",
+          "text": "3 mJ"
+        },
+        {
+          "label": "C",
+          "text": "24 mJ"
+        },
+        {
+          "label": "D",
+          "text": "1.5 mJ"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "U is proportional to 1/r."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many pairs must be counted for a group of four charges?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "4 × 3 ÷ 2 = 6 pairs."
+    },
+    {
+      "type": "single_choice",
+      "question": "An electron is accelerated from rest through 1000 V. The energy it gains is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 eV"
+        },
+        {
+          "label": "B",
+          "text": "1000 J"
+        },
+        {
+          "label": "C",
+          "text": "1.6 × 10⁻¹⁹ J"
+        },
+        {
+          "label": "D",
+          "text": "1000 eV"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Each volt gives an electron 1 eV."
+    },
+    {
+      "type": "single_choice",
+      "question": "The voltage of an electron gun is made four times larger. The speed of the electrons becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "four times"
+        },
+        {
+          "label": "B",
+          "text": "twice"
+        },
+        {
+          "label": "C",
+          "text": "half"
+        },
+        {
+          "label": "D",
+          "text": "16 times"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "½mv² = eV, so v is proportional to √V."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The potential energy of two charges is negative. Then",
+      "options": [
+        {
+          "label": "A",
+          "text": "the charges have opposite signs"
+        },
+        {
+          "label": "B",
+          "text": "the charges have the same sign"
+        },
+        {
+          "label": "C",
+          "text": "they repel each other"
+        },
+        {
+          "label": "D",
+          "text": "work is needed to take them far apart"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Unlike charges attract, so energy must be added to pull them apart."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "An electron and a proton cross the same potential difference from rest. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both gain the same energy"
+        },
+        {
+          "label": "B",
+          "text": "The electron ends up faster"
+        },
+        {
+          "label": "C",
+          "text": "The proton ends up faster"
+        },
+        {
+          "label": "D",
+          "text": "Both have the same final speed"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Same size of charge, same energy. The lighter particle moves faster."
+    },
+    {
+      "type": "true_false",
+      "question": "The total work to build a group of charges depends on the order in which they are brought in.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The steps differ, but the total is the same."
+    },
+    {
+      "type": "true_false",
+      "question": "A dipole in an even field has the least potential energy when it points along the field.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "U = −pE cos θ is lowest at θ = 0."
+    },
+    {
+      "type": "fill_blank",
+      "question": "1 electron volt is equal to ______ × 10⁻¹⁹ joule.",
+      "correct_answer": [
+        "1.6"
+      ],
+      "marks": 1,
+      "explanation": "It is the charge of an electron times 1 volt."
+    },
+    {
+      "type": "short_answer",
+      "question": "A 2 µC charge is placed where the potential is 500 V. What is its potential energy?",
+      "correct_answer": [
+        "1 mJ"
+      ],
+      "marks": 1,
+      "explanation": "U = qV = 2 × 10⁻⁶ × 500 = 10⁻³ J."
+    }
+  ]
+}

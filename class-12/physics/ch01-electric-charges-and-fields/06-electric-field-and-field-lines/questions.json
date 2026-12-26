@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A 2 nC test charge feels 22.5 µN. The electric field there is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "45 N/C"
+        },
+        {
+          "label": "B",
+          "text": "1.1 × 10⁴ N/C"
+        },
+        {
+          "label": "C",
+          "text": "4.5 × 10⁴ N/C"
+        },
+        {
+          "label": "D",
+          "text": "8.9 × 10⁻⁵ N/C"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "E = F/q = 22.5 × 10⁻⁶ ÷ 2 × 10⁻⁹ = 1.1 × 10⁴ N/C."
+    },
+    {
+      "type": "single_choice",
+      "question": "The test charge at a point is doubled. The electric field at that point",
+      "options": [
+        {
+          "label": "A",
+          "text": "doubles"
+        },
+        {
+          "label": "B",
+          "text": "becomes half"
+        },
+        {
+          "label": "C",
+          "text": "stays the same"
+        },
+        {
+          "label": "D",
+          "text": "becomes four times"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Force doubles too, so F/q stays the same. The field belongs to the source."
+    },
+    {
+      "type": "single_choice",
+      "question": "At 10 cm from a point charge the field is 40 kN/C. At 20 cm it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 kN/C"
+        },
+        {
+          "label": "B",
+          "text": "20 kN/C"
+        },
+        {
+          "label": "C",
+          "text": "40 kN/C"
+        },
+        {
+          "label": "D",
+          "text": "80 kN/C"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Twice the distance gives one fourth: 40 ÷ 4 = 10 kN/C."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charged drop enters the even field between two plates at right angles to it. Its path between the plates is",
+      "options": [
+        {
+          "label": "A",
+          "text": "a straight line"
+        },
+        {
+          "label": "B",
+          "text": "a circle"
+        },
+        {
+          "label": "C",
+          "text": "a zigzag"
+        },
+        {
+          "label": "D",
+          "text": "a parabola"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Steady speed one way and steady acceleration the other way give a parabola."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about electric field lines are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They never cross"
+        },
+        {
+          "label": "B",
+          "text": "They start on positive charge"
+        },
+        {
+          "label": "C",
+          "text": "They end on negative charge"
+        },
+        {
+          "label": "D",
+          "text": "They are crowded where the field is weak"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Crowded lines mean a strong field, not a weak one."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make an ink drop bend more?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More charge on the drop"
+        },
+        {
+          "label": "B",
+          "text": "A faster drop"
+        },
+        {
+          "label": "C",
+          "text": "A slower drop"
+        },
+        {
+          "label": "D",
+          "text": "A weaker field"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More charge gives more force. A slower drop stays in the field longer."
+    },
+    {
+      "type": "true_false",
+      "question": "The electric field at a point exists even if there is no test charge there.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The source charge creates it. The test charge only detects it."
+    },
+    {
+      "type": "true_false",
+      "question": "An electron placed in an electric field is pushed along the direction of the field.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is negative, so it is pushed against the field."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The SI unit of electric field is newton per ______.",
+      "correct_answer": [
+        "coulomb"
+      ],
+      "marks": 1,
+      "explanation": "E = F/q, so its unit is N/C."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the electric field at the point midway between two equal positive charges?",
+      "correct_answer": [
+        "Zero"
+      ],
+      "marks": 1,
+      "explanation": "The two fields are equal and opposite there."
+    }
+  ]
+}

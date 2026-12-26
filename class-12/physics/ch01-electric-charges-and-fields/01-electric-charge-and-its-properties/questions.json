@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A glass rod is rubbed with silk and becomes positive. What happened?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Protons moved from the silk to the rod"
+        },
+        {
+          "label": "B",
+          "text": "New positive charge was made on the rod"
+        },
+        {
+          "label": "C",
+          "text": "Electrons moved from the rod to the silk"
+        },
+        {
+          "label": "D",
+          "text": "Electrons moved from the silk to the rod"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Only electrons move. The rod loses them, so it is left positive."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charged rod and the cloth it was rubbed with are lowered together into a metal pail. The charge meter reads",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "twice the charge on the rod"
+        },
+        {
+          "label": "C",
+          "text": "the charge on the rod only"
+        },
+        {
+          "label": "D",
+          "text": "the charge on the cloth only"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The two charges are equal and opposite, so they add up to zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these cannot be the charge on an oil drop? (e = 1.6 × 10⁻¹⁹ C)",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.6 × 10⁻¹⁹ C"
+        },
+        {
+          "label": "B",
+          "text": "3.2 × 10⁻¹⁹ C"
+        },
+        {
+          "label": "C",
+          "text": "8.0 × 10⁻¹⁹ C"
+        },
+        {
+          "label": "D",
+          "text": "4.0 × 10⁻¹⁹ C"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "4.0 ÷ 1.6 = 2.5, which is not a whole number."
+    },
+    {
+      "type": "single_choice",
+      "question": "About how many electrons must be removed from an object to give it a charge of +3.2 nC?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 × 10⁹"
+        },
+        {
+          "label": "B",
+          "text": "2 × 10¹⁰"
+        },
+        {
+          "label": "C",
+          "text": "5 × 10⁹"
+        },
+        {
+          "label": "D",
+          "text": "5 × 10²⁸"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "n = 3.2 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 2 × 10¹⁰."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A light ball is pulled towards a positively charged rod. The ball could be",
+      "options": [
+        {
+          "label": "A",
+          "text": "strongly positive"
+        },
+        {
+          "label": "B",
+          "text": "negative"
+        },
+        {
+          "label": "C",
+          "text": "neutral"
+        },
+        {
+          "label": "D",
+          "text": "made of nothing but protons"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A neutral object is also attracted, because its own charges shift a little. A strongly positive ball would be pushed away."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about electric charge are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is conserved"
+        },
+        {
+          "label": "B",
+          "text": "It is a vector"
+        },
+        {
+          "label": "C",
+          "text": "It is quantised"
+        },
+        {
+          "label": "D",
+          "text": "It can be positive or negative"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Charge has no direction, so it is a scalar and not a vector."
+    },
+    {
+      "type": "true_false",
+      "question": "Two objects that repel each other must both be charged.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "A neutral object is only ever attracted, so repulsion is the sure test of charge."
+    },
+    {
+      "type": "true_false",
+      "question": "Rubbing two objects together creates new electric charge.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Rubbing only moves electrons from one object to the other. The total stays the same."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The rule q = ne tells us that charge is ______.",
+      "correct_answer": [
+        "quantised"
+      ],
+      "marks": 1,
+      "explanation": "n must be a whole number, so charge comes in fixed steps of e."
+    },
+    {
+      "type": "short_answer",
+      "question": "Three charges of +5 µC, −3 µC and −4 µC are kept in a box. What is the total charge in the box?",
+      "correct_answer": [
+        "−2 µC"
+      ],
+      "marks": 1,
+      "explanation": "Charges add with their signs: 5 − 3 − 4 = −2 µC."
+    }
+  ]
+}

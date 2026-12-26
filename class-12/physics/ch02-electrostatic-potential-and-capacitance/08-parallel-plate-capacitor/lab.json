@@ -1,0 +1,30 @@
+{
+  "slug": "08-parallel-plate-capacitor-c12",
+  "title": "Parallel plate capacitor and dielectrics",
+  "description": "Build a capacitor from kitchen foil, slide in a slab with the battery on or off, and read a fuel gauge made of two plates.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 8,
+    "topic": "Parallel plate capacitor and effect of a dielectric"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Plate Builder",
+    "description": "Can design a parallel plate capacitor and say what a slab does with the battery on or off.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build one",
+    "Battery on or off",
+    "Fuel gauge"
+  ]
+}

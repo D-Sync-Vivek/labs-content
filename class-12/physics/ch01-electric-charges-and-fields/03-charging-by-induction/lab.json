@@ -1,0 +1,30 @@
+{
+  "slug": "03-charging-by-induction-c12",
+  "title": "Charging by induction",
+  "description": "Charge a gold-leaf electroscope without touching it, split charge between two balls, and draw spark after spark from one rubbed sheet.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 3,
+    "topic": "Charging by induction"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "No Touch",
+    "description": "Can charge an object by induction and explain why the sign is opposite.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Near or touching",
+    "Split two balls",
+    "Free sparks?"
+  ]
+}

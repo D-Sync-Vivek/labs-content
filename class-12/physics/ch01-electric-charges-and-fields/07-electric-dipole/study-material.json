@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A pair that never parts",
+    "content": "Take a positive and a negative charge of equal size. Hold them a small distance apart. That pair is an **electric dipole**.\n\nIts total charge is **zero**, yet it has a field, it can be twisted, and it can even be pulled. Every water molecule is one! 💧"
+  },
+  {
+    "title": "One number to describe it",
+    "content": "The **dipole moment** tells how strong a dipole is:\n\n$$p = q \\times 2a$$\n\nHere $2a$ is the distance between the charges. The unit is C·m. The arrow $\\vec p$ points **from − to +**.\n\n**Example:** $\\pm 20$ nC, 4 cm apart.\n\n$$p = 20 \\times 10^{-9} \\times 0.04 = 8 \\times 10^{-10}\\ C\\,m$$"
+  },
+  {
+    "title": "Its field fades fast",
+    "content": "Far from the dipole ($r \\gg a$):\n\n| Where | Field | Direction |\n|---|---|---|\n| On the axis | $2kp/r^3$ | Same as $\\vec p$ |\n| Across it (equator) | $kp/r^3$ | Opposite to $\\vec p$ |\n\nOn the axis it is **twice** as strong. Twice as far away, it is only **1/8**. A single charge would still give 1/4. From far away, the + and − nearly cancel."
+  },
+  {
+    "title": "Twist and shout",
+    "content": "In an even field, + is pushed one way and − the other way with equal force. The total force is **zero**, but the pair **turns**.\n\n$$\\tau = pE\\sin\\theta$$\n\n- $\\theta = 0°$: no torque, **stable**\n- $\\theta = 90°$: greatest torque, $pE$\n- $\\theta = 180°$: no torque, but **unstable**\n\n**Example:** $p = 1 \\times 10^{-9}$ C·m, $E = 6 \\times 10^4$ N/C, $\\theta = 90°$ gives $\\tau = 6 \\times 10^{-5}$ N·m."
+  },
+  {
+    "title": "Pulled without a charge",
+    "content": "What if the field is **stronger on one side**? Then the two forces are not equal any more. The end in the stronger field wins, and the dipole moves.\n\nThat is how a charged comb picks up neutral paper. First it turns the paper into tiny dipoles, then it pulls the nearer ends harder."
+  },
+  {
+    "title": "Dipoles in your kitchen",
+    "content": "Water molecules are dipoles. In a microwave oven the field flips about **5 thousand million times a second**. The molecules keep trying to turn with it, bump into their neighbours, and your food gets hot. 🍲\n\nMolecules like $CO_2$ and $CH_4$ have no dipole moment of their own. They are called **non-polar**.\n\n**In the lab:** there are two angles with no torque. Let the dipole go at each. Only one is safe!"
+  }
+]

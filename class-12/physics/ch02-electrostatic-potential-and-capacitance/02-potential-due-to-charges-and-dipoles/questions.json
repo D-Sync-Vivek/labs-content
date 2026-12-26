@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The potential 10 cm from a 20 nC point charge is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "18 V"
+        },
+        {
+          "label": "B",
+          "text": "180 V"
+        },
+        {
+          "label": "C",
+          "text": "1800 V"
+        },
+        {
+          "label": "D",
+          "text": "18 000 V"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "V = kQ/r = 9 × 10⁹ × 20 × 10⁻⁹ ÷ 0.10 = 1800 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "You move from distance r to 2r from a point charge. The potential becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "half"
+        },
+        {
+          "label": "B",
+          "text": "one fourth"
+        },
+        {
+          "label": "C",
+          "text": "double"
+        },
+        {
+          "label": "D",
+          "text": "the same"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "V is proportional to 1/r."
+    },
+    {
+      "type": "single_choice",
+      "question": "At a point on the line through the middle of a dipole, at right angles to it,",
+      "options": [
+        {
+          "label": "A",
+          "text": "V = 0 and E = 0"
+        },
+        {
+          "label": "B",
+          "text": "V is greatest and E = 0"
+        },
+        {
+          "label": "C",
+          "text": "V and E are both greatest"
+        },
+        {
+          "label": "D",
+          "text": "V = 0 but E is not zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The volts of + and − cancel, but both fields have a part along the same direction."
+    },
+    {
+      "type": "single_choice",
+      "question": "Charges +2, −1, +2 and −3 nC are at the corners of a square. The potential at the centre is",
+      "options": [
+        {
+          "label": "A",
+          "text": "positive"
+        },
+        {
+          "label": "B",
+          "text": "zero"
+        },
+        {
+          "label": "C",
+          "text": "negative"
+        },
+        {
+          "label": "D",
+          "text": "infinite"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "All are equally far away and the charges add up to zero."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for electric potential?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a scalar"
+        },
+        {
+          "label": "B",
+          "text": "Potentials of many charges simply add up"
+        },
+        {
+          "label": "C",
+          "text": "For a point charge it falls as 1/r²"
+        },
+        {
+          "label": "D",
+          "text": "It is always positive"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "For a point charge V falls as 1/r. The field falls as 1/r²."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Midway between two equal positive charges,",
+      "options": [
+        {
+          "label": "A",
+          "text": "the potential is zero"
+        },
+        {
+          "label": "B",
+          "text": "the electric field is zero"
+        },
+        {
+          "label": "C",
+          "text": "the potential is positive"
+        },
+        {
+          "label": "D",
+          "text": "the potential is negative"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The two fields cancel, but the two potentials add up."
+    },
+    {
+      "type": "true_false",
+      "question": "If the potential at a point is zero, the electric field there must be zero.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "On the middle line of a dipole V is zero but the field is not."
+    },
+    {
+      "type": "true_false",
+      "question": "All points at the same distance from a point charge have the same potential.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "V = kQ/r depends only on r."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Far from a dipole the potential falls as 1/r to the power ______.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "V = kp cos θ/r² for a dipole."
+    },
+    {
+      "type": "short_answer",
+      "question": "The potential at a point due to three charges is +300 V, −500 V and +100 V. What is the total?",
+      "correct_answer": [
+        "−100 V"
+      ],
+      "marks": 1,
+      "explanation": "Potentials add with their signs."
+    }
+  ]
+}

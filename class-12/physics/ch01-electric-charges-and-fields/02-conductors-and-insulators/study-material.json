@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why is a wire dressed in plastic?",
+    "content": "Look at any phone charger. **Copper inside, plastic outside.** 🔌\n\nThe copper lets charge flow easily. The plastic stops it from reaching your fingers. One cable, two opposite jobs.\n\n- A **conductor** lets charge move through it.\n- An **insulator** does not."
+  },
+  {
+    "title": "Look inside",
+    "content": "In a metal, some electrons leave their atoms and wander through the whole piece. We call them **free electrons**.\n\nIn plastic or glass, every electron is held tightly by its own atom. Nobody is free to carry charge.\n\n| | Conductor | Insulator |\n|---|---|---|\n| Free charges | Very many | Almost none |\n| Extra charge | Spreads over the surface | Stays where you put it |\n| Examples | Metals, human body, Earth | Glass, plastic, nylon, dry wood |\n\nSalt water conducts too. There, **ions** carry the charge instead of electrons."
+  },
+  {
+    "title": "The comb and the spoon",
+    "content": "A plastic comb gets charged when you comb dry hair. A metal spoon does not. Why?\n\nThe spoon *does* get charge when rubbed. But metal conducts, your **body** conducts, and the **Earth** conducts. The charge slips away at once.\n\n**The fix:** hold the spoon with a plastic handle. Now the road is blocked, and the metal stays charged."
+  },
+  {
+    "title": "Not just two boxes",
+    "content": "Resistance runs over a huge range.\n\n**Example:** A dry wooden strip has $R = 2 \\times 10^{11}\\ \\Omega$. A copper strip has about $10^{-4}\\ \\Omega$.\n\n$$\\frac{2 \\times 10^{11}}{10^{-4}} = 2 \\times 10^{15}$$\n\nThat is two thousand million million times more! Yet a little charge still creeps through wood. **Semiconductors** like silicon sit in the middle, and they run your phone."
+  },
+  {
+    "title": "The Earth takes it all",
+    "content": "Join a charged metal object to the ground with a conductor and its charge flows away. This is **earthing** (or grounding). The Earth is so big that it hardly notices.\n\n- The third pin of a plug earths the metal body of a fridge.\n- Fuel tankers trail a chain or clip on a wire before filling.\n- Aircraft are earthed before refuelling.\n\nA nylon rope will not do. It must be a **conductor**."
+  },
+  {
+    "title": "Spot the mistake",
+    "content": "Ravi says, \"Insulators cannot be charged.\" Is he right?\n\n**No!** Insulators are easy to charge by rubbing. They are the ones that *keep* the charge in place. What they cannot do is let it **flow**.\n\n**In the lab:** one strip takes several seconds to open the gold leaves. Find it!"
+  }
+]

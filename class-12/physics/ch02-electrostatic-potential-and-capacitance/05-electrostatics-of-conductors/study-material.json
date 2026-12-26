@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Lightning strikes a car",
+    "content": "A bolt of lightning hits a car. The people inside step out unhurt. Magic? 🚗⚡\n\nNo, physics! A metal body has special powers when charges are at rest. Let us meet them one by one."
+  },
+  {
+    "title": "No field inside",
+    "content": "A metal is full of free electrons. If there were a field inside, they would move until it was gone.\n\nSo **inside a conductor at rest, $E = 0$**. Always.\n\nIt follows that any extra charge sits on the **outer surface**, never in the middle."
+  },
+  {
+    "title": "One potential everywhere",
+    "content": "No field inside means no work is needed to move a charge around. So the **whole conductor is at one potential**.\n\nJust outside, the field stands at a **right angle** to the surface, and its size is\n\n$$E = \\frac{\\sigma}{\\varepsilon_0}$$\n\nMore charge per area, stronger field."
+  },
+  {
+    "title": "Big ball, small ball",
+    "content": "Join two metal balls with a wire. Charge flows until the potentials are equal:\n\n$$\\frac{kQ_1}{R_1} = \\frac{kQ_2}{R_2} \\Rightarrow \\frac{Q_1}{Q_2} = \\frac{R_1}{R_2}$$\n\n**Example:** 60 nC on a 12 cm ball is shared with a 3 cm ball. The shares are 12 : 3, so 48 nC and 12 nC.\n\nThe small ball has **less charge**, but its surface field is **4 times stronger**!"
+  },
+  {
+    "title": "Sharp points are fierce",
+    "content": "A sharp tip is like a tiny ball. Charge crowds there and the field becomes huge.\n\n| Tip | Radius | Air breaks down at about |\n|---|---|---|\n| Needle | 0.5 mm | 1.5 kV |\n| Pencil | 2 mm | 6 kV |\n| Ball | 10 mm | 30 kV |\n\nThat is why **lightning rods are pointed** and high-voltage machines have big **round** tops."
+  },
+  {
+    "title": "The metal room",
+    "content": "A hollow metal box keeps outside fields **out**. This is **electrostatic shielding**. A wire cage works too. It is called a **Faraday cage**.\n\nSo in a thunderstorm, stay in the car, not under a tree.\n\n**Surprise:** a cage does *not* keep the field of a charge *inside* it from getting out, unless you **earth** it.\n\n**In the lab:** lock the field of a charged ball inside a cage."
+  }
+]

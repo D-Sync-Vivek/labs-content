@@ -1,0 +1,26 @@
+[
+  {
+    "title": "That winter crackle",
+    "content": "You pull off a sweater on a dry night and hear *crackle*. ⚡ That is **electric charge** on the move.\n\nLong ago, people in Greece saw that amber rubbed with wool picks up bits of straw. The Greek word for amber is *elektron*. That is where our word **electricity** comes from.\n\nRub a dry plastic comb on dry hair and bring it near tiny bits of paper. They jump!"
+  },
+  {
+    "title": "Two kinds, two rules",
+    "content": "There are only **two** kinds of charge. Benjamin Franklin named them **positive** and **negative**.\n\n- Like charges **repel**.\n- Unlike charges **attract**.\n\n| Rub this pair | Becomes positive (+) | Becomes negative (−) |\n|---|---|---|\n| Glass and silk | Glass rod | Silk |\n| Plastic and fur | Fur | Plastic rod |\n| Amber and wool | Wool | Amber |\n\n**Careful!** A charged comb also pulls *neutral* paper. So a pull does not prove that both are charged. **A push does.**"
+  },
+  {
+    "title": "Nothing is created",
+    "content": "Rubbing does not make charge. It only **moves electrons**. Protons stay locked inside the atoms.\n\nThe glass rod loses electrons, so it becomes positive. The silk gains the same electrons, so it becomes equally negative.\n\n**Example:** A glass rod gets +8 nC. What is the charge on the silk?\nTotal before = 0, so total after = 0. The silk has **−8 nC**.\n\nThis is **conservation of charge**: the total charge of an isolated system never changes."
+  },
+  {
+    "title": "Just add them up",
+    "content": "Charge has size and sign, but **no direction**. It is a scalar, like mass. To find the total, simply add. Do not forget the signs!\n\n**Example:** A box holds +5 µC, −3 µC and +1 µC.\n\n$$q = 5 - 3 + 1 = +3\\ \\mu C$$\n\nOne big difference from mass: mass is never negative, but charge can be. So two charged things can add up to **zero**."
+  },
+  {
+    "title": "Charge comes in steps",
+    "content": "You can buy 1 egg or 2 eggs, not 1.5 eggs. Charge is like that too. The smallest step is\n\n$$e = 1.6 \\times 10^{-19}\\ C$$\n\nEvery free charge is a whole number of steps:\n\n$$q = ne, \\quad n = 0, \\pm 1, \\pm 2, \\dots$$\n\nThis is **quantisation of charge**. A proton has $+e$ and an electron has $-e$.\n\n**Example:** Can an oil drop have a charge of $4.0 \\times 10^{-19}$ C?\n$n = 4.0 \\div 1.6 = 2.5$. Not a whole number, so **no**."
+  },
+  {
+    "title": "Why don't we notice the steps?",
+    "content": "Because the steps are tiny! How many electrons make −1 µC?\n\n$$n = \\frac{1 \\times 10^{-6}}{1.6 \\times 10^{-19}} \\approx 6 \\times 10^{12}$$\n\nThat is six *million million* electrons. Add one more and nobody can tell. It is like adding one grain to a truck full of sand.\n\nIn 1909 Robert Millikan began measuring the charge on tiny **oil drops**. Every drop had a whole number of steps.\n\n| Property | In one line |\n|---|---|\n| Additive | Add charges with their signs |\n| Conserved | The total never changes |\n| Quantised | Always $q = ne$ |\n\n**In the lab:** put a charged rod *and* its charged cloth into the pail together. Guess the reading before you look!"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The sandwich that stores charge",
+    "content": "Two metal plates are the bread. A thin insulator is the filling. 🥪\n\nThat is a **parallel plate capacitor**. Roll up a long thin one and you get the little can inside every charger."
+  },
+  {
+    "title": "Three things matter",
+    "content": "$$C = \\frac{K\\varepsilon_0 A}{d}$$\n\n| Change | Capacitance |\n|---|---|\n| Area doubled | Doubled |\n| Gap halved | Doubled |\n| Slab with $K = 4$ | 4 times |\n| Charge doubled | No change! |\n\n**Example:** $A = 200$ cm² $= 0.02$ m², $d = 0.4$ mm, air.\n\n$$C = \\frac{8.85 \\times 10^{-12} \\times 0.02}{4 \\times 10^{-4}} = 4.4 \\times 10^{-10}\\ F = 440\\ pF$$"
+  },
+  {
+    "title": "Inside the gap",
+    "content": "The field between the plates is even:\n\n$$E = \\frac{\\sigma}{\\varepsilon_0} = \\frac{V}{d}$$\n\nPut in a dielectric and the field drops to $E/K$. For the **same charge** you now need fewer volts. Charge per volt has gone up, so $C$ is **$K$ times** bigger."
+  },
+  {
+    "title": "The golden question",
+    "content": "Is the battery still connected? Always ask this first!\n\n| Slab goes in | Battery **on** | Battery **off** |\n|---|---|---|\n| $C$ | $K$ times | $K$ times |\n| $V$ | Same | $1/K$ |\n| $Q$ | $K$ times | Same |\n| Energy | $K$ times | $1/K$ |\n\nBattery on fixes $V$. Battery off traps $Q$."
+  },
+  {
+    "title": "Work one out",
+    "content": "A 100 pF capacitor is charged to 100 V, then the battery is removed. A slab with $K = 4$ is pushed in.\n\n- $Q = 100\\ pF \\times 100\\ V = 10$ nC, and it stays.\n- $C = 400$ pF.\n- $V = Q/C = 10\\ nC \\div 400\\ pF = 25$ V.\n\nNow the trick: charge it *with* the slab in (40 nC), cut off the battery and pull the slab **out**. $V = 40\\ nC \\div 100\\ pF = 400$ V, from a 100 V battery!"
+  },
+  {
+    "title": "Capacitors that feel",
+    "content": "A touch screen, a keyboard key and a fuel gauge all measure **capacitance**.\n\nIn a tank, two plates stand in the petrol. More petrol between them means a higher $C$. The circuit reads $C$ and moves the needle.\n\nThe extra energy in the slab trick is not free: your hand does work in pulling the slab out.\n\n**In the lab:** one of the cars has water in its petrol. The gauge will give it away!"
+  }
+]

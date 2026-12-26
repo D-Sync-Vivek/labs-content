@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Two equal forces F act at 120° to each other. Their total is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "F"
+        },
+        {
+          "label": "C",
+          "text": "√2 F"
+        },
+        {
+          "label": "D",
+          "text": "2F"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "√(F² + F² + 2F² cos 120°) = √(F²) = F."
+    },
+    {
+      "type": "single_choice",
+      "question": "Charges +10 nC and +40 nC are 30 cm apart. The force on a third charge is zero at",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 cm from the 10 nC charge"
+        },
+        {
+          "label": "B",
+          "text": "15 cm from each"
+        },
+        {
+          "label": "C",
+          "text": "10 cm from the 40 nC charge"
+        },
+        {
+          "label": "D",
+          "text": "no point at all"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "10/x² = 40/(30 − x)² gives 30 − x = 2x, so x = 10 cm from the smaller charge."
+    },
+    {
+      "type": "single_choice",
+      "question": "Equal charges sit at all six corners of a hexagon. One is removed. The force on a charge at the centre is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "five times the force of one"
+        },
+        {
+          "label": "C",
+          "text": "equal to the force of one, towards the gap"
+        },
+        {
+          "label": "D",
+          "text": "equal to the force of one, away from the gap"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All six give zero, so the five left must balance the missing push."
+    },
+    {
+      "type": "single_choice",
+      "question": "Three equal charges are at the corners of an equilateral triangle. If each push is F, the total force on any one of them is",
+      "options": [
+        {
+          "label": "A",
+          "text": "F"
+        },
+        {
+          "label": "B",
+          "text": "2F"
+        },
+        {
+          "label": "C",
+          "text": "√2 F"
+        },
+        {
+          "label": "D",
+          "text": "√3 F"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The two pushes are at 60°, so the total is 2F cos 30° = √3 F."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements follow from the principle of superposition?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The force between two charges is not changed by a third charge"
+        },
+        {
+          "label": "B",
+          "text": "The total force is the vector sum of the separate forces"
+        },
+        {
+          "label": "C",
+          "text": "The total force is always larger than each separate force"
+        },
+        {
+          "label": "D",
+          "text": "Only the nearest charge matters"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Forces add as vectors, so directions matter."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For charges +40 nC and −10 nC, the zero-force spot is",
+      "options": [
+        {
+          "label": "A",
+          "text": "between the charges"
+        },
+        {
+          "label": "B",
+          "text": "at the midpoint"
+        },
+        {
+          "label": "C",
+          "text": "outside the pair"
+        },
+        {
+          "label": "D",
+          "text": "on the side of the smaller charge"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Between unlike charges both forces point the same way. Outside, the nearer small charge can balance the larger one."
+    },
+    {
+      "type": "true_false",
+      "question": "The total force on a charge due to two others can be zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It happens when the two forces are equal and opposite."
+    },
+    {
+      "type": "true_false",
+      "question": "Between two unlike charges there is always a point where the force on a third charge is zero.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Between them both forces point the same way, so they add."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Two forces of 360 µN at 90° to each other have a total of about ______ µN.",
+      "correct_answer": [
+        "509"
+      ],
+      "marks": 1,
+      "explanation": "360 × √2 = 509."
+    },
+    {
+      "type": "short_answer",
+      "question": "Four equal charges are at the corners of a square. What is the force on a charge at its centre?",
+      "correct_answer": [
+        "Zero"
+      ],
+      "marks": 1,
+      "explanation": "Opposite corners push with equal and opposite forces."
+    }
+  ]
+}

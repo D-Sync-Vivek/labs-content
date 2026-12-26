@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How much work is done in moving a 5 µC charge 20 cm along an equipotential surface?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 J"
+        },
+        {
+          "label": "B",
+          "text": "100 J"
+        },
+        {
+          "label": "C",
+          "text": "25 µJ"
+        },
+        {
+          "label": "D",
+          "text": "Zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The potential does not change, so W = q × 0 = 0."
+    },
+    {
+      "type": "single_choice",
+      "question": "The equipotential surfaces of a point charge are",
+      "options": [
+        {
+          "label": "A",
+          "text": "flat sheets"
+        },
+        {
+          "label": "B",
+          "text": "balls centred on the charge"
+        },
+        {
+          "label": "C",
+          "text": "cubes"
+        },
+        {
+          "label": "D",
+          "text": "cylinders"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "V = kQ/r is the same at all points with the same r."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two equipotential surfaces, 200 V apart, have a gap of 2 cm. The average field between them is",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 000 V/m"
+        },
+        {
+          "label": "B",
+          "text": "400 V/m"
+        },
+        {
+          "label": "C",
+          "text": "100 V/m"
+        },
+        {
+          "label": "D",
+          "text": "4 V/m"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "E = ΔV/Δr = 200 ÷ 0.02 = 10 000 V/m."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where equipotential surfaces are crowded together, the electric field is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "weak"
+        },
+        {
+          "label": "C",
+          "text": "strong"
+        },
+        {
+          "label": "D",
+          "text": "parallel to the surfaces"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "E = ΔV/Δr, so a small gap means a strong field."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about equipotential surfaces are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No work is done in moving a charge on one"
+        },
+        {
+          "label": "B",
+          "text": "The field is at right angles to them"
+        },
+        {
+          "label": "C",
+          "text": "Two of them can cross"
+        },
+        {
+          "label": "D",
+          "text": "A metal surface at rest is one"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "If two of them crossed, one point would have two potentials."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In an even electric field, the equipotential surfaces are",
+      "options": [
+        {
+          "label": "A",
+          "text": "flat"
+        },
+        {
+          "label": "B",
+          "text": "ball-shaped"
+        },
+        {
+          "label": "C",
+          "text": "evenly spaced for equal steps of potential"
+        },
+        {
+          "label": "D",
+          "text": "parallel to the field"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Equal steps of potential need equal distances when the field is the same everywhere."
+    },
+    {
+      "type": "true_false",
+      "question": "The electric field points from higher to lower potential.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is the meaning of the minus sign in E = −ΔV/Δr."
+    },
+    {
+      "type": "true_false",
+      "question": "Electric field lines run along equipotential surfaces.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They cross them at right angles."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The angle between the electric field and an equipotential surface is ______ degrees.",
+      "correct_answer": [
+        "90"
+      ],
+      "marks": 1,
+      "explanation": "Otherwise moving along the surface would need work."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which unit is the same as 1 N/C: 1 V·m or 1 V/m?",
+      "correct_answer": [
+        "1 V/m"
+      ],
+      "marks": 1,
+      "explanation": "E = ΔV/Δr, so its unit is volt per metre."
+    }
+  ]
+}

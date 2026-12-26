@@ -1,0 +1,30 @@
+{
+  "slug": "07-capacitors-and-capacitance-c12",
+  "title": "Capacitors and capacitance",
+  "description": "Pump charge into capacitors, fill and drain one through a lamp, and find out how big a ball must be to hold one farad.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 7,
+    "topic": "Capacitors and capacitance"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Charge Bucket",
+    "description": "Can explain capacitance as charge per volt and predict how a capacitor fills and drains.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pump in charge",
+    "Fill and drain",
+    "Marble to Earth"
+  ]
+}

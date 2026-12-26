@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A field of 2000 N/C passes at right angles through a flat surface of area 0.04 m². The flux is",
+      "options": [
+        {
+          "label": "A",
+          "text": "80 N·m²/C"
+        },
+        {
+          "label": "B",
+          "text": "50 000 N·m²/C"
+        },
+        {
+          "label": "C",
+          "text": "40 N·m²/C"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "θ = 0°, so Φ = EA = 2000 × 0.04 = 80 N·m²/C."
+    },
+    {
+      "type": "single_choice",
+      "question": "The angle between the field and the normal to a surface is 60°. The flux is what part of its greatest value?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One fourth"
+        },
+        {
+          "label": "B",
+          "text": "One half"
+        },
+        {
+          "label": "C",
+          "text": "0.87"
+        },
+        {
+          "label": "D",
+          "text": "None of it"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "cos 60° = 0.5."
+    },
+    {
+      "type": "single_choice",
+      "question": "An empty closed box is placed in an even field. The total flux through it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "EA"
+        },
+        {
+          "label": "B",
+          "text": "2EA"
+        },
+        {
+          "label": "C",
+          "text": "6EA"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Every line that enters also leaves."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charge of +1 nC is inside a closed box. The total flux is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 N·m²/C"
+        },
+        {
+          "label": "B",
+          "text": "8.85 N·m²/C"
+        },
+        {
+          "label": "C",
+          "text": "113 N·m²/C"
+        },
+        {
+          "label": "D",
+          "text": "1130 N·m²/C"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Φ = q/ε₀ = 10⁻⁹ ÷ 8.85 × 10⁻¹² = 113 N·m²/C."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes increase the flux through a flat frame facing the field?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A stronger field"
+        },
+        {
+          "label": "B",
+          "text": "Turning the frame by 60°"
+        },
+        {
+          "label": "C",
+          "text": "Making the frame smaller"
+        },
+        {
+          "label": "D",
+          "text": "Making the frame larger"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Turning the frame away from the field lowers cos θ."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The total flux through a closed box is zero. What could be inside?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nothing"
+        },
+        {
+          "label": "B",
+          "text": "+4 nC and −4 nC"
+        },
+        {
+          "label": "C",
+          "text": "+4 nC only"
+        },
+        {
+          "label": "D",
+          "text": "−1 nC only"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Only the sum of the charges inside must be zero."
+    },
+    {
+      "type": "true_false",
+      "question": "Electric flux is a scalar and can be negative.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is negative when the field goes in through a closed surface."
+    },
+    {
+      "type": "true_false",
+      "question": "A charge outside a closed box changes the total flux through the box.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Its lines enter and leave, so they add zero to the total."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The flux through a flat surface is zero when the angle between the field and the normal is ______ degrees.",
+      "correct_answer": [
+        "90"
+      ],
+      "marks": 1,
+      "explanation": "cos 90° = 0, so the field slides along the surface."
+    },
+    {
+      "type": "short_answer",
+      "question": "A field makes an angle of 30° with a flat surface. What is the angle θ to use in Φ = EA cos θ?",
+      "correct_answer": [
+        "60°"
+      ],
+      "marks": 1,
+      "explanation": "θ is measured from the normal: 90° − 30° = 60°."
+    }
+  ]
+}

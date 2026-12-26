@@ -1,0 +1,30 @@
+{
+  "slug": "07-electric-dipole-c12",
+  "title": "Electric dipole",
+  "description": "Compare the field along and across a dipole, twist it between charged plates, and find out how a neutral cart can be pulled.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 7,
+    "topic": "Electric dipole, dipole in a uniform field"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Dipole Pro",
+    "description": "Can find the field of a dipole and explain how it turns and moves in a field.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Along or across",
+    "Twist it",
+    "Uneven field"
+  ]
+}

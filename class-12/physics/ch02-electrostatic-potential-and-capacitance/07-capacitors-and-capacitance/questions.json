@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A capacitor holds 50 nC at 10 V. Its capacitance is",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 nF"
+        },
+        {
+          "label": "B",
+          "text": "500 nF"
+        },
+        {
+          "label": "C",
+          "text": "0.2 nF"
+        },
+        {
+          "label": "D",
+          "text": "40 nF"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "C = Q/V = 50 nC ÷ 10 V = 5 nF."
+    },
+    {
+      "type": "single_choice",
+      "question": "The charge on a capacitor is doubled. Its capacitance",
+      "options": [
+        {
+          "label": "A",
+          "text": "doubles"
+        },
+        {
+          "label": "B",
+          "text": "halves"
+        },
+        {
+          "label": "C",
+          "text": "becomes four times"
+        },
+        {
+          "label": "D",
+          "text": "stays the same"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Voltage doubles too, so Q/V does not change."
+    },
+    {
+      "type": "single_choice",
+      "question": "A capacitor is joined to a battery through a lamp. After a long time the lamp is",
+      "options": [
+        {
+          "label": "A",
+          "text": "at full brightness"
+        },
+        {
+          "label": "B",
+          "text": "blinking"
+        },
+        {
+          "label": "C",
+          "text": "dark"
+        },
+        {
+          "label": "D",
+          "text": "at half brightness"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The capacitor reaches the battery voltage and the current stops."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 1000 µF capacitor is charged through 2 kΩ. The time constant is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5 s"
+        },
+        {
+          "label": "B",
+          "text": "2 s"
+        },
+        {
+          "label": "C",
+          "text": "20 s"
+        },
+        {
+          "label": "D",
+          "text": "2000 s"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "RC = 2000 Ω × 0.001 F = 2 s."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The capacitance of a capacitor depends on",
+      "options": [
+        {
+          "label": "A",
+          "text": "the size of its plates"
+        },
+        {
+          "label": "B",
+          "text": "the insulator between the plates"
+        },
+        {
+          "label": "C",
+          "text": "the charge on it"
+        },
+        {
+          "label": "D",
+          "text": "the voltage across it"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It does not depend on the charge or the voltage."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are correct ways to write 1 farad?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 V/C"
+        },
+        {
+          "label": "B",
+          "text": "1 C/V"
+        },
+        {
+          "label": "C",
+          "text": "1 J/C"
+        },
+        {
+          "label": "D",
+          "text": "10⁶ µF"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "C = Q/V, so 1 F = 1 C/V. One farad is 10⁶ µF."
+    },
+    {
+      "type": "true_false",
+      "question": "During charging, charge crosses the gap between the plates.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The gap is an insulator. Charge only gathers on one plate and leaves the other."
+    },
+    {
+      "type": "true_false",
+      "question": "The capacitance of the whole Earth is less than 1 farad.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is only about 710 µF."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A capacitor of 2 µF is joined to a 12 V battery. The charge on it becomes ______ µC.",
+      "correct_answer": [
+        "24"
+      ],
+      "marks": 1,
+      "explanation": "Q = CV = 2 × 12 = 24 µC."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the capacitance of an isolated metal ball proportional to: its radius, its area or its volume?",
+      "correct_answer": [
+        "Its radius"
+      ],
+      "marks": 1,
+      "explanation": "C = 4πε₀R."
+    }
+  ]
+}

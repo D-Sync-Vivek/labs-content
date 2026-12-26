@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Sand or grains?",
+    "content": "From far away, a beach looks smooth. Up close, it is made of grains. 🏖️\n\nCharge is the same. It is made of electrons, but even 1 nC has about **6 thousand million** of them. So we treat charge as smooth and call it a **continuous charge distribution**."
+  },
+  {
+    "title": "Three ways to spread it",
+    "content": "| Spread along | Density | Formula | Unit |\n|---|---|---|---|\n| A line | $\\lambda$ (lambda) | $Q/L$ | C/m |\n| A surface | $\\sigma$ (sigma) | $Q/A$ | C/m² |\n| A volume | $\\rho$ (rho) | $Q/V$ | C/m³ |\n\n**Example:** 40 nC on a 20 cm thread: $\\lambda = 40 \\div 20 = 2$ nC/cm, or $2 \\times 10^{-7}$ C/m."
+  },
+  {
+    "title": "Cut the cake",
+    "content": "Cut a cake in half. You get half the sugar, but it is **just as sweet**.\n\nCut a charged thread in half. You get half the charge on half the length, so the **density stays the same**.\n\nBut stretch the *same* charge over more space and the density drops:\n\n- Thread twice as long: $\\lambda$ becomes 1/2\n- Sheet with twice the side: $\\sigma$ becomes 1/4\n- Ball with twice the radius: $\\rho$ becomes 1/8"
+  },
+  {
+    "title": "Adding up tiny pieces",
+    "content": "How do we find the field of a charged ring? We do not have a formula for it yet, but we know the field of a **point**.\n\n1. Cut the ring into tiny pieces $dq = \\lambda\\,dl$.\n2. Find the field of each piece: $dE = k\\,dq/r^2$.\n3. Add them all, **as arrows**.\n\nThat last step is what an **integral** does."
+  },
+  {
+    "title": "The ring trick",
+    "content": "For a point on the axis, each piece pulls a little sideways. But the piece on the opposite side pulls the other way. The sideways parts **cancel**, and only the part along the axis is left:\n\n$$E = \\frac{kQx}{(x^2 + R^2)^{3/2}}$$\n\nAt the centre $x = 0$, so $E = 0$. Very far away it becomes $kQ/x^2$, like a point charge.\n\n**Example:** the field is greatest at $x = R/\\sqrt2$. For $R = 5$ cm that is 3.5 cm."
+  },
+  {
+    "title": "It depends where you stand",
+    "content": "Stand next to a long wall and it seems endless. See it from an aeroplane and it is just a dot.\n\nA charged rod behaves in the same way:\n\n- **Very near:** like an endless wire, $E = 2k\\lambda/r$\n- **Very far:** like a point charge, $E = kQ/r^2$\n- **In between:** add up the pieces\n\n**In the lab:** find a place where *both* short formulas are wrong by more than 25 %."
+  }
+]

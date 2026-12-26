@@ -1,0 +1,30 @@
+{
+  "slug": "03-equipotential-surfaces-c12",
+  "title": "Equipotential surfaces",
+  "description": "Trace lines of equal voltage on wet paper, move a charge along and across them, and read the electric field from their spacing.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 3,
+    "topic": "Equipotential surfaces"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Contour Master",
+    "description": "Can trace equipotentials, explain why they meet the field at 90°, and read the field from their spacing.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Join the dots",
+    "Along or across",
+    "Read the spacing"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Charges of ±20 nC are 4 cm apart. The dipole moment is",
+      "options": [
+        {
+          "label": "A",
+          "text": "8 × 10⁻¹⁰ C·m"
+        },
+        {
+          "label": "B",
+          "text": "5 × 10⁻⁷ C·m"
+        },
+        {
+          "label": "C",
+          "text": "8 × 10⁻⁸ C·m"
+        },
+        {
+          "label": "D",
+          "text": "4 × 10⁻¹⁰ C·m"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "p = q × 2a = 20 × 10⁻⁹ × 0.04 = 8 × 10⁻¹⁰ C·m."
+    },
+    {
+      "type": "single_choice",
+      "question": "Far from a dipole, the field on the axis compared with that at the same distance on the equator is",
+      "options": [
+        {
+          "label": "A",
+          "text": "equal"
+        },
+        {
+          "label": "B",
+          "text": "twice as large"
+        },
+        {
+          "label": "C",
+          "text": "half as large"
+        },
+        {
+          "label": "D",
+          "text": "four times as large"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "2kp/r³ against kp/r³."
+    },
+    {
+      "type": "single_choice",
+      "question": "A dipole with p = 1 × 10⁻⁹ C·m lies at 90° to a field of 6 × 10⁴ N/C. The torque is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "3 × 10⁻⁵ N·m"
+        },
+        {
+          "label": "C",
+          "text": "6 × 10¹³ N·m"
+        },
+        {
+          "label": "D",
+          "text": "6 × 10⁻⁵ N·m"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "τ = pE sin 90° = 6 × 10⁻⁵ N·m."
+    },
+    {
+      "type": "single_choice",
+      "question": "The distance from a small dipole is doubled along its axis. The field becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/2"
+        },
+        {
+          "label": "B",
+          "text": "1/4"
+        },
+        {
+          "label": "C",
+          "text": "1/8"
+        },
+        {
+          "label": "D",
+          "text": "1/16"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The field varies as 1/r³, and 2³ = 8."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A dipole is in a uniform electric field at 180° to it. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The torque is zero"
+        },
+        {
+          "label": "B",
+          "text": "The torque is greatest"
+        },
+        {
+          "label": "C",
+          "text": "The equilibrium is unstable"
+        },
+        {
+          "label": "D",
+          "text": "The equilibrium is stable"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Torque is zero at 180°, but the smallest nudge makes it swing round."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "When does a dipole feel a net force?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In any uniform field"
+        },
+        {
+          "label": "B",
+          "text": "Near a point charge"
+        },
+        {
+          "label": "C",
+          "text": "When its net charge is zero"
+        },
+        {
+          "label": "D",
+          "text": "In a non-uniform field"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In a uniform field the two forces cancel. In an uneven one they do not."
+    },
+    {
+      "type": "true_false",
+      "question": "The total charge of an electric dipole is zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It has equal positive and negative charge."
+    },
+    {
+      "type": "true_false",
+      "question": "The dipole moment points from the positive to the negative charge.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "By convention it points from the negative to the positive charge."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The torque on a dipole in a uniform field is greatest when the angle between p and E is ______ degrees.",
+      "correct_answer": [
+        "90"
+      ],
+      "marks": 1,
+      "explanation": "τ = pE sin θ, and sin 90° = 1."
+    },
+    {
+      "type": "short_answer",
+      "question": "Name a common molecule that is a permanent electric dipole.",
+      "correct_answer": [
+        "Water"
+      ],
+      "marks": 1,
+      "explanation": "HCl and ammonia are other good answers."
+    }
+  ]
+}

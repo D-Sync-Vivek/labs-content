@@ -1,0 +1,30 @@
+{
+  "slug": "09-capacitors-in-series-and-parallel-c12",
+  "title": "Capacitors in series and parallel",
+  "description": "Wire three capacitors in different ways, hit six target values with only 6 µF capacitors, and share charge between two capacitors.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 9,
+    "topic": "Combination of capacitors in series and parallel"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Circuit Combiner",
+    "description": "Can find the total capacitance of series, parallel and mixed circuits, and the charge and voltage on each capacitor.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Three circuits",
+    "Hit the target",
+    "Share the charge"
+  ]
+}

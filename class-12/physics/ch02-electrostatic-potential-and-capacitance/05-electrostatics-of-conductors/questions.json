@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The electric field inside a charged metal ball at rest is",
+      "options": [
+        {
+          "label": "A",
+          "text": "greatest at the centre"
+        },
+        {
+          "label": "B",
+          "text": "σ/ε₀"
+        },
+        {
+          "label": "C",
+          "text": "kQ/R²"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Free electrons move until the field inside is zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "60 nC on a metal ball of radius 12 cm is shared by a wire with a distant ball of radius 3 cm. The small ball gets",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 nC"
+        },
+        {
+          "label": "B",
+          "text": "15 nC"
+        },
+        {
+          "label": "C",
+          "text": "30 nC"
+        },
+        {
+          "label": "D",
+          "text": "48 nC"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Charge is shared in the ratio 12 : 3, so the small one gets 60 × 3/15 = 12 nC."
+    },
+    {
+      "type": "single_choice",
+      "question": "Lightning rods are pointed because",
+      "options": [
+        {
+          "label": "A",
+          "text": "they are easier to fix"
+        },
+        {
+          "label": "B",
+          "text": "sharp metal conducts better"
+        },
+        {
+          "label": "C",
+          "text": "the field is strongest at a sharp tip"
+        },
+        {
+          "label": "D",
+          "text": "points are at a higher potential"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Charge crowds at sharp tips, so the field there is strongest."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charged ball hangs inside a metal cage that is not earthed. The field outside the cage is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "not zero"
+        },
+        {
+          "label": "C",
+          "text": "zero only near the cage"
+        },
+        {
+          "label": "D",
+          "text": "endless"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The charge on the outer face of the cage makes a field outside."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for a conductor at rest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The field inside is zero"
+        },
+        {
+          "label": "B",
+          "text": "It has the same potential everywhere"
+        },
+        {
+          "label": "C",
+          "text": "The field at its surface is at right angles to it"
+        },
+        {
+          "label": "D",
+          "text": "Extra charge spreads through its volume"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Extra charge goes to the surface, not to the inside."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Two charged metal balls of different size are joined by a wire. After that, they have",
+      "options": [
+        {
+          "label": "A",
+          "text": "equal charges"
+        },
+        {
+          "label": "B",
+          "text": "equal potentials"
+        },
+        {
+          "label": "C",
+          "text": "equal fields at their surfaces"
+        },
+        {
+          "label": "D",
+          "text": "charges in the ratio of their radii"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Potentials become equal. The bigger ball holds more charge."
+    },
+    {
+      "type": "true_false",
+      "question": "A wire cage protects what is inside it from an outside electric field.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is electrostatic shielding."
+    },
+    {
+      "type": "true_false",
+      "question": "For the same potential, a big ball has a stronger surface field than a small ball.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "E = V/R, so the smaller ball has the stronger field."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A cage that shields its inside from electric fields is called a ______ cage.",
+      "correct_answer": [
+        "Faraday"
+      ],
+      "marks": 1,
+      "explanation": "It is named after Michael Faraday."
+    },
+    {
+      "type": "short_answer",
+      "question": "In a thunderstorm, which is safer: inside a closed metal car or under a tree?",
+      "correct_answer": [
+        "Inside the car"
+      ],
+      "marks": 1,
+      "explanation": "The metal body shields the inside from the field."
+    }
+  ]
+}

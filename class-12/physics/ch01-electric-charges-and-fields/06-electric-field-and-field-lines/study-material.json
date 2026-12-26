@@ -1,0 +1,26 @@
+[
+  {
+    "title": "How does a charge know?",
+    "content": "A charge pushes another one across empty space. How does the second charge know that the first is there?\n\nPhysicists answer: the first charge fills the space around it with an **electric field**. The second charge feels the field where it stands. 📡\n\nThe field is there even when nobody is around to feel it."
+  },
+  {
+    "title": "Measure it",
+    "content": "Place a small positive test charge $q$ at a point and measure the force on it.\n\n$$E = \\frac{F}{q}$$\n\nThe unit is newton per coulomb, **N/C**. The direction of $E$ is the direction of the force on a **positive** charge.\n\n**Example:** 22.5 µN acts on 2 nC.\n\n$$E = \\frac{22.5 \\times 10^{-6}}{2 \\times 10^{-9}} = 1.1 \\times 10^{4}\\ N/C$$\n\nUse 4 nC and the force doubles, but $E$ stays the same!"
+  },
+  {
+    "title": "The field of one charge",
+    "content": "$$E = \\frac{kQ}{r^2}$$\n\n- Outwards from a positive charge, inwards to a negative one\n- Twice as far: **one fourth** of the field\n- Many charges: add the fields as **vectors**"
+  },
+  {
+    "title": "Drawing the invisible",
+    "content": "**Field lines** turn numbers into a picture.\n\n| Rule | What it means |\n|---|---|\n| Start on +, end on − | Lines show the push on a + charge |\n| Crowded lines | Strong field |\n| Never cross | One point, one direction |\n| No closed loops | True for charges at rest |\n\nTwo like charges leave an empty gap in the middle. There the field is **zero**."
+  },
+  {
+    "title": "The even field",
+    "content": "Between two large charged plates the lines are straight, parallel and evenly spaced. The field is **uniform**.\n\nA charged particle shot across it moves like a ball thrown sideways. Its path is a **parabola**.\n\n$$y = \\frac{qE}{2m}\\left(\\frac{L}{v}\\right)^2$$\n\nFaster particles spend less time in the field, so they bend less."
+  },
+  {
+    "title": "Your printer does this",
+    "content": "Some ink-jet printers charge tiny drops and steer them with an electric field. Change the charge and the drop lands somewhere else.\n\n**Example:** $q = 1.5 \\times 10^{-13}$ C, $E = 1.4 \\times 10^6$ N/C. The force is $qE = 2.1 \\times 10^{-7}$ N. The drop weighs only about $1.3 \\times 10^{-9}$ N. Gravity has no chance!\n\n**In the lab:** hit three targets in a row, then find the drop that no field can bend."
+  }
+]

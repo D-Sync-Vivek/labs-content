@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A positive rod is used to charge a metal ball by induction. The ball becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "positive"
+        },
+        {
+          "label": "B",
+          "text": "negative"
+        },
+        {
+          "label": "C",
+          "text": "neutral"
+        },
+        {
+          "label": "D",
+          "text": "positive on one side only"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Electrons come up from the Earth, so the ball is left negative."
+    },
+    {
+      "type": "single_choice",
+      "question": "In charging by induction with a finger, what must you do first after touching the ball?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lift the finger, then remove the rod"
+        },
+        {
+          "label": "B",
+          "text": "Remove the rod, then lift the finger"
+        },
+        {
+          "label": "C",
+          "text": "Remove both at the same time"
+        },
+        {
+          "label": "D",
+          "text": "Touch the rod to the ball"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "If the rod goes first, the extra charge escapes through the finger."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two touching metal balls are separated while a charged rod is near. The rod is then removed. The total charge on the two balls is",
+      "options": [
+        {
+          "label": "A",
+          "text": "equal to the charge on the rod"
+        },
+        {
+          "label": "B",
+          "text": "twice the charge on the rod"
+        },
+        {
+          "label": "C",
+          "text": "half the charge on the rod"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They get equal and opposite charges, so the total stays zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "A −40 nC rod charges a ball to +6 nC by induction. The rod now has",
+      "options": [
+        {
+          "label": "A",
+          "text": "−34 nC"
+        },
+        {
+          "label": "B",
+          "text": "−46 nC"
+        },
+        {
+          "label": "C",
+          "text": "−40 nC"
+        },
+        {
+          "label": "D",
+          "text": "0 nC"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The rod never touches the ball, so it loses no charge."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A charged rod is held near a neutral metal ball, without touching. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Unlike charge gathers on the near side"
+        },
+        {
+          "label": "B",
+          "text": "The ball gains charge from the rod"
+        },
+        {
+          "label": "C",
+          "text": "The total charge on the ball is zero"
+        },
+        {
+          "label": "D",
+          "text": "The ball is repelled"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Charges only separate. None are added, so the total is still zero."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which happen in charging by contact but not by induction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The object gets the same sign as the rod"
+        },
+        {
+          "label": "B",
+          "text": "The object gets the opposite sign"
+        },
+        {
+          "label": "C",
+          "text": "The rod keeps all its charge"
+        },
+        {
+          "label": "D",
+          "text": "The rod loses some charge"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Contact shares charge, so the sign is the same and the rod loses some."
+    },
+    {
+      "type": "true_false",
+      "question": "A charged rod can attract a neutral object.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Unlike charge shifts closer to the rod, so the pull is stronger than the push."
+    },
+    {
+      "type": "true_false",
+      "question": "If the leaves of an electroscope are closed, it must be uncharged.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A nearby rod can pull the charge up to the disc and close the leaves."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Charging an object without touching it is called charging by ______.",
+      "correct_answer": [
+        "induction"
+      ],
+      "marks": 1,
+      "explanation": "A nearby charge causes the charges in the object to separate."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ball A has −5.7 nC after two touching neutral balls are separated near a rod. What is the charge on ball B?",
+      "correct_answer": [
+        "+5.7 nC"
+      ],
+      "marks": 1,
+      "explanation": "The total must stay zero."
+    }
+  ]
+}

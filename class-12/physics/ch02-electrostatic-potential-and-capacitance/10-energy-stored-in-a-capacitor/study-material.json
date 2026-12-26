@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Energy in a tiny can",
+    "content": "A camera flash is brighter than any bulb in your house. Yet it runs on two small cells. How? 📸\n\nA capacitor saves up energy for a few seconds, then lets it go in a **thousandth of a second**."
+  },
+  {
+    "title": "Each bit is harder",
+    "content": "To charge a capacitor, carry charge from one plate to the other. The first bit is easy. After that, the charge already there **pushes back**.\n\nThe voltage grows from 0 to $V$, so on average each charge is lifted through $\\frac{V}{2}$. That is where the ½ comes from:\n\n$$U = \\tfrac12 QV$$"
+  },
+  {
+    "title": "Three faces of one formula",
+    "content": "Use $Q = CV$ to change its form:\n\n| Formula | Use it when |\n|---|---|\n| $U = \\frac12 QV$ | You know $Q$ and $V$ |\n| $U = \\frac12 CV^2$ | $V$ is fixed (battery on) |\n| $U = \\frac{Q^2}{2C}$ | $Q$ is fixed (battery off) |\n\n**Example:** 200 µF at 300 V: $U = \\frac12 \\times 200 \\times 10^{-6} \\times 300^2 = 9$ J."
+  },
+  {
+    "title": "Double the volts, four times the energy",
+    "content": "Energy goes with the **square** of the voltage.\n\n- $V$ doubled: 4 times the energy\n- $V$ tripled: 9 times the energy\n- $C$ doubled at the same $V$: only 2 times\n\nPower is energy divided by time. 5 J in 1 ms is $5 \\div 0.001 = 5000$ W!"
+  },
+  {
+    "title": "Where is the energy?",
+    "content": "The energy lives in the **electric field** between the plates. In each cubic metre there is\n\n$$u = \\tfrac12\\varepsilon_0E^2$$\n\n**Example:** in air just before a spark, $E = 3 \\times 10^6$ V/m, so $u \\approx 40$ J in each cubic metre."
+  },
+  {
+    "title": "Capacitor or battery?",
+    "content": "| | Capacitor | Battery |\n|---|---|---|\n| Energy stored | Small | Large |\n| Gives it out | Very fast | Slowly |\n| Charging | Seconds | Hours |\n\nSo we use capacitors for **quick bursts**: flash units, defibrillators that restart a heart, and buses that recharge at each stop.\n\n**Stay safe:** a flash capacitor can shock you even when the camera is off.\n\n**In the lab:** make the weight stop at exactly 30 cm. Work it out before you start the motor!"
+  }
+]

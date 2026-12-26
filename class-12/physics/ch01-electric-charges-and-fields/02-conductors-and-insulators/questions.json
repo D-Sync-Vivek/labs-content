@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A metal rod held in a bare hand cannot be charged by rubbing because",
+      "options": [
+        {
+          "label": "A",
+          "text": "metals have no electrons"
+        },
+        {
+          "label": "B",
+          "text": "rubbing metal makes no charge"
+        },
+        {
+          "label": "C",
+          "text": "the charge flows through the body to the Earth"
+        },
+        {
+          "label": "D",
+          "text": "metals are always positive"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Metal, body and Earth all conduct, so the charge leaves at once."
+    },
+    {
+      "type": "single_choice",
+      "question": "Charge is put on one end of a plastic rod. After a minute, the charge is",
+      "options": [
+        {
+          "label": "A",
+          "text": "still at that end"
+        },
+        {
+          "label": "B",
+          "text": "spread evenly over the rod"
+        },
+        {
+          "label": "C",
+          "text": "all at the other end"
+        },
+        {
+          "label": "D",
+          "text": "at the middle of the rod"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Plastic is an insulator, so the charge stays where it was placed."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which strip will connect a charged ball to an electroscope and open its leaves at once?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glass"
+        },
+        {
+          "label": "B",
+          "text": "Copper"
+        },
+        {
+          "label": "C",
+          "text": "Dry wood"
+        },
+        {
+          "label": "D",
+          "text": "Plastic"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Copper has free electrons. The others are insulators or very poor conductors."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 1 nF tanker carries 3 µC. What is its voltage against the Earth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 V"
+        },
+        {
+          "label": "B",
+          "text": "30 V"
+        },
+        {
+          "label": "C",
+          "text": "300 V"
+        },
+        {
+          "label": "D",
+          "text": "3000 V"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "V = Q ÷ C = 3 × 10⁻⁶ ÷ 1 × 10⁻⁹ = 3000 V."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are conductors?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Human body"
+        },
+        {
+          "label": "B",
+          "text": "Salt water"
+        },
+        {
+          "label": "C",
+          "text": "Nylon"
+        },
+        {
+          "label": "D",
+          "text": "The Earth"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Dry nylon has almost no free charge carriers."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which actions make a charged metal tank safe?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tying a dry nylon rope to it"
+        },
+        {
+          "label": "B",
+          "text": "Clipping a copper wire from it to the ground"
+        },
+        {
+          "label": "C",
+          "text": "Trailing a metal chain on the ground"
+        },
+        {
+          "label": "D",
+          "text": "Fitting thicker rubber tyres"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Charge needs a conductor to reach the Earth. Rope and rubber are insulators."
+    },
+    {
+      "type": "true_false",
+      "question": "Insulators can be charged by rubbing.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They charge easily and keep the charge where it is."
+    },
+    {
+      "type": "true_false",
+      "question": "When you touch one end of a charged metal rod, only that end loses its charge.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Charge moves freely in metal, so all of it can leave through your finger."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Joining a charged object to the ground with a conductor is called ______.",
+      "correct_answer": [
+        "earthing"
+      ],
+      "marks": 1,
+      "explanation": "It is also called grounding."
+    },
+    {
+      "type": "short_answer",
+      "question": "Name the particles that carry charge through a metal wire.",
+      "correct_answer": [
+        "Free electrons"
+      ],
+      "marks": 1,
+      "explanation": "They are not tied to any single atom."
+    }
+  ]
+}

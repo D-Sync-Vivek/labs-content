@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A bucket for charge",
+    "content": "Your phone, your fan and a camera flash all contain **capacitors**. What does a capacitor do? It **stores charge**, and gives it back when needed. 🪣\n\nIt is simply two conductors close together with an insulator between them. One gets $+Q$, the other $-Q$."
+  },
+  {
+    "title": "Charge for each volt",
+    "content": "Put in more charge and the voltage rises in step. Twice the charge, twice the volts. So the ratio is fixed:\n\n$$C = \\frac{Q}{V}$$\n\nThis is the **capacitance**. It is like the width of a bucket. In a wide bucket the same water stands lower.\n\n**Example:** 50 nC raises a capacitor to 10 V. $C = 50 \\div 10 = 5$ nF."
+  },
+  {
+    "title": "The farad is huge",
+    "content": "The unit is the **farad**: 1 F = 1 C/V. Real capacitors are far smaller.\n\n| Prefix | Size | Where |\n|---|---|---|\n| pF | $10^{-12}$ F | Radio tuning |\n| nF | $10^{-9}$ F | Filters |\n| µF | $10^{-6}$ F | Fans, flash units |\n| F | 1 F | Supercapacitors |"
+  },
+  {
+    "title": "What decides C?",
+    "content": "Capacitance depends on **how the capacitor is built**:\n\n- the size and shape of the conductors\n- the gap between them\n- the insulator in the gap\n\nIt does **not** depend on $Q$ or $V$.\n\nFor a single ball of radius $R$, far from everything:\n\n$$C = 4\\pi\\varepsilon_0 R$$\n\n**Example:** the Earth, $R = 6.4 \\times 10^6$ m, has only about 710 µF!"
+  },
+  {
+    "title": "Filling up and running down",
+    "content": "Join a capacitor to a battery through a lamp. At first a strong current flows and the lamp is bright. As the capacitor fills, its own voltage pushes back. The current fades to **zero**.\n\nThe product $RC$ is the **time constant**. After one time constant the capacitor is about 63 % full, after five it is practically full.\n\n**Example:** 1 kΩ and 1000 µF: $RC = 1000 \\times 0.001 = 1$ s."
+  },
+  {
+    "title": "Common mistake",
+    "content": "\"A capacitor is full, so current keeps flowing through it.\" **No!** The gap is an insulator. Charge piles up on one plate and leaves the other, but none crosses the gap.\n\nOnce it is full, a steady battery drives **no current**. The lamp goes dark.\n\n**Be careful:** big capacitors in old TVs and flash units can give a nasty shock long after they are switched off.\n\n**In the lab:** guess how big a ball must be to have a capacitance of 1 farad. You will not believe it!"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Maps for climbers",
+    "content": "A trekking map has **contour lines**. Walk along one and you never go up or down. Lines close together mean a steep cliff. 🏔️\n\nElectricity has the same kind of map. Its contour lines join points of equal potential. They are called **equipotentials**."
+  },
+  {
+    "title": "What do they look like?",
+    "content": "| Source | Equipotential surfaces |\n|---|---|\n| Point charge | Balls inside balls |\n| Long charged wire | Cylinders |\n| Even field | Flat, parallel sheets |\n| Two charges | Bent, egg-like shapes |\n| Metal at rest | Its whole surface |\n\nFor a charge of 20 nC, every point 20 cm away is at about 900 V. All those points form one ball."
+  },
+  {
+    "title": "Free walks",
+    "content": "Move a charge along an equipotential. The potential does not change, so\n\n$$W = q(V_B - V_A) = q \\times 0 = 0$$\n\nNo work at all! It is like carrying a bag along a flat road.\n\nMove it *across* to another surface and you do work, no matter how small the charge."
+  },
+  {
+    "title": "Always at 90°",
+    "content": "Electric field lines cross every equipotential at a **right angle**. Why?\n\nSuppose the field had a small part *along* the surface. Then moving a charge along it would need work. But we just saw that the work is zero. So there can be no such part!\n\nThe field points **straight downhill**, from high to low potential."
+  },
+  {
+    "title": "Read the field from the gaps",
+    "content": "$$E = -\\frac{\\Delta V}{\\Delta r}$$\n\nLines close together: **strong** field. Lines far apart: **weak** field.\n\n**Example:** two surfaces at 1000 V and 800 V are 2.2 cm apart.\n\n$$E = \\frac{200}{0.022} \\approx 9100\\ V/m$$\n\nThe minus sign only says that the field points towards lower potential. And 1 V/m is the same as 1 N/C."
+  },
+  {
+    "title": "Two rules to remember",
+    "content": "- Two equipotentials **never cross**. If they did, one point would have two potentials at once!\n- Inside a piece of metal at rest, everything is at **one** potential. So a metal surface is always an equipotential.\n\n**In the lab:** find the direction in which moving a charge 10 cm costs you nothing."
+  }
+]
