@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Names and isomers",
+    "content": "Alkanes have only single bonds. The name counts the carbon atoms: meth, eth, prop, but, pent, hex.\n\nFrom butane on, the same atoms can be joined in different ways. These are **chain isomers**.\n\n| Formula | Number of isomers |\n|---|---|\n| C₄H₁₀ | 2 |\n| C₅H₁₂ | 3 |\n| C₆H₁₄ | 5 |\n| C₁₀H₂₂ | 75 |\n\n**Example:** CH₃–CH(CH₃)–CH₂–CH₃. The longest chain has 4 C, the branch sits on C2: **2-methylbutane**."
+  },
+  {
+    "title": "The bond that turns",
+    "content": "A single bond can turn like an axle. Look along the C–C bond of ethane:\n\n- **Staggered:** the H atoms of the back sit in the gaps. Lowest energy.\n- **Eclipsed:** H behind H. About 12.5 kJ/mol higher.\n\nAt room temperature the molecule jumps over this small hill billions of times per second. So you can never put the two shapes into two bottles. They are **conformations**, not isomers. 🎡\n\nIn butane the best shape is **anti**: the two CH₃ far apart. **Gauche** is about 3.8 kJ/mol higher."
+  },
+  {
+    "title": "Boiling points",
+    "content": "Alkanes are almost nonpolar. Only weak dispersion forces hold them together.\n\n| Alkane | Shape | Boils at |\n|---|---|---|\n| pentane | long | 36 °C |\n| 2-methylbutane | one branch | 28 °C |\n| 2,2-dimethylpropane | ball | 9.5 °C |\n\nSame formula, different touch: long molecules lie side by side like spaghetti, balls touch only at one point. 🍝\n\nOne more CH₂ raises the boiling point by about 20 to 30 °C."
+  },
+  {
+    "title": "How to make them",
+    "content": "1. **Add hydrogen:** CH₂=CH₂ + H₂ → C₂H₆ with Ni, Pt or Pd\n2. **Wurtz:** 2 CH₃Br + 2 Na → C₂H₆ + 2 NaBr in dry ether. It doubles the chain, so it is good for an **even** number of C.\n3. **Decarboxylation:** CH₃COONa + NaOH → CH₄ + Na₂CO₃ with CaO and heat. One C is **lost**.\n4. **Kolbe:** electric current through sodium ethanoate gives C₂H₆ and 2 CO₂.\n\n**Example:** propane from sodium butanoate, C₃H₇COONa: decarboxylation takes one C away. ✔️"
+  },
+  {
+    "title": "Light and chlorine",
+    "content": "In light, chlorine swaps places with H: CH₄ + Cl₂ → CH₃Cl + HCl\n\n1. **Start:** light splits Cl₂ into two Cl•\n2. **Chain:** Cl• takes an H, then CH₃• takes a Cl from Cl₂. A new Cl• is born.\n3. **End:** two radicals meet.\n\nOne piece of light can start thousands of swaps. Speed of halogens: F₂ > Cl₂ > Br₂ > I₂. Speed of the H atoms: 3° > 2° > 1°. ⚡\n\nIf too much Cl₂ is there, CH₂Cl₂, CHCl₃ and CCl₄ form too."
+  },
+  {
+    "title": "Fire, cracking and more",
+    "content": "**Full burning:** CH₄ + 2 O₂ → CO₂ + 2 H₂O, ΔH° = −890 kJ/mol\n\n**Little air:** soot and the poison CO.\n\n**Example:** how much air does 1 L of propane need? It needs 5 L O₂. Air is 21 % O₂: 5 ÷ 0.21 = **about 24 L of air**. 🔥\n\n- **Cracking:** long chains break into short ones by heat.\n- **Aromatization:** hexane → benzene + 4 H₂ over Cr₂O₃ at 773 K.\n- **Isomerization:** straight chains become branched with AlCl₃/HCl.\n\n**In the lab:** turn the bond of ethane and butane, race alkanes to their boiling points, choose the right way to make an alkane and set the air of a kitchen flame."
+  }
+]

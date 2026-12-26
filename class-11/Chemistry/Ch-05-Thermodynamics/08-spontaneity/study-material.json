@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What does spontaneous mean?",
+    "content": "Some things happen **by themselves**: a ball rolls down, ink spreads in water, hot tea gets cold. The way back never happens by itself. 🎬 If you see it in a film, you know the film runs backwards!\n\nA **spontaneous** process runs **without help from outside**.\n\nThe opposite direction is **non-spontaneous**. It is possible, but only if you pay with work or energy: a lift, a pump, a refrigerator."
+  },
+  {
+    "title": "Forward and back",
+    "content": "| Forward: by itself | Back: only with help |\n|---|---|\n| Ball rolls down | You lift it |\n| Dye spreads in water | You boil off the water |\n| Heat goes from hot to cold | A heat pump, with electricity |\n| Iron rusts | A blast furnace |\n| H₂ and O₂ make water | Electrolysis |\n\nA refrigerator moves heat from cold to hot. But it needs a plug! 🔌"
+  },
+  {
+    "title": "Is it because heat is given?",
+    "content": "Many spontaneous reactions give heat: burning, rusting, acid + base. So is \"ΔH minus\" the rule?\n\n**No!** Look at these:\n\n- **Ice melts** in a warm room. It **takes** heat: +6.0 kJ/mol.\n- **NH₄NO₃ dissolves** and the water gets cold: +25.7 kJ/mol.\n- Water dries on your skin and takes heat.\n\nThey all have a **positive** ΔH and still run by themselves. 😮 So ΔH alone does not decide."
+  },
+  {
+    "title": "Temperature can turn it round",
+    "content": "Put a glass with ice and water into rooms with different temperatures:\n\n- **Above 0 °C**: ice melts by itself.\n- **Below 0 °C**: water freezes by itself.\n- **At 0 °C**: nothing changes. **Equilibrium** ⚖️\n\nIt is the same process with the same heat, only the direction is different.\n\n**Example:** 50 g of ice melts. This is 50 ÷ 18 = 2.8 mol, so it takes 2.8 × 6.0 = **17 kJ** from the room."
+  },
+  {
+    "title": "Spontaneous is not fast",
+    "content": "Diamond → graphite is spontaneous (ΔG = −2.9 kJ/mol). But your diamond is safe for billions of years. 💎\n\nH₂ and O₂ can stay together for years. One spark, and they explode!\n\nBetween start and end stands a hill, the **activation energy**.\n\n- A **spark** gives the first molecules energy to pass.\n- A **catalyst** makes the hill lower. Start and end stay the same.\n\n**Spontaneous tells the direction, never the speed.**"
+  },
+  {
+    "title": "What decides, then?",
+    "content": "Two things work together:\n\n1. **Energy**: systems like to go to lower energy.\n2. **Spreading**: energy and particles like to spread out. The measure for this is **entropy**, our next topic.\n\nMelting ice pays with energy, but wins in spreading. Above 0 °C the spreading wins.\n\nLater we join both in one number, the **Gibbs energy**.\n\n**In the lab:** let events run forward and backward, find the temperature where ice cannot decide, and wake up sleeping reactions."
+  }
+]

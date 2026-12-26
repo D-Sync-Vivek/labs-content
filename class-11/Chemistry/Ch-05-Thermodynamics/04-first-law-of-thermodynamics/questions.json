@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A system takes in 500 J of heat and does 200 J of work. What is ΔU?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+300 J"
+        },
+        {
+          "label": "B",
+          "text": "+700 J"
+        },
+        {
+          "label": "C",
+          "text": "−700 J"
+        },
+        {
+          "label": "D",
+          "text": "−300 J"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "500 − 200 = 300 J."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is true in an adiabatic process?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ΔU = 0"
+        },
+        {
+          "label": "B",
+          "text": "The temperature stays constant"
+        },
+        {
+          "label": "C",
+          "text": "w = 0"
+        },
+        {
+          "label": "D",
+          "text": "q = 0"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "No heat passes the border."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does cotton burn in a fire piston?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The piston rubs the cotton"
+        },
+        {
+          "label": "B",
+          "text": "Air burns at high pressure"
+        },
+        {
+          "label": "C",
+          "text": "Heat comes in from outside"
+        },
+        {
+          "label": "D",
+          "text": "Fast compression makes the air very hot"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "All the work becomes internal energy."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "An ideal gas expands at constant temperature. What is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ΔU = 0"
+        },
+        {
+          "label": "B",
+          "text": "w = 0"
+        },
+        {
+          "label": "C",
+          "text": "q = 0"
+        },
+        {
+          "label": "D",
+          "text": "q = −w"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "U depends only on the temperature."
+    },
+    {
+      "type": "true_false",
+      "question": "A gas can take in heat and become colder at the same time.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This happens if it does more work than it takes in as heat."
+    },
+    {
+      "type": "true_false",
+      "question": "The first law says that energy can be made in a flame.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Energy only changes its form."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A process at constant volume is called ______.",
+      "correct_answer": [
+        "isochoric"
+      ],
+      "marks": 1,
+      "explanation": "No change of volume, so no work."
+    },
+    {
+      "type": "short_answer",
+      "question": "A gas gives off 40 J of heat, and 100 J of work are done on it. What is ΔU in joule?",
+      "correct_answer": [
+        "60"
+      ],
+      "marks": 1,
+      "explanation": "−40 + 100 = +60 J."
+    },
+    {
+      "type": "short_answer",
+      "question": "ΔU is −150 J and q is +50 J. What is w in joule?",
+      "correct_answer": [
+        "-200"
+      ],
+      "marks": 1,
+      "explanation": "w = ΔU − q = −150 − 50 = −200 J."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A gas in a closed steel box is heated. What is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "w = 0"
+        },
+        {
+          "label": "B",
+          "text": "ΔU = q"
+        },
+        {
+          "label": "C",
+          "text": "q = 0"
+        },
+        {
+          "label": "D",
+          "text": "ΔU = 0"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The volume cannot change, so no work is done."
+    }
+  ]
+}

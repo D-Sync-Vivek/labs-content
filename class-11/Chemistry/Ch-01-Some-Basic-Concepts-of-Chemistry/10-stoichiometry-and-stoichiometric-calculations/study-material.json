@@ -1,0 +1,26 @@
+[
+  {
+    "title": "An equation is a recipe",
+    "content": "Two slices of bread and one slice of cheese make one sandwich. A chemical equation works in the same way. 🥪\n\n$$\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$$\n\nUsing these numbers to work out amounts is called **stoichiometry**."
+  },
+  {
+    "title": "First, balance it",
+    "content": "Both sides must have the same number of each atom.\n\n$$\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\rightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$$\n\nBalance **C** first, then **H**, and leave **O** until last.\n\n⚠️ Change only the big numbers in front. Changing the small ones makes a different substance!"
+  },
+  {
+    "title": "What the numbers mean",
+    "content": "For 2H₂ + O₂ → 2H₂O:\n\n| | H₂ | O₂ | H₂O |\n|---|---|---|---|\n| **Molecules** | 2 | 1 | 2 |\n| **Moles** | 2 | 1 | 2 |\n| **Mass** | 4 g | 32 g | 36 g |\n\nThe numbers give a ratio of **moles**, not of grams."
+  },
+  {
+    "title": "Three steps that solve everything",
+    "content": "1. **Mass → moles** (divide by the molar mass)\n2. **Moles → moles** (use the ratio in the equation)\n3. **Moles → what you want** (mass or volume)\n\n**Example:** 48.6 g of Mg is burned. How much MgO forms?\n\n2Mg + O₂ → 2MgO\n\n48.6 ÷ 24.3 = 2 mol Mg, giving 2 mol MgO. Then 2 × 40.3 = **80.6 g**."
+  },
+  {
+    "title": "An airbag by numbers",
+    "content": "An airbag needs 60 L of nitrogen in the blink of an eye. How much sodium azide goes in? 🚗\n\n$$2\\text{NaN}_3 \\rightarrow 2\\text{Na} + 3\\text{N}_2$$\n\n| Step | Calculation | Result |\n|---|---|---|\n| Litres → moles of N₂ | 60 ÷ 24.8 | 2.42 mol |\n| Use the ratio 2 : 3 | 2.42 × 2 ÷ 3 | 1.61 mol NaN₃ |\n| Moles → grams | 1.61 × 65.0 | **105 g** |\n\n(One mole of gas takes 24.8 L at 25 °C and 1 bar.)\n\nThis time we worked **backwards**: from the product to the reactant. The equation works in both directions."
+  },
+  {
+    "title": "Using the missing mass",
+    "content": "Heat limestone and it loses carbon dioxide:\n\n$$\\text{CaCO}_3 \\rightarrow \\text{CaO} + \\text{CO}_2$$\n\n100 g of pure CaCO₃ loses **44 g**. If 100 g of a rock loses only 22 g, just half of it was CaCO₃. That's a purity test! 🪨\n\nFor gases, one mole fills about **24.8 L** at 25 °C and 1 bar.\n\n**In the lab:** fill the 35 L airbag with your first try, then find out which limestone is the purest."
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which gas forms when water drips on calcium carbide?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrogen"
+        },
+        {
+          "label": "B",
+          "text": "Ethyne"
+        },
+        {
+          "label": "C",
+          "text": "Methane"
+        },
+        {
+          "label": "D",
+          "text": "Ethene"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "CaC₂ + 2 H₂O → C₂H₂ + Ca(OH)₂"
+    },
+    {
+      "type": "single_choice",
+      "question": "Which reagent turns but-2-yne into trans-but-2-ene?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sodium in liquid ammonia"
+        },
+        {
+          "label": "B",
+          "text": "H₂ with Lindlar catalyst"
+        },
+        {
+          "label": "C",
+          "text": "H₂ with nickel"
+        },
+        {
+          "label": "D",
+          "text": "HBr"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Lindlar gives cis, nickel goes on to butane."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which substance gives a white solid with silver nitrate in ammonia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "But-2-yne"
+        },
+        {
+          "label": "B",
+          "text": "Propyne"
+        },
+        {
+          "label": "C",
+          "text": "Ethane"
+        },
+        {
+          "label": "D",
+          "text": "Ethene"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It has an H directly on the triple bond."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for ethyne?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has two π bonds"
+        },
+        {
+          "label": "B",
+          "text": "It is a stronger acid than water"
+        },
+        {
+          "label": "C",
+          "text": "The carbon is sp²"
+        },
+        {
+          "label": "D",
+          "text": "The molecule is linear"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "sp carbon, 180°, one σ and two π bonds."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about adding to alkynes are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water gives a compound with C=O"
+        },
+        {
+          "label": "B",
+          "text": "Two moles of HBr can add"
+        },
+        {
+          "label": "C",
+          "text": "Ethyne and water give benzene"
+        },
+        {
+          "label": "D",
+          "text": "Only one mole of H₂ can add"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Each π bond can take one partner."
+    },
+    {
+      "type": "true_false",
+      "question": "The C≡C bond is shorter than the C=C bond.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "120 pm against 134 pm."
+    },
+    {
+      "type": "true_false",
+      "question": "Hydration of propyne gives propanal.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It gives propanone. OH goes to the middle carbon."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Three molecules of ethyne in a red hot iron tube give ______.",
+      "correct_answer": [
+        "benzene"
+      ],
+      "marks": 1,
+      "explanation": "3 C₂H₂ → C₆H₆ at 873 K."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many moles of ethyne come from 128 g of pure CaC₂ (64 g/mol)?",
+      "correct_answer": [
+        "2 mol"
+      ],
+      "marks": 1,
+      "explanation": "128 ÷ 64 = 2, and one carbide gives one ethyne."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is ethyne more acidic than ethene?",
+      "correct_answer": [
+        "Its sp carbon has 50 % s character and holds the electrons closer."
+      ],
+      "marks": 1,
+      "explanation": "The minus charge left behind is then more stable than on an sp² carbon."
+    }
+  ]
+}

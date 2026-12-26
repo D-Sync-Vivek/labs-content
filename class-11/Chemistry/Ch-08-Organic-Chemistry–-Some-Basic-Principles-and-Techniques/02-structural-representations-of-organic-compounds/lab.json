@@ -1,0 +1,30 @@
+{
+  "slug": "structural-representations-of-organic-compounds-c11",
+  "title": "Structural representations of organic compounds",
+  "description": "Draw one molecule in three ways, read bond-line drawings and turn a model until it fits a wedge drawing.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 2,
+    "topic": "Structural representations of organic compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Formula Artist",
+    "description": "Can read and draw organic molecules in three ways.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the hydrogen atoms a drawing hides",
+    "Read the formula of six bond-line drawings",
+    "Turn a model until the wedges fit",
+    "Solve five problems about drawings"
+  ]
+}

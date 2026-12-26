@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many particles are in one mole?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.66 × 10⁻²⁴"
+        },
+        {
+          "label": "B",
+          "text": "6.022 × 10²³"
+        },
+        {
+          "label": "C",
+          "text": "3.0 × 10⁸"
+        },
+        {
+          "label": "D",
+          "text": "6.022 × 10²²"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "This is the Avogadro number."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many moles are in 36 g of water? (M = 18 g/mol)",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5"
+        },
+        {
+          "label": "B",
+          "text": "18"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "648"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "n = m ÷ M = 36 ÷ 18 = 2 mol."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the mass of 0.5 mol of CaCO₃? (M = 100 g/mol)",
+      "options": [
+        {
+          "label": "A",
+          "text": "50 g"
+        },
+        {
+          "label": "B",
+          "text": "100 g"
+        },
+        {
+          "label": "C",
+          "text": "200 g"
+        },
+        {
+          "label": "D",
+          "text": "0.5 g"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "m = n × M = 0.5 × 100 = 50 g."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which has the most atoms?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 mol of CO₂"
+        },
+        {
+          "label": "B",
+          "text": "1 mol of He"
+        },
+        {
+          "label": "C",
+          "text": "1 mol of O₂"
+        },
+        {
+          "label": "D",
+          "text": "1 mol of Fe"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Each CO₂ molecule has 3 atoms, so 1 mol has 3 mol of atoms."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which contain one mole of molecules? (H = 1, C = 12, O = 16)",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 g of H₂"
+        },
+        {
+          "label": "B",
+          "text": "44 g of carbon dioxide"
+        },
+        {
+          "label": "C",
+          "text": "16 g of O₂"
+        },
+        {
+          "label": "D",
+          "text": "18 g of water"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "O₂ needs 32 g and H₂ needs 2 g for one mole."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "One mole of helium and one mole of CO₂ at the same temperature and pressure have the same",
+      "options": [
+        {
+          "label": "A",
+          "text": "number of molecules or free atoms"
+        },
+        {
+          "label": "B",
+          "text": "volume"
+        },
+        {
+          "label": "C",
+          "text": "density"
+        },
+        {
+          "label": "D",
+          "text": "mass"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Avogadro’s law fixes the volume. The masses are 4 g and 44 g."
+    },
+    {
+      "type": "true_false",
+      "question": "One mole of carbon and one mole of iron have the same mass.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They have the same number of atoms, but iron atoms are heavier."
+    },
+    {
+      "type": "true_false",
+      "question": "At 0 °C and 1 bar, one mole of an ideal gas fills 22.7 L.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "At 1 atm the volume is 22.4 L."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The mass of one mole of a substance is called its ______ mass.",
+      "correct_answer": [
+        "molar"
+      ],
+      "marks": 1,
+      "explanation": "Its unit is g/mol."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many moles of oxygen atoms are in 1 mole of H₂SO₄? (number)",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "Each formula unit has 4 oxygen atoms."
+    }
+  ]
+}

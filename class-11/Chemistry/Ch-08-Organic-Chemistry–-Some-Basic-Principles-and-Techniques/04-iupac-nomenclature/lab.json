@@ -1,0 +1,30 @@
+{
+  "slug": "iupac-nomenclature-c11",
+  "title": "IUPAC nomenclature",
+  "description": "Find the longest chain, build molecules from their names and decide which group gives the ending.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 4,
+    "topic": "IUPAC nomenclature"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Name Giver",
+    "description": "Can name organic compounds by the IUPAC rules.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the longest chain and number it",
+    "Build molecules from their names",
+    "Choose the group that gives the ending",
+    "Solve five naming problems"
+  ]
+}

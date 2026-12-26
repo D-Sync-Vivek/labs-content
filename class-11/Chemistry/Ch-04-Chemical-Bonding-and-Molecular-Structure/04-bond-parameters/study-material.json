@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Four numbers for one bond",
+    "content": "Every covalent bond has an \"identity card\" with four entries. 🪪\n\n- **Bond length**: distance between the two centres\n- **Bond angle**: angle between two bonds at one atom\n- **Bond enthalpy**: energy to break the bond\n- **Bond order**: number of shared pairs\n\nIf you know these numbers, you can predict how a molecule looks and how it reacts."
+  },
+  {
+    "title": "Bond length",
+    "content": "Two atoms attract each other, until they come too close and push apart. The best distance has the **lowest energy**. That is the **bond length**.\n\nYou can estimate it from the covalent radii:\n\n$$R = r_A + r_B$$\n\n**Example:** carbon 77 pm, chlorine 99 pm. C–Cl = 77 + 99 = **176 pm**.\n\n1 pm is 10⁻¹² m. A row of 6 million C–Cl bonds would be about 1 mm long! 🤏"
+  },
+  {
+    "title": "Bond enthalpy",
+    "content": "**Bond enthalpy** is the energy needed to break **1 mole** of bonds of one kind in a gas.\n\nIn water the first O–H bond costs 502 kJ/mol, the second only 427. So we use the **mean** value:\n\n$$\\frac{502 + 427}{2} = 464.5\\ \\text{kJ mol}^{-1}$$\n\nN≡N has 946 kJ/mol. That is why the nitrogen in the air hardly reacts, and why making fertiliser is hard work."
+  },
+  {
+    "title": "Bond order",
+    "content": "Bond order is the number of **shared pairs**. More pairs pull the atoms closer and hold them harder.\n\n| Bond | Order | Length in pm | Enthalpy in kJ/mol |\n|---|---|---|---|\n| C–C | 1 | 154 | 348 |\n| C=C | 2 | 134 | 614 |\n| C≡C | 3 | 120 | 839 |\n\nSurprise: C=C is **not** twice as strong as C–C. The second pair helps less than the first.\n\nMolecules with the same number of electrons, like N₂ and CO, have the same bond order: 3."
+  },
+  {
+    "title": "Bond angle",
+    "content": "The bond angle tells us about the **shape**.\n\n- CO₂: 180°, a straight line\n- BF₃: 120°, flat\n- CH₄: 109.5°, a tetrahedron\n- NH₃: 107°, one lone pair\n- H₂O: 104.5°, two lone pairs\n\nLone pairs need more space, so they squeeze the bonds together. 🫂"
+  },
+  {
+    "title": "How do we know?",
+    "content": "Nobody can hold a ruler to a molecule. Scientists use light and X-rays:\n\n- **Spectra** show how a molecule turns and vibrates. This gives length and angle.\n- **X-ray diffraction** shows where the atoms sit in a crystal.\n- **Electron diffraction** works for gases.\n\nThe atoms always vibrate, so the bond length is an **average**.\n\n**In the lab:** let two atoms settle, break bonds with light pulses and measure five angles with a protractor."
+  }
+]

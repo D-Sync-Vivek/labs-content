@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A detective story",
+    "content": "Around 1800 chemists had a pile of elements and no plan. Then clues began to appear, one after another. 🕵️\n\n| Year | Who | Idea |\n|---|---|---|\n| 1829 | Döbereiner | triads: groups of three |\n| 1862 | de Chancourtois | elements on a spiral round a cylinder |\n| 1865 | Newlands | law of octaves |\n| 1868 | Lothar Meyer | periodic curves |\n| 1869 | Mendeleev | table with gaps |"
+  },
+  {
+    "title": "Döbereiner’s triads",
+    "content": "Johann Döbereiner noticed groups of **three** similar elements. The middle atomic weight was about the **average** of the other two.\n\n**Example, Li – Na – K:**\n$$\\frac{7 + 39}{2} = 23 \\quad \\text{(Na has 23)}$$\n\n**Example, Cl – Br – I:**\n$$\\frac{35.5 + 127}{2} = 81.25 \\quad \\text{(Br has 80)}$$\n\nBut it worked for only a few groups, so most people thought it was a coincidence."
+  },
+  {
+    "title": "Newlands and the music of elements",
+    "content": "John Newlands put the elements in order of **atomic weight**. Then he saw that every **eighth** element was similar to the first, like the eighth note in music. 🎵\n\nLi, Be, B, C, N, O, F, **Na**: lithium and sodium are twins!\n\nThe rule worked only up to **calcium**. People laughed at him. Later the Royal Society gave him the Davy Medal for his idea."
+  },
+  {
+    "title": "Meyer’s ups and downs",
+    "content": "Lothar Meyer plotted physical properties against atomic weight. One of them was the volume of one mole:\n\n$$V = \\frac{\\text{molar mass}}{\\text{density}}$$\n\n**Sodium:** $\\dfrac{23.0}{0.97} = 23.7\\ \\text{cm}^3$. **Iron:** $\\dfrac{55.8}{7.87} = 7.1\\ \\text{cm}^3$.\n\nThe curve rises and falls again and again. On **every** peak stands an alkali metal. A property that returns at regular steps is called **periodic**."
+  },
+  {
+    "title": "Mendeleev’s brave idea",
+    "content": "Dmitri Mendeleev stated the **periodic law**: *the properties of the elements are a periodic function of their atomic weights.*\n\nHe did two brave things:\n1. He left **gaps** for unknown elements and even described them.\n2. He placed **iodine after tellurium**, although its weight is smaller, because it behaves like bromine.\n\n| Property | Eka-silicon, predicted | Germanium, found 1886 |\n|---|---|---|\n| Atomic weight | 72 | 72.6 |\n| Density in g/cm³ | 5.5 | 5.36 |\n| Oxide | EO₂ | GeO₂ |\n| Chloride | ECl₄ | GeCl₄ |"
+  },
+  {
+    "title": "What was still missing?",
+    "content": "Mendeleev’s table was a triumph, but some questions stayed open. Why did some pairs, like tellurium and iodine, stand in the \"wrong\" order of weight? Where do isotopes belong? Why do the properties repeat at all?\n\nThe answers came with the **atomic number**, in your next topic.\n\n**In the lab:** it is 1871 and one place in the table is empty. Predict the weight, the density and the oxide of the unknown element. Can you beat Mendeleev?"
+  }
+]

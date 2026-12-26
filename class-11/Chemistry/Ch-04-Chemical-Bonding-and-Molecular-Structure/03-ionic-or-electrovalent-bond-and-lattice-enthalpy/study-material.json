@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Opposites attract",
+    "content": "Sodium gives one electron away. Chlorine takes it. Now there are two ions with opposite charges, and they pull each other from **all sides**. 🧲\n\nThis pull is the **ionic bond** (also called electrovalent bond).\n\nA crystal of salt has no single NaCl molecules. Every Na⁺ has **6** Cl⁻ neighbours, and every Cl⁻ has **6** Na⁺ neighbours. The pattern repeats millions of times in every direction."
+  },
+  {
+    "title": "When does it form easily?",
+    "content": "Three things help an ionic bond:\n\n- **Low ionisation enthalpy** of the metal: the electron leaves cheaply.\n- **Very negative electron gain enthalpy** of the non-metal: it likes to take the electron.\n- **Large lattice enthalpy**: the crystal gives back a lot of energy.\n\nThat is why metals of groups 1 and 2 and non-metals of groups 16 and 17 make so many salts."
+  },
+  {
+    "title": "Lattice enthalpy",
+    "content": "**Lattice enthalpy** is the energy needed to split **1 mole** of a solid ionic compound completely into **gas ions**.\n\n$$\\text{NaCl(s)} \\rightarrow \\text{Na}^+\\text{(g)} + \\text{Cl}^-\\text{(g)} \\qquad \\Delta H = +788\\ \\text{kJ mol}^{-1}$$\n\nWhen the crystal **forms** from gas ions, the same energy is **given out**.\n\nThat is a lot: 58.5 g of salt would need 788 kJ. A strong electric kettle of 2 kW needs more than 6 minutes for that! ⚡"
+  },
+  {
+    "title": "The Born–Haber cycle",
+    "content": "Nobody can measure lattice enthalpy directly. So we go round in a circle (Hess's law):\n\n| Step for NaCl | kJ/mol |\n|---|---|\n| Na(s) → Na(g) | +108.4 |\n| ½ Cl₂(g) → Cl(g) | +121 |\n| Na(g) → Na⁺(g) + e⁻ | +496 |\n| Cl(g) + e⁻ → Cl⁻(g) | −348.6 |\n| Formation of NaCl(s) | −411.2 |\n\n$$U = 108.4 + 121 + 496 - 348.6 + 411.2 = 788\\ \\text{kJ mol}^{-1}$$"
+  },
+  {
+    "title": "Charge and size",
+    "content": "Two things make a lattice strong:\n\n1. **Large charges.** Mg²⁺ and O²⁻ pull about four times as hard as Na⁺ and F⁻ at the same distance.\n2. **Small ions.** They come closer together.\n\n**Example:** NaF 926, NaCl 788, NaBr 747 kJ/mol. The anion grows, so the lattice becomes weaker.\n\nMgO has 3791 kJ/mol and melts only at about 2825 °C. Furnace walls are made of it! 🔥"
+  },
+  {
+    "title": "Why not NaCl₂?",
+    "content": "Could sodium give **two** electrons and make NaCl₂? The second electron comes from a full inner shell and costs **4562 kJ/mol**. No lattice can pay that.\n\nMagnesium is different. Its two outer electrons cost 738 + 1451 = 2189 kJ/mol, and the lattice of MgCl₂ gives back about 2526 kJ/mol.\n\nSo the octet alone does not decide. The **energy sum** decides.\n\n**In the lab:** close the cycle for four salts, melt two crystals side by side and find out why some compounds do not exist."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "daltons-atomic-theory-c11",
+  "title": "Dalton’s atomic theory",
+  "description": "Let molecules react and count the atoms, find compounds with whole-number ratios, and test which of Dalton’s ideas are still true.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 6,
+    "topic": "Dalton’s atomic theory"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Atom Builder",
+    "description": "Can use Dalton’s theory to explain why mass is conserved and why atoms join in whole numbers.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "React molecules and count atoms before and after",
+    "Join two elements in different whole numbers",
+    "Vote on four of Dalton’s ideas and test them",
+    "Solve five problems with whole atoms"
+  ]
+}

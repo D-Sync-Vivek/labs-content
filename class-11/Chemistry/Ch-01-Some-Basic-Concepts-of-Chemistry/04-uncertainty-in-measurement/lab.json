@@ -1,0 +1,30 @@
+{
+  "slug": "uncertainty-in-measurement-c11",
+  "title": "Uncertainty in measurement",
+  "description": "Read a scale without parallax, tell accurate from precise with four balances, and give an area the right number of significant figures.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 4,
+    "topic": "Uncertainty in measurement"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sharp Reader",
+    "description": "Can read a scale, judge accuracy and precision, and use significant figures.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Read a liquid level at eye height",
+    "Weigh five times on four balances and judge them",
+    "Keep only the digits that your tools can show",
+    "Correct five notebooks"
+  ]
+}

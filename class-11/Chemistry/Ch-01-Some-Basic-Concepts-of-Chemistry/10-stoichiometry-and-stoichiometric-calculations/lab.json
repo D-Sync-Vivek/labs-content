@@ -1,0 +1,30 @@
+{
+  "slug": "stoichiometry-and-stoichiometric-calculations-c11",
+  "title": "Stoichiometry and stoichiometric calculations",
+  "description": "Use balanced equations to predict a gas volume, find the mass that fills an airbag, and calculate the purity of limestone from its mass loss.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 10,
+    "topic": "Stoichiometry and stoichiometric calculations"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Reaction Planner",
+    "description": "Can use a balanced equation to predict masses and gas volumes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict and measure the hydrogen from a metal",
+    "Find the mass that fills an airbag",
+    "Calculate the purity of three limestones",
+    "Plan five reactions with equations"
+  ]
+}

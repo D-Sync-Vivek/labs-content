@@ -1,0 +1,30 @@
+{
+  "slug": "relation-between-k-q-and-gibbs-energy-c11",
+  "title": "Relation between K, Q and Gibbs energy",
+  "description": "Push a reaction with a small Q, pull it with ATP and follow K when the temperature changes.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 6,
+    "topic": "Relation between K, Q and Gibbs energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Energy and Balance",
+    "description": "Can connect K, Q and the Gibbs energy.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the Q that makes a reaction run",
+    "Pull a weak reaction with ATP",
+    "Follow K from 280 to 900 K",
+    "Solve five problems with K, Q and ΔG"
+  ]
+}

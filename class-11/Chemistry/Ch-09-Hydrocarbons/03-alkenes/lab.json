@@ -1,0 +1,31 @@
+{
+  "slug": "alkenes-c11",
+  "title": "Alkenes and Markovnikov's rule",
+  "description": "Compare cis and trans forms, use Markovnikov's rule and the peroxide effect, make ethene and cut double bonds with ozone.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 9,
+    "chapter": "Hydrocarbons",
+    "topicNo": 3,
+    "topic": "Alkenes and Markovnikov's rule"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Double Bond Boss",
+    "description": "Knows where every atom goes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare cis and trans forms",
+    "Predict the products of adding HX",
+    "Make ethene at the right temperature",
+    "Solve four cases with ozone",
+    "Solve five problems about alkenes"
+  ]
+}

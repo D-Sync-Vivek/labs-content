@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "To which block does the element with configuration [Ar] 3d⁶ 4s² belong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "p block"
+        },
+        {
+          "label": "B",
+          "text": "f block"
+        },
+        {
+          "label": "C",
+          "text": "d block"
+        },
+        {
+          "label": "D",
+          "text": "s block"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The 3d subshell is being filled. It is iron."
+    },
+    {
+      "type": "single_choice",
+      "question": "An atom ends in 4s² 4p³ after a full 3d¹⁰. What is its group?",
+      "options": [
+        {
+          "label": "A",
+          "text": "15"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "13"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "12 + 3 = 15. It is arsenic."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are typical properties of d-block elements?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are all gases"
+        },
+        {
+          "label": "B",
+          "text": "They show several oxidation states"
+        },
+        {
+          "label": "C",
+          "text": "They never form ions"
+        },
+        {
+          "label": "D",
+          "text": "They often form coloured ions"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Many of them are also good catalysts."
+    },
+    {
+      "type": "true_false",
+      "question": "Helium is placed in group 18 although its configuration is 1s².",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its only shell is full, so it behaves like the other noble gases."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The elements of the s block and p block together are called ______ elements.",
+      "correct_answer": [
+        "representative"
+      ],
+      "marks": 1,
+      "explanation": "They are also called main group elements."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is a solution of Zn²⁺ colourless?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has no electrons"
+        },
+        {
+          "label": "B",
+          "text": "Zinc is a non-metal"
+        },
+        {
+          "label": "C",
+          "text": "It has one 3d electron"
+        },
+        {
+          "label": "D",
+          "text": "Its 3d subshell is full"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Zn²⁺ is 3d¹⁰. Colour needs a partly filled d subshell."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these elements are metalloids?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper"
+        },
+        {
+          "label": "B",
+          "text": "Silicon"
+        },
+        {
+          "label": "C",
+          "text": "Sulphur"
+        },
+        {
+          "label": "D",
+          "text": "Germanium"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They lie on the zigzag border and are semiconductors."
+    },
+    {
+      "type": "true_false",
+      "question": "The lanthanoids and actinoids belong to the d block.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They belong to the f block. They are called inner transition elements."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which group has the element with the outer configuration 3d⁸ 4s²?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "8 + 2 = 10. It is nickel."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many columns does the p block have?",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "A p subshell holds 6 electrons: groups 13 to 18."
+    }
+  ]
+}

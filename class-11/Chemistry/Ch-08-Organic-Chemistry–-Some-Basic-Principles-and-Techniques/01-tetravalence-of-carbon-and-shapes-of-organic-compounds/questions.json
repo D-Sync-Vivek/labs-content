@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many bonds does carbon make in stable compounds?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It shares its 4 outer electrons."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the hybrid of carbon in CO₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No hybrid"
+        },
+        {
+          "label": "B",
+          "text": "sp³"
+        },
+        {
+          "label": "C",
+          "text": "sp²"
+        },
+        {
+          "label": "D",
+          "text": "sp"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Two groups round carbon."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the angle in methane?",
+      "options": [
+        {
+          "label": "A",
+          "text": "180°"
+        },
+        {
+          "label": "B",
+          "text": "120°"
+        },
+        {
+          "label": "C",
+          "text": "90°"
+        },
+        {
+          "label": "D",
+          "text": "109.5°"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Four groups make a tetrahedron."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which molecules are flat round their carbon atoms?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethene"
+        },
+        {
+          "label": "B",
+          "text": "Methane"
+        },
+        {
+          "label": "C",
+          "text": "Benzene"
+        },
+        {
+          "label": "D",
+          "text": "Ethane"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "sp² carbon is flat."
+    },
+    {
+      "type": "true_false",
+      "question": "A triple bond has one σ bond and two π bonds.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The first line is σ, the others are π."
+    },
+    {
+      "type": "true_false",
+      "question": "The carbon to carbon bond in ethyne is longer than in ethane.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "120 pm against 154 pm."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The power of carbon atoms to join to long chains is called ______.",
+      "correct_answer": [
+        "catenation"
+      ],
+      "marks": 1,
+      "explanation": "It is the reason for so many compounds."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many σ bonds has ethene, CH₂=CH₂?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "4 C–H and 1 C–C."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many π bonds has CH₂=CH–C≡CH?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "1 in the double and 2 in the triple bond."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for an sp carbon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has 50 % s character"
+        },
+        {
+          "label": "B",
+          "text": "It has two groups round it"
+        },
+        {
+          "label": "C",
+          "text": "It has a tetrahedral shape"
+        },
+        {
+          "label": "D",
+          "text": "It makes only two bonds in total"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It still makes four bonds in total."
+    }
+  ]
+}

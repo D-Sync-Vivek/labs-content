@@ -1,0 +1,30 @@
+{
+  "slug": "why-classify-elements-c11",
+  "title": "Why classify elements",
+  "description": "Search a store of elements with and without order, test metals and non-metals, and predict a missing element from its family.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 3,
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topicNo": 1,
+    "topic": "Why classify elements"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Order Finder",
+    "description": "Can explain why elements are classified and use a family to predict a missing member.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Search for one element in a mixed and in a sorted store",
+    "Test six samples in a circuit and with a hammer",
+    "Predict the temperature of a missing family member",
+    "Solve five problems with a good order"
+  ]
+}

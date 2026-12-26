@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2-Ethylpropane"
+        },
+        {
+          "label": "B",
+          "text": "Pentane"
+        },
+        {
+          "label": "C",
+          "text": "2-Methylbutane"
+        },
+        {
+          "label": "D",
+          "text": "3-Methylbutane"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Chain of 4, CH₃ on carbon 2."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which ending has a ketone?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-oic acid"
+        },
+        {
+          "label": "B",
+          "text": "-al"
+        },
+        {
+          "label": "C",
+          "text": "-one"
+        },
+        {
+          "label": "D",
+          "text": "-ol"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Propanone is an example."
+    },
+    {
+      "type": "single_choice",
+      "question": "A molecule has –OH and –COOH. What is it called?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An ether"
+        },
+        {
+          "label": "B",
+          "text": "An oxo alcohol"
+        },
+        {
+          "label": "C",
+          "text": "An alcohol with an acid ending -ol"
+        },
+        {
+          "label": "D",
+          "text": "A hydroxy acid"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "COOH is the boss, OH becomes hydroxy."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which groups are never the ending of a name?",
+      "options": [
+        {
+          "label": "A",
+          "text": "–CHO"
+        },
+        {
+          "label": "B",
+          "text": "–OH"
+        },
+        {
+          "label": "C",
+          "text": "–Cl"
+        },
+        {
+          "label": "D",
+          "text": "–NO₂"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Halogens and nitro are always in front."
+    },
+    {
+      "type": "true_false",
+      "question": "The longest chain may run round a corner of the drawing.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Count the carbon atoms, not the straight line."
+    },
+    {
+      "type": "true_false",
+      "question": "Methyl comes before ethyl in a name.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "ABC order: ethyl first."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Three equal side chains get the word ______ in front.",
+      "correct_answer": [
+        "tri"
+      ],
+      "marks": 1,
+      "explanation": "As in 2,2,4-trimethylpentane."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many carbon atoms has 2,3-dimethylpentane in total?",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "Five in the chain and two methyl groups: 5 + 2 = 7."
+    },
+    {
+      "type": "short_answer",
+      "question": "OH sits on carbon 4 of a chain of 5. Which number does it get in the name?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "Count from the other end: pentan-2-ol."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which names are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2-Chloropropane"
+        },
+        {
+          "label": "B",
+          "text": "Butan-3-ol"
+        },
+        {
+          "label": "C",
+          "text": "3-Chloropropane"
+        },
+        {
+          "label": "D",
+          "text": "Butan-2-ol"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The lower number must be used."
+    }
+  ]
+}

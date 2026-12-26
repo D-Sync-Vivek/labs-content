@@ -1,0 +1,30 @@
+{
+  "slug": "applications-of-equilibrium-constants-c11",
+  "title": "Applications of equilibrium constants",
+  "description": "Move K over twelve powers of ten, send Q towards K and find the amounts at equilibrium.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 5,
+    "topic": "Applications of equilibrium constants"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Equilibrium Planner",
+    "description": "Can use K to tell how far, which way and how much.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "See how K decides the mixture",
+    "Predict the direction with Q and K",
+    "Find x with a start, change and end table",
+    "Solve five problems with K"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A shield for the pH",
+    "content": "One drop of acid can throw the pH of water from 7 to 3. But your blood gets acids all day and stays at 7.4! 🛡️\n\nThe secret is a **buffer**: a solution that keeps its pH nearly constant.\n\n| 10 mmol HCl into 1 L | pH before | pH after |\n|---|---|---|\n| Water | 7.0 | 2.0 |\n| Acetate buffer | 4.74 | 4.65 |"
+  },
+  {
+    "title": "How it works",
+    "content": "A buffer has **two partners**:\n\n- a weak **acid** HA: it catches OH⁻\n- its **base** A⁻: it catches H⁺\n\nH⁺ + CH₃COO⁻ → CH₃COOH\n\nOH⁻ + CH₃COOH → CH₃COO⁻ + H₂O\n\nStrong acid becomes weak acid, and nearly all H⁺ is hidden. 🧤\n\nOther buffers: NH₃ + NH₄Cl (basic), H₂PO₄⁻ + HPO₄²⁻ (near 7)."
+  },
+  {
+    "title": "Henderson and Hasselbalch",
+    "content": "$$pH = pK_a + \\log\\frac{[base]}{[acid]}$$\n\n| base ÷ acid | pH |\n|---|---|\n| 0.1 | pKa − 1 |\n| 1 | pKa |\n| 10 | pKa + 1 |\n\n**Example:** 0.2 mol acetate and 0.1 mol acetic acid, pKa 4.74\n\npH = 4.74 + log 2 = 4.74 + 0.30 = **5.04** ✅\n\nOnly the **ratio** counts. So diluting with water does not change the pH."
+  },
+  {
+    "title": "Order a buffer",
+    "content": "You need pH 7.4. What do you do?\n\n1. Choose a pair with a **pKa near 7.4**: phosphate, 7.20\n2. log(ratio) = 7.4 − 7.2 = 0.2 → ratio = **1.6**\n3. In 100 mL: 39 mL acid part, 61 mL base part 🧪\n\nWith acetic acid (4.74) you would need the ratio 460. One partner is then nearly missing, and the shield is weak.\n\n**Good range: pKa ± 1.**"
+  },
+  {
+    "title": "Every buffer has a limit",
+    "content": "The buffer has 20 mmol acetate. You add 25 mmol HCl.\n\n- 20 mmol H⁺ are caught\n- **5 mmol are left** → pH 2.3 💥\n\nThe buffer is broken.\n\nThe amount a buffer can take is called **capacity**. More of both partners → more capacity.\n\n**Example:** 100 mmol of each, 10 mmol HCl: 90 acetate and 110 acid. pH = 4.74 + log(90 ÷ 110) = **4.65**. Hardly a change!"
+  },
+  {
+    "title": "The buffer in your blood",
+    "content": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻\n\nBlood must stay between **7.35 and 7.45**. When you run, muscles give lactic acid. HCO₃⁻ catches the H⁺, CO₂ forms, and you **breathe it out**. That is why you breathe so hard after a race! 🏃\n\nToo much breathing without sport → too little CO₂ → pH too high → you feel dizzy.\n\n**In the lab:** compare water with a buffer, mix three ordered buffers, and keep the blood of a runner safe."
+  }
+]

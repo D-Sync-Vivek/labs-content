@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How does a σ bond form?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Orbitals overlap side by side"
+        },
+        {
+          "label": "B",
+          "text": "One atom gives an electron away"
+        },
+        {
+          "label": "C",
+          "text": "Two lone pairs meet"
+        },
+        {
+          "label": "D",
+          "text": "Orbitals overlap head-on along the axis"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The cloud lies on the line between the nuclei."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many σ and π bonds does N₂ have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 σ and 2 π"
+        },
+        {
+          "label": "B",
+          "text": "3 π"
+        },
+        {
+          "label": "C",
+          "text": "2 σ and 1 π"
+        },
+        {
+          "label": "D",
+          "text": "3 σ"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The first bond is σ, the other two are π."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why can the two ends of ethene not turn freely?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The σ bond would break"
+        },
+        {
+          "label": "B",
+          "text": "Hydrogen atoms are too large"
+        },
+        {
+          "label": "C",
+          "text": "The π bond would break"
+        },
+        {
+          "label": "D",
+          "text": "The C atoms are too heavy"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The p orbitals must stay side by side."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about a π bond are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is weaker than a σ bond"
+        },
+        {
+          "label": "B",
+          "text": "It can exist without a σ bond"
+        },
+        {
+          "label": "C",
+          "text": "It lies above and below the axis"
+        },
+        {
+          "label": "D",
+          "text": "It forms by head-on overlap"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A π bond always comes with a σ bond."
+    },
+    {
+      "type": "true_false",
+      "question": "Overlap of orbitals with opposite signs gives a strong bond.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The waves cancel and the atoms repel."
+    },
+    {
+      "type": "true_false",
+      "question": "More overlap makes a stronger bond.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "More electron cloud lies between the nuclei."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A double bond consists of one σ bond and one ______ bond.",
+      "correct_answer": [
+        "π"
+      ],
+      "marks": 1,
+      "explanation": "Only the first bond is σ."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many σ bonds are there in C₂H₄?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "Four C–H and one C–C."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many π bonds are there in CO₂?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "Two double bonds with one π each."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which molecules have at least one π bond?",
+      "options": [
+        {
+          "label": "A",
+          "text": "O₂"
+        },
+        {
+          "label": "B",
+          "text": "C₂H₂"
+        },
+        {
+          "label": "C",
+          "text": "CH₄"
+        },
+        {
+          "label": "D",
+          "text": "H₂"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "O₂ has a double and C₂H₂ a triple bond."
+    }
+  ]
+}

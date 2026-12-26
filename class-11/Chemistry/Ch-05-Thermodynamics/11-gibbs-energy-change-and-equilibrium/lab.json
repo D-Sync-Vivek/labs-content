@@ -1,0 +1,30 @@
+{
+  "slug": "gibbs-energy-change-and-equilibrium-c11",
+  "title": "Gibbs energy change and equilibrium",
+  "description": "Follow the Gibbs energy of a mixture to its lowest point, connect ΔG° with K and compare Q with K in a brown gas.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 11,
+    "topic": "Gibbs energy change and equilibrium"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Balance Finder",
+    "description": "Can connect the Gibbs energy with the equilibrium constant.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the lowest Gibbs energy of a mixture",
+    "Find the energy step that makes K ten times larger",
+    "Predict the colour of the brown gas with Q and K",
+    "Solve five problems about ΔG° and K"
+  ]
+}

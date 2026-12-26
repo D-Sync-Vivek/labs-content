@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is Kp of CaCO₃(s) ⇌ CaO(s) + CO₂(g)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "p(CO₂)"
+        },
+        {
+          "label": "B",
+          "text": "1 ÷ p(CO₂)"
+        },
+        {
+          "label": "C",
+          "text": "p(CaO) × p(CO₂)"
+        },
+        {
+          "label": "D",
+          "text": "p(CO₂) ÷ p(CaCO₃)"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Pure solids are left out."
+    },
+    {
+      "type": "single_choice",
+      "question": "You put more limestone into a closed kiln at the same temperature. There was some stone left before. What does the pressure do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It falls"
+        },
+        {
+          "label": "B",
+          "text": "It becomes zero"
+        },
+        {
+          "label": "C",
+          "text": "It doubles"
+        },
+        {
+          "label": "D",
+          "text": "It stays the same"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Kp = p(CO₂) depends only on temperature."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is Δn for N₂O₄(g) ⇌ 2 NO₂(g)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "+2"
+        },
+        {
+          "label": "C",
+          "text": "+1"
+        },
+        {
+          "label": "D",
+          "text": "−1"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "2 − 1 = +1."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which equilibria are heterogeneous?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂(g) + I₂(g) ⇌ 2 HI(g)"
+        },
+        {
+          "label": "B",
+          "text": "Ni(s) + 4 CO(g) ⇌ Ni(CO)₄(g)"
+        },
+        {
+          "label": "C",
+          "text": "H₂O(l) ⇌ H₂O(g)"
+        },
+        {
+          "label": "D",
+          "text": "N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They have more than one phase."
+    },
+    {
+      "type": "true_false",
+      "question": "For H₂ + I₂ ⇌ 2 HI, Kp and Kc are equal.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Δn is 0."
+    },
+    {
+      "type": "true_false",
+      "question": "Pure solids are left out of K because they do not react.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They react, but their concentration is fixed."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An equilibrium with only one phase is called ______.",
+      "correct_answer": [
+        "homogeneous"
+      ],
+      "marks": 1,
+      "explanation": "All substances are in the same phase."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is Δn for N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)?",
+      "correct_answer": [
+        "-2"
+      ],
+      "marks": 1,
+      "explanation": "2 − 4 = −2."
+    },
+    {
+      "type": "short_answer",
+      "question": "A(s) ⇌ B(g) + C(g) has Kp = 0.25 (in bar). Only A at the start. What is the pressure of B in bar?",
+      "correct_answer": [
+        "0.5"
+      ],
+      "marks": 1,
+      "explanation": "p × p = 0.25, so p = 0.5 bar."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What stands in K of CO₂(g) + C(s) ⇌ 2 CO(g)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CO"
+        },
+        {
+          "label": "B",
+          "text": "The mass of the coal"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "CO₂"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Carbon is a pure solid."
+    }
+  ]
+}

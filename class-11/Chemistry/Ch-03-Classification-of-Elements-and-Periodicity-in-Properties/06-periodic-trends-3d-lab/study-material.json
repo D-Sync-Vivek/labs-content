@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One idea explains almost everything",
+    "content": "Two forces fight in every atom. The **nucleus pulls** the outer electrons in. The **inner electrons shield** them from this pull.\n\n- **Along a period →** more protons, same shell: the pull gets **stronger**.\n- **Down a group ↓** one more shell each time: the outer electrons are **further away**.\n\n| Property | Along a period → | Down a group ↓ |\n|---|---|---|\n| Atomic radius | falls | rises |\n| Ionisation enthalpy | rises | falls |\n| Electronegativity | rises | falls |\n| Metallic character | falls | rises |"
+  },
+  {
+    "title": "Atoms and ions: who is larger?",
+    "content": "Lithium has 3 electrons and a radius of 152 pm. Fluorine has 9 electrons, but only **64 pm**! Its 9 protons pull hard. 💪\n\n**Ions:**\n- A **cation** is smaller than its atom: Na 186 pm → Na⁺ 95 pm.\n- An **anion** is larger than its atom: F 64 pm → F⁻ 136 pm.\n\n**Isoelectronic ions** have the same number of electrons. The one with the **most protons** is the smallest:\n\nO²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺ (all have 10 electrons)"
+  },
+  {
+    "title": "Ionisation enthalpy",
+    "content": "This is the energy needed to remove the outermost electron from an isolated gas atom:\n\n$$X(g) \\rightarrow X^+(g) + e^-$$\n\nIt rises along a period, but with **two surprises** in period 2:\n\n| Li | Be | B | C | N | O | F | Ne |\n|---|---|---|---|---|---|---|---|\n| 520 | 899 | **801** | 1086 | 1402 | **1314** | 1681 | 2080 |\n\n- **B < Be:** boron loses a 2p electron, which is easier to remove than a 2s electron.\n- **O < N:** in oxygen, two electrons share one 2p orbital and repel each other.\n\nThe second ionisation enthalpy is always higher than the first."
+  },
+  {
+    "title": "Electron gain enthalpy",
+    "content": "Now **add** an electron:\n\n$$X(g) + e^- \\rightarrow X^-(g)$$\n\nIf heat is given off, the value is **negative**. Halogens have very negative values, because one electron completes their shell. Noble gases have positive values.\n\n**A famous exam question:** fluorine −328, chlorine **−349** kJ/mol. Why is chlorine more negative? Fluorine is so small that its electrons are crowded, and they push the newcomer. For the same reason, sulphur (−200) beats oxygen (−141). 🤔"
+  },
+  {
+    "title": "Electronegativity",
+    "content": "This is the power of an atom **in a compound** to attract the shared pair of electrons. It has no unit.\n\nPauling gave fluorine **4.0**, the highest value. Then come oxygen with 3.5, and nitrogen and chlorine with 3.0.\n\n**Example, HCl:** $3.0 - 2.1 = 0.9$. The pair sits closer to chlorine: a **polar** bond.\n\n**Example, NaF:** $4.0 - 0.9 = 3.1$. The difference is so large that ions form."
+  },
+  {
+    "title": "Valency and the odd second row",
+    "content": "For representative elements, the valency is the number of **outer electrons**, or **8 minus** that number.\n\n| Group | 1 | 2 | 13 | 14 | 15 | 16 | 17 |\n|---|---|---|---|---|---|---|---|\n| Valency | 1 | 2 | 3 | 4 | 3, 5 | 2, 6 | 1, 7 |\n\n**Example:** aluminium (3) and oxygen (2) give Al₂O₃.\n\n**Oxides:** on the left they are basic (Na₂O), on the right acidic (Cl₂O₇). Al₂O₃ is **amphoteric**: it reacts with both.\n\nThe first element of each group is a bit different, because it is very small and has no d orbitals. Lithium even resembles magnesium: a **diagonal relationship**.\n\n**In the lab:** give one electron to fluorine and one to chlorine. Predict which gives off more heat, and then check."
+  }
+]

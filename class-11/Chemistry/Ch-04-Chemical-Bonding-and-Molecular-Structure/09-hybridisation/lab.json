@@ -1,0 +1,30 @@
+{
+  "slug": "hybridisation-c11",
+  "title": "Hybridisation",
+  "description": "Make hybrid orbitals from s, p and d orbitals, choose the hybrid of carbon in four molecules and find out how the s share sets the angle.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 9,
+    "topic": "Hybridisation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Orbital Mixer",
+    "description": "Can find the hybridisation of an atom and predict its bond angles.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Mix s, p and d orbitals",
+    "Choose the hybrid of carbon in four molecules",
+    "Tune the s share to match five bond angles",
+    "Solve five problems about hybridisation"
+  ]
+}

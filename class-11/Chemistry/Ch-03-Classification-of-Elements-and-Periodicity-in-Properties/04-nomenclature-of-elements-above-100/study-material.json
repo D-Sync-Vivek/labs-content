@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why do we need a rule?",
+    "content": "Uranium, 92, is the heaviest element found in nature in large amounts. Heavier ones are **made** in accelerators, often only a few atoms at a time. ⚛️\n\nIn the past, two teams sometimes claimed the same element and gave it **two different names**. Element 104 was called *kurchatovium* by one side and *rutherfordium* by the other!\n\nSo **IUPAC**, the world body for chemistry, made a rule: until a discovery is proved, the element gets a **temporary name built from its atomic number**."
+  },
+  {
+    "title": "Ten roots to remember",
+    "content": "Every digit has a root:\n\n| Digit | Root | Letter |\n|---|---|---|\n| 0 | nil | n |\n| 1 | un | u |\n| 2 | bi | b |\n| 3 | tri | t |\n| 4 | quad | q |\n| 5 | pent | p |\n| 6 | hex | h |\n| 7 | sept | s |\n| 8 | oct | o |\n| 9 | enn | e |\n\nYou know many of them already: **tri**angle, **quad**rilateral, **pent**agon, **hex**agon, **oct**opus. 🐙"
+  },
+  {
+    "title": "Build a name",
+    "content": "Put the roots in the order of the digits and add **-ium**. The symbol is made of the **first letters**.\n\n**Example, Z = 114:** un + un + quad + ium = **ununquadium**, symbol **Uuq**.\n\n**Example, Z = 120:** un + bi + nil + ium = **unbinilium**, symbol **Ubn**.\n\n**Two small rules:**\n- *bi* or *tri* before *ium* loses one i: 112 is unun**bium**, not ununbiium.\n- *enn* before *nil* loses one n: 190 is un**ennil**ium."
+  },
+  {
+    "title": "From temporary to permanent",
+    "content": "When a discovery is proved, the discoverers propose a name and IUPAC approves it. The new symbol has **two** letters.\n\n| Z | Temporary | Permanent | Symbol |\n|---|---|---|---|\n| 101 | Unnilunium | Mendelevium | Md |\n| 104 | Unnilquadium | Rutherfordium | Rf |\n| 107 | Unnilseptium | Bohrium | Bh |\n| 109 | Unnilennium | Meitnerium | Mt |\n| 113 | Ununtrium | Nihonium | Nh |\n| 118 | Ununoctium | Oganesson | Og |\n\nNames may honour a scientist, a place, a mineral, a property or a figure from mythology."
+  },
+  {
+    "title": "How to make an element",
+    "content": "Shoot a fast light nucleus at a heavy one. If they join, their **protons add up**:\n\n$$Z = Z_{\\text{beam}} + Z_{\\text{target}}$$\n\n**Example:** calcium on californium: $20 + 98 = 118$, oganesson.\n\nIt sounds easy, but almost every shot fails. And the new atoms do not live long: oganesson lasts for less than **one thousandth of a second**. ⏱️"
+  },
+  {
+    "title": "Where do they sit?",
+    "content": "The new elements fill the **seventh period**. With oganesson, 118, the period is complete.\n\n- 104 to 112: d block, groups 4 to 12\n- 113 to 118: p block, groups 13 to 18\n\nTennessine ends in **-ine** like chlorine (group 17). Oganesson ends in **-on** like neon (group 18).\n\nElement 119 would start **period 8** in group 1. Its first name is ready: ununennium.\n\n**In the lab:** fire calcium, iron and zinc at heavy targets. Which pair makes nihonium? What happens when you go beyond 118?"
+  }
+]

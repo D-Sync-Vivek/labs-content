@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A process has ΔG = −20 kJ at constant T and p. What does this mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It runs by itself"
+        },
+        {
+          "label": "B",
+          "text": "It is in equilibrium"
+        },
+        {
+          "label": "C",
+          "text": "It never runs"
+        },
+        {
+          "label": "D",
+          "text": "It is very fast"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Minus means spontaneous, but says nothing about speed."
+    },
+    {
+      "type": "single_choice",
+      "question": "ΔH is plus and ΔS is plus. When does the reaction run?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Always"
+        },
+        {
+          "label": "B",
+          "text": "At low temperature"
+        },
+        {
+          "label": "C",
+          "text": "Never"
+        },
+        {
+          "label": "D",
+          "text": "At high temperature"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "TΔS must become larger than ΔH."
+    },
+    {
+      "type": "single_choice",
+      "question": "ΔH = 30 kJ, ΔS = 100 J/K, T = 300 K. What is ΔG?",
+      "options": [
+        {
+          "label": "A",
+          "text": "60 kJ"
+        },
+        {
+          "label": "B",
+          "text": "−70 kJ"
+        },
+        {
+          "label": "C",
+          "text": "0 kJ"
+        },
+        {
+          "label": "D",
+          "text": "−29 970 kJ"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "30 − 300 × 0.1 = 0: equilibrium."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which signs make a reaction run at every temperature?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ΔH plus"
+        },
+        {
+          "label": "B",
+          "text": "ΔS plus"
+        },
+        {
+          "label": "C",
+          "text": "ΔH minus"
+        },
+        {
+          "label": "D",
+          "text": "ΔS minus"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both terms make ΔG negative."
+    },
+    {
+      "type": "true_false",
+      "question": "If ΔG is zero, the system is in equilibrium.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Neither direction wins."
+    },
+    {
+      "type": "true_false",
+      "question": "Freezing water runs by itself only at high temperature.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "ΔH and ΔS are both minus, so it runs when cold."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A negative ΔG means that the process is ______.",
+      "correct_answer": [
+        "spontaneous"
+      ],
+      "marks": 1,
+      "explanation": "It runs without help from outside."
+    },
+    {
+      "type": "short_answer",
+      "question": "ΔH = 60 kJ and ΔS = 200 J/K. Above which temperature in K does it run?",
+      "correct_answer": [
+        "300"
+      ],
+      "marks": 1,
+      "explanation": "60 000 ÷ 200 = 300 K."
+    },
+    {
+      "type": "short_answer",
+      "question": "ΔH = −50 kJ, ΔS = −100 J/K, T = 300 K. What is ΔG in kJ?",
+      "correct_answer": [
+        "-20"
+      ],
+      "marks": 1,
+      "explanation": "−50 + 30 = −20 kJ."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why does carbon help to free iron from its oxide?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It makes ΔH zero"
+        },
+        {
+          "label": "B",
+          "text": "CO gas makes ΔS large"
+        },
+        {
+          "label": "C",
+          "text": "It cools the furnace"
+        },
+        {
+          "label": "D",
+          "text": "It takes the oxygen"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The gas makes TΔS large at high temperature."
+    }
+  ]
+}

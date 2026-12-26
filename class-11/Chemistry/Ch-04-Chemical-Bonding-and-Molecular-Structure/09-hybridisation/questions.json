@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the hybridisation of carbon in methane?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sp"
+        },
+        {
+          "label": "B",
+          "text": "sp²"
+        },
+        {
+          "label": "C",
+          "text": "sp³d"
+        },
+        {
+          "label": "D",
+          "text": "sp³"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Four σ bonds need four orbitals."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the hybridisation of carbon in ethyne, C₂H₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No hybridisation"
+        },
+        {
+          "label": "B",
+          "text": "sp²"
+        },
+        {
+          "label": "C",
+          "text": "sp³"
+        },
+        {
+          "label": "D",
+          "text": "sp"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Each C has two σ bonds and no lone pair."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many orbitals come out when one s and two p orbitals mix?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Orbitals in = orbitals out."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which atoms are sp³ hybridised?",
+      "options": [
+        {
+          "label": "A",
+          "text": "O in H₂O"
+        },
+        {
+          "label": "B",
+          "text": "C in CO₂"
+        },
+        {
+          "label": "C",
+          "text": "N in NH₃"
+        },
+        {
+          "label": "D",
+          "text": "B in BF₃"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Count σ bonds and lone pairs: water 2 + 2, ammonia 3 + 1."
+    },
+    {
+      "type": "true_false",
+      "question": "π bonds are made by hybrid orbitals.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "π bonds use pure p orbitals."
+    },
+    {
+      "type": "true_false",
+      "question": "More s share makes the bond angle wider.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "sp³ 109.5°, sp² 120°, sp 180°."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The hybridisation of sulphur in SF₆ is ______.",
+      "correct_answer": [
+        "sp³d²"
+      ],
+      "marks": 1,
+      "explanation": "Six σ bonds need six orbitals."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the s share of an sp³ orbital in per cent?",
+      "correct_answer": [
+        "25"
+      ],
+      "marks": 1,
+      "explanation": "One s of four orbitals."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the C–C bond length in ethene, in pm?",
+      "correct_answer": [
+        "134"
+      ],
+      "marks": 1,
+      "explanation": "Shorter than 154 in ethane and longer than 120 in ethyne."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about hybrid orbitals are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They form σ bonds"
+        },
+        {
+          "label": "B",
+          "text": "They belong to the whole molecule"
+        },
+        {
+          "label": "C",
+          "text": "There are always four of them"
+        },
+        {
+          "label": "D",
+          "text": "They can hold lone pairs"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They belong to one atom, and their number depends on the mixture."
+    }
+  ]
+}

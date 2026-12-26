@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "N₂ + 3 H₂ ⇌ 2 NH₃. You raise the pressure. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nothing"
+        },
+        {
+          "label": "B",
+          "text": "K grows"
+        },
+        {
+          "label": "C",
+          "text": "Less NH₃ forms"
+        },
+        {
+          "label": "D",
+          "text": "More NH₃ forms"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "4 gas molecules become 2."
+    },
+    {
+      "type": "single_choice",
+      "question": "A reaction gives heat. You raise the temperature. Where does it shift?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To the right"
+        },
+        {
+          "label": "B",
+          "text": "Nowhere"
+        },
+        {
+          "label": "C",
+          "text": "To the left"
+        },
+        {
+          "label": "D",
+          "text": "It stops"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The side that takes heat is favoured."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does a catalyst do to an equilibrium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It changes K"
+        },
+        {
+          "label": "B",
+          "text": "It shifts to the right"
+        },
+        {
+          "label": "C",
+          "text": "It is reached faster, without a shift"
+        },
+        {
+          "label": "D",
+          "text": "It shifts to the left"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both directions get faster."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺ (red). What makes the solution darker?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adding SCN⁻"
+        },
+        {
+          "label": "B",
+          "text": "Removing Fe³⁺"
+        },
+        {
+          "label": "C",
+          "text": "Adding Fe³⁺"
+        },
+        {
+          "label": "D",
+          "text": "Adding a catalyst"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More reactant shifts it to the right."
+    },
+    {
+      "type": "true_false",
+      "question": "Pressure shifts the equilibrium H₂ + I₂ ⇌ 2 HI to the right.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Both sides have 2 gas molecules."
+    },
+    {
+      "type": "true_false",
+      "question": "Of all disturbances, only a temperature change alters K.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The others change Q."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In the ammonia factory the catalyst is made of ______.",
+      "correct_answer": [
+        "iron"
+      ],
+      "marks": 1,
+      "explanation": "It makes the reaction fast enough."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many gas molecules stand on the left side of 2 SO₂ + O₂ ⇌ 2 SO₃?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "2 SO₂ and 1 O₂."
+    },
+    {
+      "type": "short_answer",
+      "question": "A mixture has K = 50. You add more reactant at the same temperature. What is K now?",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "K depends only on temperature."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What gives more ammonia at equilibrium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Higher pressure"
+        },
+        {
+          "label": "B",
+          "text": "A better catalyst"
+        },
+        {
+          "label": "C",
+          "text": "Higher temperature"
+        },
+        {
+          "label": "D",
+          "text": "Lower temperature"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Fewer molecules, and the reaction gives heat."
+    }
+  ]
+}

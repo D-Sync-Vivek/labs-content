@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The atom that refused to collapse",
+    "content": "Rutherford’s atom had a problem. A circling electron should give out light, lose energy and fall into the nucleus in about $10^{-11}$ s. Yet you are still here! 😅\n\nIn **1913** Niels Bohr made a bold rule: the electron may move only in **certain** circular orbits. While it stays in one of them, it loses **no** energy. These orbits are called **stationary states**."
+  },
+  {
+    "title": "Bohr’s four rules",
+    "content": "1. The electron moves round the nucleus in a circle of **fixed radius and energy**.\n2. Energy changes only when it **jumps** from one orbit to another.\n3. The jump takes in or gives out one photon:\n$$\\nu = \\frac{\\Delta E}{h} = \\frac{E_2 - E_1}{h}$$\n4. The angular momentum comes in whole steps:\n$$m_e v r = \\frac{nh}{2\\pi} \\qquad n = 1, 2, 3, \\dots$$"
+  },
+  {
+    "title": "Radius and energy",
+    "content": "For hydrogen and for ions with one electron:\n\n$$r_n = \\frac{52.9\\, n^2}{Z}\\ \\text{pm} \\qquad E_n = -2.18 \\times 10^{-18}\\, \\frac{Z^2}{n^2}\\ \\text{J}$$\n\n| n | Radius in H | Energy in H |\n|---|---|---|\n| 1 | 52.9 pm | −13.6 eV |\n| 2 | 212 pm | −3.40 eV |\n| 3 | 476 pm | −1.51 eV |\n| ∞ | free | 0 |\n\n**Why negative?** The electron is in a well. At zero it is just free. The deeper it sits, the more negative its energy."
+  },
+  {
+    "title": "Work it out: He⁺",
+    "content": "Find the radius and energy of the **first** orbit of He⁺, with $Z = 2$ and $n = 1$.\n\n$$r_1 = \\frac{52.9 \\times 1^2}{2} = 26.5\\ \\text{pm}$$\n\n$$E_1 = -2.18 \\times 10^{-18} \\times \\frac{2^2}{1^2} = -8.72 \\times 10^{-18}\\ \\text{J}$$\n\nTwice the charge makes the atom **half as wide** and holds the electron **four times** as strongly. 🧲"
+  },
+  {
+    "title": "A jump from 5 to 2",
+    "content": "An electron in hydrogen falls from $n = 5$ to $n = 2$.\n\n$$\\Delta E = 2.18 \\times 10^{-18}\\left(\\frac{1}{2^2} - \\frac{1}{5^2}\\right) = 4.58 \\times 10^{-19}\\ \\text{J}$$\n\n$$\\lambda = \\frac{hc}{\\Delta E} = \\frac{6.626 \\times 10^{-34} \\times 3.00 \\times 10^{8}}{4.58 \\times 10^{-19}} = 434\\ \\text{nm}$$\n\nThat is **violet** light, and it is really there in the light of hydrogen. ✨"
+  },
+  {
+    "title": "Where the model fails",
+    "content": "Bohr’s model is brilliant for **one** electron. But it cannot explain\n\n- atoms with two or more electrons, even helium\n- fine pairs of lines seen with good instruments\n- why lines split in a magnetic field (**Zeeman effect**) or an electric field (**Stark effect**)\n- how atoms join to form molecules\n\nIt also ignores the wave nature of the electron. A better model comes later in this chapter.\n\n**In the lab:** fire a photon of 11 eV at hydrogen. It has more energy than the 10.2 eV jump needs. Predict what the atom will do."
+  }
+]

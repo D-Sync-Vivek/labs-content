@@ -1,0 +1,30 @@
+{
+  "slug": "dual-behaviour-of-matter-de-broglie-c11",
+  "title": "Dual behaviour of matter, de Broglie",
+  "description": "Make electron diffraction rings, compare the wavelengths of a ball and an electron, and send electrons one by one through two slits.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 8,
+    "topic": "Dual behaviour of matter, de Broglie"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Matter Wave Rider",
+    "description": "Can use de Broglie’s formula and explain why electrons show waves but balls do not.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure the wavelength of electrons from diffraction rings",
+    "Compare the wavelengths of a ball, a molecule, a proton and an electron",
+    "Build up an interference pattern one electron at a time",
+    "Solve five problems with de Broglie’s formula"
+  ]
+}

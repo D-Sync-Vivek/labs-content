@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One number for everything",
+    "content": "To know if a process runs by itself, we had to add the entropy of the system **and** the surroundings. **Gibbs** found an easier way: one number for the system alone.\n\n$$\\Delta G = \\Delta H - T\\Delta S$$\n\n| ΔG | Meaning |\n|---|---|\n| **minus** | runs by itself ✅ |\n| **zero** | equilibrium ⚖️ |\n| **plus** | does not run, only the way back ❌ |\n\nThis holds at constant temperature and pressure."
+  },
+  {
+    "title": "Mind the units!",
+    "content": "ΔH is given in **kJ**, but ΔS in **J**/K. Change one of them first!\n\n**Example:** ΔH = +40 kJ, ΔS = +100 J/K, T = 300 K\n\n- TΔS = 300 × 100 = 30 000 J = **30 kJ**\n- ΔG = 40 − 30 = **+10 kJ**: not by itself.\n\nAt 500 K: ΔG = 40 − 50 = **−10 kJ**. Now it runs! 🌡️\n\nThis is the most common mistake in exams."
+  },
+  {
+    "title": "Four families",
+    "content": "| ΔH | ΔS | Runs | Example |\n|---|---|---|---|\n| − | + | **always** | burning sugar |\n| − | − | **when cold** | freezing water |\n| + | + | **when hot** | boiling water |\n| + | − | **never** | O₂ → ozone |\n\nLearn it with a picture: heat given is good, disorder is good. If both are good → always. If both are bad → never. If they fight, the **temperature** decides."
+  },
+  {
+    "title": "The turning point",
+    "content": "At the turning point ΔG = 0, so\n\n$$T = \\frac{\\Delta H}{\\Delta S}$$\n\n**Example limestone:** ΔH = 178 300 J, ΔS = 160.5 J/K\n\nT = 178 300 ÷ 160.5 = **1111 K**, about 840 °C. A lime kiln works a little above this. 🏭\n\n**Example ammonia:** T = 92 200 ÷ 198.7 = **464 K**. At standard pressure it only runs **below** this. Factories use high pressure to run it hotter and faster."
+  },
+  {
+    "title": "Free the metal",
+    "content": "Iron ore does not give iron by itself. But carbon helps: it takes the oxygen and makes CO **gas**, so ΔS is large and positive. ⛏️\n\n| Oxide + carbon | Runs above about |\n|---|---|\n| Copper oxide | 260 K |\n| Iron oxide | 910 K |\n| Zinc oxide | 1260 K |\n| Aluminium oxide | 2300 K |\n\nCopper is easy: people made it 6000 years ago. Iron needed better furnaces and came later. Aluminium needs electricity, a method found in 1886."
+  },
+  {
+    "title": "What ΔG really tells",
+    "content": "−ΔG is the **maximum useful work** you can get from a process. \"Free energy\" means: free to do work, for example in a battery. 🔋\n\n**Example:** H₂ + ½ O₂ → H₂O has ΔH = −286 kJ, but ΔG = −237 kJ. A fuel cell can give at most 237 kJ of electricity, the rest must leave as heat.\n\nAnd remember: ΔG tells the **direction**, not the **speed**.\n\n**In the lab:** turn an oven until ΔG is zero, sort six reactions into four families, and free metals with carbon."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "electronic-configuration-of-atoms-c11",
+  "title": "Electronic configuration of atoms",
+  "description": "Fill atoms from hydrogen to krypton, count exchange pairs in chromium and copper, and make ions such as Fe²⁺ and O²⁻.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 13,
+    "topic": "Electronic configuration of atoms"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Atom Builder",
+    "description": "Can write the electronic configuration of atoms and ions up to krypton.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill the first 36 elements and read their configurations",
+    "Move an electron and count exchange pairs",
+    "Make ions and see which electrons leave first",
+    "Find five atoms and ions from clues"
+  ]
+}

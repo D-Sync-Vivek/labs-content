@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What do isomers have in common?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The structure"
+        },
+        {
+          "label": "B",
+          "text": "The molecular formula"
+        },
+        {
+          "label": "C",
+          "text": "The name"
+        },
+        {
+          "label": "D",
+          "text": "The boiling point"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Same atoms, joined in another way."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which C₅H₁₂ isomer has the lowest boiling point?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2,2-Dimethylpropane"
+        },
+        {
+          "label": "B",
+          "text": "2-Methylbutane"
+        },
+        {
+          "label": "C",
+          "text": "All boil at the same temperature"
+        },
+        {
+          "label": "D",
+          "text": "Pentane"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It is round like a ball."
+    },
+    {
+      "type": "single_choice",
+      "question": "Propanone and propanal are ______ isomers.",
+      "options": [
+        {
+          "label": "A",
+          "text": "functional"
+        },
+        {
+          "label": "B",
+          "text": "cis and trans"
+        },
+        {
+          "label": "C",
+          "text": "position"
+        },
+        {
+          "label": "D",
+          "text": "chain"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Ketone and aldehyde."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which molecules have the formula C₂H₆O?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethanal"
+        },
+        {
+          "label": "B",
+          "text": "Ethanol"
+        },
+        {
+          "label": "C",
+          "text": "Methoxymethane"
+        },
+        {
+          "label": "D",
+          "text": "Ethanoic acid"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Alcohol and ether."
+    },
+    {
+      "type": "true_false",
+      "question": "cis-But-2-ene and trans-but-2-ene are the same substance.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The double bond cannot turn."
+    },
+    {
+      "type": "true_false",
+      "question": "A butane molecule that bends is still butane.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Single bonds turn freely."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ethers with different chains round the same oxygen are called ______.",
+      "correct_answer": [
+        "metamers"
+      ],
+      "marks": 1,
+      "explanation": "Like methoxypropane and ethoxyethane."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many isomers has C₄H₁₀?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "Butane and 2-methylpropane."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many isomers has C₆H₁₄?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "One with 6, two with 5 and two with 4 in the chain."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs are position isomers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethanol and methoxymethane"
+        },
+        {
+          "label": "B",
+          "text": "Propan-1-ol and propan-2-ol"
+        },
+        {
+          "label": "C",
+          "text": "1-Chlorobutane and 2-chlorobutane"
+        },
+        {
+          "label": "D",
+          "text": "Butane and 2-methylpropane"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The same group on another carbon."
+    }
+  ]
+}

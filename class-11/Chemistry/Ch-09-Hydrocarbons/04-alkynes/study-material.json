@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Three bonds in a line",
+    "content": "Ethyne H–C≡C–H is straight like a stick: 180°. The triple bond is one σ and two π bonds.\n\n| Bond | Length | Energy |\n|---|---|---|\n| C–C | 154 pm | about 348 kJ/mol |\n| C=C | 134 pm | about 681 kJ/mol |\n| C≡C | 120 pm | about 823 kJ/mol |\n\nShorter and stronger each time. The carbon is **sp**: half of each bond orbital is s.\n\n**General formula:** CₙH₂ₙ₋₂. C₄H₆ can be but-1-yne or but-2-yne. 📏"
+  },
+  {
+    "title": "Gas from a stone",
+    "content": "Limestone is heated: CaCO₃ → CaO + CO₂\n\nWith coke at very high heat: CaO + 3 C → CaC₂ + CO\n\nThen only water is needed: **CaC₂ + 2 H₂O → C₂H₂ + Ca(OH)₂**\n\n**Example:** 3.2 g of pure CaC₂ (64 g/mol) is 0.05 mol. It gives 0.05 mol of ethyne: 0.05 × 24.8 L = **1.24 L** at 25 °C and 1 bar.\n\nMiners and cyclists once had lamps with it: water dripped on the stone and the gas burned bright. 🔦"
+  },
+  {
+    "title": "A hydrocarbon that is an acid",
+    "content": "The sp carbon holds its electrons very close. So H can leave as H⁺ and a metal takes its place.\n\nHC≡CH + Na → HC≡C⁻Na⁺ + ½ H₂\n\n| Molecule | s share | Acid? |\n|---|---|---|\n| HC≡CH | 50 % | weak acid |\n| CH₂=CH₂ | 33 % | much weaker |\n| CH₃–CH₃ | 25 % | practically none |\n\nIt is still a far weaker acid than water. Only an H **directly on C≡C** counts. But-2-yne has none.\n\n**Test:** silver nitrate in ammonia gives a white solid. ⚠️ When dry, it can explode."
+  },
+  {
+    "title": "Adding in two steps",
+    "content": "Two π bonds can add **two** partners.\n\nHC≡CH + HBr → CH₂=CHBr, then + HBr → CH₃–CHBr₂\n\nBoth H go to one side, both Br to the other (Markovnikov).\n\n| Reagent | Stops at |\n|---|---|\n| H₂, Lindlar catalyst | **cis** alkene |\n| Na in liquid NH₃ | **trans** alkene |\n| H₂, Ni or Pt | alkane |\n\n🚦 The right catalyst is the red light at half way."
+  },
+  {
+    "title": "Water makes C=O",
+    "content": "With Hg²⁺ and dilute acid at 333 K water adds. First an **enol** forms, with OH on a C=C. It turns over at once:\n\nHC≡CH + H₂O → [CH₂=CHOH] → CH₃CHO\n\n**Example:** propyne. OH goes to the middle C (Markovnikov), so it becomes a ketone: **propanone**, CH₃–CO–CH₃.\n\nOnly ethyne gives an aldehyde. All other alkynes give ketones in this way. 🔁"
+  },
+  {
+    "title": "Rings and torches",
+    "content": "**Three ethyne** molecules pass a red hot iron tube at 873 K: 3 C₂H₂ → C₆H₆. Straight sticks become a ring!\n\n**Welding:** ethyne with pure oxygen burns at about 3000 °C. It melts steel. 🔥\n\n2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O\n\nIn a cylinder ethyne is dissolved in propanone, because the pure gas under pressure can explode.\n\n**In the lab:** predict the gas from a piece of carbide, find out which molecules give H⁺ and fill five orders with the right reagent."
+  }
+]

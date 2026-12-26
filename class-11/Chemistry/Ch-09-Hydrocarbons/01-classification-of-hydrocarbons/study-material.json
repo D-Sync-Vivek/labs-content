@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Only two elements",
+    "content": "**Hydrocarbons** contain only carbon and hydrogen. That sounds boring, but they drive cars, cook rice and make plastic bags. ⛽\n\n| Name | What is it? |\n|---|---|\n| LPG | mostly propane and butane, liquid under pressure |\n| CNG | compressed natural gas, mostly methane |\n| LNG | natural gas made liquid by cooling to about −162 °C |\n| Petrol, diesel, kerosene | mixtures from crude oil |"
+  },
+  {
+    "title": "Three big families",
+    "content": "Look at the bonds between the carbon atoms.\n\n| Family | Bonds | Example |\n|---|---|---|\n| Saturated | only single bonds | ethane, cyclohexane |\n| Unsaturated | at least one C=C or C≡C | ethene, ethyne |\n| Aromatic | a calm ring with a shared electron cloud | benzene |\n\n**Saturated** means: no more hydrogen can be added. The molecule is full, like a bus with no free seat. 🚌"
+  },
+  {
+    "title": "The formula tells you a lot",
+    "content": "For open chains:\n\n- Alkane: CₙH₂ₙ₊₂\n- Alkene (one C=C): CₙH₂ₙ\n- Alkyne (one C≡C): CₙH₂ₙ₋₂\n\n**Example:** C₅H₁₀. An alkane with 5 C would have 12 H. Two H are missing, so there is **one double bond or one ring**.\n\n**Example:** C₆H₆. An alkane would have 14 H. Eight are missing: 8 ÷ 2 = **4 rings or double bonds**. Benzene: one ring and three double bonds. ✔️"
+  },
+  {
+    "title": "The bromine test",
+    "content": "Bromine water is orange. A C=C or C≡C takes the bromine and the colour disappears:\n\nCH₂=CH₂ + Br₂ → CH₂Br–CH₂Br\n\n- hexane in the dark: stays orange\n- hexene: colourless at once\n- benzene: stays orange! Its ring does not like to add.\n\nCold purple KMnO₄ (Baeyer's reagent) shows the same: the purple goes and brown MnO₂ appears. 🧪"
+  },
+  {
+    "title": "The oil tower",
+    "content": "Crude oil is a mixture of hundreds of hydrocarbons. It is heated to about 350 °C and led into a tall tower. The tower is hot at the bottom and cool at the top. Each fraction becomes liquid where it is just cool enough.\n\n| Fraction | Carbon atoms | Boils about |\n|---|---|---|\n| Gases | 1 to 4 | below 30 °C |\n| Petrol | 5 to 10 | 30 to 200 °C |\n| Kerosene | 10 to 16 | 150 to 300 °C |\n| Diesel | 14 to 20 | 250 to 350 °C |\n| Bitumen | above 40 | stays at the bottom |\n\nLonger chains hold each other more strongly, so they boil higher. 🏭"
+  },
+  {
+    "title": "Why sorting helps",
+    "content": "If you know the family, you know the behaviour:\n\n- **Alkanes** burn and swap H atoms in light.\n- **Alkenes and alkynes** add things quickly.\n- **Aromatic** molecules swap an H, but keep the ring.\n\n**Example:** a liquid C₆H₁₂ does not change bromine water in the dark. One ring **or** one double bond is possible. No reaction means: a **ring**, cyclohexane.\n\n**In the lab:** sort molecules into their families, test liquids with bromine and catch each fraction in the oil tower."
+  }
+]

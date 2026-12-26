@@ -1,0 +1,30 @@
+{
+  "slug": "oxidation-number-c11",
+  "title": "Oxidation number",
+  "description": "Balance charges on a beam, follow oxidation numbers through six reactions and take vanadium from yellow to violet.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 7,
+    "chapter": "Redox Reactions",
+    "topicNo": 3,
+    "topic": "Oxidation number"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Number Hunter",
+    "description": "Can find the oxidation number of any atom.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find oxidation numbers with a balance",
+    "Follow the numbers through six reactions",
+    "Change the colour of vanadium with electrons",
+    "Solve five problems about oxidation numbers"
+  ]
+}

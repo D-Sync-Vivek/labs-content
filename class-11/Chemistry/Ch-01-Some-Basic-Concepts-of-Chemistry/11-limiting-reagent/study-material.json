@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The sandwich problem",
+    "content": "You have **10 slices of bread** and **7 slices of cheese**. Each sandwich needs 2 bread and 1 cheese. How many can you make? 🥪\n\nOnly **5**. The bread runs out and 2 slices of cheese are left, even though you started with more bread!"
+  },
+  {
+    "title": "Limiting and excess",
+    "content": "Chemicals behave in the same way.\n\n- The **limiting reagent** runs out first. It stops the reaction and decides how much product you get.\n- The **excess reagent** is left over.\n\nIt is often **not** the one with the smaller mass, or even the smaller number of moles."
+  },
+  {
+    "title": "How to find it",
+    "content": "1. Turn both amounts into **moles**.\n2. **Divide** each by its number in the equation.\n3. The **smaller** answer is the limiting reagent.\n\n**N₂ + 3H₂ → 2NH₃ with 4 mol N₂ and 9 mol H₂**\n\nN₂: 4 ÷ 1 = 4. H₂: 9 ÷ 3 = **3**.\n\nHydrogen is limiting, although there is more of it!"
+  },
+  {
+    "title": "Then find the product",
+    "content": "Always use the limiting reagent.\n\n9 mol H₂ × ⅔ = **6 mol NH₃**\n\nN₂ used: 3 mol. N₂ left over: 4 − 3 = **1 mol**.\n\n⚠️ Using the excess reagent would give 8 mol, which is impossible."
+  },
+  {
+    "title": "The ammonia plant",
+    "content": "A plant mixes **50 kg of N₂** with **10 kg of H₂**. How much ammonia? 🏭\n\n$$\\text{N}_2 + 3\\text{H}_2 \\rightarrow 2\\text{NH}_3$$\n\n| | N₂ | H₂ |\n|---|---|---|\n| Mass | 50 kg | 10 kg |\n| Molar mass | 28.0 g/mol | 2.016 g/mol |\n| Amount | 1.79 kmol | 4.96 kmol |\n| ÷ number in the equation | 1.79 | **1.65** |\n\nHydrogen has the smaller result, so **hydrogen is the limit**.\n\nAmmonia: 4.96 × 2 ÷ 3 = 3.31 kmol, and 3.31 × 17.0 = **56 kg**.\n\nAbout 3.7 kg of nitrogen stay behind. Check: 56.3 + 3.7 = 60 kg. ✔️"
+  },
+  {
+    "title": "Why chemists care",
+    "content": "Factories often use the cheap reactant in excess, so that the expensive one is **completely used**. 💰\n\nIt happens in daily life too. A fire goes out under a blanket because **oxygen** becomes the limiting reagent. 🔥\n\n**In the lab:** find out why the second and the third balloon grow to the same size, then run the ammonia plant without waste."
+  }
+]

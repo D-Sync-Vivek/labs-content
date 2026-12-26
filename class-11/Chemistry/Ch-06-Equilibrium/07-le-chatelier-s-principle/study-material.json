@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The system works against you",
+    "content": "**Le Chatelier (1884):** if you disturb an equilibrium, it shifts so that it **reduces** your disturbance. 😤\n\n| You | The system |\n|---|---|\n| add a substance | uses it up, partly |\n| remove a substance | makes it again, partly |\n| press | makes fewer gas molecules |\n| heat | runs the side that takes heat |\n\nIt never cancels your change completely."
+  },
+  {
+    "title": "Add and remove",
+    "content": "Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺ (blood red) 🩸\n\n- Add Fe³⁺ → **darker**. It shifts to the right.\n- Add SCN⁻ → **darker**.\n- Add phosphate (it binds Fe³⁺) → **paler**. It shifts to the left.\n\n**Why?** More Fe³⁺ makes Q smaller than K. So the reaction runs forward until Q = K again. **K stays the same.**"
+  },
+  {
+    "title": "Press",
+    "content": "N₂O₄ (no colour) ⇌ 2 NO₂ (brown)\n\nPress the gas: the side with **fewer molecules** is favoured, here N₂O₄.\n\n| Reaction | Gas molecules | Pressure helps |\n|---|---|---|\n| N₂ + 3 H₂ ⇌ 2 NH₃ | 4 → 2 | right side |\n| N₂O₄ ⇌ 2 NO₂ | 1 → 2 | left side |\n| H₂ + I₂ ⇌ 2 HI | 2 → 2 | nobody |\n\nAn **inert gas** at constant volume changes nothing, because the pressures of the partners stay the same."
+  },
+  {
+    "title": "Heat",
+    "content": "Think of heat as a substance:\n\n- **Gives heat:** N₂ + 3 H₂ ⇌ 2 NH₃ + **heat**. Heating pushes it to the **left**.\n- **Takes heat:** N₂O₄ + **heat** ⇌ 2 NO₂. Heating pushes it to the **right**: browner!\n\nOnly temperature changes **K** itself. 🌡️\n\nA **catalyst** shifts nothing. It makes both directions faster, so you get to equilibrium sooner."
+  },
+  {
+    "title": "The ammonia factory",
+    "content": "Half of the world eats bread that needs ammonia for fertiliser. 🌾 What are the best conditions?\n\n- **Low temperature** gives more NH₃, but it is far too slow\n- **High pressure** gives more NH₃, but it costs energy and thick steel\n- **Iron catalyst** makes it fast\n\nThe compromise: about **450 °C, 200 bar, iron**. Only a part reacts each time. The ammonia is cooled out and the rest goes round again."
+  },
+  {
+    "title": "Practise",
+    "content": "2 SO₂ + O₂ ⇌ 2 SO₃, ΔH = −197 kJ. How do you get more SO₃?\n\n1. **Pressure up:** 3 molecules become 2 ✅\n2. **Temperature down:** it gives heat ✅ (but not too slow)\n3. **More O₂:** it uses SO₂ better ✅\n4. **Remove SO₃** ✅\n5. **Catalyst V₂O₅:** faster, but no shift ⚠️\n\n**In the lab:** change the red of an iron solution, squeeze and heat a brown gas, and run an ammonia factory for a day."
+  }
+]

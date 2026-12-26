@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does carcinogenic mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It smells bad"
+        },
+        {
+          "label": "B",
+          "text": "It contains carbon"
+        },
+        {
+          "label": "C",
+          "text": "It burns easily"
+        },
+        {
+          "label": "D",
+          "text": "It can cause cancer"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Not every carbon compound is carcinogenic."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which substance is a proven cause of blood cancer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Benzene"
+        },
+        {
+          "label": "B",
+          "text": "Methane"
+        },
+        {
+          "label": "C",
+          "text": "Hexane"
+        },
+        {
+          "label": "D",
+          "text": "Ethanol"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It harms the bone marrow, although it has only one ring."
+    },
+    {
+      "type": "single_choice",
+      "question": "When do many PAH form?",
+      "options": [
+        {
+          "label": "A",
+          "text": "When water boils"
+        },
+        {
+          "label": "B",
+          "text": "When LPG burns with a blue flame"
+        },
+        {
+          "label": "C",
+          "text": "When things burn with little air"
+        },
+        {
+          "label": "D",
+          "text": "When metals rust"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Incomplete burning makes soot and fused rings."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where can you find benzo[a]pyrene?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clean drinking water"
+        },
+        {
+          "label": "B",
+          "text": "Table salt"
+        },
+        {
+          "label": "C",
+          "text": "Tobacco smoke"
+        },
+        {
+          "label": "D",
+          "text": "Burnt parts of grilled food"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It forms wherever organic material burns with little air."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is a good way to avoid benzene vapour?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Use toluene in its place"
+        },
+        {
+          "label": "B",
+          "text": "Work with a larger dish"
+        },
+        {
+          "label": "C",
+          "text": "Work in a fume hood"
+        },
+        {
+          "label": "D",
+          "text": "Wear only gloves"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Replace first, then keep the vapour away."
+    },
+    {
+      "type": "true_false",
+      "question": "A molecule with only one ring can never cause cancer.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Benzene has one ring and is a proven cause."
+    },
+    {
+      "type": "true_false",
+      "question": "The body can change benzo[a]pyrene into a more dangerous form.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "An oxygen-containing product sticks to DNA."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Rings that share a side are called ______ rings.",
+      "correct_answer": [
+        "fused"
+      ],
+      "marks": 1,
+      "explanation": "They have two carbon atoms in common."
+    },
+    {
+      "type": "short_answer",
+      "question": "Fine dust in a kitchen is 300 µg/m³. How many times the limit of 60 µg/m³ is that?",
+      "correct_answer": [
+        "5 times"
+      ],
+      "marks": 1,
+      "explanation": "300 ÷ 60 = 5."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is toluene a safer solvent than benzene?",
+      "correct_answer": [
+        "The body can change its CH₃ group and remove it in the urine."
+      ],
+      "marks": 1,
+      "explanation": "Its breakdown product, benzoic acid, leaves the body easily. It is still harmful in large amounts."
+    }
+  ]
+}

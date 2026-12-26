@@ -1,0 +1,30 @@
+{
+  "slug": "resonance-c11",
+  "title": "Resonance",
+  "description": "Test Lewis drawings of ozone, carbonate and benzene against measured bond lengths, find the bond order of hybrids and measure the resonance energy of benzene.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 5,
+    "topic": "Resonance"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Hybrid Finder",
+    "description": "Can find the bond order of a resonance hybrid and explain why benzene is so stable.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare Lewis drawings with X-ray data",
+    "Find the bond order of four hybrids",
+    "Measure the resonance energy of benzene",
+    "Solve five problems about resonance"
+  ]
+}

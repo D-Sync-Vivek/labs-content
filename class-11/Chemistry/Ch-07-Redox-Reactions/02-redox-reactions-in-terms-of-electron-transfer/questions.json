@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is oxidation in terms of electrons?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Loss of electrons"
+        },
+        {
+          "label": "B",
+          "text": "Gain of electrons"
+        },
+        {
+          "label": "C",
+          "text": "Gain of neutrons"
+        },
+        {
+          "label": "D",
+          "text": "Loss of protons"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "OIL: Oxidation Is Loss."
+    },
+    {
+      "type": "single_choice",
+      "question": "Zn + Cu²⁺ → Zn²⁺ + Cu. What is the oxidising agent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cu²⁺"
+        },
+        {
+          "label": "B",
+          "text": "Zn"
+        },
+        {
+          "label": "C",
+          "text": "Cu"
+        },
+        {
+          "label": "D",
+          "text": "Zn²⁺"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It takes electrons and is reduced."
+    },
+    {
+      "type": "single_choice",
+      "question": "You put a copper strip into ZnSO₄. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nothing"
+        },
+        {
+          "label": "B",
+          "text": "Zinc grows on it"
+        },
+        {
+          "label": "C",
+          "text": "Gas bubbles come"
+        },
+        {
+          "label": "D",
+          "text": "The water turns blue"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Copper cannot give electrons to Zn²⁺."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which metals react with a CuSO₄ solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper"
+        },
+        {
+          "label": "B",
+          "text": "Zinc"
+        },
+        {
+          "label": "C",
+          "text": "Iron"
+        },
+        {
+          "label": "D",
+          "text": "Silver"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They stand above copper."
+    },
+    {
+      "type": "true_false",
+      "question": "A reducing agent is oxidised itself.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It gives its electrons away."
+    },
+    {
+      "type": "true_false",
+      "question": "A redox reaction always needs oxygen.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "2 Na + Cl₂ → 2 NaCl has none."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Cl₂ + 2 e⁻ → 2 Cl⁻ is a ______.",
+      "correct_answer": [
+        "reduction"
+      ],
+      "marks": 1,
+      "explanation": "Chlorine takes electrons."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many electrons do 4 Al atoms lose when they become Al³⁺?",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "4 × 3 = 12."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many Ag⁺ ions can one Cu atom reduce when it becomes Cu²⁺?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "It gives 2 electrons."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do you see when copper is in AgNO₃ solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Shiny silver on the copper"
+        },
+        {
+          "label": "B",
+          "text": "Nothing"
+        },
+        {
+          "label": "C",
+          "text": "The solution turns blue"
+        },
+        {
+          "label": "D",
+          "text": "Copper gets thicker with copper"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag."
+    }
+  ]
+}

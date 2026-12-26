@@ -1,0 +1,30 @@
+{
+  "slug": "gibbs-energy-c11",
+  "title": "Gibbs energy",
+  "description": "Tune the temperature of four reactions, sort six reactions by the signs of ΔH and ΔS and find when carbon frees a metal.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 10,
+    "topic": "Gibbs energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Gibbs Guide",
+    "description": "Can use the Gibbs energy to tell when a reaction runs by itself.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the temperature where ΔG is zero",
+    "Sort six reactions into four families",
+    "Free four metals with carbon",
+    "Solve five problems with the Gibbs energy"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The second bond",
+    "content": "An alkene has a C=C: one strong **σ bond** and one weaker **π bond** above and below the plane.\n\n| Bond | Length | Energy |\n|---|---|---|\n| C–C | 154 pm | about 348 kJ/mol |\n| C=C | 134 pm | about 681 kJ/mol |\n\nThe π electrons lie outside and are easy to reach. So alkenes are **electron givers** and love particles with a plus. 🧲\n\n**Names:** number the chain so that C=C gets the low number. CH₃–CH=CH–CH₃ is but-2-ene."
+  },
+  {
+    "title": "Cis and trans",
+    "content": "The π bond stops the turning. So two groups can be fixed on the same side (**cis**) or on opposite sides (**trans**).\n\nThis works only if **each** C of the double bond has two **different** groups.\n\n| Molecule | cis | trans |\n|---|---|---|\n| but-2-ene boils at | 4 °C | 1 °C |\n| 1,2-dichloroethene dipole | 1.9 D | 0 D |\n\n**Example:** CH₃–CH=CH₂. The right C has two H. **No** cis and trans.\n\nYour eyes use this: light turns a cis bond in retinal to trans, and you see. 👁️"
+  },
+  {
+    "title": "Making alkenes",
+    "content": "A small molecule leaves from two neighbour carbons. This is **elimination**.\n\n1. **Water leaves:** C₂H₅OH → C₂H₄ + H₂O with conc. H₂SO₄ at 443 K\n2. **HX leaves:** CH₃CH₂Br + KOH (in alcohol) → C₂H₄ + KBr + H₂O\n3. **X₂ leaves:** CH₂Br–CH₂Br + Zn → C₂H₄ + ZnBr₂\n4. **From alkynes:** Lindlar catalyst gives cis, sodium in liquid ammonia gives trans.\n\nIf there is a choice, the alkene with **more** groups on C=C is the main product (Saytzeff). ⚗️"
+  },
+  {
+    "title": "Markovnikov's rule",
+    "content": "HX adds to an uneven alkene. **The H goes to the carbon that already has more H.**\n\nCH₃–CH=CH₂ + HBr → CH₃–CHBr–CH₃\n\nWhy? H⁺ comes first. The calmer cation wins: 3° > 2° > 1°.\n\n**With peroxide** (only HBr!) a Br• radical comes first and everything turns round:\n\nCH₃–CH=CH₂ + HBr → CH₃–CH₂–CH₂Br\n\nHCl does not do it: its bond is too strong. HI does not do it: the iodine atoms pair up instead. 🔄"
+  },
+  {
+    "title": "Ozone, KMnO₄ and colour",
+    "content": "**Ozone**, then Zn and water, cuts C=C into two C=O.\n\n**Example:** the pieces are ethanal and propanone. Take the O away and join:\n\nCH₃–CH= and =C(CH₃)₂ → CH₃–CH=C(CH₃)₂, **2-methylbut-2-ene**\n\n| Reagent | Result |\n|---|---|\n| Br₂ | colour goes, dibromide |\n| cold dilute KMnO₄ | purple goes, two OH groups |\n| hot acidic KMnO₄ | cuts to acids or ketones |\n\n✂️ Ozone is the detective's scissors."
+  },
+  {
+    "title": "Thousands in a row",
+    "content": "Many ethene molecules open their π bonds and join hands. This is **polymerization**.\n\nn CH₂=CH₂ → (–CH₂–CH₂–)ₙ\n\n| Monomer | Polymer | Used for |\n|---|---|---|\n| ethene | polythene | bags, bottles |\n| propene | polypropene | ropes, boxes |\n| chloroethene | PVC | pipes |\n\n🍌 Ethene is also a plant hormone: a ripe banana makes other fruit ripe.\n\n**In the lab:** compare cis and trans, predict where H and Br go, make ethene from alcohol at the right temperature and solve four cases with ozone."
+  }
+]

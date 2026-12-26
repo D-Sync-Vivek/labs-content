@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which part of the mass of CO₂ is carbon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12/44"
+        },
+        {
+          "label": "B",
+          "text": "12/32"
+        },
+        {
+          "label": "C",
+          "text": "44/12"
+        },
+        {
+          "label": "D",
+          "text": "16/44"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "C is 12, CO₂ is 44."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which method fails for nitrobenzene?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kjeldahl"
+        },
+        {
+          "label": "B",
+          "text": "Both"
+        },
+        {
+          "label": "C",
+          "text": "Dumas"
+        },
+        {
+          "label": "D",
+          "text": "None"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The nitro group does not become ammonia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Sulphur is weighed as",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na₂S"
+        },
+        {
+          "label": "B",
+          "text": "BaSO₄"
+        },
+        {
+          "label": "C",
+          "text": "AgS"
+        },
+        {
+          "label": "D",
+          "text": "SO₂"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It is oxidised to sulphate and falls out with barium."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for the Liebig method?",
+      "options": [
+        {
+          "label": "A",
+          "text": "KOH holds the CO₂"
+        },
+        {
+          "label": "B",
+          "text": "CaCl₂ holds the water"
+        },
+        {
+          "label": "C",
+          "text": "KOH stands before CaCl₂"
+        },
+        {
+          "label": "D",
+          "text": "N₂ is weighed"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The water tube comes first."
+    },
+    {
+      "type": "true_false",
+      "question": "The precipitate in a Carius test can be heavier than the sample.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It also contains silver or barium."
+    },
+    {
+      "type": "true_false",
+      "question": "In the Dumas method nitrogen is measured as ammonia.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "As N₂ gas."
+    },
+    {
+      "type": "fill_blank",
+      "question": "C 40 %, H 7 %, and the rest is oxygen: ______ % O.",
+      "correct_answer": [
+        "53"
+      ],
+      "marks": 1,
+      "explanation": "100 − 40 − 7 = 53."
+    },
+    {
+      "type": "short_answer",
+      "question": "0.44 g CO₂ comes from 0.30 g of a substance. How many percent carbon?",
+      "correct_answer": [
+        "40 %"
+      ],
+      "marks": 1,
+      "explanation": "0.12 g ÷ 0.30 g = 40 %."
+    },
+    {
+      "type": "short_answer",
+      "question": "0.20 g of a substance gives 0.1435 g AgCl. How many percent chlorine? (35.5 of 143.5)",
+      "correct_answer": [
+        "17.75 %"
+      ],
+      "marks": 1,
+      "explanation": "0.0355 ÷ 0.20 × 100."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where does Kjeldahl give a wrong result?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Azo compounds"
+        },
+        {
+          "label": "B",
+          "text": "Glycine"
+        },
+        {
+          "label": "C",
+          "text": "Pyridine"
+        },
+        {
+          "label": "D",
+          "text": "Urea"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "This nitrogen does not turn into ammonia."
+    }
+  ]
+}

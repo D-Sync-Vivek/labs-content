@@ -1,0 +1,30 @@
+{
+  "slug": "acids-bases-and-salts-three-concepts-c11",
+  "title": "Acids, bases and salts: Arrhenius, Brønsted–Lowry and Lewis",
+  "description": "Neutralise acids with bases, pass a proton between two particles and find Lewis acids without any hydrogen.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 9,
+    "topic": "Acids, bases and salts: Arrhenius, Brønsted–Lowry and Lewis"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Acid Philosopher",
+    "description": "Can name acids and bases in three different ways.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the amount of base that makes an acid neutral",
+    "Decide who gives the proton in five pairs",
+    "Predict which particles share an electron pair",
+    "Solve five problems about acids and bases"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Four families",
+    "content": "| Type | Pattern | Example |\n|---|---|---|\n| Combination | A + B → C | C + O₂ → CO₂ |\n| Decomposition | C → A + B | 2 H₂O → 2 H₂ + O₂ |\n| Displacement | X + YZ → XZ + Y | Zn + CuSO₄ → ZnSO₄ + Cu |\n| Disproportionation | one element up **and** down | 2 H₂O₂ → 2 H₂O + O₂ |\n\nThink of a dance: a couple forms, a couple splits, somebody takes over the partner. 💃🕺"
+  },
+  {
+    "title": "Not every split is redox",
+    "content": "**2 KClO₃ → 2 KCl + 3 O₂**\n\nCl: +5 → −1, O: −2 → 0. Numbers change: **redox** ✅\n\n**CaCO₃ → CaO + CO₂**\n\nCa +2, C +4, O −2, before and after the same: **no redox** ❌\n\nSo a decomposition is a redox reaction only if an oxidation number changes. **Always check the numbers!** 🔍"
+  },
+  {
+    "title": "Metals push metals",
+    "content": "A stronger metal pushes a weaker one out of its compound. This is how some pure metals are made:\n\n- V₂O₅ + 5 Ca → 2 V + 5 CaO\n- TiCl₄ + 2 Mg → Ti + 2 MgCl₂\n- Cr₂O₃ + 2 Al → Al₂O₃ + 2 Cr\n\nTitanium from this reaction is in aeroplanes and in artificial hips. ✈️\n\nThe stronger metal is the **reducing agent**."
+  },
+  {
+    "title": "Metals push hydrogen",
+    "content": "| Metal | Cold water | Steam | Dilute acid |\n|---|---|---|---|\n| Na, Ca | ✅ | ✅ | ✅ (violent) |\n| Mg | hardly | ✅ | ✅ |\n| Fe | ❌ | ✅ | ✅ |\n| Cu, Ag | ❌ | ❌ | ❌ |\n\n2 Na + 2 H₂O → 2 NaOH + H₂\n\n**Calculate:** 10 mmol of Mg give 10 mmol of H₂ = 10 × 24.8 = **248 mL** at 25 °C. But 10 mmol Na give only 5 mmol = **124 mL**, because one Na gives only one electron."
+  },
+  {
+    "title": "The halogen race",
+    "content": "Power to take electrons: **F₂ > Cl₂ > Br₂ > I₂** 🏁\n\n- Cl₂ + 2 KBr → 2 KCl + Br₂ (orange)\n- Cl₂ + 2 KI → 2 KCl + I₂ (violet in hexane)\n- Br₂ + 2 KI → 2 KBr + I₂\n- I₂ + 2 KBr → **nothing**\n\nThis is the **layer test**: hexane swims on the water, takes the free halogen and shows its colour. 🟣\n\nFluorine is so strong that it even attacks water."
+  },
+  {
+    "title": "Up and down at once",
+    "content": "**Disproportionation:** the same element is oxidised and reduced.\n\nCl₂ + 2 NaOH → NaCl + NaClO + H₂O\n\nCl: 0 → **−1** and 0 → **+1**. This makes household bleach! 🧴\n\nThe element needs at least **three** oxidation numbers: it must be able to go up and down.\n\n- ClO⁻, ClO₂⁻, ClO₃⁻: possible\n- ClO₄⁻: **impossible**. Cl is already +7, the highest.\n\n**In the lab:** name six reactions, shake halogens with salts, and collect hydrogen from metals."
+  }
+]

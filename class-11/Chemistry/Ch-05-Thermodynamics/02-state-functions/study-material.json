@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The state of a system",
+    "content": "The **state** of a gas is described by a few numbers: pressure p, volume V, temperature T and amount n.\n\nIf you know these, you know the state. It does not matter **how** the gas got there.\n\nA gas at 1 bar and 25 °C has no memory. It cannot tell you if it was hot or cold yesterday. 🤷"
+  },
+  {
+    "title": "State functions",
+    "content": "A **state function** depends only on the state now, not on the way.\n\n- Volume V, pressure p, temperature T\n- **Internal energy U**\n- **Enthalpy H**, entropy S, Gibbs energy G\n\nSo for a change we need only the end and the start:\n\n$$\\Delta U = U_2 - U_1$$\n\nThe change of a state function is **the same for every way**."
+  },
+  {
+    "title": "The mountain",
+    "content": "A hiker goes from the village to a hut 500 m higher.\n\n| Way | Distance walked | Height gained |\n|---|---|---|\n| Steep path | about 860 m | 500 m |\n| Winding road | about 4.5 km | 500 m |\n| Cable car | 0 m | 500 m |\n\n**Height gained** is like a state function. **Distance walked** is like a path function. ⛰️\n\nNobody can say \"this hut has 4.5 km\". But it has a height!"
+  },
+  {
+    "title": "Heat and work are ways",
+    "content": "**Heat q** and **work w** are energy on its way into or out of a system. They depend on the path: they are **path functions**.\n\n**Example:** 1 mol of helium goes from 2 bar, 12 L to 1 bar, 36 L.\n\n| Way | q in kJ | w in kJ | ΔU in kJ |\n|---|---|---|---|\n| expand, then cool | 6.6 | −4.8 | **1.8** |\n| cool, then expand | 4.2 | −2.4 | **1.8** |\n| both together | 5.4 | −3.6 | **1.8** |\n\nq and w change, but **q + w** is always the same!"
+  },
+  {
+    "title": "Joule stirs water",
+    "content": "Around 1845 **James Joule** let weights fall. They turned a paddle in water, and the water became warmer, without any flame! 💧\n\n**Example:** to warm 500 g of water by 2 °C we need 500 × 4.18 × 2 = **4180 J**.\n\n- With a heater: q = 4.18 kJ, w = 0\n- By stirring: q = 0, w = 4.18 kJ. That is a 10 kg weight falling 1 m about **43 times**.\n\nAt the end the water is the same. It has U, but it does not \"contain heat\" or \"contain work\"."
+  },
+  {
+    "title": "Round trips and why it helps",
+    "content": "If a system comes back to its start, every state function is back too: **ΔU = 0, ΔH = 0**. But q and w need not be zero. Every engine works like this. 🔁\n\nState functions make life easy: for a difficult reaction we can choose **any easy way** between the same start and end. This is the idea of Hess's law.\n\n**In the lab:** climb a mountain on three ways, take a gas from A to B, and warm water by heating or by stirring."
+  }
+]

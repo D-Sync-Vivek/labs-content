@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the pH of 0.01 mol/L HCl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12"
+        },
+        {
+          "label": "B",
+          "text": "0.01"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "−log 10⁻² = 2."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many times more H₃O⁺ has pH 3 than pH 5?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1000"
+        },
+        {
+          "label": "B",
+          "text": "100"
+        },
+        {
+          "label": "C",
+          "text": "20"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Two steps: 10 × 10."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which indicator fits acetic acid with NaOH?",
+      "options": [
+        {
+          "label": "A",
+          "text": "None is needed, it smells"
+        },
+        {
+          "label": "B",
+          "text": "Methyl orange"
+        },
+        {
+          "label": "C",
+          "text": "Phenolphthalein"
+        },
+        {
+          "label": "D",
+          "text": "Both fit equally well"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The end is at pH 8.7."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a basic solution at 25 °C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[OH⁻] is larger than [H₃O⁺]"
+        },
+        {
+          "label": "B",
+          "text": "The pH is above 7"
+        },
+        {
+          "label": "C",
+          "text": "The pOH is above 7"
+        },
+        {
+          "label": "D",
+          "text": "There is no H₃O⁺"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The product of both is always 10⁻¹⁴."
+    },
+    {
+      "type": "true_false",
+      "question": "HCl with 10⁻⁸ mol/L has pH 8.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The water gives H₃O⁺ too: pH 6.98."
+    },
+    {
+      "type": "true_false",
+      "question": "At the same concentration, a weak acid has a higher pH than a strong acid.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Fewer molecules split."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A solution with pH 7 at 25 °C is called ______.",
+      "correct_answer": [
+        "neutral"
+      ],
+      "marks": 1,
+      "explanation": "[H₃O⁺] = [OH⁻]."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the pH of 0.001 mol/L NaOH at 25 °C?",
+      "correct_answer": [
+        "11"
+      ],
+      "marks": 1,
+      "explanation": "pOH = 3, 14 − 3 = 11."
+    },
+    {
+      "type": "short_answer",
+      "question": "A weak acid has Ka = 10⁻⁵ and c = 0.1 mol/L. What is the pH?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "√10⁻⁶ = 10⁻³."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You dilute strong and weak acids ten times. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Strong acid: pH + 1"
+        },
+        {
+          "label": "B",
+          "text": "Weak acid: about + 0.5"
+        },
+        {
+          "label": "C",
+          "text": "Both stay the same"
+        },
+        {
+          "label": "D",
+          "text": "Strong acid: pH + 10"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A weak acid splits more when it is diluted."
+    }
+  ]
+}

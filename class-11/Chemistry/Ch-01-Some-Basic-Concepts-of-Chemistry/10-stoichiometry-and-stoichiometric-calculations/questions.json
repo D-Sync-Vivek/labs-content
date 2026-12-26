@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In 2H₂ + O₂ → 2H₂O, how many moles of water form from 3 moles of O₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "1.5"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Each mole of O₂ gives 2 moles of water."
+    },
+    {
+      "type": "single_choice",
+      "question": "What do the numbers in front of the formulas give?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The speed of the reaction"
+        },
+        {
+          "label": "B",
+          "text": "The ratio of moles"
+        },
+        {
+          "label": "C",
+          "text": "The temperature"
+        },
+        {
+          "label": "D",
+          "text": "The ratio of grams"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "They compare numbers of particles, and so numbers of moles."
+    },
+    {
+      "type": "single_choice",
+      "question": "What mass of CO₂ comes from heating 50 g of CaCO₃? (CaCO₃ = 100, CO₂ = 44)",
+      "options": [
+        {
+          "label": "A",
+          "text": "22 g"
+        },
+        {
+          "label": "B",
+          "text": "28 g"
+        },
+        {
+          "label": "C",
+          "text": "44 g"
+        },
+        {
+          "label": "D",
+          "text": "50 g"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "50 g is 0.5 mol, which gives 0.5 × 44 = 22 g."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which number goes before O₂ in CH₄ + ?O₂ → CO₂ + 2H₂O?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "There are 2 + 2 = 4 oxygen atoms on the right."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which equations are balanced?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂ + O₂ → H₂O"
+        },
+        {
+          "label": "B",
+          "text": "Mg + 2HCl → MgCl₂ + H₂"
+        },
+        {
+          "label": "C",
+          "text": "C + O₂ → CO₂"
+        },
+        {
+          "label": "D",
+          "text": "Mg + O₂ → MgO"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Count each kind of atom on both sides."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are the same on both sides of any balanced equation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Total mass"
+        },
+        {
+          "label": "B",
+          "text": "Total volume of gas"
+        },
+        {
+          "label": "C",
+          "text": "Number of molecules"
+        },
+        {
+          "label": "D",
+          "text": "Number of atoms of each element"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Atoms and mass are conserved. The number of molecules may change."
+    },
+    {
+      "type": "true_false",
+      "question": "You may change the small numbers in a formula to balance an equation.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "That would turn it into a different substance."
+    },
+    {
+      "type": "true_false",
+      "question": "1 mole of Mg gives 1 mole of H₂ with enough hydrochloric acid.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Mg + 2HCl → MgCl₂ + H₂."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The calculation of amounts from a balanced equation is called ______.",
+      "correct_answer": [
+        "stoichiometry"
+      ],
+      "marks": 1,
+      "explanation": "The word comes from Greek words for element and measure."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many moles of O₂ are needed to burn 1 mole of C₃H₈? (number)",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O."
+    }
+  ]
+}

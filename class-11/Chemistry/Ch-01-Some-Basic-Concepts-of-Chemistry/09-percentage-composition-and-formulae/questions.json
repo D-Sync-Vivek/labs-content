@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the empirical formula of C₆H₁₂O₆?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CHO"
+        },
+        {
+          "label": "B",
+          "text": "CH₂O"
+        },
+        {
+          "label": "C",
+          "text": "C₃H₆O₃"
+        },
+        {
+          "label": "D",
+          "text": "C₆H₁₂O₆"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Divide every number by 6."
+    },
+    {
+      "type": "single_choice",
+      "question": "What percentage of CaCO₃ is calcium? (Ca = 40, C = 12, O = 16)",
+      "options": [
+        {
+          "label": "A",
+          "text": "60%"
+        },
+        {
+          "label": "B",
+          "text": "40%"
+        },
+        {
+          "label": "C",
+          "text": "12%"
+        },
+        {
+          "label": "D",
+          "text": "48%"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "40 ÷ 100 × 100 = 40%."
+    },
+    {
+      "type": "single_choice",
+      "question": "A compound has empirical formula CH₂ and molar mass 42 g/mol. Its molecular formula is",
+      "options": [
+        {
+          "label": "A",
+          "text": "C₂H₄"
+        },
+        {
+          "label": "B",
+          "text": "CH₂"
+        },
+        {
+          "label": "C",
+          "text": "C₃H₆"
+        },
+        {
+          "label": "D",
+          "text": "C₄H₈"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "CH₂ has a mass of 14, and 42 ÷ 14 = 3."
+    },
+    {
+      "type": "single_choice",
+      "question": "What colour is copper sulphate after all its water has been driven off?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Black"
+        },
+        {
+          "label": "B",
+          "text": "Green"
+        },
+        {
+          "label": "C",
+          "text": "White"
+        },
+        {
+          "label": "D",
+          "text": "Blue"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The blue crystals turn into a white powder."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs have the same empirical formula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C₂H₄ and C₃H₆"
+        },
+        {
+          "label": "B",
+          "text": "CO and CO₂"
+        },
+        {
+          "label": "C",
+          "text": "Glucose and acetic acid"
+        },
+        {
+          "label": "D",
+          "text": "H₂O and H₂O₂"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Glucose and acetic acid are both CH₂O, and the other pair are both CH₂."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What must you know to find a molecular formula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The molar mass"
+        },
+        {
+          "label": "B",
+          "text": "The empirical formula"
+        },
+        {
+          "label": "C",
+          "text": "The colour"
+        },
+        {
+          "label": "D",
+          "text": "The melting point"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The molar mass tells you how many times to multiply the simplest formula."
+    },
+    {
+      "type": "true_false",
+      "question": "The empirical and molecular formula of a compound can be the same.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Water, H₂O, is an example."
+    },
+    {
+      "type": "true_false",
+      "question": "A mole ratio of 1 : 1.5 should be rounded to 1 : 2.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Multiply both by 2 to get 2 : 3."
+    },
+    {
+      "type": "fill_blank",
+      "question": "When crystals are heated until the mass stops changing, they are heated to ______ mass.",
+      "correct_answer": [
+        "constant"
+      ],
+      "marks": 1,
+      "explanation": "Then you know that all the water has gone."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many water molecules are in the formula of blue copper sulphate for each CuSO₄? (number)",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "The formula is CuSO₄·5H₂O."
+    }
+  ]
+}

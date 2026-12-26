@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is lattice enthalpy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Energy to split 1 mole of an ionic solid into gas ions"
+        },
+        {
+          "label": "B",
+          "text": "Energy to melt 1 mole of a solid"
+        },
+        {
+          "label": "C",
+          "text": "Energy to remove one electron"
+        },
+        {
+          "label": "D",
+          "text": "Energy to dissolve a salt"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The solid is separated completely into gas ions."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which salt has the largest lattice enthalpy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NaF"
+        },
+        {
+          "label": "B",
+          "text": "KBr"
+        },
+        {
+          "label": "C",
+          "text": "NaCl"
+        },
+        {
+          "label": "D",
+          "text": "MgO"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Mg²⁺ and O²⁻ have double charges and are small."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many Cl⁻ ions touch each Na⁺ ion in the crystal of NaCl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "8"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The coordination in rock salt is 6 : 6."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps an ionic bond to form?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Large lattice enthalpy"
+        },
+        {
+          "label": "B",
+          "text": "High ionisation enthalpy of the metal"
+        },
+        {
+          "label": "C",
+          "text": "Positive electron gain enthalpy of the non-metal"
+        },
+        {
+          "label": "D",
+          "text": "Low ionisation enthalpy of the metal"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Cheap ions and a strong lattice make the total energy negative."
+    },
+    {
+      "type": "true_false",
+      "question": "A crystal of sodium chloride contains single NaCl molecules.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is a continuous pattern of Na⁺ and Cl⁻ ions."
+    },
+    {
+      "type": "true_false",
+      "question": "If the ions are larger and the charges stay the same, the lattice becomes weaker.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The ions are further apart, so they pull less."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The cycle that gives the lattice enthalpy is called the Born–______ cycle.",
+      "correct_answer": [
+        "Haber"
+      ],
+      "marks": 1,
+      "explanation": "It uses the law of Hess."
+    },
+    {
+      "type": "short_answer",
+      "question": "Gas ions lie at +300 kJ/mol and the solid at −450 kJ/mol. What is the lattice enthalpy in kJ/mol?",
+      "correct_answer": [
+        "750"
+      ],
+      "marks": 1,
+      "explanation": "300 + 450 = 750 kJ/mol."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which salt has the weaker lattice, KCl or KBr?",
+      "correct_answer": [
+        "KBr"
+      ],
+      "marks": 1,
+      "explanation": "Br⁻ is larger than Cl⁻."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why does NaCl₂ not form?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The second ionisation of sodium costs far too much"
+        },
+        {
+          "label": "B",
+          "text": "The lattice could not pay for the cost"
+        },
+        {
+          "label": "C",
+          "text": "Sodium has no electrons left"
+        },
+        {
+          "label": "D",
+          "text": "Chlorine cannot take electrons"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The second electron comes from the full inner shell: 4562 kJ/mol."
+    }
+  ]
+}

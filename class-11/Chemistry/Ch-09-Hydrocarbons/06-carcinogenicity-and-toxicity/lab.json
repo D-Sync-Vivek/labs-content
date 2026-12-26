@@ -1,0 +1,30 @@
+{
+  "slug": "carcinogenicity-and-toxicity-c11",
+  "title": "Carcinogenicity and toxicity",
+  "description": "Compare the danger of ring molecules, reduce kitchen smoke and choose safe ways to work with solvents.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 9,
+    "chapter": "Hydrocarbons",
+    "topicNo": 6,
+    "topic": "Carcinogenicity and toxicity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Safety Scout",
+    "description": "Spots dangerous rings and keeps the air clean.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count fused rings and compare their danger",
+    "Bring kitchen smoke below the limit",
+    "Choose a safe way to use a solvent",
+    "Solve five problems about safety"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Force the electrons through a wire",
+    "content": "Zinc in CuSO₄: the electrons jump directly, and you get only heat. What a waste!\n\nJohn **Daniell** (1836) had a clever idea: put zinc and copper into **two separate glasses**. Now the electrons must take the **wire**. And electrons in a wire are... **electric current**! 🔋\n\n- Glass 1: Zn in ZnSO₄\n- Glass 2: Cu in CuSO₄\n- wire + salt bridge"
+  },
+  {
+    "title": "Anode and cathode",
+    "content": "| | Anode | Cathode |\n|---|---|---|\n| What happens | oxidation | reduction |\n| Daniell cell | Zn → Zn²⁺ + 2 e⁻ | Cu²⁺ + 2 e⁻ → Cu |\n| Strip | gets lighter | gets heavier |\n| Sign in a cell | − | + |\n\nTrick: **An Ox, Red Cat** 🐂🐱 = Anode Oxidation, Reduction Cathode.\n\nThe pair Zn²⁺/Zn is called a **redox couple**."
+  },
+  {
+    "title": "Why a salt bridge?",
+    "content": "Without it the zinc glass would fill with **plus** (Zn²⁺), and the copper glass would become **minus**. After a tiny moment the electrons would stop.\n\nThe bridge is a tube with a salt, for example KCl or KNO₃ in jelly:\n\n- negative ions go to the **zinc** side\n- positive ions go to the **copper** side\n\nSo both glasses stay **neutral**, and the current goes on. No bridge → no light! 💡"
+  },
+  {
+    "title": "Electrode potential",
+    "content": "One electrode alone cannot be measured. So all are compared with the **hydrogen electrode: 0.00 V**.\n\n| Couple | E° in V |\n|---|---|\n| Mg²⁺/Mg | −2.36 |\n| Zn²⁺/Zn | −0.76 |\n| Fe²⁺/Fe | −0.44 |\n| 2 H⁺/H₂ | 0.00 |\n| Cu²⁺/Cu | +0.34 |\n| Ag⁺/Ag | +0.80 |\n\n**Minus** = gives electrons more easily than H₂. **Plus** = takes electrons more easily than H⁺."
+  },
+  {
+    "title": "Calculate the voltage",
+    "content": "$$E_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$$\n\n**Zn and Cu:** 0.34 − (−0.76) = **1.10 V**\n\n**Cu and Ag:** 0.80 − 0.34 = **0.46 V**\n\n**Mg and Ag:** 0.80 − (−2.36) = **3.16 V**\n\nThe one with the **lower** E° is always the anode. Watch the minus signs! ⚠️\n\nStandard means: 1 mol/L, 1 bar, 25 °C."
+  },
+  {
+    "title": "Use the table",
+    "content": "**Can I keep CuSO₄ in a zinc pot?** Zn (−0.76) gives electrons to Cu²⁺ (+0.34). The pot gets holes! ❌ In a silver pot (+0.80): fine ✅\n\n**Which metal dissolves in dilute acid?** All with a minus sign.\n\n**How much changes?** 0.20 A for 5 hours = 3600 coulomb = 37 mmol electrons. Zinc loses 18.7 mmol = **1.22 g**, copper gains **1.18 g**.\n\n**In the lab:** build cells from five metals, let one run for hours, and measure metals against hydrogen."
+  }
+]

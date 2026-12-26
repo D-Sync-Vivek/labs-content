@@ -1,0 +1,31 @@
+{
+  "slug": "aromatic-hydrocarbons-c11",
+  "title": "Aromatic hydrocarbons",
+  "description": "Use the 4n + 2 rule, nitrate benzene, compare substitution with addition and predict ortho, meta and para products.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 9,
+    "chapter": "Hydrocarbons",
+    "topicNo": 5,
+    "topic": "Aromatic hydrocarbons"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Ring Master",
+    "description": "Swaps groups and keeps the ring calm.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count π electrons in seven rings",
+    "Make nitrobenzene at the right temperature",
+    "Compare six reactions of benzene",
+    "Predict the seat of the second group",
+    "Solve five problems about aromatic rings"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which atom is the largest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "K"
+        },
+        {
+          "label": "B",
+          "text": "Cl"
+        },
+        {
+          "label": "C",
+          "text": "F"
+        },
+        {
+          "label": "D",
+          "text": "Na"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Potassium has four shells, and only one outer electron."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these ions with 10 electrons is the smallest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "O²⁻"
+        },
+        {
+          "label": "B",
+          "text": "Na⁺"
+        },
+        {
+          "label": "C",
+          "text": "Al³⁺"
+        },
+        {
+          "label": "D",
+          "text": "F⁻"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Aluminium has 13 protons, the most, so it pulls the 10 electrons closest."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which properties generally increase along a period from left to right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Metallic character"
+        },
+        {
+          "label": "B",
+          "text": "Atomic radius"
+        },
+        {
+          "label": "C",
+          "text": "Electronegativity"
+        },
+        {
+          "label": "D",
+          "text": "Ionisation enthalpy"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The stronger pull of the nucleus makes atoms smaller and holds electrons more firmly."
+    },
+    {
+      "type": "true_false",
+      "question": "The first ionisation enthalpy of oxygen is lower than that of nitrogen.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "1314 against 1402 kJ/mol. Two electrons share one 2p orbital in oxygen and repel each other."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Species with the same number of electrons are called ______.",
+      "correct_answer": [
+        "isoelectronic"
+      ],
+      "marks": 1,
+      "explanation": "For example O²⁻, F⁻, Na⁺ and Mg²⁺."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which element has the most negative electron gain enthalpy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chlorine"
+        },
+        {
+          "label": "B",
+          "text": "Neon"
+        },
+        {
+          "label": "C",
+          "text": "Fluorine"
+        },
+        {
+          "label": "D",
+          "text": "Oxygen"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Chlorine has −349 kJ/mol. Fluorine has −328, because its small atom is crowded."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about ions are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A cation is smaller than its atom"
+        },
+        {
+          "label": "B",
+          "text": "An anion is larger than its atom"
+        },
+        {
+          "label": "C",
+          "text": "Forming an ion changes the number of protons"
+        },
+        {
+          "label": "D",
+          "text": "An ion has the same size as its atom"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Only the number of electrons changes, and the size follows."
+    },
+    {
+      "type": "true_false",
+      "question": "Electronegativity is measured in kJ/mol.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has no unit. It is a relative scale."
+    },
+    {
+      "type": "short_answer",
+      "question": "An atom has the ionisation enthalpies 738, 1451 and 7733 kJ/mol. What is its valency?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "The big jump after the second electron shows that a full inner shell is opened. It is magnesium."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the difference in electronegativity between F (4.0) and H (2.1)?",
+      "correct_answer": [
+        "1.9"
+      ],
+      "marks": 1,
+      "explanation": "4.0 − 2.1 = 1.9."
+    }
+  ]
+}

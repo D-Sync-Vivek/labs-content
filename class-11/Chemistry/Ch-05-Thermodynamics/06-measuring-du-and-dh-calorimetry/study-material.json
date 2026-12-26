@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Measuring heat",
+    "content": "You cannot see heat. But you can let it warm something you know, and read a **thermometer**. 🌡️ This is **calorimetry**.\n\n$$q = m \\times c \\times \\Delta T \\quad \\text{or} \\quad q = C \\times \\Delta T$$\n\n- c: specific heat capacity, for 1 g (water: 4.18 J/(g °C))\n- C: heat capacity of the **whole calorimeter**, in kJ/°C\n\nWhat the water **takes**, the reaction **gives**. So the reaction has the opposite sign."
+  },
+  {
+    "title": "The bomb calorimeter",
+    "content": "For burning we use a closed **steel bomb** filled with oxygen. It stands in water. An electric wire lights the sample. 💥\n\nThe volume cannot change, so there is no work: **w = 0** and **q = ΔU**.\n\n**Example:** 1.00 g of graphite burns. The calorimeter (10.0 kJ/°C) warms by 3.28 °C.\n\n- Heat: 10.0 × 3.28 = 32.8 kJ from 1 g\n- For 1 mol (12.0 g): ΔU = −32.8 × 12.0 = **−394 kJ/mol**"
+  },
+  {
+    "title": "The coffee cup",
+    "content": "Many reactions in water can be measured in a simple **foam cup**. ☕ It is open to the air, so the pressure is constant: **q = ΔH**.\n\n**Example:** 0.10 mol HCl and 0.10 mol NaOH give 200 g of solution. It warms by 6.83 °C.\n\n- Water took: 200 × 4.18 × 6.83 = 5710 J = 5.71 kJ\n- ΔH = −5.71 ÷ 0.10 = **−57.1 kJ/mol**\n\nThis value is the same for **every** strong acid and strong base, because the reaction is always H⁺ + OH⁻ → H₂O."
+  },
+  {
+    "title": "Warm or cold?",
+    "content": "| Process | ΔH in kJ/mol | You feel |\n|---|---|---|\n| HCl + NaOH | −57.1 | warm |\n| CH₃COOH + NaOH | −55.2 | a little less warm |\n| CaCl₂ dissolves | −81.3 | hot |\n| NH₄NO₃ dissolves | +25.7 | **cold** |\n\nVinegar is a weak acid. Some energy is needed to split it into ions first.\n\nNH₄NO₃ is in **cold packs** for sports injuries. CaCl₂ is in hand warmers. 🧤"
+  },
+  {
+    "title": "From ΔU to ΔH",
+    "content": "The bomb gives ΔU, but tables show ΔH. Change it with:\n\n$$\\Delta H = \\Delta U + \\Delta n_g RT$$\n\n**Example naphthalene:** C₁₀H₈(s) + 12 O₂(g) → 10 CO₂(g) + 4 H₂O(l)\n\n- Δn(gas) = 10 − 12 = −2\n- ΔnRT = −2 × 2.48 = −5.0 kJ\n- ΔH = −5151 − 5.0 = **−5156 kJ/mol**\n\nThe difference is small, only 0.1 %."
+  },
+  {
+    "title": "Where the heat hides",
+    "content": "If you burn a peanut under a can of water, you measure far too little. Heat goes into the air, the can and the stand. 🥜\n\nTo lose less:\n\n- put a **shield** around the flame,\n- use a **lid**,\n- keep the gap small, but let air in,\n- stir the water.\n\n**Lost heat makes your result too small.**\n\n**In the lab:** burn samples in a steel bomb, mix liquids in a foam cup and measure the energy of snacks."
+  }
+]

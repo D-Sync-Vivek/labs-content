@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Every number has a doubt",
+    "content": "Your ruler says 6.4 cm. Is it exactly 6.4? No! It could be 6.35 or 6.43. The last digit is always a **best guess**. 📏\n\nWe show the doubt like this: **6.4 ± 0.1 cm**. This is called **uncertainty**. It is not a mistake. It is honesty."
+  },
+  {
+    "title": "Read it right",
+    "content": "Water curves in a glass tube. That curve is the **meniscus**. Read the **bottom** of it, with your eye **level**.\n\nIf your eye is too high or too low, the liquid lines up with the wrong mark. This is **parallax error**."
+  },
+  {
+    "title": "Accurate or precise?",
+    "content": "Think of darts. 🎯\n\n| | Close together? | Near the centre? |\n|---|---|---|\n| **Precise** | Yes | Maybe not |\n| **Accurate** | Maybe not | Yes, on average |\n\nA balance that always reads 0.2 g too much is **precise but not accurate**. Repeating won't help. It needs to be reset."
+  },
+  {
+    "title": "Which figures count?",
+    "content": "**Significant figures** are the digits you can trust, plus one uncertain digit.\n\n- All non-zero digits count: 3.27 has **3**\n- Zeros in between count: 2.005 has **4**\n- Zeros at the front don't: 0.052 has **2**\n- Zeros at the end after a decimal point do: 4.50 has **3**\n\nBig and small numbers are clearer in **scientific notation**: 0.00016 = 1.6 × 10⁻⁴."
+  },
+  {
+    "title": "Numbers with a power",
+    "content": "One gram of hydrogen gas has 301 000 000 000 000 000 000 000 molecules. Who wants to count zeros? 😵\n\n**Scientific notation** writes a number as $N \\times 10^n$, with $N$ from 1 up to 10.\n\n| Number | Written | Point moves |\n|---|---|---|\n| 232.508 | 2.32508 × 10² | 2 places left |\n| 0.00016 | 1.6 × 10⁻⁴ | 4 places right |\n| 6 020 | 6.02 × 10³ | 3 places left |\n\n**Multiply:** $(5.6 \\times 10^5) \\times (6.9 \\times 10^8) = 38.64 \\times 10^{13} = 3.9 \\times 10^{14}$\n\nMultiply the numbers, **add** the powers, then keep two significant figures."
+  },
+  {
+    "title": "Calculating without cheating",
+    "content": "**Multiply or divide:** keep as many figures as the number with the **fewest** significant figures.\n\n$$6.4 \\times 3.27 = 20.928 \\rightarrow 21$$\n\n**Add or subtract:** keep as many **decimal places** as the number with the fewest.\n\n$$12.11 + 18.0 = 30.11 \\rightarrow 30.1$$\n\nYour calculator doesn't know how good your ruler was. You do!\n\n**In the lab:** find the balance that is sure of itself but wrong, and make it honest with one button."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Enthalpy",
+    "content": "Most reactions happen in open vessels, at constant pressure. For them we use the **enthalpy H**:\n\n$$H = U + pV$$\n\nAt constant pressure the heat is exactly the change of enthalpy: **q = ΔH**.\n\n- **ΔH minus**: heat leaves. **Exothermic**, like burning. 🔥\n- **ΔH plus**: heat goes in. **Endothermic**, like a cold pack. ❄️\n\nH is a **state function**: it depends only on start and end."
+  },
+  {
+    "title": "ΔH and ΔU",
+    "content": "If a reaction makes gas, the gas must push the air away. This costs work.\n\n$$\\Delta H = \\Delta U + \\Delta n_g RT$$\n\nΔn(gas) = moles of gas on the right − moles of gas on the left. RT = 2.48 kJ/mol at 298 K.\n\n| Reaction | Δn(gas) | ΔH compared with ΔU |\n|---|---|---|\n| H₂O(l) → H₂O(g) | +1 | larger by 2.5 kJ |\n| C + O₂ → CO₂ | 0 | equal |\n| N₂ + 3 H₂ → 2 NH₃ | −2 | smaller by 5.0 kJ |\n\nSolids and liquids do not count!"
+  },
+  {
+    "title": "Hess's law",
+    "content": "**If a reaction goes in several steps, the total ΔH is the sum of the steps.** The way does not matter. 🥾\n\n**Example: burning carbon**\n\n- One step: C + O₂ → CO₂, ΔH = **−393.5 kJ**\n- Two steps: C + ½ O₂ → CO, −110.5 kJ, then CO + ½ O₂ → CO₂, −283.0 kJ\n\n−110.5 − 283.0 = **−393.5 kJ**. The same!\n\nThe reason: H is a state function, like height on a mountain."
+  },
+  {
+    "title": "Finding what you cannot measure",
+    "content": "If you burn carbon with little air, you get CO **and** CO₂. So ΔH for C → CO cannot be measured alone. With Hess it is easy:\n\nΔH(C → CO) = −393.5 − (−283.0) = **−110.5 kJ** ✔️\n\nTwo rules:\n\n1. **Turn a reaction round** → change the sign of ΔH.\n2. **Multiply a reaction** → multiply ΔH."
+  },
+  {
+    "title": "The methane puzzle",
+    "content": "We want: C + 2 H₂ → CH₄. We know:\n\n- ① C + O₂ → CO₂, −393.5\n- ② H₂ + ½ O₂ → H₂O, −285.8\n- ③ CH₄ + 2 O₂ → CO₂ + 2 H₂O, −890.3\n\nMethane must be on the right, so turn ③ round. Take ① once and ② twice:\n\n−393.5 + 2 × (−285.8) + 890.3 = **−74.8 kJ/mol** 🧩\n\nO₂, CO₂ and H₂O are on both sides and cancel."
+  },
+  {
+    "title": "Tips for exams",
+    "content": "- Write the **target** first.\n- Put each substance on the **right side** by turning reactions.\n- Multiply until the numbers fit.\n- Cancel everything that is on both sides.\n- Add the ΔH values **with their signs**.\n\n**Example:** A → B is +50 kJ, B → C is −120 kJ. Then A → C is 50 − 120 = **−70 kJ**.\n\n**In the lab:** burn carbon in one and in two steps, build methane, ethane and benzene from burning reactions, and see how gas makes ΔH different from ΔU."
+  }
+]

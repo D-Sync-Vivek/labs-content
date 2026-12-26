@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A bond between molecules",
+    "content": "Hydrogen has only one electron. If it sits on **N, O or F**, this atom pulls the electron away, and the hydrogen nucleus is almost naked. Now it attracts a **lone pair** of another N, O or F. 🧲\n\n$$\\text{X–H} \\cdots \\text{Y}$$\n\nThis is the **hydrogen bond**. It is much weaker than a normal bond: 10 to 40 kJ/mol against about 400. But it is stronger than all other forces between molecules."
+  },
+  {
+    "title": "Water should be a gas",
+    "content": "In a group, heavier hydrides boil at higher temperatures. The first member should have the **lowest** boiling point. But look:\n\n| | Expected in °C | Measured in °C |\n|---|---|---|\n| H₂O | about −80 | **100** |\n| HF | about −110 | **20** |\n| NH₃ | about −120 | **−33** |\n| CH₄ | about −150 | −161 |\n\nH₂O, HF and NH₃ break the rule. Without hydrogen bonds there would be no seas, no rain and no life! 🌊"
+  },
+  {
+    "title": "Two kinds",
+    "content": "**Intermolecular**: between different molecules. Examples: water, HF, alcohols, p-nitrophenol. They hold each other, so the boiling point is **high**.\n\n**Intramolecular**: inside one molecule. Example: **o-nitrophenol**, where O–H and NO₂ are neighbours. It holds only itself, so the boiling point is **lower**.\n\no-Nitrophenol boils at 216 °C, p-nitrophenol at 279 °C. That is why you can separate them by steam distillation."
+  },
+  {
+    "title": "Same atoms, different liquids",
+    "content": "Ethanol and dimethyl ether have the same formula, C₂H₆O.\n\n- **Ethanol**, C₂H₅–**O–H**: hydrogen bonds. Boils at **78 °C**.\n- **Dimethyl ether**, CH₃–O–CH₃: H only on carbon, no hydrogen bonds. Boils at **−24 °C**.\n\nA difference of 102 °C, only because one H sits on O! 😮\n\nAlcohols also mix well with water, because they can bond to it."
+  },
+  {
+    "title": "Why ice floats",
+    "content": "In ice, each water molecule has **four** neighbours at fixed distances. The structure is **open**, like a cage. When ice melts, part of the cages break and the molecules come closer.\n\n- Ice at 0 °C: 0.917 g/cm³\n- Water at 4 °C: **1.000 g/cm³**, the highest\n\n**Example:** 1000 g of water becomes 1000 ÷ 0.917 = **1090 cm³** of ice. A full bottle breaks.\n\nLakes freeze from the top. Below, the water stays at 4 °C, and the fish survive. 🐟"
+  },
+  {
+    "title": "Everywhere in life",
+    "content": "- **DNA**: two strands are held by hydrogen bonds. Strong enough to hold, weak enough to open.\n- **Proteins** get their shape from them.\n- **Cotton** dries slowly, because water bonds to its O–H groups.\n- **HF** makes zig-zag chains.\n\nWhy not chlorine? It is nearly as electronegative as nitrogen, but **too large**. Its charge is spread over more space.\n\n**In the lab:** predict the boiling point of water, freeze it and watch the density, and heat two liquids with the same formula."
+  }
+]

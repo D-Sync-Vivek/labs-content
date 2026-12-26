@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which molecule has polar bonds but no dipole moment?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NH₃"
+        },
+        {
+          "label": "B",
+          "text": "CO₂"
+        },
+        {
+          "label": "C",
+          "text": "HCl"
+        },
+        {
+          "label": "D",
+          "text": "H₂O"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The two arrows in the linear molecule cancel."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is NH₃ more polar than NF₃?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NF₃ has no lone pair"
+        },
+        {
+          "label": "B",
+          "text": "NF₃ is flat"
+        },
+        {
+          "label": "C",
+          "text": "In NH₃ the bond arrows and the lone pair point the same way"
+        },
+        {
+          "label": "D",
+          "text": "N–F bonds are not polar"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "In NF₃ they point in opposite directions and nearly cancel."
+    },
+    {
+      "type": "single_choice",
+      "question": "A stream of water bends towards a negative rod. What does it do beside a positive rod?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It bends away"
+        },
+        {
+          "label": "B",
+          "text": "It bends towards it too"
+        },
+        {
+          "label": "C",
+          "text": "It stays straight"
+        },
+        {
+          "label": "D",
+          "text": "It stops"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The molecules turn round, and the opposite pole is attracted."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which molecules are polar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂O"
+        },
+        {
+          "label": "B",
+          "text": "CHCl₃"
+        },
+        {
+          "label": "C",
+          "text": "BF₃"
+        },
+        {
+          "label": "D",
+          "text": "CCl₄"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The symmetric shapes of BF₃ and CCl₄ make all arrows cancel."
+    },
+    {
+      "type": "true_false",
+      "question": "A molecule with polar bonds is always polar.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "CO₂, BF₃ and CCl₄ have polar bonds but μ = 0."
+    },
+    {
+      "type": "true_false",
+      "question": "The bond in H₂ is nonpolar.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Both atoms have the same electronegativity."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The unit of the dipole moment is the ______.",
+      "correct_answer": [
+        "debye"
+      ],
+      "marks": 1,
+      "explanation": "1 D = 3.336 × 10⁻³⁰ C m."
+    },
+    {
+      "type": "short_answer",
+      "question": "A molecule would have 5.0 D if it were fully ionic. It has 1.0 D. What is its ionic character in per cent?",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "1.0 ÷ 5.0 × 100 = 20 %."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which has the larger dipole moment, HF or HI?",
+      "correct_answer": [
+        "HF"
+      ],
+      "marks": 1,
+      "explanation": "1.78 D against 0.38 D."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does the dipole moment of a molecule depend on?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its shape"
+        },
+        {
+          "label": "B",
+          "text": "Its colour"
+        },
+        {
+          "label": "C",
+          "text": "The polarity of its bonds"
+        },
+        {
+          "label": "D",
+          "text": "The size of the sample"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The bond arrows add up according to the shape."
+    }
+  ]
+}

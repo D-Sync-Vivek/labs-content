@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The uncertainty principle is about which pair?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Energy and mass"
+        },
+        {
+          "label": "B",
+          "text": "Wavelength and frequency"
+        },
+        {
+          "label": "C",
+          "text": "Position and momentum"
+        },
+        {
+          "label": "D",
+          "text": "Mass and charge"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Δx × Δp ≥ h/4π."
+    },
+    {
+      "type": "single_choice",
+      "question": "If Δx becomes half as large, the smallest possible Δp becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "double"
+        },
+        {
+          "label": "B",
+          "text": "four times"
+        },
+        {
+          "label": "C",
+          "text": "the same as before"
+        },
+        {
+          "label": "D",
+          "text": "half"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The product cannot fall below h/4π, so Δp must double."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why does the principle not matter for a cricket ball?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The principle is not true for balls"
+        },
+        {
+          "label": "B",
+          "text": "The uncertainties are far too small to notice"
+        },
+        {
+          "label": "C",
+          "text": "Its mass is very large"
+        },
+        {
+          "label": "D",
+          "text": "It has no momentum"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is true for everything, but a large mass makes Δx and Δv extremely small."
+    },
+    {
+      "type": "true_false",
+      "question": "A better microscope could measure the exact position and momentum of an electron at the same time.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The limit is a law of nature, not a fault of the instrument."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The uncertainty principle was stated in 1927 by Werner ______.",
+      "correct_answer": [
+        "Heisenberg"
+      ],
+      "marks": 1,
+      "explanation": "Werner Heisenberg was a German physicist."
+    },
+    {
+      "type": "single_choice",
+      "question": "To find an electron more exactly, you need light with",
+      "options": [
+        {
+          "label": "A",
+          "text": "a shorter wavelength"
+        },
+        {
+          "label": "B",
+          "text": "less momentum"
+        },
+        {
+          "label": "C",
+          "text": "a longer wavelength"
+        },
+        {
+          "label": "D",
+          "text": "a lower frequency"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "You cannot see details smaller than the wavelength."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What follows from the uncertainty principle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An electron has no exact path"
+        },
+        {
+          "label": "B",
+          "text": "Electrons move in exact circles"
+        },
+        {
+          "label": "C",
+          "text": "We can speak only of how likely a place is"
+        },
+        {
+          "label": "D",
+          "text": "Electrons stay in the nucleus"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "An exact path would need exact position and momentum together."
+    },
+    {
+      "type": "true_false",
+      "question": "A narrower slit makes an electron beam spread out more.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "A smaller Δx gives a larger Δp sideways."
+    },
+    {
+      "type": "short_answer",
+      "question": "The position of an electron is known to 100 pm, and Δv is at least 5.8 × 10⁵ m/s. In a box of 50 pm, what is the smallest Δv in 10⁵ m/s?",
+      "correct_answer": [
+        "11.6"
+      ],
+      "marks": 1,
+      "explanation": "Half the box means double Δv: 2 × 5.8 = 11.6."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which particle cannot stay inside a nucleus, because it would have to move faster than light?",
+      "correct_answer": [
+        "electron"
+      ],
+      "marks": 1,
+      "explanation": "In a nucleus Δp ÷ m would be about 19 times the speed of light."
+    }
+  ]
+}

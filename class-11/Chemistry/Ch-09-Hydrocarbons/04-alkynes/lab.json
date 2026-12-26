@@ -1,0 +1,30 @@
+{
+  "slug": "alkynes-c11",
+  "title": "Alkynes",
+  "description": "Make ethyne from calcium carbide, test the acidic hydrogen of alkynes and add hydrogen, HBr and water step by step.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 9,
+    "chapter": "Hydrocarbons",
+    "topicNo": 4,
+    "topic": "Alkynes"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Triple Bond Hero",
+    "description": "Makes gas from stone and stops halfway.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict the volume of ethyne from carbide",
+    "Test four gases for acidic hydrogen",
+    "Fill five orders with the right reagent",
+    "Solve five problems about alkynes"
+  ]
+}

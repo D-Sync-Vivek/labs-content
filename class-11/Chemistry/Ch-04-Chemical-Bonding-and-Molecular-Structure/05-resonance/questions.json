@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Both bonds in ozone are 128 pm long. What does this show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The bonds change places quickly"
+        },
+        {
+          "label": "B",
+          "text": "Ozone has two single bonds"
+        },
+        {
+          "label": "C",
+          "text": "The real molecule is a hybrid of two drawings"
+        },
+        {
+          "label": "D",
+          "text": "Ozone has two double bonds"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The length lies between a single (148) and a double bond (121)."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the C–O bond order in the carbonate ion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "1.33"
+        },
+        {
+          "label": "D",
+          "text": "1.5"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "4 bonds ÷ 3 places."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is different between two resonance structures?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number of atoms"
+        },
+        {
+          "label": "B",
+          "text": "Only the places of electrons"
+        },
+        {
+          "label": "C",
+          "text": "The places of the atoms"
+        },
+        {
+          "label": "D",
+          "text": "The number of all electrons"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Atoms never move in resonance."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about resonance are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each drawing exists for a short time"
+        },
+        {
+          "label": "B",
+          "text": "The molecule jumps between the drawings"
+        },
+        {
+          "label": "C",
+          "text": "It makes the molecule more stable"
+        },
+        {
+          "label": "D",
+          "text": "It averages the bond lengths"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The hybrid is the only real structure."
+    },
+    {
+      "type": "true_false",
+      "question": "All six C–C bonds in benzene have the same length.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Each is 139 pm."
+    },
+    {
+      "type": "true_false",
+      "question": "The resonance hybrid has more energy than its drawings.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has less energy, so it is more stable."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The real structure is called the resonance ______.",
+      "correct_answer": [
+        "hybrid"
+      ],
+      "marks": 1,
+      "explanation": "It mixes all canonical structures."
+    },
+    {
+      "type": "short_answer",
+      "question": "One drawing of an ion has 5 bonds for 4 equal places. What is the bond order?",
+      "correct_answer": [
+        "1.25"
+      ],
+      "marks": 1,
+      "explanation": "5 ÷ 4 = 1.25."
+    },
+    {
+      "type": "short_answer",
+      "question": "Expected heat 360 kJ/mol, measured 208 kJ/mol. What is the resonance energy in kJ/mol?",
+      "correct_answer": [
+        "152"
+      ],
+      "marks": 1,
+      "explanation": "360 − 208 = 152."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which particles need more than one Lewis drawing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂O"
+        },
+        {
+          "label": "B",
+          "text": "NO₃⁻"
+        },
+        {
+          "label": "C",
+          "text": "CH₄"
+        },
+        {
+          "label": "D",
+          "text": "C₆H₆"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In H₂O and CH₄ one drawing explains everything."
+    }
+  ]
+}

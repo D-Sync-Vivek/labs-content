@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which subshell is filled just after 4s?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5s"
+        },
+        {
+          "label": "B",
+          "text": "4p"
+        },
+        {
+          "label": "C",
+          "text": "4d"
+        },
+        {
+          "label": "D",
+          "text": "3d"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "3d and 4p both have n + l = 5. The lower n is filled first."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many unpaired electrons does a nitrogen atom have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "2p³ gives one electron in each of the three 2p orbitals."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are forbidden by the Pauli principle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One electron in an orbital"
+        },
+        {
+          "label": "B",
+          "text": "Three electrons in one orbital"
+        },
+        {
+          "label": "C",
+          "text": "Two electrons with spin up in one orbital"
+        },
+        {
+          "label": "D",
+          "text": "Two electrons with opposite spins in one orbital"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "In both cases two electrons would have the same four quantum numbers."
+    },
+    {
+      "type": "true_false",
+      "question": "In 2p², both electrons go into the same orbital.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Hund’s rule: they go into separate orbitals with the same spin."
+    },
+    {
+      "type": "fill_blank",
+      "question": "No two electrons in an atom can have the same set of four quantum numbers. This is the ______ exclusion principle.",
+      "correct_answer": [
+        "Pauli"
+      ],
+      "marks": 1,
+      "explanation": "Wolfgang Pauli stated it in 1925."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is n + l for a 4f orbital?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "7"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "For f, l = 3. So n + l = 4 + 3 = 7."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which ions have unpaired electrons?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cu²⁺ (3d⁹)"
+        },
+        {
+          "label": "B",
+          "text": "Zn²⁺ (3d¹⁰)"
+        },
+        {
+          "label": "C",
+          "text": "Na⁺ (2p⁶)"
+        },
+        {
+          "label": "D",
+          "text": "Mn²⁺ (3d⁵)"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "3d⁹ has one unpaired electron and 3d⁵ has five. Full subshells have none."
+    },
+    {
+      "type": "true_false",
+      "question": "If two subshells have the same n + l, the one with the lower n is filled first.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is why 3p is filled before 4s, and 3d before 4p."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many electrons can a d subshell hold?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "It has five orbitals with two electrons each."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many unpaired electrons does an oxygen atom have?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "2p⁴: one pair and two single electrons."
+    }
+  ]
+}

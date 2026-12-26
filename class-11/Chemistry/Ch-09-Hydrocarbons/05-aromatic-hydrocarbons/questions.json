@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many π electrons has naphthalene?",
+      "options": [
+        {
+          "label": "A",
+          "text": "14"
+        },
+        {
+          "label": "B",
+          "text": "12"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Five double bonds with two electrons each."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which particle attacks benzene in nitration?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂SO₄"
+        },
+        {
+          "label": "B",
+          "text": "NO₃⁻"
+        },
+        {
+          "label": "C",
+          "text": "NO₂⁺"
+        },
+        {
+          "label": "D",
+          "text": "NO"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Sulphuric acid takes OH⁻ away from HNO₃ (as water)."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where does a new group go on nitrobenzene?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ortho"
+        },
+        {
+          "label": "B",
+          "text": "ortho and para"
+        },
+        {
+          "label": "C",
+          "text": "meta"
+        },
+        {
+          "label": "D",
+          "text": "para"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "NO₂ pulls electrons away from ortho and para."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which groups send the next group to ortho and para?",
+      "options": [
+        {
+          "label": "A",
+          "text": "–CHO"
+        },
+        {
+          "label": "B",
+          "text": "–Cl"
+        },
+        {
+          "label": "C",
+          "text": "–CH₃"
+        },
+        {
+          "label": "D",
+          "text": "–COOH"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Cl has lone pairs that help ortho and para, although it slows the ring."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which reagents add to the ring and destroy the electron cloud?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Br₂ with FeBr₃"
+        },
+        {
+          "label": "B",
+          "text": "Cl₂ with UV light"
+        },
+        {
+          "label": "C",
+          "text": "CH₃Cl with AlCl₃"
+        },
+        {
+          "label": "D",
+          "text": "H₂ with Ni and heat"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The other two only swap one H."
+    },
+    {
+      "type": "true_false",
+      "question": "All carbon–carbon bonds in benzene have the same length.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "139 pm, between single and double."
+    },
+    {
+      "type": "true_false",
+      "question": "Cyclooctatetraene is aromatic because it has alternating double bonds.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "8 electrons do not fit 4n + 2, and the ring is not flat."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Benzene and CH₃Cl with AlCl₃ give ______.",
+      "correct_answer": [
+        "toluene"
+      ],
+      "marks": 1,
+      "explanation": "Methylbenzene. This is Friedel–Crafts alkylation."
+    },
+    {
+      "type": "short_answer",
+      "question": "You want 3-bromonitrobenzene from benzene. Which group goes on first?",
+      "correct_answer": [
+        "The nitro group"
+      ],
+      "marks": 1,
+      "explanation": "NO₂ sends bromine to meta. Br first would give ortho and para."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does benzene swap H instead of adding Br₂?",
+      "correct_answer": [
+        "Swapping keeps the calm shared electron cloud, adding destroys it."
+      ],
+      "marks": 1,
+      "explanation": "About 150 kJ/mol of extra stability would be lost by adding."
+    }
+  ]
+}

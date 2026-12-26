@@ -1,0 +1,30 @@
+{
+  "slug": "homogeneous-and-heterogeneous-equilibria-c11",
+  "title": "Homogeneous and heterogeneous equilibria",
+  "description": "Measure the CO₂ pressure over limestone, choose the right K for five reactions and compare Kp with Kc.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 4,
+    "topic": "Homogeneous and heterogeneous equilibria"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Phase Sorter",
+    "description": "Can write K for reactions with one phase and with several phases.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict the CO₂ pressure in a kiln",
+    "Choose the type and the formula of K",
+    "Compare Kp and Kc for four reactions",
+    "Solve five problems about phases"
+  ]
+}

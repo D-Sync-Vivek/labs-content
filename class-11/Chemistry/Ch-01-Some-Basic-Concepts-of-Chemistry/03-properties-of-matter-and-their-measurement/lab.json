@@ -1,0 +1,30 @@
+{
+  "slug": "properties-of-matter-and-their-measurement-c11",
+  "title": "Properties of matter and their measurement",
+  "description": "Find the density of metals, compare Celsius, Fahrenheit and kelvin, and sort physical from chemical properties with a magnesium ribbon.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 3,
+    "topic": "Properties of matter and their measurement"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Master of Measurement",
+    "description": "Can measure mass, volume, density and temperature in the right units.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure mass and volume and name a mystery metal",
+    "Compare three temperature scales",
+    "Guess and test which changes make a new substance",
+    "Solve five problems with units"
+  ]
+}

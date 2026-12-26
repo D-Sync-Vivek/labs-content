@@ -1,0 +1,30 @@
+{
+  "slug": "quantum-mechanical-model-of-the-atom-c11",
+  "title": "Quantum mechanical model of the atom",
+  "description": "Build an electron cloud dot by dot, find the most likely distance of the electron and discover why only whole numbers of waves survive.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 10,
+    "topic": "Quantum mechanical model of the atom"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Cloud Mapper",
+    "description": "Can explain orbitals as regions of high probability and tell an orbital from an orbit.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build an electron cloud from thousands of photos",
+    "Find the most likely distance and the node of an electron",
+    "Send waves round a ring and see which ones survive",
+    "Solve five problems about electron clouds"
+  ]
+}

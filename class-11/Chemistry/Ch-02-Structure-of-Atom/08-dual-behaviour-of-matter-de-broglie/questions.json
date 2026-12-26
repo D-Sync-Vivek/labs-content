@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the wavelength of a ball of mass 0.1 kg that moves at 10 m/s? (h = 6.626 × 10⁻³⁴ J s)",
+      "options": [
+        {
+          "label": "A",
+          "text": "6.626 × 10³⁴ m"
+        },
+        {
+          "label": "B",
+          "text": "6.626 × 10⁻³⁴ m"
+        },
+        {
+          "label": "C",
+          "text": "6.626 × 10⁻³⁶ m"
+        },
+        {
+          "label": "D",
+          "text": "6.626 × 10⁻³³ m"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "λ = h/mv = 6.626 × 10⁻³⁴ ÷ (0.1 × 10)."
+    },
+    {
+      "type": "single_choice",
+      "question": "An electron, a proton and an alpha particle move at the same speed. Which has the longest wavelength?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electron"
+        },
+        {
+          "label": "B",
+          "text": "All are equal"
+        },
+        {
+          "label": "C",
+          "text": "Proton"
+        },
+        {
+          "label": "D",
+          "text": "Alpha particle"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "λ = h/mv, so the lightest particle has the longest wavelength."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which observations show that electrons behave as waves?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rings behind a graphite foil"
+        },
+        {
+          "label": "B",
+          "text": "Electrons have mass"
+        },
+        {
+          "label": "C",
+          "text": "Each electron leaves a single dot"
+        },
+        {
+          "label": "D",
+          "text": "Bands behind two slits"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Rings and bands come from diffraction and interference."
+    },
+    {
+      "type": "true_false",
+      "question": "A moving cricket ball has a wavelength.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Every moving object has one, but that of a ball is far too small to notice."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In λ = h/p, the letter p stands for ______.",
+      "correct_answer": [
+        "momentum"
+      ],
+      "marks": 1,
+      "explanation": "p = mv is the momentum."
+    },
+    {
+      "type": "single_choice",
+      "question": "The speed of an electron is doubled. Its wavelength becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "one quarter"
+        },
+        {
+          "label": "B",
+          "text": "double"
+        },
+        {
+          "label": "C",
+          "text": "the same as before"
+        },
+        {
+          "label": "D",
+          "text": "half"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "λ is inversely proportional to the speed."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the de Broglie wavelength of a particle shorter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A smaller mass"
+        },
+        {
+          "label": "B",
+          "text": "A larger speed"
+        },
+        {
+          "label": "C",
+          "text": "A larger mass"
+        },
+        {
+          "label": "D",
+          "text": "A smaller momentum"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both mass and speed are on the bottom of h/mv."
+    },
+    {
+      "type": "true_false",
+      "question": "With a detector at the two slits, the bands become sharper.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "When the detector finds which slit was used, the bands disappear."
+    },
+    {
+      "type": "short_answer",
+      "question": "An electron is sped up by 100 V. What is its wavelength in pm? (λ = 1226 ÷ √V pm)",
+      "correct_answer": [
+        "122.6"
+      ],
+      "marks": 1,
+      "explanation": "1226 ÷ √100 = 122.6 pm."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which microscope uses the short wavelength of fast electrons?",
+      "correct_answer": [
+        "electron microscope"
+      ],
+      "marks": 1,
+      "explanation": "Its waves are thousands of times shorter than light."
+    }
+  ]
+}

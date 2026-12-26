@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A library of molecules",
+    "content": "Millions of organic compounds, and you should learn them all? No! We **sort** them, like books in a library. 📚\n\n**First question: how is the skeleton built?**\n\n- open chain (acyclic, aliphatic)\n- ring of carbon (alicyclic)\n- aromatic ring (benzene)\n- ring with O, N or S (heterocyclic)\n\n**Second question: which group reacts?**"
+  },
+  {
+    "title": "Chains and rings",
+    "content": "| Class | Example | Sign |\n|---|---|---|\n| Open chain, straight | hexane | no ring |\n| Open chain, branched | 2-methylpropane | side chain |\n| Alicyclic | cyclohexane | carbon ring |\n| Aromatic (benzenoid) | benzene, naphthalene | flat, ring electrons |\n| Heterocyclic | THF, pyridine, furan | other atom in the ring |\n\nFuran, thiophene and pyridine are heterocyclic **and** aromatic. Tropone is aromatic without a benzene ring: **non-benzenoid**."
+  },
+  {
+    "title": "The functional group is the boss",
+    "content": "The **functional group** is the atom or group that gives the molecule its chemistry.\n\n| Group | Family | You know it from |\n|---|---|---|\n| –OH | alcohol | hand cleaner |\n| –CHO | aldehyde | cinnamon |\n| >C=O | ketone | nail polish remover |\n| –COOH | carboxylic acid | vinegar |\n| –COO– | ester | fruit smell 🍐 |\n| –NH₂ | amine | fish smell 🐟 |"
+  },
+  {
+    "title": "Do not mix them up",
+    "content": "- **–OH on a chain:** alcohol. **–OH next to C=O:** acid!\n- **C=O at the end** (with H): aldehyde. **Between two carbons:** ketone\n- **–O– alone:** ether. **–O– next to C=O:** ester\n- **–NH₂ on a chain:** amine. **Next to C=O:** amide\n\nSo always look at the neighbour. 👀\n\n**CH₃COOH:** C=O and OH on the same carbon → carboxylic acid, not \"ketone plus alcohol\"."
+  },
+  {
+    "title": "Homologous series",
+    "content": "A **family** with the same group. Each member has one **CH₂** more than the one before.\n\n- alkanes: CₙH₂ₙ₊₂\n- alkenes: CₙH₂ₙ\n- alcohols: CₙH₂ₙ₊₁OH\n\n**Neighbours differ by 14 g/mol.**\n\nExample: CH₄ 16, C₂H₆ 30, C₃H₈ 44.\n\nSame chemistry, but boiling point rises step by step: methane is a gas, pentane is a liquid, C₂₀ is wax. 🕯️"
+  },
+  {
+    "title": "Why alcohols boil so high",
+    "content": "| | Molar mass | Boils at |\n|---|---|---|\n| ethane C₂H₆ | 30 | −89 °C |\n| methanol CH₃OH | 32 | **65 °C** |\n\nNearly the same mass, but 154 degrees difference! The OH groups hold each other by **hydrogen bonds**.\n\nSo one small group changes everything.\n\n**In the lab:** sort eight molecules, find the group that reacts, and let a family grow from C₁ to C₈."
+  }
+]

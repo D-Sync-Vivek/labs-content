@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Q is smaller than K. What is ΔG?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Equal to K"
+        },
+        {
+          "label": "B",
+          "text": "Zero"
+        },
+        {
+          "label": "C",
+          "text": "Negative"
+        },
+        {
+          "label": "D",
+          "text": "Positive"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "ln of a number below 1 is negative."
+    },
+    {
+      "type": "single_choice",
+      "question": "ΔG° is +10 kJ. Which K is possible at 298 K?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "0.018"
+        },
+        {
+          "label": "C",
+          "text": "56"
+        },
+        {
+          "label": "D",
+          "text": "10 000"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "ΔG° plus means K below 1."
+    },
+    {
+      "type": "single_choice",
+      "question": "A reaction gives heat. What does K do when you heat it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It falls"
+        },
+        {
+          "label": "B",
+          "text": "It grows"
+        },
+        {
+          "label": "C",
+          "text": "It becomes 1"
+        },
+        {
+          "label": "D",
+          "text": "It stays"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "ΔH is negative."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "How can a reaction with a positive ΔG° still run forward?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is coupled with a stronger reaction"
+        },
+        {
+          "label": "B",
+          "text": "The flask is painted black"
+        },
+        {
+          "label": "C",
+          "text": "A catalyst is added"
+        },
+        {
+          "label": "D",
+          "text": "The product is removed all the time"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Make Q small or add a negative ΔG°."
+    },
+    {
+      "type": "true_false",
+      "question": "When two reactions are added, their K values are multiplied.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The ΔG° values are added."
+    },
+    {
+      "type": "true_false",
+      "question": "At equilibrium ΔG° must be zero.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "ΔG is zero. ΔG° is fixed."
+    },
+    {
+      "type": "fill_blank",
+      "question": "If Q = K, then ΔG is ______.",
+      "correct_answer": [
+        "zero"
+      ],
+      "marks": 1,
+      "explanation": "The mixture is at equilibrium."
+    },
+    {
+      "type": "short_answer",
+      "question": "A reaction has ΔG° = +20 kJ. It is coupled with one ATP (−30.5 kJ). What is ΔG° together in kJ?",
+      "correct_answer": [
+        "-10.5"
+      ],
+      "marks": 1,
+      "explanation": "20 − 30.5 = −10.5 kJ."
+    },
+    {
+      "type": "short_answer",
+      "question": "ΔG° = +8 kJ and RT ln Q = −11 kJ. What is ΔG in kJ?",
+      "correct_answer": [
+        "-3"
+      ],
+      "marks": 1,
+      "explanation": "8 − 11 = −3: forward."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What changes when you add more reactant at the same temperature?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q"
+        },
+        {
+          "label": "B",
+          "text": "K"
+        },
+        {
+          "label": "C",
+          "text": "ΔG"
+        },
+        {
+          "label": "D",
+          "text": "ΔG°"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "K and ΔG° depend only on the temperature."
+    }
+  ]
+}

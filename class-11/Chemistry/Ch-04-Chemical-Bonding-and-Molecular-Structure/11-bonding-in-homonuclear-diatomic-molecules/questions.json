@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which molecule has the highest bond order?",
+      "options": [
+        {
+          "label": "A",
+          "text": "N₂"
+        },
+        {
+          "label": "B",
+          "text": "O₂"
+        },
+        {
+          "label": "C",
+          "text": "F₂"
+        },
+        {
+          "label": "D",
+          "text": "C₂"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "N₂ has bond order 3."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is oxygen attracted by a magnet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has two unpaired electrons"
+        },
+        {
+          "label": "B",
+          "text": "It has a double bond"
+        },
+        {
+          "label": "C",
+          "text": "It contains iron"
+        },
+        {
+          "label": "D",
+          "text": "It is an ion"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "They sit alone in two π*2p orbitals."
+    },
+    {
+      "type": "single_choice",
+      "question": "What happens when O₂ loses one electron?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The bond becomes longer"
+        },
+        {
+          "label": "B",
+          "text": "Nothing changes"
+        },
+        {
+          "label": "C",
+          "text": "The molecule falls apart"
+        },
+        {
+          "label": "D",
+          "text": "The bond becomes shorter"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "An antibonding electron leaves, so the bond order rises to 2½."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which molecules have bond order 1?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ne₂"
+        },
+        {
+          "label": "B",
+          "text": "Li₂"
+        },
+        {
+          "label": "C",
+          "text": "F₂"
+        },
+        {
+          "label": "D",
+          "text": "O₂"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "O₂ has 2, and Ne₂ has 0."
+    },
+    {
+      "type": "true_false",
+      "question": "N₂⁺ has a stronger bond than N₂.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "N₂ loses a bonding electron. The order falls from 3 to 2½."
+    },
+    {
+      "type": "true_false",
+      "question": "Ne₂ does not exist because its bond order is zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Bonding and antibonding electrons cancel."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A substance with only paired electrons is called ______.",
+      "correct_answer": [
+        "diamagnetic"
+      ],
+      "marks": 1,
+      "explanation": "With unpaired electrons it is paramagnetic."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the bond order of O₂⁻?",
+      "correct_answer": [
+        "1.5"
+      ],
+      "marks": 1,
+      "explanation": "13 outer electrons: 8 bonding, 5 antibonding. ½ (8 − 5) = 1.5."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many unpaired electrons does O₂ have?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "One in each π*2p orbital."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which particles are paramagnetic?",
+      "options": [
+        {
+          "label": "A",
+          "text": "F₂"
+        },
+        {
+          "label": "B",
+          "text": "O₂⁺"
+        },
+        {
+          "label": "C",
+          "text": "N₂"
+        },
+        {
+          "label": "D",
+          "text": "O₂"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "O₂ has two and O₂⁺ one unpaired electron."
+    }
+  ]
+}

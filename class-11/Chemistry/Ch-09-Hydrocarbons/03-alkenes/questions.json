@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Propene reacts with HBr without peroxide. What is the main product?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2-bromopropane"
+        },
+        {
+          "label": "B",
+          "text": "1,2-dibromopropane"
+        },
+        {
+          "label": "C",
+          "text": "Propane"
+        },
+        {
+          "label": "D",
+          "text": "1-bromopropane"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "H goes to the end carbon, Br to the middle."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which alkene has cis and trans forms?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Propene"
+        },
+        {
+          "label": "B",
+          "text": "But-2-ene"
+        },
+        {
+          "label": "C",
+          "text": "But-1-ene"
+        },
+        {
+          "label": "D",
+          "text": "2-methylpropene"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Each C of C=C has H and CH₃: two different groups."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which alkene gives only propanone with ozone and Zn/water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2,3-dimethylbut-2-ene"
+        },
+        {
+          "label": "B",
+          "text": "2-methylpropene"
+        },
+        {
+          "label": "C",
+          "text": "But-2-ene"
+        },
+        {
+          "label": "D",
+          "text": "Propene"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Both halves are (CH₃)₂C=, so two equal ketones form."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a C=C bond?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is exactly twice as strong as C–C"
+        },
+        {
+          "label": "B",
+          "text": "It has one σ and one π bond"
+        },
+        {
+          "label": "C",
+          "text": "It is shorter than C–C"
+        },
+        {
+          "label": "D",
+          "text": "It turns freely"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "681 kJ/mol is less than 2 × 348. The π bond is the weaker part."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which reactions make ethene?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethane with bromine in light"
+        },
+        {
+          "label": "B",
+          "text": "Ethanol with conc. H₂SO₄ at 413 K"
+        },
+        {
+          "label": "C",
+          "text": "Bromoethane with KOH in alcohol"
+        },
+        {
+          "label": "D",
+          "text": "Ethanol with conc. H₂SO₄ at 443 K"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "At 413 K ether is the main product."
+    },
+    {
+      "type": "true_false",
+      "question": "The peroxide effect works with HCl too.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only with HBr. The H–Cl bond is too strong."
+    },
+    {
+      "type": "true_false",
+      "question": "A tertiary carbocation is more stable than a primary one.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Three alkyl groups push electrons to the plus."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Many ethene molecules join to form ______.",
+      "correct_answer": [
+        "polythene"
+      ],
+      "marks": 1,
+      "explanation": "Also called polyethylene."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ozone gives methanal and propanal. Name the alkene.",
+      "correct_answer": [
+        "But-1-ene"
+      ],
+      "marks": 1,
+      "explanation": "CH₂= joined with =CH–CH₂–CH₃."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does cis-1,2-dichloroethene have a dipole, but not the trans form?",
+      "correct_answer": [
+        "In trans the two C–Cl pulls point in opposite directions and cancel."
+      ],
+      "marks": 1,
+      "explanation": "In cis both pulls point to the same side and add up."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A reaction is a film",
+    "content": "An equation shows only the first and the last picture: before and after. The **mechanism** is the whole film: which bond breaks, which electrons move, who comes first. 🎬\n\nThe actors:\n\n- **substrate:** the molecule that is attacked\n- **reagent:** the attacker\n- **intermediate:** lives only for a very short time\n\nCurved arrows show how **electrons** move."
+  },
+  {
+    "title": "Two ways to break a bond",
+    "content": "| | Homolytic | Heterolytic |\n|---|---|---|\n| Electrons | one to each side | both to one side |\n| You get | free radicals | ions |\n| Arrow | half arrow (fish hook) | full arrow |\n| Loves | light, heat, nonpolar | polar bonds, polar solvent |\n\nCl–Cl + light → 2 **Cl•**\n\n(CH₃)₃C–Br in water → (CH₃)₃C**⁺** + Br**⁻**\n\nLike a couple who shares the money fairly, or one takes it all! 💰"
+  },
+  {
+    "title": "Three short-lived pieces",
+    "content": "- **Carbocation** C⁺: only 6 electrons, sp², flat\n- **Carbanion** C⁻: 8 electrons with a lone pair\n- **Free radical** C•: 7 electrons\n\n| Stable? | Order |\n|---|---|\n| carbocation | 3° > 2° > 1° > CH₃⁺ |\n| radical | 3° > 2° > 1° > CH₃• |\n| carbanion | CH₃⁻ > 1° > 2° > 3° |\n\nAlkyl groups **push** electrons. Good for a poor cation, bad for a carbanion that already has too many."
+  },
+  {
+    "title": "Nucleophile and electrophile",
+    "content": "**Nucleophile** = loves the nucleus (plus). It **gives** a pair of electrons: OH⁻, CN⁻, NH₃, H₂O.\n\n**Electrophile** = loves electrons. It **takes** a pair: H⁺, NO₂⁺, BF₃, CH₃⁺.\n\n**How to find out:**\n\n1. Minus charge or lone pair → nucleophile\n2. Plus charge or missing pair → electrophile\n\nBF₃ has no charge, but boron has only 6 electrons. So it is an electrophile! 🧲"
+  },
+  {
+    "title": "Draw the arrow right",
+    "content": "Rule: the arrow starts **at the electrons** and ends **where they go**.\n\n- Right: from the lone pair of OH⁻ **to** the C⁺\n- Wrong: from C⁺ to OH⁻ ❌\n\n**Example CN⁻ + CH₂=O:**\n\n- arrow 1: from CN⁻ to C (δ+)\n- arrow 2: from the C=O double bond to O\n\nResult: NC–CH₂–O⁻. Count the charge: −1 before, −1 after ✅"
+  },
+  {
+    "title": "Four types of organic reactions",
+    "content": "| Type | What happens | Example |\n|---|---|---|\n| Substitution | one group replaces another | CH₄ + Cl₂ → CH₃Cl + HCl |\n| Addition | a double bond opens | C₂H₄ + Br₂ → C₂H₄Br₂ |\n| Elimination | a small molecule leaves | C₂H₅OH → C₂H₄ + H₂O |\n| Rearrangement | the skeleton changes | butane → 2-methylpropane |\n\nAll of them are made of the same small steps. Learn the steps, not a thousand reactions! 😎\n\n**In the lab:** break bonds with light and water, send six reagents to their targets, and compare ions and radicals."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "classification-of-organic-compounds-c11",
+  "title": "Classification of organic compounds",
+  "description": "Put eight molecules on the right shelf, find eight functional groups and let a family grow by CH₂.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 3,
+    "topic": "Classification of organic compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Molecule Sorter",
+    "description": "Can sort organic compounds by chain, ring and group.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sort eight molecules by their skeleton",
+    "Find the functional group in eight molecules",
+    "Follow boiling points along a family",
+    "Solve five problems about classes"
+  ]
+}

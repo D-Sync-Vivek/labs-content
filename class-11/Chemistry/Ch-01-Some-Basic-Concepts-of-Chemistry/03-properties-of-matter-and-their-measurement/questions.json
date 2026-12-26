@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which is a chemical property?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It burns in air"
+        },
+        {
+          "label": "B",
+          "text": "It melts at 650 °C"
+        },
+        {
+          "label": "C",
+          "text": "It is shiny"
+        },
+        {
+          "label": "D",
+          "text": "Its density is 1.7 g/cm³"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Burning makes a new substance. The others do not."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 45 g stone raises the water level from 30 mL to 45 mL. Its density is",
+      "options": [
+        {
+          "label": "A",
+          "text": "15 g/cm³"
+        },
+        {
+          "label": "B",
+          "text": "1.5 g/cm³"
+        },
+        {
+          "label": "C",
+          "text": "3 g/cm³"
+        },
+        {
+          "label": "D",
+          "text": "1 g/cm³"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The volume is 15 cm³, and 45 ÷ 15 = 3 g/cm³."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is 25 °C in kelvin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "298.15 K"
+        },
+        {
+          "label": "B",
+          "text": "25 K"
+        },
+        {
+          "label": "C",
+          "text": "248.15 K"
+        },
+        {
+          "label": "D",
+          "text": "77 K"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "25 + 273.15 = 298.15 K."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the SI unit of mass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "kilogram"
+        },
+        {
+          "label": "B",
+          "text": "newton"
+        },
+        {
+          "label": "C",
+          "text": "gram"
+        },
+        {
+          "label": "D",
+          "text": "pound"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The kilogram is the base unit of mass."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are SI base units?",
+      "options": [
+        {
+          "label": "A",
+          "text": "kelvin"
+        },
+        {
+          "label": "B",
+          "text": "mole"
+        },
+        {
+          "label": "C",
+          "text": "litre"
+        },
+        {
+          "label": "D",
+          "text": "degree Celsius"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "There are seven base units, and these are two of them."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are physical changes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bending magnesium ribbon"
+        },
+        {
+          "label": "B",
+          "text": "Magnesium fizzing in acid"
+        },
+        {
+          "label": "C",
+          "text": "Cutting magnesium ribbon"
+        },
+        {
+          "label": "D",
+          "text": "Burning magnesium"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The magnesium is still magnesium after bending or cutting."
+    },
+    {
+      "type": "true_false",
+      "question": "Your mass is smaller on the Moon than on the Earth.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only your weight is smaller. Your mass is the same."
+    },
+    {
+      "type": "true_false",
+      "question": "Cutting a copper block in half does not change its density.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Mass and volume are both halved, so their ratio stays the same."
+    },
+    {
+      "type": "fill_blank",
+      "question": "1 mL is the same volume as 1 ______.",
+      "correct_answer": [
+        "cm³"
+      ],
+      "marks": 1,
+      "explanation": "So 1000 cm³ make 1 litre."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is 100 °C in °F? (number)",
+      "correct_answer": [
+        "212"
+      ],
+      "marks": 1,
+      "explanation": "9/5 × 100 + 32 = 212."
+    }
+  ]
+}

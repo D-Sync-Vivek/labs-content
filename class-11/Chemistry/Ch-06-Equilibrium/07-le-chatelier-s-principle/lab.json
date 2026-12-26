@@ -1,0 +1,30 @@
+{
+  "slug": "le-chatelier-s-principle-c11",
+  "title": "Le Chatelier's principle",
+  "description": "Change the colour of an iron solution, squeeze and heat a brown gas and run an ammonia factory for a day.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 7,
+    "topic": "Le Chatelier's principle"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Shift Master",
+    "description": "Can predict how an equilibrium answers a disturbance.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict the colour after adding a substance",
+    "Squeeze and heat N₂O₄ and NO₂",
+    "Make 20 tonnes of ammonia in one day",
+    "Solve five problems about shifts"
+  ]
+}

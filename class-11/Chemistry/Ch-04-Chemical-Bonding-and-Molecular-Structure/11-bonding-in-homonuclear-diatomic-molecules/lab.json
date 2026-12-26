@@ -1,0 +1,30 @@
+{
+  "slug": "bonding-in-homonuclear-diatomic-molecules-c11",
+  "title": "Bonding in homonuclear diatomic molecules",
+  "description": "Fill the molecular orbitals of eight molecules, test cold liquids in a magnet and see how one electron more or less changes a bond.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 11,
+    "topic": "Bonding in homonuclear diatomic molecules"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Oxygen Magnetist",
+    "description": "Can explain bond order, length and magnetism of molecules from Li₂ to Ne₂.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill the orbitals from Li₂ to Ne₂",
+    "Pour cold liquids between magnet poles",
+    "Add and remove electrons of O₂ and N₂",
+    "Solve five problems about bond order"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the standard enthalpy of formation of O₂ gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+498 kJ/mol"
+        },
+        {
+          "label": "B",
+          "text": "0"
+        },
+        {
+          "label": "C",
+          "text": "−393.5 kJ/mol"
+        },
+        {
+          "label": "D",
+          "text": "−285.8 kJ/mol"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Elements in their normal state have zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which process always costs energy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Making a bond"
+        },
+        {
+          "label": "B",
+          "text": "Burning a fuel"
+        },
+        {
+          "label": "C",
+          "text": "Breaking a bond"
+        },
+        {
+          "label": "D",
+          "text": "Hydration of an ion"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Bonds hold atoms, so breaking needs energy."
+    },
+    {
+      "type": "single_choice",
+      "question": "A salt has a lattice enthalpy of 800 and a hydration enthalpy of −820 kJ/mol. What happens to the water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It freezes"
+        },
+        {
+          "label": "B",
+          "text": "Nothing"
+        },
+        {
+          "label": "C",
+          "text": "It gets warmer"
+        },
+        {
+          "label": "D",
+          "text": "It gets colder"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "800 − 820 = −20 kJ/mol: heat is given."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which enthalpies are always positive?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Combustion"
+        },
+        {
+          "label": "B",
+          "text": "Hydration"
+        },
+        {
+          "label": "C",
+          "text": "Atomisation"
+        },
+        {
+          "label": "D",
+          "text": "Lattice breaking"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both separate particles that attract each other."
+    },
+    {
+      "type": "true_false",
+      "question": "The enthalpy of formation is given for one mole of the compound.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "One mole, made from its elements."
+    },
+    {
+      "type": "true_false",
+      "question": "Making new bonds costs energy.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Making bonds gives energy."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The heat when one mole of a substance burns completely is the enthalpy of ______.",
+      "correct_answer": [
+        "combustion"
+      ],
+      "marks": 1,
+      "explanation": "It is always negative."
+    },
+    {
+      "type": "short_answer",
+      "question": "Bonds broken: 700 kJ. Bonds made: 850 kJ. What is ΔH in kJ?",
+      "correct_answer": [
+        "-150"
+      ],
+      "marks": 1,
+      "explanation": "700 − 850 = −150 kJ."
+    },
+    {
+      "type": "short_answer",
+      "question": "ΔfH: A = −100, B = −250 kJ/mol. What is ΔH for A → B in kJ?",
+      "correct_answer": [
+        "-150"
+      ],
+      "marks": 1,
+      "explanation": "−250 − (−100) = −150 kJ."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which reactions show an enthalpy of formation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CO + ½ O₂ → CO₂"
+        },
+        {
+          "label": "B",
+          "text": "H₂ + ½ O₂ → H₂O"
+        },
+        {
+          "label": "C",
+          "text": "C + O₂ → CO₂"
+        },
+        {
+          "label": "D",
+          "text": "2 H₂ + O₂ → 2 H₂O"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "One mole of a compound, only from elements."
+    }
+  ]
+}

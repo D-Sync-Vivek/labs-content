@@ -1,0 +1,30 @@
+{
+  "slug": "isomerism-c11",
+  "title": "Isomerism",
+  "description": "Build chain isomers, name the kind of isomerism and tell real isomers from turned models.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 5,
+    "topic": "Isomerism"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Isomer Hunter",
+    "description": "Can find and name the kinds of isomers.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Join the same atoms in another way",
+    "Name the kind of isomerism of six pairs",
+    "Test if two models are the same molecule",
+    "Solve five isomer problems"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "CuO + H₂ → Cu + H₂O. What is reduced?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cu"
+        },
+        {
+          "label": "B",
+          "text": "CuO"
+        },
+        {
+          "label": "C",
+          "text": "H₂"
+        },
+        {
+          "label": "D",
+          "text": "H₂O"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It loses its oxygen."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does magnesium get heavier when it burns?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It takes oxygen from the air"
+        },
+        {
+          "label": "B",
+          "text": "It takes water"
+        },
+        {
+          "label": "C",
+          "text": "Heat has mass"
+        },
+        {
+          "label": "D",
+          "text": "The light is heavy"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The oxygen is added."
+    },
+    {
+      "type": "single_choice",
+      "question": "H₂S + Cl₂ → 2 HCl + S. What happens to H₂S?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is oxidised, it loses hydrogen"
+        },
+        {
+          "label": "B",
+          "text": "Nothing"
+        },
+        {
+          "label": "C",
+          "text": "It is reduced, it loses hydrogen"
+        },
+        {
+          "label": "D",
+          "text": "It takes oxygen"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Losing hydrogen is oxidation."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes are oxidation in the classical idea?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Losing hydrogen"
+        },
+        {
+          "label": "B",
+          "text": "Losing oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Taking oxygen"
+        },
+        {
+          "label": "D",
+          "text": "Taking hydrogen"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The other two are reduction."
+    },
+    {
+      "type": "true_false",
+      "question": "Oxidation can happen alone, without a reduction.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Another substance always changes the other way."
+    },
+    {
+      "type": "true_false",
+      "question": "Rusting of iron is an oxidation.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is slow, but iron takes oxygen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In 2 Al + Fe₂O₃ → Al₂O₃ + 2 Fe, the aluminium is ______.",
+      "correct_answer": [
+        "oxidised"
+      ],
+      "marks": 1,
+      "explanation": "It takes the oxygen."
+    },
+    {
+      "type": "short_answer",
+      "question": "4.8 g of Mg take 3.2 g of oxygen. How many grams of MgO form?",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "4.8 + 3.2 = 8.0 g."
+    },
+    {
+      "type": "short_answer",
+      "question": "8 g of CuO contain 1.6 g of oxygen. How many grams of copper do you get?",
+      "correct_answer": [
+        "6.4"
+      ],
+      "marks": 1,
+      "explanation": "8 − 1.6 = 6.4 g."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for burning sulphur?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen is oxidised"
+        },
+        {
+          "label": "B",
+          "text": "The dish gets heavier"
+        },
+        {
+          "label": "C",
+          "text": "It is oxidised"
+        },
+        {
+          "label": "D",
+          "text": "The product is a gas"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "S + O₂ → SO₂, and SO₂ flies away."
+    }
+  ]
+}

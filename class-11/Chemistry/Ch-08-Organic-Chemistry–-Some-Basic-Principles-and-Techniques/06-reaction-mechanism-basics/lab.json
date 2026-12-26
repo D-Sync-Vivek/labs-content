@@ -1,0 +1,30 @@
+{
+  "slug": "reaction-mechanism-basics-c11",
+  "title": "Reaction mechanism basics: bond fission, nucleophiles and electrophiles, electron movement",
+  "description": "Break bonds with light and water, find nucleophiles and electrophiles and compare the stability of ions and radicals.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 6,
+    "topic": "Reaction mechanism basics: bond fission, nucleophiles and electrophiles, electron movement"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Electron Detective",
+    "description": "Can follow electrons through a reaction step.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Break a bond into radicals or ions",
+    "Send six reagents to the right atom",
+    "Compare carbocations, radicals and carbanions",
+    "Solve five problems about electrons"
+  ]
+}

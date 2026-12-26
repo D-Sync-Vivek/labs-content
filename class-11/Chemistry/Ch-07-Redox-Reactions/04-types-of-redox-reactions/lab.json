@@ -1,0 +1,30 @@
+{
+  "slug": "types-of-redox-reactions-c11",
+  "title": "Types of redox reactions",
+  "description": "Name the type of six reactions, shake halogens with salts and collect hydrogen from five metals.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 7,
+    "chapter": "Redox Reactions",
+    "topicNo": 4,
+    "topic": "Types of redox reactions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Type Expert",
+    "description": "Can sort redox reactions into their four types.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Name the type of six reactions",
+    "Predict the colour of the hexane layer",
+    "Predict which metals free hydrogen",
+    "Solve five problems about types"
+  ]
+}

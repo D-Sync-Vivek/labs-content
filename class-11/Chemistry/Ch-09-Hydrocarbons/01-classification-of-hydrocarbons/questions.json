@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which gas is the main part of CNG?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrogen"
+        },
+        {
+          "label": "B",
+          "text": "Butane"
+        },
+        {
+          "label": "C",
+          "text": "Methane"
+        },
+        {
+          "label": "D",
+          "text": "Ethene"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "CNG is compressed natural gas, mostly CH₄."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which molecule is saturated?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethene"
+        },
+        {
+          "label": "B",
+          "text": "Benzene"
+        },
+        {
+          "label": "C",
+          "text": "Propyne"
+        },
+        {
+          "label": "D",
+          "text": "Cyclohexane"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It has only single bonds. The ring does not matter."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which formula belongs to an open-chain alkane?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C₇H₁₆"
+        },
+        {
+          "label": "B",
+          "text": "C₇H₈"
+        },
+        {
+          "label": "C",
+          "text": "C₇H₁₂"
+        },
+        {
+          "label": "D",
+          "text": "C₇H₁₄"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "2 × 7 + 2 = 16."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can the formula C₅H₁₀ be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An alkane with an open chain"
+        },
+        {
+          "label": "B",
+          "text": "An alkyne"
+        },
+        {
+          "label": "C",
+          "text": "An alkene"
+        },
+        {
+          "label": "D",
+          "text": "A ring with single bonds"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Two H are missing: one double bond or one ring."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which liquids take the colour of bromine water in the dark?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hexane"
+        },
+        {
+          "label": "B",
+          "text": "Hexene"
+        },
+        {
+          "label": "C",
+          "text": "Benzene"
+        },
+        {
+          "label": "D",
+          "text": "Hexyne"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only C=C and C≡C add bromine quickly."
+    },
+    {
+      "type": "true_false",
+      "question": "Benzene decolourises bromine water at once, because it has double bonds.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Its electron cloud is shared and very calm. It does not add easily."
+    },
+    {
+      "type": "true_false",
+      "question": "In the oil tower the short molecules collect near the top.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They boil at low temperature and become liquid only where it is cool."
+    },
+    {
+      "type": "fill_blank",
+      "question": "LPG is mostly butane and ______.",
+      "correct_answer": [
+        "propane"
+      ],
+      "marks": 1,
+      "explanation": "C₃H₈ and C₄H₁₀ become liquid under light pressure."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many rings and double bonds together has C₈H₈?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "An alkane would have 18 H. 10 are missing, 10 ÷ 2 = 5."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does diesel boil higher than petrol?",
+      "correct_answer": [
+        "Its molecules are longer and hold each other more strongly."
+      ],
+      "marks": 1,
+      "explanation": "More electrons and a larger surface mean stronger attraction."
+    }
+  ]
+}

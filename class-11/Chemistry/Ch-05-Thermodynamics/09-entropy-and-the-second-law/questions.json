@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which has the highest entropy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 mol of ice"
+        },
+        {
+          "label": "B",
+          "text": "1 mol of water"
+        },
+        {
+          "label": "C",
+          "text": "A perfect crystal at 0 K"
+        },
+        {
+          "label": "D",
+          "text": "1 mol of steam"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Gas molecules are most free."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is ΔS for 2 SO₂(g) + O₂(g) → 2 SO₃(g)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Negative"
+        },
+        {
+          "label": "B",
+          "text": "It cannot be guessed"
+        },
+        {
+          "label": "C",
+          "text": "Zero"
+        },
+        {
+          "label": "D",
+          "text": "Positive"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "3 moles of gas become 2."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does the second law say about a spontaneous process?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The total entropy grows"
+        },
+        {
+          "label": "B",
+          "text": "The energy grows"
+        },
+        {
+          "label": "C",
+          "text": "Heat is always given"
+        },
+        {
+          "label": "D",
+          "text": "The entropy of the system always grows"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "System and surroundings together count."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which processes does the entropy of the system grow?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water freezes"
+        },
+        {
+          "label": "B",
+          "text": "Water boils"
+        },
+        {
+          "label": "C",
+          "text": "A gas is pressed together"
+        },
+        {
+          "label": "D",
+          "text": "Ice melts"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The molecules become more free."
+    },
+    {
+      "type": "true_false",
+      "question": "Freezing water breaks the second law, because order grows.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The heat makes the surroundings more disordered."
+    },
+    {
+      "type": "true_false",
+      "question": "The entropy of a perfect crystal at 0 K is zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is the third law."
+    },
+    {
+      "type": "fill_blank",
+      "question": "If the total entropy change is zero, the system is in ______.",
+      "correct_answer": [
+        "equilibrium"
+      ],
+      "marks": 1,
+      "explanation": "Neither direction wins."
+    },
+    {
+      "type": "short_answer",
+      "question": "9000 J of heat go into a melting solid at 300 K. What is ΔS in J/K?",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "9000 ÷ 300 = 30 J/K."
+    },
+    {
+      "type": "short_answer",
+      "question": "ΔS of the system is −50 J/K and of the surroundings +80 J/K. What is the total in J/K?",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "−50 + 80 = +30: spontaneous."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for two particles in a box with two halves?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They can come back by chance"
+        },
+        {
+          "label": "B",
+          "text": "All left has the chance 1 in 4"
+        },
+        {
+          "label": "C",
+          "text": "All left has the chance 1 in 100"
+        },
+        {
+          "label": "D",
+          "text": "They never come back"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "½ × ½ = ¼."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The limiting reagent is the one that",
+      "options": [
+        {
+          "label": "A",
+          "text": "is added last"
+        },
+        {
+          "label": "B",
+          "text": "is left over"
+        },
+        {
+          "label": "C",
+          "text": "has the smaller mass"
+        },
+        {
+          "label": "D",
+          "text": "is used up first"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "When it runs out, the reaction stops."
+    },
+    {
+      "type": "single_choice",
+      "question": "For N₂ + 3H₂ → 2NH₃ with 2 mol N₂ and 3 mol H₂, which is limiting?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neither"
+        },
+        {
+          "label": "B",
+          "text": "H₂"
+        },
+        {
+          "label": "C",
+          "text": "NH₃"
+        },
+        {
+          "label": "D",
+          "text": "N₂"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "N₂: 2 ÷ 1 = 2. H₂: 3 ÷ 3 = 1, which is smaller."
+    },
+    {
+      "type": "single_choice",
+      "question": "How much NH₃ forms from 2 mol N₂ and 3 mol H₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 mol"
+        },
+        {
+          "label": "B",
+          "text": "4 mol"
+        },
+        {
+          "label": "C",
+          "text": "3 mol"
+        },
+        {
+          "label": "D",
+          "text": "2 mol"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "3 mol of H₂ gives 3 × 2/3 = 2 mol of NH₃."
+    },
+    {
+      "type": "single_choice",
+      "question": "2 mol of H₂ and 2 mol of O₂ react to make water. What is left over?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nothing"
+        },
+        {
+          "label": "B",
+          "text": "1 mol of O₂"
+        },
+        {
+          "label": "C",
+          "text": "1 mol of H₂"
+        },
+        {
+          "label": "D",
+          "text": "2 mol of O₂"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "2 mol of H₂ needs only 1 mol of O₂."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true about the excess reagent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Some of it is left at the end"
+        },
+        {
+          "label": "B",
+          "text": "It is always the heavier one"
+        },
+        {
+          "label": "C",
+          "text": "It decides the amount of product"
+        },
+        {
+          "label": "D",
+          "text": "Adding more of it makes no more product"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only the limiting reagent sets the amount of product."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For Mg + 2HCl → MgCl₂ + H₂, in which mixtures does the acid run out first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 mol Mg and 3 mol HCl"
+        },
+        {
+          "label": "B",
+          "text": "1 mol Mg and 1 mol HCl"
+        },
+        {
+          "label": "C",
+          "text": "0.5 mol Mg and 2 mol HCl"
+        },
+        {
+          "label": "D",
+          "text": "1 mol Mg and 3 mol HCl"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The acid is limiting when moles of HCl ÷ 2 is less than moles of Mg."
+    },
+    {
+      "type": "true_false",
+      "question": "The reagent with fewer moles is always the limiting reagent.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "You must first divide by the numbers in the equation."
+    },
+    {
+      "type": "true_false",
+      "question": "If reactants are mixed in exactly the ratio of the equation, nothing is left over.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Both are used up at the same moment."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The reactant that is left over at the end is said to be in ______.",
+      "correct_answer": [
+        "excess"
+      ],
+      "marks": 1,
+      "explanation": "There was more of it than the reaction needed."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many moles of HCl are needed to use up 3 moles of Mg? (number)",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "Each mole of Mg needs 2 moles of HCl."
+    }
+  ]
+}
