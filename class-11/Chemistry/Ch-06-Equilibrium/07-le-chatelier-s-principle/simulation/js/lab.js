@@ -2783,16 +2783,16 @@ LAB.PLACE = ['lab','lab','plant','stage'];
 /* ===== tabs/4-challenge ===== */
 LAB.quiz({
   title: 'Which way does it shift?', explain: 'Five disturbances. Find the direction.',
-  params: [{ key: 'd', type: 'choice', label: 'It shifts', options: LAB.pick(['r', 'to the right →'], ['l', '← to the left'], ['n', 'not at all']) }],
+  params: [{ key: 'd', type: 'choice', label: 'It shifts', options: LAB.pick(['to the right', 'to the right →'], ['to the left', '← to the left'], ['not at all', 'not at all']) }],
   missions: {
-    1: { n: 'More reactant', q: 'N₂ + 3 H₂ ⇌ 2 NH₃ is at equilibrium. You add H₂. Which way does it shift?', use: ['d'], check: P => P.d === 'r' || 'The system uses up what you add.', eff: 'More H₂ is used: more NH₃.' },
-    2: { n: 'More pressure', q: '2 SO₂ + O₂ ⇌ 2 SO₃, all gases. You halve the volume. Which way?', use: ['d'], check: P => P.d === 'r' || '3 molecules on the left, 2 on the right.', eff: 'Towards fewer gas molecules.' },
-    3: { n: 'Heat', q: 'The same reaction gives heat. You raise the temperature. Which way?', use: ['d'], check: P => P.d === 'l' || 'Heat is like a product here.', eff: 'Back, because this takes heat.' },
-    4: { n: 'Same number', q: 'H₂ + I₂ ⇌ 2 HI, all gases. You double the pressure. Which way?', use: ['d'], check: P => P.d === 'n' || 'Count the molecules on both sides.', eff: '2 and 2: no shift.' },
-    5: { n: 'Catalyst', q: 'You add a catalyst to a mixture at equilibrium. Which way?', use: ['d'], check: P => P.d === 'n' || 'It makes both directions faster.', eff: 'No shift. You only get there faster.' }
+    1: { n: 'More reactant', q: 'N₂ + 3 H₂ ⇌ 2 NH₃ is at equilibrium. You add H₂. Which way does it shift?', use: ['d'], check: P => P.d === 'to the right' || 'The system uses up what you add.', eff: 'More H₂ is used: more NH₃.' },
+    2: { n: 'More pressure', q: '2 SO₂ + O₂ ⇌ 2 SO₃, all gases. You halve the volume. Which way?', use: ['d'], check: P => P.d === 'to the right' || '3 molecules on the left, 2 on the right.', eff: 'Towards fewer gas molecules.' },
+    3: { n: 'Heat', q: 'The same reaction gives heat. You raise the temperature. Which way?', use: ['d'], check: P => P.d === 'to the left' || 'Heat is like a product here.', eff: 'Back, because this takes heat.' },
+    4: { n: 'Same number', q: 'H₂ + I₂ ⇌ 2 HI, all gases. You double the pressure. Which way?', use: ['d'], check: P => P.d === 'not at all' || 'Count the molecules on both sides.', eff: '2 and 2: no shift.' },
+    5: { n: 'Catalyst', q: 'You add a catalyst to a mixture at equilibrium. Which way?', use: ['d'], check: P => P.d === 'not at all' || 'It makes both directions faster.', eff: 'No shift. You only get there faster.' }
   },
   steps: ['Read the mission.', 'What did you change?', 'The system works against it.', 'Press Check.'], remember: ['Add: away from it.', 'Squeeze: fewer gas molecules.', 'Heat: the side that takes heat.', 'Catalyst: no shift.'],
-  auto: [{ set: { m: 3, d: 'r' }, say: 'No: this side gives even more heat.' }, { set: { m: 3, d: 'l' }, say: 'Heat pushes it back. Correct.' }, { set: { m: 4, d: 'n' }, say: '2 and 2 molecules: no shift.' }]
+  auto: [{ set: { m: 3, d: 'to the right' }, say: 'No: this side gives even more heat.' }, { set: { m: 3, d: 'to the left' }, say: 'Heat pushes it back. Correct.' }, { set: { m: 4, d: 'not at all' }, say: '2 and 2 molecules: no shift.' }]
 }, { 1: [['added', 'H₂', ''], ['used', 'H₂', ''], ['shift', 'right', '']], 2: [['left', '3', 'gas'], ['right', '2', 'gas'], ['shift', 'right', '']], 3: [['ΔH', 'minus', ''], ['heated', 'yes', ''], ['shift', 'left', '']], 4: [['left', '2', 'gas'], ['right', '2', 'gas'], ['shift', 'none', '']], 5: [['forward', 'faster', ''], ['back', 'faster', ''], ['shift', 'none', '']] });
 
 /* ===== app ===== */

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "12 g of carbon burns with 32 g of oxygen in a closed vessel. What is the mass of carbon dioxide?",
+      "options": [
+        {
+          "label": "A",
+          "text": "44 g"
+        },
+        {
+          "label": "B",
+          "text": "32 g"
+        },
+        {
+          "label": "C",
+          "text": "384 g"
+        },
+        {
+          "label": "D",
+          "text": "20 g"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "12 + 32 = 44 g. No mass is lost."
+    },
+    {
+      "type": "single_choice",
+      "question": "Pure water from a river and from a rocket engine both have 1 g of hydrogen for 8 g of oxygen. Which law is this?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gay-Lussac’s law"
+        },
+        {
+          "label": "B",
+          "text": "Avogadro’s law"
+        },
+        {
+          "label": "C",
+          "text": "Law of multiple proportions"
+        },
+        {
+          "label": "D",
+          "text": "Law of definite proportions"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "One compound always has the same proportion by mass, wherever it comes from."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs of compounds can show the law of multiple proportions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NaCl and KCl"
+        },
+        {
+          "label": "B",
+          "text": "SO₂ and SO₃"
+        },
+        {
+          "label": "C",
+          "text": "CO and CO₂"
+        },
+        {
+          "label": "D",
+          "text": "H₂O and H₂S"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both compounds must be made of the same two elements."
+    },
+    {
+      "type": "true_false",
+      "question": "Iron wool gets heavier when it burns in open air.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It takes oxygen from the air, and oxygen has mass."
+    },
+    {
+      "type": "true_false",
+      "question": "Gay-Lussac’s law also holds for the volumes of liquids.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It holds only for gases measured at the same temperature and pressure."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Equal volumes of all gases at the same temperature and pressure contain equal numbers of ______.",
+      "correct_answer": [
+        "molecules"
+      ],
+      "marks": 1,
+      "explanation": "This is Avogadro’s law."
+    },
+    {
+      "type": "short_answer",
+      "question": "Magnesium and oxygen combine in the ratio 3 : 2 by mass. How many grams of oxygen does 12 g of magnesium need?",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "12 g is 4 × 3 g, so it needs 4 × 2 g = 8 g."
+    },
+    {
+      "type": "short_answer",
+      "question": "40 mL of hydrogen reacts with enough chlorine: H₂ + Cl₂ → 2HCl. How many mL of HCl form at the same temperature and pressure?",
+      "correct_answer": [
+        "80"
+      ],
+      "marks": 1,
+      "explanation": "One volume of hydrogen gives two volumes of HCl: 2 × 40 = 80 mL."
+    },
+    {
+      "type": "single_choice",
+      "question": "For 14 g of nitrogen, one oxide has 16 g of oxygen and another has 32 g. What is the ratio of the oxygen masses?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7 : 8"
+        },
+        {
+          "label": "B",
+          "text": "1 : 16"
+        },
+        {
+          "label": "C",
+          "text": "2 : 3"
+        },
+        {
+          "label": "D",
+          "text": "1 : 2"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "16 : 32 = 1 : 2."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "2 L of oxygen and 2 L of carbon dioxide are at the same temperature and pressure. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They have the same number of molecules"
+        },
+        {
+          "label": "B",
+          "text": "They have the same mass"
+        },
+        {
+          "label": "C",
+          "text": "The carbon dioxide is heavier"
+        },
+        {
+          "label": "D",
+          "text": "They have the same number of atoms"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The numbers of molecules are equal, but a CO₂ molecule has more atoms and more mass."
+    }
+  ]
+}

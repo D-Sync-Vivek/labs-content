@@ -2738,7 +2738,7 @@ LAB.PLACE = ['stage','stage','lab','stage'];
   /* name, dipole of one molecule in debye, colour, how strongly the stream bends, polar */
   const D = { w: ['Water', 1.85, 0xbfe4ff, 1, 'H₂O'], c: ['Chloroform', 1.04, 0xd8e8f0, .42, 'CHCl₃'], a: ['Acetone', 2.88, 0xe8ecd8, .85, 'C₃H₆O'], h: ['Hexane', 0, 0xf0ead0, 0, 'C₆H₁₄'], t: ['Carbon tetrachloride', 0, 0xe0e8ea, 0, 'CCl₄'] };
   LAB.act({
-    nav: 'Bend the stream', title: 'A charged rod and a thin stream', startLabel: 'Open the tap', hold: 2.8, cam: { target: [.02, .5, 0], w: 1.6, wNarrow: 1.84, h: 1.02 },
+    nav: 'Bend the stream', title: 'A rod and a thin stream', startLabel: 'Open tap', hold: 2.8, cam: { target: [.02, .5, 0], w: 1.6, wNarrow: 1.84, h: 1.02 },
     explain: 'Rub a plastic rod and hold it beside a thin stream from a burette. Polar liquids bend towards the rod. Predict which way, and then change the sign of the charge.',
     params: [{ key: 'k', type: 'choice', label: 'Liquid', def: 'w', physical: true, options: P(['w', 'Water'], ['c', 'CHCl₃'], ['a', 'Acetone'], ['h', 'Hexane'], ['t', 'CCl₄']) }, { key: 'c', type: 'choice', label: 'Rod', def: '-', physical: true, options: P(['-', 'Negative'], ['0', 'No charge'], ['+', 'Positive']) }, { key: 'g', type: 'choice', label: 'The stream will', def: 'n', physical: true, options: P(['t', 'Bend to it'], ['a', 'Bend away'], ['n', 'Stay straight']) }],
     reads: [{ k: 'm', label: 'Dipole moment', c: 'cyan' }, { k: 'r', label: 'Rod', c: 'amber' }, { k: 'b', label: 'Bend at the bottom', c: 'net' }, { k: 'p', label: 'Your prediction' }], table: true,

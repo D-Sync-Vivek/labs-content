@@ -2687,7 +2687,7 @@ LAB.PLACE = ['lab','plant','lab','stage'];
   /* counts of C, H, O in the empirical formula, how often it is taken, name */
   const D = { a: ['A', 1, 2, 1, 2, 'acetic acid'], b: ['B', 1, 2, 1, 6, 'glucose'], c: ['C', 1, 1, 0, 6, 'benzene'], d: ['D', 2, 6, 1, 1, 'ethanol'] };
   LAB.act({
-    nav: 'Formula detective', title: 'From percentages to a formula', startLabel: 'Test my formula', hold: 2.2, cam: { target: [0, .44, 0], w: 1.6, wNarrow: 1.84, h: .9 },
+    nav: 'Formula detective', title: 'From percent to formula', startLabel: 'Test it', hold: 2.2, cam: { target: [0, .44, 0], w: 1.6, wNarrow: 1.84, h: .9 },
     explain: 'An unknown sample was burnt and analysed. Find the simplest numbers of C, H and O that fit the percentages. Then use the molar mass.',
     params: [{ key: 'k', type: 'choice', label: 'Sample', def: 'a', physical: true, options: Object.keys(D).map(v => ({ v, label: D[v][0] })) }, { key: 'c', type: 'choice', label: 'C atoms', def: 1, physical: true, options: LAB.opt(1, 2, 3) }, { key: 'h', type: 'choice', label: 'H atoms', def: 1, physical: true, options: LAB.opt(1, 2, 3, 4, 5, 6) }, { key: 'o', type: 'choice', label: 'O atoms', def: 1, physical: true, options: LAB.opt(0, 1, 2) }, { key: 'n', type: 'choice', label: 'Take it n times', def: 1, physical: true, options: LAB.opt(1, 2, 3, 4, 5, 6) }],
     reads: [{ k: 'p', label: 'Sample C, H, O', c: 'amber' }, { k: 'q', label: 'Yours C, H, O', c: 'cyan' }, { k: 'e', label: 'Molar mass needed' }, { k: 'f', label: 'Your formula', c: 'net' }], table: true,

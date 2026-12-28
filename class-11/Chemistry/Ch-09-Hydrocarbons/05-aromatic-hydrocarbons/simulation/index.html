@@ -48,7 +48,7 @@ html,body{height:100%}body{display:flex;flex-direction:column;overflow:hidden}
 .lab{height:100%;gap:12px;grid-template-rows:minmax(0,1fr)}.left,.panel{min-height:0}
 .visual{position:relative;top:0;flex:1 1 0;min-height:0;height:auto;align-self:stretch}
 .live{flex:none;padding:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px;align-items:start}.live h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.live .equation{margin:0;padding:9px;grid-column:1}.live .verdict-text{grid-column:1;font-size:13.5px;line-height:1.42;height:5.68em;min-height:0}.live .pips{grid-column:1;margin-top:4px}.live .readings{grid-column:2;grid-row:1/4}.reading{padding:8px 10px}
-.ctl{flex:none;padding:11px 14px}.ctl .action{flex-wrap:nowrap;gap:5px;margin-top:7px}.ctl .action .btn{flex:1 1 auto;padding:6px 7px;font-size:13px;white-space:nowrap}.ctl .seg{gap:5px;flex-wrap:nowrap}.ctl .seg .btn{padding:6px 5px;font-size:13px;white-space:nowrap}.control-head{font-size:13.5px}.ctl h2{margin-bottom:0}.ctl .control{margin-top:6px}.ctl .seg{margin-top:3px}.ctl input[type=range]{height:26px;display:block}
+.ctl{flex:none;padding:11px 14px}.ctl .action{flex-wrap:wrap;gap:5px;margin-top:7px}.ctl .action .btn{flex:1 1 auto;padding:6px 7px;font-size:13px;white-space:nowrap}.ctl .seg{gap:5px;flex-wrap:wrap}.ctl .seg .btn{padding:6px 5px;font-size:13px;white-space:nowrap}.control-head{font-size:13.5px}.ctl h2{margin-bottom:0}.ctl .control{margin-top:6px}.ctl .seg{margin-top:3px}.ctl input[type=range]{height:26px;display:block}
 .info{flex:1 1 0;min-height:0;display:flex;flex-direction:column;padding:9px 12px}.itabs{margin-bottom:7px}.ipane{flex:1;min-height:0;overflow:auto;font-size:13.2px;line-height:1.38;background:linear-gradient(#fff 40%,#fff0) 0 0/100% 26px no-repeat local,linear-gradient(#fff0,#fff 60%) 0 100%/100% 26px no-repeat local,linear-gradient(#00214726,#fff0) 0 0/100% 9px no-repeat scroll,linear-gradient(#fff0,#00214726) 0 100%/100% 9px no-repeat scroll}.ipane>p{margin-bottom:5px}.card .ipane li+li{margin-top:3px}
 }
 @media(min-width:821px) and (max-width:1099px) and (min-height:600px){.ctl{overflow:auto}.ctl .seg{flex-wrap:wrap}.lab{grid-template-columns:minmax(0,1.12fr) minmax(330px,1fr)}.live{grid-template-columns:minmax(0,1fr);padding:10px 12px}.live .readings{grid-column:1;grid-row:auto;gap:6px}.live .verdict-text{height:4.26em}.live .pips{margin:0 0 6px}.reading{padding:4px 9px}.reading b{font-size:.92rem}.reading span,.reading b{white-space:nowrap}.ipane{font-size:13px}main{padding:10px 12px}}
@@ -61,6 +61,7 @@ html,body{height:100%}body{display:flex;flex-direction:column;overflow:hidden}
 .note{display:none}.ipane .simple{display:block;margin:8px 0 0;font-size:12.5px}
 }
 @media(max-width:560px){.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px 10px}.tabs button{font-size:12.5px;padding:4px}main{padding:8px 10px}.view-tools{right:6px;bottom:6px}.visual .caption{top:6px;left:6px}.card{padding:12px}}
+@media(min-width:1100px) and (min-height:520px) and (max-height:739px){.card .table-wrap table{font-size:.77rem}.card .table-wrap th,.card .table-wrap td{padding:6px 4px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>

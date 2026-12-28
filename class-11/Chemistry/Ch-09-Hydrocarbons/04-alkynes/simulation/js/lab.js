@@ -2829,7 +2829,7 @@ LAB.PLACE = ['lab','lab','stage','stage'];
   LAB.act({
     nav: 'Add in steps', title: 'A triple bond can add twice', startLabel: 'React', hold: 3.2, cam: LAB.TWO,
     explain: 'A triple bond can take one partner and become a double bond, or two and become a single bond. The right helper stops it halfway. Can you make all five orders?',
-    params: [{ key: 'o', type: 'choice', label: 'Order', def: 1, physical: true, options: P(1, 2, 3, 4, 5) }, { key: 'k', type: 'choice', label: 'Start with', def: 'e', physical: true, options: P(...Object.keys(S).map(k => [k, S[k][0]])) }, { key: 'w', type: 'choice', label: 'Add', def: 'h', physical: true, options: P(...Object.keys(W).map(k => [k, W[k][0]])) }],
+    params: [{ key: 'o', type: 'choice', label: 'Order', def: 1, physical: true, options: P(1, 2, 3, 4, 5) }, { key: 'k', type: 'choice', label: 'Start with', def: 'e', physical: true, options: P(...Object.keys(S).map(k => [k, S[k][0]])) }, { key: 'w', type: 'choice', label: 'Add', def: 'h', physical: true, options: P(['l', 'H₂, Lindlar'], ['n', 'Na, liquid NH₃'], ['h', 'H₂ + Ni'], ['b', '2 HBr'], ['w', 'Water, Hg²⁺'], ['f', 'Hot iron tube']) }],
     reads: [{ k: 'p', label: 'Product', c: 'net' }, { k: 'f', label: 'Formula', c: 'cyan' }, { k: 'w', label: 'Wanted', c: 'amber' }, { k: 's', label: 'Orders done' }], table: true,
     steps: ['Order 1: which start has 4 carbons?', 'Nickel does not stop. What does?', 'Fill all five orders.', 'How do you get benzene?'],
     remember: ['Lindlar: cis. Na in NH₃: trans.', 'Ni or Pt: all the way to the alkane.', 'Water adds, then the enol turns to C=O.', '3 C₂H₂ → C₆H₆ at 873 K in an iron tube'],
