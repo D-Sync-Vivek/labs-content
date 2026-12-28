@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Colligative properties depend on",
+      "options": [
+        {
+          "label": "A",
+          "text": "the colour of the solute"
+        },
+        {
+          "label": "B",
+          "text": "the number of solute particles"
+        },
+        {
+          "label": "C",
+          "text": "the shape of the solute"
+        },
+        {
+          "label": "D",
+          "text": "the size of the beaker"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Only the number of particles compared with the solvent counts."
+    },
+    {
+      "type": "single_choice",
+      "question": "Equal masses of urea (60 g/mol) and glucose (180 g/mol) are dissolved in equal water. Which boils higher?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glucose solution"
+        },
+        {
+          "label": "B",
+          "text": "Both the same"
+        },
+        {
+          "label": "C",
+          "text": "Urea solution"
+        },
+        {
+          "label": "D",
+          "text": "Neither rises"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Urea is lighter, so the same mass has three times as many molecules."
+    },
+    {
+      "type": "single_choice",
+      "question": "Water has Kf = 1.86 K kg/mol. A 2.0 mol/kg glucose solution starts to freeze at",
+      "options": [
+        {
+          "label": "A",
+          "text": "−3.72 °C"
+        },
+        {
+          "label": "B",
+          "text": "−1.86 °C"
+        },
+        {
+          "label": "C",
+          "text": "−0.93 °C"
+        },
+        {
+          "label": "D",
+          "text": "3.72 °C"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The drop is 1.86 × 2.0 = 3.72 °C below zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which pressure pushes pure water out of sea water through a membrane?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Less than the osmotic pressure"
+        },
+        {
+          "label": "B",
+          "text": "Equal to the osmotic pressure"
+        },
+        {
+          "label": "C",
+          "text": "Zero pressure"
+        },
+        {
+          "label": "D",
+          "text": "More than the osmotic pressure"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "This is reverse osmosis."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are colligative properties?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Osmotic pressure"
+        },
+        {
+          "label": "B",
+          "text": "Depression of freezing point"
+        },
+        {
+          "label": "C",
+          "text": "Colour"
+        },
+        {
+          "label": "D",
+          "text": "Elevation of boiling point"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Colour depends on what the solute is."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A blood cell is placed in strong salt water. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The salt water is hypertonic"
+        },
+        {
+          "label": "B",
+          "text": "Water leaves the cell"
+        },
+        {
+          "label": "C",
+          "text": "The cell bursts"
+        },
+        {
+          "label": "D",
+          "text": "The cell shrinks"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Water moves towards the stronger solution."
+    },
+    {
+      "type": "true_false",
+      "question": "As a glycol solution freezes, the liquid left behind becomes more concentrated.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Only water turns to ice, so its freezing point keeps falling."
+    },
+    {
+      "type": "true_false",
+      "question": "The value of Kb depends on the solute.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Kb is a property of the solvent."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Two solutions with the same osmotic pressure are called ______.",
+      "correct_answer": [
+        "isotonic"
+      ],
+      "marks": 1,
+      "explanation": "No net water moves between them."
+    },
+    {
+      "type": "short_answer",
+      "question": "0.10 mol/L glucose at 300 K: what is the osmotic pressure in bar? Use R = 0.083 L bar/(K mol).",
+      "correct_answer": [
+        "2.49 bar"
+      ],
+      "marks": 1,
+      "explanation": "0.10 × 0.083 × 300 = 2.49 bar."
+    }
+  ]
+}

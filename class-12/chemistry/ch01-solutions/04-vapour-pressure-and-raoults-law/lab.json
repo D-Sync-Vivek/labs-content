@@ -1,0 +1,29 @@
+{
+  "slug": "04-vapour-pressure-and-raoults-law-c12",
+  "title": "Vapour pressure of liquid solutions and Raoult’s law",
+  "description": "Measure vapour pressure with a mercury gauge, find Raoult’s straight line for benzene and toluene, and watch water creep from pure water into a solution.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 1,
+    "chapter": "Solutions",
+    "topicNo": 4,
+    "topic": "Vapour pressure and Raoult’s law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Raoult Reader",
+    "description": "Can measure vapour pressure and predict it for a mixture with Raoult’s law.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pressure gauge",
+    "Two liquids",
+    "Two in a jar"
+  ]
+}

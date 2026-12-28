@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Types of solutions · Class 12 Chemistry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><small>Class 12 · Chemistry · Ch 1 Solutions</small><h1>Types of solutions</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button><button class="btn" id="manual" type="button">Manual</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+      <div class="stage" id="stage">
+        <div class="air" aria-hidden="true"><b></b><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="caption" id="hint" aria-live="polite"></p>
+        <div class="view-tools" role="group" aria-label="3D view"><button type="button" id="labels" aria-pressed="true">Labels</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="home">Reset view</button></div>
+        <div class="msg" id="msg" hidden></div>
+      </div>
+      <div class="actions" role="group" aria-label="Lab actions"></div>
+      <section class="readout panel" id="read" aria-label="Readings"><div class="cards"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div><div class="card banner"></div></section>
+    </div>
+    <aside class="side">
+      <nav class="secs" aria-label="Lab panel"><button type="button" data-sec="setup">Set up</button><button type="button" data-sec="read">Readings</button><button type="button" data-sec="data">Results</button><button type="button" data-sec="quests">Quests</button></nav>
+      <section class="card panel" id="setup"><p id="aim"></p><div id="controls"></div></section>
+      <section class="card panel" id="data"></section>
+      <section class="card panel" id="quests"><h2>Quests · <span id="count"></span></h2><ul class="quests"></ul></section>
+    </aside>
+  </main>
+  <p class="sr" id="say" aria-live="polite"></p>
+  <dialog aria-label="Lab manual"><h2>Lab manual</h2>
+    <h3>1 · Laser test</h3><ol><li>Guess, tip the sample in, and stir.</li><li>Shine the laser through it and look from the side.</li><li>Leave it for an hour, then read the verdict in Results.</li></ol>
+    <h3>2 · Missing millilitres</h3><ol><li>Choose two volumes and predict the total.</li><li>Pour, stir, and compare the level with the red band.</li></ol>
+    <h3>3 · Nine kinds</h3><ol><li>Choose the solvent and the solute, then mix them.</li><li>Compare the top, middle and bottom samples.</li></ol>
+    <h3>What is simplified</h3><ul><li>All liquids are at 20 °C. Copper sulfate is weighed as blue crystals, CuSO₄·5H₂O.</li><li>The solvent of two liquids is taken as the larger volume.</li><li>Particles are drawn far too big, and most real solutions hold less solute than the picture.</li></ul>
+    <p class="note">Safety: never look into a laser. Chloroform, mercury and sodium are dangerous, so here they stay on the screen.</p>
+    <button class="btn main" type="button">Start working</button></dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/kit3d.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

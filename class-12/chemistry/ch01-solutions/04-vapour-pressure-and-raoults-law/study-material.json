@@ -1,0 +1,22 @@
+[
+  {
+    "title": "The great escape",
+    "content": "Leave a glass of water out and it slowly disappears. The fastest molecules at the surface **escape** as vapour.\n\nPut a lid on, and they cannot get far. Some fall back in. Soon as many return as leave. The pressure of the vapour is now steady. It is the **vapour pressure**.\n\n- Hotter liquid → higher vapour pressure.\n- Weaker attraction between molecules → higher vapour pressure.\n- More liquid in the flask → **no change**!"
+  },
+  {
+    "title": "Two liquids, one line",
+    "content": "**Raoult's law:** in a solution of volatile liquids, the partial pressure of each one is proportional to its mole fraction.\n\n$$p_1 = p_1^{\\circ} \\, x_1$$\n\nAdd them up for the total:\n\n$$p = p_1^{\\circ} x_1 + p_2^{\\circ} x_2$$\n\nPlot the total against mole fraction and you get a **straight line**."
+  },
+  {
+    "title": "Worked example",
+    "content": "Benzene (95.1 mmHg) and toluene (28.4 mmHg) at 25 °C, half and half by moles:\n\n$$p = 95.1 \\times 0.50 + 28.4 \\times 0.50 = 47.55 + 14.2 = 61.8 \\text{ mmHg}$$\n\nThe share of benzene in the **vapour** is\n\n$$y = \\frac{47.55}{61.75} = 0.77$$\n\nThe liquid is 50 % benzene, but the vapour is 77 %. The vapour is always richer in the liquid that escapes more easily. That is how distillation works."
+  },
+  {
+    "title": "Add something that cannot escape",
+    "content": "Sugar does not evaporate. At the surface of sugar solution, some places are taken by sugar, so fewer water molecules get out.\n\n$$p = p^{\\circ} \\, x_{\\text{solvent}}$$\n\nThe drop compared with the pure solvent is the **relative lowering**, and it equals the mole fraction of the solute:\n\n$$\\frac{p^{\\circ} - p}{p^{\\circ}} = x_{\\text{solute}}$$"
+  },
+  {
+    "title": "Raoult and Henry are cousins",
+    "content": "| | Raoult's law | Henry's law |\n|---|---|---|\n| **Formula** | p = p° x | p = K x |\n| **Used for** | the solvent, or a volatile liquid | a dissolved gas |\n| **Constant** | vapour pressure of the pure liquid | Henry constant |\n\nIf K happens to equal p°, the two laws become the same. So Raoult's law is a **special case** of Henry's law.\n\n**In the lab:** put pure water and glucose solution under one jar, and see who steals the water."
+  }
+]

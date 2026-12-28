@@ -1,0 +1,29 @@
+{
+  "slug": "03-solubility-and-henrys-law-c12",
+  "title": "Solubility and Henry’s law",
+  "description": "Grow crystals by cooling, squeeze gases into water with a piston, and bring a diver safely home using Henry’s law.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 1,
+    "chapter": "Solutions",
+    "topicNo": 3,
+    "topic": "Solubility and Henry’s law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Bubble Boss",
+    "description": "Can explain how temperature and pressure change solubility, and use Henry’s law.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Hot and cold",
+    "Squeeze the gas",
+    "The diver"
+  ]
+}

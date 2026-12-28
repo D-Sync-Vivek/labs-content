@@ -1,0 +1,29 @@
+{
+  "slug": "06-colligative-properties-c12",
+  "title": "Colligative properties",
+  "description": "Raise a boiling point and weigh a mystery molecule, save a car radiator from frost, and stop osmosis with a piston.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 1,
+    "chapter": "Solutions",
+    "topicNo": 6,
+    "topic": "Colligative properties"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Frost Fighter",
+    "description": "Can use boiling point, freezing point and osmotic pressure to count particles and find molar masses.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Boil it later",
+    "Beat the frost",
+    "Push back osmosis"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The vapour pressure of a liquid in a closed flask depends on",
+      "options": [
+        {
+          "label": "A",
+          "text": "the amount of liquid"
+        },
+        {
+          "label": "B",
+          "text": "the size of the flask"
+        },
+        {
+          "label": "C",
+          "text": "the temperature"
+        },
+        {
+          "label": "D",
+          "text": "the shape of the flask"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "As long as some liquid is left, only the liquid and its temperature matter."
+    },
+    {
+      "type": "single_choice",
+      "question": "Pure benzene has 95.1 mmHg and toluene 28.4 mmHg. For equal moles, the total pressure is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "61.8 mmHg"
+        },
+        {
+          "label": "B",
+          "text": "123.5 mmHg"
+        },
+        {
+          "label": "C",
+          "text": "95.1 mmHg"
+        },
+        {
+          "label": "D",
+          "text": "66.7 mmHg"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "0.5 × 95.1 + 0.5 × 28.4 = 61.8 mmHg."
+    },
+    {
+      "type": "single_choice",
+      "question": "Pure water and glucose solution stand under one sealed jar. After many days",
+      "options": [
+        {
+          "label": "A",
+          "text": "the solution moves into the pure water"
+        },
+        {
+          "label": "B",
+          "text": "nothing changes"
+        },
+        {
+          "label": "C",
+          "text": "both dry up"
+        },
+        {
+          "label": "D",
+          "text": "water moves from the pure water into the solution"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Pure water has the higher vapour pressure, so its vapour condenses in the solution."
+    },
+    {
+      "type": "single_choice",
+      "question": "The relative lowering of vapour pressure equals the",
+      "options": [
+        {
+          "label": "A",
+          "text": "molality of the solvent"
+        },
+        {
+          "label": "B",
+          "text": "mole fraction of the solute"
+        },
+        {
+          "label": "C",
+          "text": "mass of the solute"
+        },
+        {
+          "label": "D",
+          "text": "boiling point of the solvent"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "This follows from Raoult's law for a non-volatile solute."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for a mixture of benzene and toluene?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The total pressure lies on a straight line"
+        },
+        {
+          "label": "B",
+          "text": "The vapour is richer in benzene than the liquid"
+        },
+        {
+          "label": "C",
+          "text": "The vapour and liquid always have the same make-up"
+        },
+        {
+          "label": "D",
+          "text": "Each liquid gives a pressure proportional to its mole fraction"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They form an almost ideal solution, and benzene is more volatile."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What raises the vapour pressure of a liquid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adding more of the same liquid"
+        },
+        {
+          "label": "B",
+          "text": "Heating it"
+        },
+        {
+          "label": "C",
+          "text": "Dissolving sugar in it"
+        },
+        {
+          "label": "D",
+          "text": "Choosing a liquid with weaker attraction between molecules"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Sugar lowers it, and more liquid makes no difference."
+    },
+    {
+      "type": "true_false",
+      "question": "At equilibrium, molecules stop leaving the liquid.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They leave and return at the same rate."
+    },
+    {
+      "type": "true_false",
+      "question": "Raoult's law is a special case of Henry's law.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is the case where the Henry constant equals the vapour pressure of the pure liquid."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A solute that does not evaporate is called a non-______ solute.",
+      "correct_answer": [
+        "volatile"
+      ],
+      "marks": 1,
+      "explanation": "It adds nothing to the vapour pressure."
+    },
+    {
+      "type": "short_answer",
+      "question": "Pure water has a vapour pressure of 23.8 mmHg. What is it over a solution where the mole fraction of water is 0.90?",
+      "correct_answer": [
+        "21.4 mmHg"
+      ],
+      "marks": 1,
+      "explanation": "23.8 × 0.90 = 21.4 mmHg."
+    }
+  ]
+}
