@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Continuous charge distribution · Class 12 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 12 Physics · Chapter 1 · Topic 8</p><h1>Continuous charge distribution</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Charge density</h3>
+    <ol><li>Choose a thread, a sheet or a ball, and set its charge and size.</li><li>Cut it in half and compare the density.</li></ol>
+    <h3>2 · Piece by piece</h3>
+    <ol><li>Add charged pieces to the ring one at a time.</li><li>Watch the sideways field disappear. Then record the field along the axis.</li></ol>
+    <h3>3 · Near and far</h3>
+    <ol><li>Move the probe close to the rod, then far away.</li><li>Record where each short formula works.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>Charge is taken as smooth and evenly spread. Really it is made of electrons, far too many to notice.</li><li>Each piece of the ring is treated as a point charge.</li><li>The rod and ring hold their charge in place, like plastic. On metal the charge would move.</li><li>Red dots show how crowded the charge is. They are not single electrons.</li></ul>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

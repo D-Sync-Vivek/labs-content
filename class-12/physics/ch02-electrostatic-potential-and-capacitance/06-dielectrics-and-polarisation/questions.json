@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The field between two plates is 100 kV/m in air. Inside a slab with K = 4 it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "400 kV/m"
+        },
+        {
+          "label": "B",
+          "text": "25 kV/m"
+        },
+        {
+          "label": "C",
+          "text": "100 kV/m"
+        },
+        {
+          "label": "D",
+          "text": "96 kV/m"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "E = E₀/K = 100 ÷ 4 = 25 kV/m."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does an electric field do to non-polar molecules?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nothing at all"
+        },
+        {
+          "label": "B",
+          "text": "It breaks them into atoms"
+        },
+        {
+          "label": "C",
+          "text": "It turns them into small dipoles"
+        },
+        {
+          "label": "D",
+          "text": "It gives them extra electrons"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It pulls + and − slightly apart."
+    },
+    {
+      "type": "single_choice",
+      "question": "Air breaks down at about 3 kV per mm. How many volts can a 0.5 mm air gap hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5 kV"
+        },
+        {
+          "label": "B",
+          "text": "3 kV"
+        },
+        {
+          "label": "C",
+          "text": "6 kV"
+        },
+        {
+          "label": "D",
+          "text": "15 kV"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "3 kV/mm × 0.5 mm = 1.5 kV."
+    },
+    {
+      "type": "single_choice",
+      "question": "The bound charge on a polarised slab appears",
+      "options": [
+        {
+          "label": "A",
+          "text": "all through its volume"
+        },
+        {
+          "label": "B",
+          "text": "only at its centre"
+        },
+        {
+          "label": "C",
+          "text": "on the metal plates"
+        },
+        {
+          "label": "D",
+          "text": "on its two faces"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Inside, neighbouring + and − ends cancel."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which molecules have a dipole moment of their own?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂O"
+        },
+        {
+          "label": "B",
+          "text": "CO₂"
+        },
+        {
+          "label": "C",
+          "text": "HCl"
+        },
+        {
+          "label": "D",
+          "text": "O₂"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "O₂ and CO₂ are non-polar."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A dielectric slab is placed in an electric field. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Free electrons flow through it"
+        },
+        {
+          "label": "B",
+          "text": "Its molecules become lined up or stretched"
+        },
+        {
+          "label": "C",
+          "text": "The field inside becomes zero"
+        },
+        {
+          "label": "D",
+          "text": "The field inside becomes weaker"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Dielectrics have no free charge, and the field inside is smaller but not zero."
+    },
+    {
+      "type": "true_false",
+      "question": "Heating makes it harder for a field to line up polar molecules.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Heat shakes the molecules out of line."
+    },
+    {
+      "type": "true_false",
+      "question": "Bound charge stays on the slab after the field is switched off.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The molecules go back to normal and the bound charge disappears."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The greatest electric field an insulator can stand without breaking down is called its dielectric ______.",
+      "correct_answer": [
+        "strength"
+      ],
+      "marks": 1,
+      "explanation": "For air it is about 3 MV/m."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the ratio E₀/E called for a dielectric?",
+      "correct_answer": [
+        "Dielectric constant K"
+      ],
+      "marks": 1,
+      "explanation": "It tells how many times the field is reduced."
+    }
+  ]
+}

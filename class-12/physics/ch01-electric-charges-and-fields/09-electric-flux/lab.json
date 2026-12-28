@@ -1,0 +1,30 @@
+{
+  "slug": "09-electric-flux-c12",
+  "title": "Electric flux",
+  "description": "Tilt a frame in an electric field, add the flux through a closed box, and find a hidden charge without opening the box.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 9,
+    "topic": "Electric flux"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Flux Detective",
+    "description": "Can work out electric flux and find a hidden charge from the flux through a box.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Tilt the frame",
+    "Closed box",
+    "Hidden charge"
+  ]
+}

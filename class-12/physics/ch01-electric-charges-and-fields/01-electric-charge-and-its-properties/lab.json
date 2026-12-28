@@ -1,0 +1,30 @@
+{
+  "slug": "01-electric-charge-and-its-properties-c12",
+  "title": "Electric charge and its properties",
+  "description": "Charge a rod by rubbing and measure it in a metal pail, find the sign of three mystery balls, and weigh the charge on an oil drop.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 1,
+    "topic": "Electric charge and its properties"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Charge Counter",
+    "description": "Can show that charge is conserved, tell its sign by a push, and explain why it comes in whole steps.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Rub and measure",
+    "Push or pull",
+    "Smallest charge"
+  ]
+}

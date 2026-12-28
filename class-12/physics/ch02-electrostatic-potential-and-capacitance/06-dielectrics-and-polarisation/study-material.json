@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The insulator that does something",
+    "content": "A dielectric is an insulator such as glass, paper or plastic. It has **no free electrons**, so no charge flows through it.\n\nYet put it in an electric field and something happens. Its molecules **answer back**."
+  },
+  {
+    "title": "Two kinds of molecule",
+    "content": "| | Polar | Non-polar |\n|---|---|---|\n| Built-in dipole? | Yes | No |\n| Examples | $H_2O$, $HCl$ | $O_2$, $CO_2$, $CH_4$ |\n| In a field | They **turn** | They **stretch** |\n\nEither way, the + ends lean along the field and the − ends lean against it. This is **polarisation**."
+  },
+  {
+    "title": "Charge on the skin",
+    "content": "Inside the slab, every + end sits next to a − end, so they cancel. Only at the two **faces** is something left over: a layer of − charge on one side and + charge on the other.\n\nThis is **bound charge**. It cannot flow away. Switch off the field and it is gone."
+  },
+  {
+    "title": "Why the field gets weaker",
+    "content": "The bound charge makes its own field, pointing **backwards**. So less field is left inside:\n\n$$E = \\frac{E_0}{K}$$\n\n$K$ is the **dielectric constant**.\n\n| Material | $K$ (about) |\n|---|---|\n| Air | 1.0006 |\n| Plastic (polythene) | 2.3 |\n| Glass | 5 to 10 |\n| Water | 80 |\n| Metal | endless |\n\n**Example:** 100 kV/m in air becomes $100 \\div 4 = 25$ kV/m in a slab with $K = 4$."
+  },
+  {
+    "title": "Everything has a limit",
+    "content": "Make the field too strong and electrons are torn from their atoms. A spark jumps through. This is **dielectric breakdown**.\n\nThe greatest field a material can stand is its **dielectric strength**. For air it is about 3 MV/m, or **3 kV for each millimetre**.\n\n**Example:** a 0.5 mm air gap holds $3 \\times 0.5 = 1.5$ kV."
+  },
+  {
+    "title": "Where you meet it",
+    "content": "- The voltage printed on a capacitor keeps it below breakdown.\n- Cables carry thick plastic to hold high voltage.\n- **Lightning** is the breakdown of kilometres of air!\n- Heat makes order harder: hot molecules shake too much to line up.\n\n**In the lab:** find a sheet only 0.1 mm thick that can hold 10 000 volts."
+  }
+]

@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The area of the plates is doubled and the gap is halved. The capacitance becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "the same"
+        },
+        {
+          "label": "B",
+          "text": "2 times"
+        },
+        {
+          "label": "C",
+          "text": "4 times"
+        },
+        {
+          "label": "D",
+          "text": "8 times"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "C is proportional to A/d, so it is 2 × 2 = 4 times."
+    },
+    {
+      "type": "single_choice",
+      "question": "A capacitor is charged and the battery is removed. A slab with K = 4 is put in. The voltage",
+      "options": [
+        {
+          "label": "A",
+          "text": "stays the same"
+        },
+        {
+          "label": "B",
+          "text": "falls to one fourth"
+        },
+        {
+          "label": "C",
+          "text": "becomes four times"
+        },
+        {
+          "label": "D",
+          "text": "falls to zero"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Q is trapped and C becomes 4 times, so V = Q/C is one fourth."
+    },
+    {
+      "type": "single_choice",
+      "question": "A capacitor stays joined to a battery while a slab with K = 3 is put in. The charge on it",
+      "options": [
+        {
+          "label": "A",
+          "text": "becomes 3 times"
+        },
+        {
+          "label": "B",
+          "text": "becomes one third"
+        },
+        {
+          "label": "C",
+          "text": "stays the same"
+        },
+        {
+          "label": "D",
+          "text": "becomes 9 times"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "V is fixed and C is 3 times larger, so Q = CV is 3 times larger."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two plates of area 0.02 m² are 0.4 mm apart in air. The capacitance is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "44 pF"
+        },
+        {
+          "label": "B",
+          "text": "4.4 nF"
+        },
+        {
+          "label": "C",
+          "text": "44 nF"
+        },
+        {
+          "label": "D",
+          "text": "440 pF"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "C = 8.85 × 10⁻¹² × 0.02 ÷ 4 × 10⁻⁴ = 4.4 × 10⁻¹⁰ F."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make a parallel plate capacitor larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Larger plates"
+        },
+        {
+          "label": "B",
+          "text": "More charge on the plates"
+        },
+        {
+          "label": "C",
+          "text": "A thinner gap"
+        },
+        {
+          "label": "D",
+          "text": "A dielectric in the gap"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "More charge raises the voltage too, so C stays the same."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A slab is pushed in while the battery stays connected. Which of these grow?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The voltage"
+        },
+        {
+          "label": "B",
+          "text": "The charge"
+        },
+        {
+          "label": "C",
+          "text": "The stored energy"
+        },
+        {
+          "label": "D",
+          "text": "The field between the plates"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The battery keeps V fixed, and so also E = V/d."
+    },
+    {
+      "type": "true_false",
+      "question": "With the battery disconnected, the charge on the plates cannot change.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "There is no path for charge to leave or arrive."
+    },
+    {
+      "type": "true_false",
+      "question": "Capacitance depends on the voltage of the battery.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It depends only on A, d and K."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A 100 pF air capacitor is filled with a slab of K = 4. Its capacitance becomes ______ pF.",
+      "correct_answer": [
+        "400"
+      ],
+      "marks": 1,
+      "explanation": "C = K × C₀."
+    },
+    {
+      "type": "short_answer",
+      "question": "A capacitor in air has 50 pF. Filled with oil it has 110 pF. What is K of the oil?",
+      "correct_answer": [
+        "2.2"
+      ],
+      "marks": 1,
+      "explanation": "K = C/C₀ = 110 ÷ 50."
+    }
+  ]
+}

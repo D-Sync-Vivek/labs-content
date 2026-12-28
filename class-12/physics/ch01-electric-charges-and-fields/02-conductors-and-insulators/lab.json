@@ -1,0 +1,30 @@
+{
+  "slug": "02-conductors-and-insulators-c12",
+  "title": "Conductors and insulators",
+  "description": "Bridge a charged ball with five materials, find out how to charge a metal rod, and make a fuel tanker safe.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 2,
+    "topic": "Conductors and insulators"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Charge Road",
+    "description": "Can sort materials into conductors and insulators, and explain earthing.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Bridge test",
+    "Hold the rod",
+    "Fuel tanker"
+  ]
+}

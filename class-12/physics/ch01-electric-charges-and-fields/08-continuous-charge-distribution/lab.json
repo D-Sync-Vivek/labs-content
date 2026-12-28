@@ -1,0 +1,30 @@
+{
+  "slug": "08-continuous-charge-distribution-c12",
+  "title": "Continuous charge distribution",
+  "description": "Compare line, surface and volume charge density, build a charged ring piece by piece, and walk away from a charged rod.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 8,
+    "topic": "Continuous charge distribution"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Piece by Piece",
+    "description": "Can use charge density and add up the field of small pieces of charge.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Charge density",
+    "Piece by piece",
+    "Near and far"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "04-potential-energy-of-charges-c12",
+  "title": "Potential energy of charges",
+  "description": "Launch two charged pucks, build a group of charges in any order, and turn volts into speed with an electron gun.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 4,
+    "topic": "Potential energy of a system of charges and in an external field"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Energy Banker",
+    "description": "Can find the energy stored in a group of charges and turn volts into speed.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Squeeze, let go",
+    "Build a group",
+    "Electron gun"
+  ]
+}

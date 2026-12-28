@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Catching rain",
+    "content": "Hold a tray flat in the rain and it fills fast. Tilt it and it catches less. Hold it upright and it catches nothing. 🌧️\n\n**Electric flux** works like that. It tells how much electric field passes through a surface. Nothing really flows, but the counting is the same."
+  },
+  {
+    "title": "The formula",
+    "content": "For an even field and a flat surface:\n\n$$\\Phi = EA\\cos\\theta$$\n\nHere $\\theta$ is the angle between the field and the **normal**, the line at right angles to the surface.\n\nThe unit is **N·m²/C**. Flux has no direction, so it is a scalar, but it can be negative."
+  },
+  {
+    "title": "Watch the angle!",
+    "content": "| Angle $\\theta$ | $\\cos\\theta$ | Flux |\n|---|---|---|\n| 0° | 1 | Greatest, $EA$ |\n| 60° | 0.5 | Half |\n| 90° | 0 | Zero |\n| 180° | −1 | $-EA$ |\n\n**Common mistake:** using the angle with the *surface*. If the field makes 30° with the surface, then $\\theta = 60°$.\n\n**Example:** $E = 2000$ N/C, $A = 0.04$ m², $\\theta = 60°$. $\\Phi = 2000 \\times 0.04 \\times 0.5 = 40$ N·m²/C."
+  },
+  {
+    "title": "Close the box",
+    "content": "For a closed surface, the normal always points **outwards**.\n\n- Field coming out: **positive** flux\n- Field going in: **negative** flux\n\nPut an empty box in any field. Every line that goes in also comes out, so the **total is zero**. Turn the box as you like. Still zero!"
+  },
+  {
+    "title": "Unless there is a charge inside",
+    "content": "A positive charge inside the box starts new lines. They leave but never entered, so the total is no longer zero:\n\n$$\\Phi = \\frac{q}{\\varepsilon_0}$$\n\n**Example:** for $q = 1$ nC,\n\n$$\\Phi = \\frac{1 \\times 10^{-9}}{8.85 \\times 10^{-12}} = 113\\ N\\,m^2/C$$\n\nIn a cube with the charge at its centre, each of the 6 faces gets the same share: about 19."
+  },
+  {
+    "title": "Be a detective",
+    "content": "Turn the rule around: $q = \\varepsilon_0 \\Phi$. Measure the flux through all the faces and you know the charge inside, **without opening the box**.\n\nBut careful! Total flux zero means the total *charge* inside is zero. There could still be $+4$ nC and $-4$ nC hiding together.\n\n**In the lab:** six sealed boxes are waiting for you."
+  }
+]

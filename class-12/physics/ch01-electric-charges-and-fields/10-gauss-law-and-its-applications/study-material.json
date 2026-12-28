@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The lazy genius’s law",
+    "content": "Adding up the field of millions of charges is hard work. Carl Friedrich Gauss found a short cut. 😎\n\n> The total flux through any closed surface is the charge inside it, divided by $\\varepsilon_0$.\n\n$$\\Phi = \\frac{q_{inside}}{\\varepsilon_0}$$\n\nAny size. Any shape. Only the charge **inside** counts."
+  },
+  {
+    "title": "Why size does not matter",
+    "content": "Put a ball-shaped surface around a point charge. Now double its radius.\n\n- Field: **1/4**\n- Area: **4 times**\n- Flux = field × area: **the same!**\n\n**Example:** $q = 1$ nC, $r = 10$ cm. $E = 900$ N/C and the area is $0.126$ m². Flux $= 113$ N·m²/C. Try 20 cm: $225 \\times 0.503 = 113$."
+  },
+  {
+    "title": "Choose a clever surface",
+    "content": "Gauss’s law is always true. It is only *useful* when the field is the same all over your surface. So match the shape:\n\n| Charge | Surface | Field |\n|---|---|---|\n| Long wire | Can (cylinder) | $\\lambda/2\\pi\\varepsilon_0 r$ |\n| Large sheet | Pill box | $\\sigma/2\\varepsilon_0$ |\n| Ball or shell, outside | Ball | $q/4\\pi\\varepsilon_0 r^2$ |"
+  },
+  {
+    "title": "Race of the fields",
+    "content": "Step back to twice the distance. What is left of the field?\n\n- Small ball: **one fourth**\n- Long wire: **one half**\n- Large sheet: **all of it!**\n\nThe sheet is the surprise. As you step back, you see more and more of it, and that exactly makes up for the distance.\n\n**Example:** $\\sigma = 1.6 \\times 10^{-7}$ C/m² gives $E = \\dfrac{1.6 \\times 10^{-7}}{2 \\times 8.85 \\times 10^{-12}} \\approx 9000$ N/C."
+  },
+  {
+    "title": "The quiet zone",
+    "content": "Go **inside** a hollow charged shell. Draw a ball around you. How much charge is inside it? **None!** So the field is **zero**, everywhere inside.\n\nThat is why you are safe in a car during a lightning storm. The metal body acts like a shell. ⚡🚗\n\nFrom outside, the shell looks just like a point charge at its centre."
+  },
+  {
+    "title": "Shell or solid?",
+    "content": "Spread the charge through a solid (non-metal) ball and things change. Inside, the field grows steadily with $r$:\n\n$$E = \\frac{kQr}{R^3}$$\n\n- At the centre: 0\n- Half way out: half of the surface value\n- At the surface: greatest\n- Outside: falls as $1/r^2$\n\n**In the lab:** all three sources give 9.0 kN/C at 10 cm. Guess what they give at 20 cm before you look!"
+  }
+]

@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A 100 µF capacitor is charged to 200 V. The energy stored is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 J"
+        },
+        {
+          "label": "B",
+          "text": "2 J"
+        },
+        {
+          "label": "C",
+          "text": "4 J"
+        },
+        {
+          "label": "D",
+          "text": "20 J"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "U = ½ × 100 × 10⁻⁶ × 200² = 2 J."
+    },
+    {
+      "type": "single_choice",
+      "question": "The voltage on a capacitor is doubled. Its energy becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "half"
+        },
+        {
+          "label": "B",
+          "text": "the same"
+        },
+        {
+          "label": "C",
+          "text": "2 times"
+        },
+        {
+          "label": "D",
+          "text": "4 times"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "U = ½CV², so it is 2² = 4 times."
+    },
+    {
+      "type": "single_choice",
+      "question": "A flash gives out 5 J in 1 ms. Its average power is",
+      "options": [
+        {
+          "label": "A",
+          "text": "5000 W"
+        },
+        {
+          "label": "B",
+          "text": "5 W"
+        },
+        {
+          "label": "C",
+          "text": "500 W"
+        },
+        {
+          "label": "D",
+          "text": "0.005 W"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "P = 5 ÷ 0.001 = 5000 W."
+    },
+    {
+      "type": "single_choice",
+      "question": "A capacitor is charged and cut off from the battery. A slab with K = 2 is put in. The energy",
+      "options": [
+        {
+          "label": "A",
+          "text": "doubles"
+        },
+        {
+          "label": "B",
+          "text": "stays the same"
+        },
+        {
+          "label": "C",
+          "text": "becomes half"
+        },
+        {
+          "label": "D",
+          "text": "becomes four times"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Q is fixed, U = Q²/2C, and C doubles, so U becomes half."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are correct formulas for the energy of a capacitor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "½QV"
+        },
+        {
+          "label": "B",
+          "text": "½CV²"
+        },
+        {
+          "label": "C",
+          "text": "QV"
+        },
+        {
+          "label": "D",
+          "text": "Q²/2C"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "All three follow from Q = CV. The one without the ½ is wrong."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Compared with a battery of similar size, a capacitor usually",
+      "options": [
+        {
+          "label": "A",
+          "text": "gives out its energy faster"
+        },
+        {
+          "label": "B",
+          "text": "stores more energy"
+        },
+        {
+          "label": "C",
+          "text": "can be charged faster"
+        },
+        {
+          "label": "D",
+          "text": "keeps its voltage steady while it empties"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It gives out energy fast but stores much less."
+    },
+    {
+      "type": "true_false",
+      "question": "Each equal bit of charge needs the same work to put on a capacitor.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The voltage rises as charge gathers, so each bit needs more work."
+    },
+    {
+      "type": "true_false",
+      "question": "The energy of a charged capacitor is stored in the electric field between its plates.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The field holds ½ε₀E² in each cubic metre."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A capacitor holds 100 µC at 10 V. The energy stored is ______ µJ.",
+      "correct_answer": [
+        "500"
+      ],
+      "marks": 1,
+      "explanation": "U = ½QV = ½ × 100 × 10 = 500."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is there a ½ in U = ½QV?",
+      "correct_answer": [
+        "The voltage rises from 0 to V while charging, so the average voltage is only half of V."
+      ],
+      "marks": 1,
+      "explanation": "Charge is moved through the average voltage, V/2."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The distance between two charges is doubled. The force becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "half"
+        },
+        {
+          "label": "B",
+          "text": "double"
+        },
+        {
+          "label": "C",
+          "text": "one fourth"
+        },
+        {
+          "label": "D",
+          "text": "four times"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Force depends on 1/r², so it becomes 1/4."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two +20 nC charges are 10 cm apart in air. The force between them is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "360 µN"
+        },
+        {
+          "label": "B",
+          "text": "36 µN"
+        },
+        {
+          "label": "C",
+          "text": "3.6 µN"
+        },
+        {
+          "label": "D",
+          "text": "3.6 N"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "F = 9 × 10⁹ × (20 × 10⁻⁹)² ÷ (0.10)² = 3.6 × 10⁻⁴ N = 360 µN."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charged ball is touched by an identical neutral ball. The force it exerts on a third charge at the same distance becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "one fourth"
+        },
+        {
+          "label": "B",
+          "text": "half"
+        },
+        {
+          "label": "C",
+          "text": "the same"
+        },
+        {
+          "label": "D",
+          "text": "double"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The charge is halved, and force is proportional to charge."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two charges attract with 160 µN in air. In water (εᵣ = 80), at the same distance, the force is",
+      "options": [
+        {
+          "label": "A",
+          "text": "12800 µN"
+        },
+        {
+          "label": "B",
+          "text": "80 µN"
+        },
+        {
+          "label": "C",
+          "text": "20 µN"
+        },
+        {
+          "label": "D",
+          "text": "2 µN"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "160 ÷ 80 = 2 µN."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the force between two charges four times larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Doubling both charges"
+        },
+        {
+          "label": "B",
+          "text": "Doubling one charge"
+        },
+        {
+          "label": "C",
+          "text": "Doubling the distance"
+        },
+        {
+          "label": "D",
+          "text": "Halving the distance"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Doubling both charges gives 2 × 2 = 4. Halving the distance gives 1 ÷ (1/2)² = 4."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the force between two point charges are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The larger charge feels a larger force"
+        },
+        {
+          "label": "B",
+          "text": "It acts along the line joining them"
+        },
+        {
+          "label": "C",
+          "text": "It can be attractive or repulsive"
+        },
+        {
+          "label": "D",
+          "text": "It does not depend on the material between them"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The two forces are always equal in size and opposite in direction."
+    },
+    {
+      "type": "true_false",
+      "question": "A +1 nC charge and a +100 nC charge push each other with forces of equal size.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is Newton’s third law."
+    },
+    {
+      "type": "true_false",
+      "question": "A graph of force against 1/r² is a straight line through the origin.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "F = kq₁q₂ × (1/r²), so F is proportional to 1/r²."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The force between two charges is 90 µN at 10 cm. At 30 cm it is ______ µN.",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "Three times the distance gives 1/9 of the force."
+    },
+    {
+      "type": "short_answer",
+      "question": "Name the instrument Coulomb used to measure the force between charges.",
+      "correct_answer": [
+        "Torsion balance"
+      ],
+      "marks": 1,
+      "explanation": "A thin wire twists until it balances the electric force."
+    }
+  ]
+}

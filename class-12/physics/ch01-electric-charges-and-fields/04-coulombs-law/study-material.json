@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A thread that weighed electricity",
+    "content": "In 1785 Charles Coulomb hung a light rod from a very thin wire. A charged ball on the rod was pushed by another charged ball, and the wire **twisted**. The bigger the twist, the bigger the force.\n\nWith this simple **torsion balance** he found one of the great laws of physics."
+  },
+  {
+    "title": "The law",
+    "content": "Two point charges push or pull each other with a force\n\n$$F = k\\,\\frac{q_1 q_2}{r^2}, \\qquad k = \\frac{1}{4\\pi\\varepsilon_0} \\approx 9 \\times 10^{9}\\ N\\,m^2\\,C^{-2}$$\n\n- More charge, more force.\n- More distance, much less force.\n- The force acts along the **line joining** the charges.\n- Both charges feel the **same size** of force, even if one is much bigger."
+  },
+  {
+    "title": "Play with the numbers",
+    "content": "You rarely need the full formula. Just ask what changed.\n\n| Change | Force becomes |\n|---|---|\n| One charge doubled | 2 times |\n| Both charges doubled | 4 times |\n| Distance doubled | 1/4 |\n| Distance halved | 4 times |\n| Distance 3 times | 1/9 |\n\n**Example:** The force is 36 µN at 10 cm. At 30 cm it is $36 \\div 9 = 4$ µN."
+  },
+  {
+    "title": "Work one out",
+    "content": "Two balls carry $+20$ nC each, 10 cm apart.\n\n$$F = \\frac{9 \\times 10^{9} \\times (20 \\times 10^{-9})^2}{(0.10)^2} = 3.6 \\times 10^{-4}\\ N$$\n\nThat is 360 µN, about the weight of a grain of rice. **Tip:** change nC to C and cm to m first. Most mistakes happen there!"
+  },
+  {
+    "title": "How did he know the charge?",
+    "content": "Coulomb had no meter for charge. His trick: touch a charged ball with an **identical** neutral ball. By symmetry they share equally, so the charge is **halved**. Do it again and you get a quarter.\n\nSimple, clever, and it works."
+  },
+  {
+    "title": "Water, the great peacemaker",
+    "content": "Put the charges inside a material and the force drops:\n\n$$F = \\frac{F_{air}}{\\varepsilon_r}$$\n\n| Material | $\\varepsilon_r$ |\n|---|---|\n| Air | 1.0006 |\n| Paraffin oil | 2.2 |\n| Glycerine | 42.5 |\n| Water | 80 |\n\nIn water, the pull between $Na^+$ and $Cl^-$ is about 80 times weaker. The ions drift apart, and **salt dissolves**.\n\n**In the lab:** plot the twist against $r$, $1/r$ and $1/r^2$. Only one gives a straight line."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "02-potential-due-to-charges-and-dipoles-c12",
+  "title": "Potential due to point charges and dipoles",
+  "description": "Map volts around a charge, find where a dipole gives zero volts, and roll a marble over hills and wells of potential.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 2,
+    "topic": "Potential due to a point charge, a dipole and a system of charges"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Volt Mapper",
+    "description": "Can find the potential of a charge, a dipole and a group of charges.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Voltmeter hunt",
+    "Zero volts, but…",
+    "Hills and wells"
+  ]
+}
