@@ -1,0 +1,30 @@
+{
+  "slug": "refraction-through-a-glass-slab-c10",
+  "title": "Refraction through a glass slab",
+  "description": "Turn a laser in front of a glass slab and measure the angles and the shift, record points for the law of refraction and pour water until a hidden coin can be seen.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 6,
+    "topic": "Refraction through a glass slab"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Light Bender",
+    "description": "Can follow light through a glass slab.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare the angles before and after a glass slab",
+    "Find the constant ratio of the sines",
+    "Pour water and watch a hidden coin appear",
+    "Solve five problems about refraction"
+  ]
+}

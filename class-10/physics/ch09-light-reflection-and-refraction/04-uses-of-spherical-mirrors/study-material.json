@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Choose your mirror",
+    "content": "Every mirror has a talent. 🎭\n\n| Mirror | Talent | Jobs |\n|---|---|---|\n| Concave | collects light, magnifies | torch, solar cooker, dentist, shaving |\n| Convex | shows a wide view | rear-view mirror, shops, road bends |\n| Plane | true size | dressing table |"
+  },
+  {
+    "title": "Lamp at the focus",
+    "content": "Parallel light meets at F. Turn this around: a lamp **at F** gives **parallel** light. 🔦\n\nSo torches, searchlights and vehicle headlights have a concave reflector with the lamp at its focus. The beam stays narrow and reaches far.\n\nIf the lamp is a little too near, the beam spreads. If it is too far, the rays cross first and then spread."
+  },
+  {
+    "title": "Cooking with sunlight",
+    "content": "Sunlight is parallel. A large concave mirror sends all of it to **F**. ☀️🍲\n\n- **Solar cooker:** the pot stands at the focus\n- **Solar furnace:** many large mirrors reach more than 3000 °C, enough to melt steel\n\nA mirror with R = 80 cm has f = 40 cm. So the pot hangs 40 cm in front of the middle of the mirror."
+  },
+  {
+    "title": "The large face",
+    "content": "Hold a concave mirror **nearer than F** and your face is **upright and larger**. 🪒\n\nThis helps when you shave or put on make-up. A **dentist** uses a small concave mirror to see the back of a tooth large.\n\nGo too far away, and your face stands on its head."
+  },
+  {
+    "title": "Objects in the mirror are closer than they appear",
+    "content": "Drivers use **convex** mirrors on the side: 🏍️\n\n- the image is always **upright**\n- it is **smaller**, so much more of the road fits in\n\nThe price: cars look small, so they seem **further away** than they really are. Look over your shoulder too!\n\nNever drive without side mirrors. They save lives."
+  },
+  {
+    "title": "Practise",
+    "content": "Which mirror, and why?\n\n1. **Torch:** concave, lamp at F, parallel beam\n2. **Blind corner in a lane:** convex, wide view\n3. **Looking at a tooth:** concave, tooth nearer than F\n4. **Solar cooker with R = 60 cm:** concave, pot at f = 30 cm\n\n**In the lab:** place the bulb of a torch and the pot of a solar cooker, choose a shaving mirror, and see how much of the road three mirrors show."
+  }
+]

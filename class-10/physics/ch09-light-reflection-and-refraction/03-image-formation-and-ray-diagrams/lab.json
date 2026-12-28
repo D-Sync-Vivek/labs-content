@@ -1,0 +1,30 @@
+{
+  "slug": "image-formation-and-ray-diagrams-c10",
+  "title": "Image formation and ray diagrams",
+  "description": "Test the four ray rules with a laser, move a candle in front of a concave and a convex mirror and find where the image is, how large it is and whether it is real.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 3,
+    "topic": "Image formation and ray diagrams"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mirror Mapper",
+    "description": "Can find the image in a concave and a convex mirror with two rays.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict where four special rays come back",
+    "Walk a candle towards a concave mirror and record every image",
+    "Search for a larger image in a convex mirror",
+    "Solve five problems about images in mirrors"
+  ]
+}
