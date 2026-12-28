@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two equal atoms",
+    "content": "A **homonuclear diatomic** molecule has two atoms of the same element: H₂, N₂, O₂, F₂…\n\nEach atom of the second period brings one 2s and three 2p orbitals. Two atoms: 8 orbitals in, **8 molecular orbitals** out.\n\nThen we fill in all electrons from below: two in each orbital, and equal orbitals get **one each first** (Hund). 🪜\n\nThe inner 1s electrons cancel, so we can leave them out."
+  },
+  {
+    "title": "The order of the levels",
+    "content": "For **Li₂ to N₂**:\n\nσ2s < σ*2s < **π2p < σ2p** < π*2p < σ*2p\n\nFor **O₂ and F₂**:\n\nσ2s < σ*2s < **σ2p < π2p** < π*2p < σ*2p\n\nWhy the change? In the lighter atoms 2s and 2p have similar energies and disturb each other. This pushes σ2p up.\n\nThe bond order does not change by this, but the magnetism of B₂ and C₂ does."
+  },
+  {
+    "title": "The whole row",
+    "content": "| Molecule | Outer electrons | Bond order | Length in pm | Energy in kJ/mol |\n|---|---|---|---|---|\n| Li₂ | 2 | 1 | 267 | 105 |\n| B₂ | 6 | 1 | 159 | 290 |\n| C₂ | 8 | 2 | 124 | 620 |\n| **N₂** | 10 | **3** | 110 | 946 |\n| O₂ | 12 | 2 | 121 | 498 |\n| F₂ | 14 | 1 | 142 | 159 |\n\nBe₂ and Ne₂ have bond order **0**. The strongest bond is in the middle: N₂! 💪"
+  },
+  {
+    "title": "The oxygen surprise",
+    "content": "The Lewis drawing O=O shows only pairs. So a magnet should ignore oxygen.\n\nBut liquid oxygen **hangs between the poles** of a magnet! 🧲\n\nMO theory explains it. The last two electrons go into two equal π*2p orbitals, **one in each**. So O₂ has **two unpaired electrons** and is **paramagnetic**.\n\nThis was one of the greatest successes of the theory."
+  },
+  {
+    "title": "Take one, add one",
+    "content": "What happens to O₂ if we change its electrons? They come and go at an **antibonding** level.\n\n| Particle | Bond order | Length in pm |\n|---|---|---|\n| O₂⁺ | 2½ | 112 |\n| O₂ | 2 | 121 |\n| O₂⁻ (superoxide) | 1½ | 134 |\n| O₂²⁻ (peroxide) | 1 | 149 |\n\nFor **N₂** it is different: the highest electrons are **bonding**. So N₂⁺ (2½) is weaker and longer than N₂ (3)."
+  },
+  {
+    "title": "Exam trick",
+    "content": "Outer electrons of both atoms, N₂ is the best with **10** (bond order 3).\n\n- For each electron **more** than 10: minus ½\n- For each electron **less** than 10: minus ½\n\n**Example O₂⁻:** 13 electrons. 13 − 10 = 3, so 3 − 3 × ½ = **1½** ✔️\n\n**Example C₂:** 8 electrons. 3 − 2 × ½ = **2** ✔️\n\nThis works from Be₂ (4) to Ne₂ (16).\n\n**In the lab:** fill the ladder from Li₂ to Ne₂, pour liquid oxygen into a magnet and change the electrons of O₂ and N₂."
+  }
+]

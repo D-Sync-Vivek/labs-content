@@ -1,0 +1,30 @@
+{
+  "slug": "state-functions-c11",
+  "title": "State functions",
+  "description": "Go up a mountain, take a gas from one state to another and warm water by heating or stirring, to tell state functions from path functions.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 2,
+    "topic": "State functions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Path Finder",
+    "description": "Can tell state functions and path functions apart.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Go up a mountain on three ways",
+    "Take a gas from A to B on three ways",
+    "Warm water by heating and by stirring",
+    "Solve five problems about states and paths"
+  ]
+}

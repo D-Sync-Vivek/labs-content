@@ -1,0 +1,30 @@
+{
+  "slug": "04-coulombs-law-c12",
+  "title": "Coulomb’s law",
+  "description": "Repeat Coulomb’s twist-balance experiment, halve charges on a sensitive balance, and see why salt dissolves in water.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 4,
+    "topic": "Coulomb's law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Force Finder",
+    "description": "Can use Coulomb’s law and explain how force changes with charge, distance and medium.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Twist balance",
+    "Halve the charge",
+    "Force in a liquid"
+  ]
+}

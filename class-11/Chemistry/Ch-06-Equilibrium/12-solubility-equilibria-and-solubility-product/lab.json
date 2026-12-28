@@ -1,0 +1,30 @@
+{
+  "slug": "solubility-equilibria-and-solubility-product-c11",
+  "title": "Solubility equilibria and solubility product",
+  "description": "Find out how much of an insoluble salt really dissolves, mix two clear liquids and push ions back with a second salt.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 12,
+    "topic": "Solubility equilibria and solubility product"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Golden Rain Maker",
+    "description": "Can predict with Ksp when a solid falls out of a solution.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Stir five salts into one litre of water",
+    "Predict with Q and Ksp if a solid falls out",
+    "Lower the solubility with a common ion",
+    "Solve five problems with Ksp"
+  ]
+}

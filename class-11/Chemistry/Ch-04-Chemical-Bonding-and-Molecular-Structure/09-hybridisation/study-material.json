@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A problem with carbon",
+    "content": "Carbon has the outer shell 2s² 2p². Only **two** electrons are unpaired. So it should make two bonds, at 90°.\n\nBut methane is CH₄: **four equal bonds**, 109.5° apart. 🤔\n\nPauling's answer: first one electron moves from 2s to 2p. Then the s orbital and the three p orbitals **mix** and form **four new, equal orbitals**. This is **hybridisation**."
+  },
+  {
+    "title": "Orbitals in = orbitals out",
+    "content": "| Mixed | Hybrid | Number | Shape | Example |\n|---|---|---|---|---|\n| s + p | sp | 2 | linear | BeCl₂ |\n| s + 2 p | sp² | 3 | trigonal planar | BF₃ |\n| s + 3 p | sp³ | 4 | tetrahedral | CH₄ |\n| s + 3 p + d | sp³d | 5 | trigonal bipyramidal | PCl₅ |\n| s + 3 p + 2 d | sp³d² | 6 | octahedral | SF₆ |\n\nOnly orbitals of **similar energy** can mix."
+  },
+  {
+    "title": "Find it in ten seconds",
+    "content": "$$\\text{Number of hybrids} = \\sigma\\ \\text{bonds} + \\text{lone pairs}$$\n\n2 → sp, 3 → sp², 4 → sp³, 5 → sp³d, 6 → sp³d²\n\n**Example NH₃:** 3 σ bonds + 1 lone pair = 4 → **sp³** ✔️\n\n**Example CO₂:** 2 σ bonds + 0 lone pairs = 2 → **sp** ✔️\n\n**π bonds do not count!** They use the p orbitals that stayed out of the mixer."
+  },
+  {
+    "title": "Ethane, ethene, ethyne",
+    "content": "| | C₂H₆ | C₂H₄ | C₂H₂ |\n|---|---|---|---|\n| Hybrid of C | sp³ | sp² | sp |\n| Angle | 109.5° | 120° | 180° |\n| C–C length | 154 pm | 134 pm | 120 pm |\n| π bonds | 0 | 1 | 2 |\n\nIn ethene each C keeps **one** p orbital for the π bond. In ethyne each C keeps **two**."
+  },
+  {
+    "title": "The s share",
+    "content": "An s orbital is closer to the nucleus than a p orbital. So more **s share** makes a bond **shorter and stronger** and the angle **wider**.\n\n- sp³: 25 % s, 109.5°\n- sp²: 33 % s, 120°\n- sp: 50 % s, 180°\n\nWater has 104.5°, a little less than sp³. Its bonds have only about 20 % s. The lone pairs take the rest! Nature does not care about our round numbers. 😉"
+  },
+  {
+    "title": "Good to know",
+    "content": "- **Hybrid orbitals** have one large lobe. They overlap better than pure s or p orbitals.\n- They make **σ bonds** or hold **lone pairs**.\n- Hybridisation happens on **one atom**, not in the whole molecule.\n- Two electrons are not always needed: empty or full orbitals can mix too.\n\nIt is a **model**: we use it to explain shapes that we have measured.\n\n**In the lab:** mix orbitals, build four carbon compounds and tune the s share until the orbitals meet the atoms."
+  }
+]

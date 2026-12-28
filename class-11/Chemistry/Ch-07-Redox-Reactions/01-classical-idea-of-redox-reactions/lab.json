@@ -1,0 +1,30 @@
+{
+  "slug": "classical-idea-of-redox-reactions-c11",
+  "title": "Classical idea of redox reactions",
+  "description": "Burn five substances on a balance, win metals from their oxides with hydrogen and judge six reactions.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 7,
+    "chapter": "Redox Reactions",
+    "topicNo": 1,
+    "topic": "Classical idea of redox reactions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Oxygen Tracker",
+    "description": "Can tell oxidation and reduction by following oxygen and hydrogen.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict if a substance gets heavier when it burns",
+    "Take the oxygen out of four metal oxides",
+    "Decide what is oxidised in six reactions",
+    "Solve five problems about oxygen and hydrogen"
+  ]
+}

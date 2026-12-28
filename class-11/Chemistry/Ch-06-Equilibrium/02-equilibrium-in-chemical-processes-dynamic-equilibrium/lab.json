@@ -1,0 +1,30 @@
+{
+  "slug": "equilibrium-in-chemical-processes-dynamic-equilibrium-c11",
+  "title": "Dynamic equilibrium in chemical processes",
+  "description": "Carry water with two cups, reach the same purple gas from both sides and mark atoms to prove that both reactions still run.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 2,
+    "topic": "Dynamic equilibrium in chemical processes"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Two-Way Thinker",
+    "description": "Can prove that a chemical equilibrium never stands still.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Carry water until both students carry the same",
+    "Reach equilibrium from reactants and from products",
+    "Prove with marked atoms that the reaction runs",
+    "Solve five problems about dynamic equilibrium"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "qualitative-analysis-of-organic-compounds-c11",
+  "title": "Qualitative analysis of organic compounds",
+  "description": "Detect carbon and hydrogen, use the Lassaigne test for nitrogen, sulphur and halogens and identify unknown samples.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 9,
+    "topic": "Qualitative analysis of organic compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Element Detective",
+    "description": "Finds hidden elements by colour.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find carbon and hydrogen in five samples",
+    "Test six samples after sodium fusion",
+    "Solve five unknown samples",
+    "Solve five problems about element tests"
+  ]
+}

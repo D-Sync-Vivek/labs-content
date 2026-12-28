@@ -1,0 +1,30 @@
+{
+  "slug": "10-energy-stored-in-a-capacitor-c12",
+  "title": "Energy stored in a capacitor",
+  "description": "Carry charge across bit by bit, light a camera flash with the right energy, and see how high a capacitor can lift a weight.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 10,
+    "topic": "Energy stored in a capacitor"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Flash Master",
+    "description": "Can explain the half in the energy formula and work out the energy and power of a capacitor.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Bit by bit",
+    "Camera flash",
+    "Lift a weight"
+  ]
+}

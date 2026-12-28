@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does |ψ|² tell us?",
+      "options": [
+        {
+          "label": "A",
+          "text": "How likely the electron is to be found at a point"
+        },
+        {
+          "label": "B",
+          "text": "The path of the electron"
+        },
+        {
+          "label": "C",
+          "text": "The mass of the electron"
+        },
+        {
+          "label": "D",
+          "text": "The speed of the electron"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "|ψ|² is the probability density."
+    },
+    {
+      "type": "single_choice",
+      "question": "For a 1s electron in hydrogen, the most likely distance from the nucleus is",
+      "options": [
+        {
+          "label": "A",
+          "text": "52.9 pm"
+        },
+        {
+          "label": "B",
+          "text": "529 pm"
+        },
+        {
+          "label": "C",
+          "text": "106 pm"
+        },
+        {
+          "label": "D",
+          "text": "0 pm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The curve of 4πr²|ψ|² has its top at 52.9 pm."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for an orbital?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a region of high probability"
+        },
+        {
+          "label": "B",
+          "text": "It has a sharp edge"
+        },
+        {
+          "label": "C",
+          "text": "It can hold at most two electrons"
+        },
+        {
+          "label": "D",
+          "text": "It is an exact circular path"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "An orbital is not a path. We draw a boundary only to show where the electron usually is."
+    },
+    {
+      "type": "true_false",
+      "question": "The wave function ψ itself has a direct physical meaning.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only its square, |ψ|², has a physical meaning."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A place where |ψ|² is zero is called a ______.",
+      "correct_answer": [
+        "node"
+      ],
+      "marks": 1,
+      "explanation": "The electron is never found at a node."
+    },
+    {
+      "type": "single_choice",
+      "question": "Who wrote the wave equation for the electron in 1926?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Thomson"
+        },
+        {
+          "label": "B",
+          "text": "Schrödinger"
+        },
+        {
+          "label": "C",
+          "text": "Rutherford"
+        },
+        {
+          "label": "D",
+          "text": "Bohr"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Erwin Schrödinger wrote Ĥψ = Eψ."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which ideas led to the quantum mechanical model?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The exact paths of electrons"
+        },
+        {
+          "label": "B",
+          "text": "The dual behaviour of matter"
+        },
+        {
+          "label": "C",
+          "text": "The plum pudding model"
+        },
+        {
+          "label": "D",
+          "text": "The uncertainty principle"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "De Broglie and Heisenberg showed that electrons behave as waves and have no exact path."
+    },
+    {
+      "type": "true_false",
+      "question": "In the quantum mechanical model, the energy of an electron in an atom can have only certain values.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Only certain energies give an acceptable solution of the equation."
+    },
+    {
+      "type": "short_answer",
+      "question": "A ring is 900 pm round. How many waves of 300 pm fit on it?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "900 ÷ 300 = 3, a whole number, so the wave survives."
+    },
+    {
+      "type": "short_answer",
+      "question": "What do we call the region around the nucleus where an electron is found about 90% of the time?",
+      "correct_answer": [
+        "orbital"
+      ],
+      "marks": 1,
+      "explanation": "It is not the same as an orbit."
+    }
+  ]
+}

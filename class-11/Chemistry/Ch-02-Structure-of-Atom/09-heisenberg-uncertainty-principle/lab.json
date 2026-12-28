@@ -1,0 +1,31 @@
+{
+  "slug": "heisenberg-uncertainty-principle-c11",
+  "title": "Heisenberg’s uncertainty principle",
+  "description": "Squeeze electrons through a narrow slit, look at one with different light, compare it with a ball and try to trap it in a nucleus.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 9,
+    "topic": "Heisenberg’s uncertainty principle"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Uncertainty Explorer",
+    "description": "Can use Heisenberg’s principle and explain why electrons have no fixed path.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Narrow a slit and watch an electron beam spread",
+    "Look at an electron with light, X-rays and a gamma ray",
+    "Compare the uncertainty of a ball, a dust grain and an electron",
+    "Shrink a box around an electron down to a nucleus",
+    "Solve five problems about uncertainty"
+  ]
+}

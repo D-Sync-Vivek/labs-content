@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One drawing is not enough",
+    "content": "Draw ozone, O₃. One bond is double, one is single. So one bond should be short (121 pm) and one long (148 pm).\n\nBut the X-ray says: **both bonds are 128 pm**. 😲\n\nNo single Lewis drawing can show this. So we draw **several** and say: the real molecule is a mixture of all of them. This idea is called **resonance**."
+  },
+  {
+    "title": "The hybrid",
+    "content": "The drawings are called **canonical structures** or resonance structures. The real molecule is the **resonance hybrid**.\n\nWe write a double-headed arrow between the drawings: **↔**\n\nThink of a mule. It is a mix of a horse and a donkey. But it is not a horse on Monday and a donkey on Tuesday! 🐴 In the same way the molecule never **jumps** between the drawings."
+  },
+  {
+    "title": "Bond order of a hybrid",
+    "content": "$$\\text{Bond order} = \\frac{\\text{bonds in one drawing}}{\\text{places for them}}$$\n\n| Particle | Drawings | Bonds | Places | Order |\n|---|---|---|---|---|\n| O₃ | 2 | 3 | 2 | 1.5 |\n| CO₃²⁻ | 3 | 4 | 3 | 1.33 |\n| NO₃⁻ | 3 | 4 | 3 | 1.33 |\n| C₆H₆ | 2 | 9 | 6 | 1.5 |\n\nA bond of order 1.33 is a little shorter than a single bond."
+  },
+  {
+    "title": "Rules for the drawings",
+    "content": "1. All **atoms** stay in the same places. Only electrons may move.\n2. All drawings have the **same number of unpaired electrons**.\n3. Drawings with small formal charges count more.\n4. If the drawings are equal (like in CO₃²⁻), they all have the same share.\n\nIf an atom moves, it is not resonance. It is a different compound."
+  },
+  {
+    "title": "Resonance energy",
+    "content": "The hybrid has **less energy** than any single drawing. The difference is the **resonance energy**.\n\n**Example:** hydrogen on one double bond gives 120 kJ/mol. Benzene is drawn with three:\n\n$$3 \\times 120 = 360 \\qquad \\text{measured: } 208\\ \\text{kJ mol}^{-1}$$\n\n$$\\text{Resonance energy} = 360 - 208 = 152\\ \\text{kJ mol}^{-1}$$\n\nThat is why benzene is so stable and does not react like other compounds with double bonds. 🛡️"
+  },
+  {
+    "title": "Two wrong ideas",
+    "content": "❌ *\"The molecule changes quickly between the drawings.\"* No. There is only **one** structure all the time.\n\n❌ *\"The drawings really exist.\"* No. They are only our way of drawing, because one Lewis picture cannot show spread-out electrons.\n\n✔️ Resonance **averages** the bonds and makes the molecule **more stable**.\n\n**In the lab:** compare drawings with an X-ray, lay them on top of each other and find the energy that benzene hides."
+  }
+]

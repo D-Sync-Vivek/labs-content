@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Light goes from air into glass at an angle. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It bends away from the normal"
+        },
+        {
+          "label": "B",
+          "text": "It runs straight on"
+        },
+        {
+          "label": "C",
+          "text": "It comes back completely"
+        },
+        {
+          "label": "D",
+          "text": "It bends towards the normal"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Glass is optically denser: light is slower there."
+    },
+    {
+      "type": "single_choice",
+      "question": "A ray enters a glass slab at 40°. At which angle does it leave the opposite face?",
+      "options": [
+        {
+          "label": "A",
+          "text": "90°"
+        },
+        {
+          "label": "B",
+          "text": "60°"
+        },
+        {
+          "label": "C",
+          "text": "25°"
+        },
+        {
+          "label": "D",
+          "text": "40°"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "e = i for parallel faces."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a pool look less deep than it is?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water makes light brighter"
+        },
+        {
+          "label": "B",
+          "text": "Light is faster in water"
+        },
+        {
+          "label": "C",
+          "text": "The bottom moves up"
+        },
+        {
+          "label": "D",
+          "text": "Light bends when it leaves the water"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The rays bend away from the normal at the surface."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the sideways shift in a slab larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A thinner slab"
+        },
+        {
+          "label": "B",
+          "text": "A thicker slab"
+        },
+        {
+          "label": "C",
+          "text": "A larger angle of incidence"
+        },
+        {
+          "label": "D",
+          "text": "Light along the normal"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "At i = 0° there is no shift at all."
+    },
+    {
+      "type": "true_false",
+      "question": "Light along the normal does not change its direction at the surface.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It only changes its speed."
+    },
+    {
+      "type": "true_false",
+      "question": "i / r is the same for all angles.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "sin i / sin r is constant, not i / r."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The constant ratio sin i / sin r is called the refractive ______.",
+      "correct_answer": [
+        "index"
+      ],
+      "marks": 1,
+      "explanation": "This is Snell’s law, the second law of refraction."
+    },
+    {
+      "type": "short_answer",
+      "question": "sin i = 0.75 and sin r = 0.50. What is the constant?",
+      "correct_answer": [
+        "1.5"
+      ],
+      "marks": 1,
+      "explanation": "0.75 / 0.50 = 1.5."
+    },
+    {
+      "type": "short_answer",
+      "question": "A ray leaves a glass slab at 35°. At which angle in degrees did it go in?",
+      "correct_answer": [
+        "35"
+      ],
+      "marks": 1,
+      "explanation": "Both faces are parallel, so e = i."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are caused by refraction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The shadow of a tree"
+        },
+        {
+          "label": "B",
+          "text": "A pencil in water looks broken"
+        },
+        {
+          "label": "C",
+          "text": "Your image in a plane mirror"
+        },
+        {
+          "label": "D",
+          "text": "A coin under water seems raised"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Mirrors reflect light. Shadows show that light runs straight."
+    }
+  ]
+}

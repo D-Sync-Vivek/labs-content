@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Hills you cannot see",
+    "content": "Push a ball up a hill and it gains energy. Let go and it rolls down.\n\nNow push a positive charge towards another positive charge. It resists, just like a hill! Let go and it flies away. ⚡\n\nEvery charge makes invisible **hills** and **wells** around it. The height of the hill is called **electric potential**."
+  },
+  {
+    "title": "How high is it?",
+    "content": "The potential at a point is the work done in bringing **each coulomb** of positive charge there from very far away, slowly.\n\n$$V = \\frac{W}{q}$$\n\nThe unit is **volt**: 1 V = 1 J/C.\n\n**Example:** 18 µJ of work brings 2 nC to a point.\n\n$$V = \\frac{18 \\times 10^{-6}}{2 \\times 10^{-9}} = 9000\\ V$$\n\nBring 4 nC instead and the work doubles, but $V$ is **still 9000 V**. Potential belongs to the place."
+  },
+  {
+    "title": "It is the difference that counts",
+    "content": "A battery marked 1.5 V does not tell how high its + end is. It tells how much **higher** it is than the − end.\n\n$$V_B - V_A = \\frac{W_{AB}}{q}$$\n\nThis is **potential difference**. It is what pushes charge through a wire.\n\n| Thing | Potential difference |\n|---|---|\n| Pencil cell | 1.5 V |\n| Car battery | 12 V |\n| Wall socket in India | 230 V |\n| Lightning | about 100 million V |"
+  },
+  {
+    "title": "Take any road",
+    "content": "Climb to the second floor by the stairs or by a long ramp. You end up at the same height.\n\nElectric work is the same. The work from A to B **does not depend on the path**. Only the two ends matter.\n\nGo from A to B and back to A by another road: the total work is **zero**. A force like this is called **conservative**. Gravity is one too."
+  },
+  {
+    "title": "Why the bird is fine",
+    "content": "A bird sits on an 11 000 V line and sings. Why is it not hurt?\n\nBoth its feet are on the **same wire**. A few centimetres of thick wire have almost no potential difference, only a few millivolts. So almost no current flows through the bird.\n\n**But** if it touches a second wire or the earthed pole, the difference is thousands of volts. That is deadly.\n\nThis is also why you must never fly a kite near power lines."
+  },
+  {
+    "title": "Up or down?",
+    "content": "- Positive charges are pushed from **high** to **low** potential.\n- Negative charges go the other way, from low to high.\n- Near a positive charge $V$ is positive. Near a negative one it is negative.\n- We usually call the potential **very far away** zero, or that of the Earth.\n\n**In the lab:** take a charge from A to B by one road and back by another. Guess the total work before you look!"
+  }
+]

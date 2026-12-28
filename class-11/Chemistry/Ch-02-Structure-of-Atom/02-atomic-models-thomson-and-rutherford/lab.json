@@ -1,0 +1,31 @@
+{
+  "slug": "atomic-models-thomson-and-rutherford-c11",
+  "title": "Atomic models — Thomson and Rutherford",
+  "description": "Fire alpha particles at gold foil, test the models of Thomson and Rutherford, and find out how small the nucleus is.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 2,
+    "topic": "Atomic models — Thomson and Rutherford"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Nucleus Finder",
+    "description": "Can explain how the gold foil experiment led from the Thomson model to the Rutherford model.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count alpha particles at different angles around a gold foil",
+    "Fire alpha particles at the Thomson and Rutherford atoms and compare the paths",
+    "Use head-on shots to find an upper limit for the size of the nucleus",
+    "See why an orbiting electron should spiral into the nucleus",
+    "Steer alpha particles in five missions"
+  ]
+}

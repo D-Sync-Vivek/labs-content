@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two ways to join",
+    "content": "You need 12 µF, but the shop sells only 6 µF. What now? Join them! 🔧\n\n- **Parallel:** side by side, both across the battery.\n- **Series:** one behind the other, in a single line."
+  },
+  {
+    "title": "Parallel: just add",
+    "content": "All capacitors in parallel have the **same voltage**. Each takes its own charge, and the charges add.\n\n$$C = C_1 + C_2 + C_3$$\n\n**Example:** 2, 3 and 6 µF in parallel give $11$ µF.\n\nThink of it as one capacitor with a bigger plate."
+  },
+  {
+    "title": "Series: smaller than the smallest",
+    "content": "All capacitors in series have the **same charge**. The voltages add up to the battery voltage.\n\n$$\\frac{1}{C} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\frac{1}{C_3}$$\n\n**Example:** 2, 3 and 6 µF: $\\frac{1}{C} = \\frac12 + \\frac13 + \\frac16 = 1$, so $C = 1$ µF.\n\nThe total is always **less than the smallest** one."
+  },
+  {
+    "title": "Side by side",
+    "content": "| | Series | Parallel |\n|---|---|---|\n| Same for all | Charge | Voltage |\n| Shared out | Voltage | Charge |\n| Total | Smaller than the smallest | Bigger than the biggest |\n| Two equal ones | Half | Double |\n\n**Careful!** This is the *opposite* of resistors. Resistors add in series, capacitors add in parallel."
+  },
+  {
+    "title": "Mixed circuits",
+    "content": "Go one step at a time. Replace a simple pair by one capacitor and draw the circuit again.\n\n**Example:** 6 µF in series with a parallel pair of 6 µF and 6 µF.\n\n1. The pair: $6 + 6 = 12$ µF.\n2. In series: $\\frac{6 \\times 12}{6 + 12} = 4$ µF.\n\nWith 12 V, $Q = 4 \\times 12 = 48$ µC flows from the battery."
+  },
+  {
+    "title": "The case of the missing energy",
+    "content": "A 4 µF capacitor at 12 V is joined to an empty 4 µF capacitor.\n\n- Charge is shared: $V = \\frac{48}{4 + 4} = 6$ V.\n- Energy before: 288 µJ. After: 144 µJ.\n\n**Half the energy is gone!** It became heat and a spark while the charge rushed across. A thicker wire does not help: the rush is stronger but shorter.\n\n**In the lab:** you have three 6 µF capacitors. Can you make all six target values?"
+  }
+]

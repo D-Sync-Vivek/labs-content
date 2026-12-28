@@ -1,0 +1,31 @@
+{
+  "slug": "particle-nature-photoelectric-effect-c11",
+  "title": "Particle nature — photoelectric effect",
+  "description": "Heat a wire until it glows, knock electrons out of metals with light and measure Planck’s constant with a phototube and with LEDs.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 5,
+    "topic": "Particle nature — photoelectric effect"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Photon Catcher",
+    "description": "Can use E = hν and explain the photoelectric effect with photons.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Heat a wire and see where the old theory fails",
+    "Find the light that frees electrons from four metals",
+    "Measure stopping voltages and find Planck’s constant",
+    "Find the voltage that just lights each LED",
+    "Solve five problems about photons and electrons"
+  ]
+}

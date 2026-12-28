@@ -1,0 +1,30 @@
+{
+  "slug": "methods-of-purification-3d-lab-c11",
+  "title": "Methods of purification of organic compounds",
+  "description": "Clean a solid by crystallisation, choose the best distillation and separate dyes by chromatography.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 8,
+    "topic": "Methods of purification of organic compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Purity Master",
+    "description": "Chooses the right way to clean a substance.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Save more than 90 % of a solid as clean crystals",
+    "Find the best distillation for four mixtures",
+    "Find the dyes in four pens",
+    "Choose the method for five jobs"
+  ]
+}

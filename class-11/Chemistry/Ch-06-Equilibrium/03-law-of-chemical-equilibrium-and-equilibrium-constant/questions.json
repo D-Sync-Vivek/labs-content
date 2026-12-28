@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is K for 2 SO₂ + O₂ ⇌ 2 SO₃?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2[SO₃] ÷ (2[SO₂] + [O₂])"
+        },
+        {
+          "label": "B",
+          "text": "[SO₃] ÷ ([SO₂][O₂])"
+        },
+        {
+          "label": "C",
+          "text": "[SO₃]² ÷ ([SO₂]²[O₂])"
+        },
+        {
+          "label": "D",
+          "text": "[SO₂]²[O₂] ÷ [SO₃]²"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Products on top, numbers as powers."
+    },
+    {
+      "type": "single_choice",
+      "question": "What can change the value of K?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A catalyst"
+        },
+        {
+          "label": "B",
+          "text": "More reactant"
+        },
+        {
+          "label": "C",
+          "text": "Temperature"
+        },
+        {
+          "label": "D",
+          "text": "A larger vessel"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Only the temperature."
+    },
+    {
+      "type": "single_choice",
+      "question": "A ⇌ B has K = 4. What is K of B ⇌ A?",
+      "options": [
+        {
+          "label": "A",
+          "text": "16"
+        },
+        {
+          "label": "B",
+          "text": "−4"
+        },
+        {
+          "label": "C",
+          "text": "0.25"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "1 ÷ 4 = 0.25."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which values do you put into K?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Concentrations at the start"
+        },
+        {
+          "label": "B",
+          "text": "The masses in grams"
+        },
+        {
+          "label": "C",
+          "text": "Concentrations at equilibrium"
+        },
+        {
+          "label": "D",
+          "text": "The numbers of the equation as powers"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only equilibrium values give K."
+    },
+    {
+      "type": "true_false",
+      "question": "If you double all numbers in an equation, K is squared.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "All powers are doubled."
+    },
+    {
+      "type": "true_false",
+      "question": "If you start with more H₂, K gets larger.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "K stays. Only the amounts change."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In the formula for K, the concentrations of the ______ stand on top.",
+      "correct_answer": [
+        "products"
+      ],
+      "marks": 1,
+      "explanation": "Reactants stand below."
+    },
+    {
+      "type": "short_answer",
+      "question": "H₂ + I₂ ⇌ 2 HI. [H₂] = [I₂] = 0.2 and [HI] = 1.2 mol/L. What is K?",
+      "correct_answer": [
+        "36"
+      ],
+      "marks": 1,
+      "explanation": "1.44 ÷ 0.04 = 36."
+    },
+    {
+      "type": "short_answer",
+      "question": "A ⇌ B has K = 5 and B ⇌ C has K = 6. What is K of A ⇌ C?",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "Added equations: multiply K."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for N₂ + 3 H₂ ⇌ 2 NH₃?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[NH₃] stands below"
+        },
+        {
+          "label": "B",
+          "text": "[NH₃] has the power 2"
+        },
+        {
+          "label": "C",
+          "text": "[H₂] has the power 3"
+        },
+        {
+          "label": "D",
+          "text": "[N₂] has the power 3"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The numbers in front are the powers."
+    }
+  ]
+}

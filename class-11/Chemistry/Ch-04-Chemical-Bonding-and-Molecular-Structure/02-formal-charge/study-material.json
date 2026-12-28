@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Who owns the electrons?",
+    "content": "In a covalent bond two atoms share a pair. So how many electrons does each atom really have? 🤷\n\nChemists use a simple rule: **cut every bond in the middle**. Each atom gets half of the shared electrons and keeps all its lone electrons.\n\nThen compare with the free atom. If the atom has one electron **less** than before, its formal charge is **+1**. If it has one **more**, the charge is **−1**."
+  },
+  {
+    "title": "The formula",
+    "content": "$$\\text{Formal charge} = V - L - \\tfrac{1}{2} B$$\n\n- **V**: valence electrons of the free atom\n- **L**: electrons in lone pairs on the atom\n- **B**: electrons in its bonds\n\n**Example:** oxygen in water has 2 lone pairs and 2 bonds:\n\n$$6 - 4 - \\tfrac{1}{2} \\times 4 = 0$$\n\nRemember: L counts **electrons**, not pairs!"
+  },
+  {
+    "title": "Ozone, atom by atom",
+    "content": "Ozone, O₃, has a double bond on one side and a single bond on the other.\n\n| Atom | V | L | B | Formal charge |\n|---|---|---|---|---|\n| Middle O | 6 | 2 | 6 | 6 − 2 − 3 = **+1** |\n| Double-bonded O | 6 | 4 | 4 | 6 − 4 − 2 = **0** |\n| Single-bonded O | 6 | 6 | 2 | 6 − 6 − 1 = **−1** |\n\nCheck the sum: +1 + 0 − 1 = **0**. Ozone is neutral. ✔️"
+  },
+  {
+    "title": "The sum must fit",
+    "content": "All formal charges in a particle add up to its **real charge**.\n\n**Example:** carbonate, CO₃²⁻. Carbon has 0, the double-bonded oxygen has 0, and the two single-bonded oxygens have −1 each.\n\n$$0 + 0 - 1 - 1 = -2$$\n\nIf your sum is wrong, you lost an electron somewhere. This is a quick check in an exam! 🔍"
+  },
+  {
+    "title": "Which drawing is best?",
+    "content": "Often you can draw several Lewis structures. Formal charges help you to choose:\n\n1. The structure with the **smallest** formal charges is the best.\n2. A **negative** charge should sit on the more **electronegative** atom.\n\n**Example:** N₂O. The drawings N=N=O (−1, +1, 0) and N≡N–O (0, +1, −1) have equally small charges. In the second one the minus sits on oxygen, so it is better."
+  },
+  {
+    "title": "Not a real charge",
+    "content": "Formal charge is only a way of **counting**. It does not show the true charge on the atom.\n\nIn carbon monoxide the count gives carbon −1 and oxygen +1. But oxygen attracts electrons more strongly, so the real charges are almost zero.\n\nStill, the count is useful: it shows weak places in a drawing and helps later with reaction mechanisms.\n\n**In the lab:** find the surprise in carbon monoxide, then turn water into H₃O⁺ and OH⁻ by moving one bond."
+  }
+]

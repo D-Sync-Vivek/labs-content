@@ -1,0 +1,30 @@
+{
+  "slug": "importance-of-chemistry-c11",
+  "title": "Importance of chemistry",
+  "description": "Do three everyday jobs of chemistry: clean river water with alum, a filter and chlorine, neutralise stomach acid, and give a plant the right mass of nitrogen.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 1,
+    "topic": "Importance of chemistry"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Chemistry at Work",
+    "description": "Can explain how chemistry gives us clean water, medicines and food.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Clean river water with alum, a filter and chlorine",
+    "Neutralise stomach acid with three medicines",
+    "Give plants the right mass of nitrogen",
+    "Solve five problems for people who need a chemist"
+  ]
+}

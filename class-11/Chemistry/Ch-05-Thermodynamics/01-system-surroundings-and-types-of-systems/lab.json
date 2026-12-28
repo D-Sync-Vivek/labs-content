@@ -1,0 +1,30 @@
+{
+  "slug": "system-surroundings-and-types-of-systems-c11",
+  "title": "System, surroundings and types of systems",
+  "description": "Follow mass and temperature of tea in three vessels, join two gases through different walls and choose the border of a system yourself.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 1,
+    "topic": "System, surroundings and types of systems"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Border Guard",
+    "description": "Can tell open, closed and isolated systems apart and choose the border of a system.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Follow the mass and temperature of tea in three vessels",
+    "Join a hot and a cold gas through three walls",
+    "Choose the system in a hot metal experiment",
+    "Solve five problems about systems"
+  ]
+}

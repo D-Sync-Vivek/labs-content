@@ -1,0 +1,26 @@
+[
+  {
+    "title": "How much of each element?",
+    "content": "Quantitative analysis asks **how much**. The idea is always the same: change the element into something you can weigh or measure. ⚖️\n\n| Element | Changed into | Part of the element |\n|---|---|---|\n| C | CO₂ | 12 / 44 |\n| H | H₂O | 2 / 18 |\n| Cl | AgCl | 35.5 / 143.5 |\n| Br | AgBr | 80 / 188 |\n| S | BaSO₄ | 32 / 233 |\n| P | Mg₂P₂O₇ | 62 / 222 |"
+  },
+  {
+    "title": "Liebig: carbon and hydrogen",
+    "content": "The sample burns in oxygen with CuO. Water is held by CaCl₂, CO₂ by KOH.\n\n**Example:** 0.246 g gives 0.198 g CO₂ and 0.1014 g H₂O.\n\n- % C = 12/44 × 0.198 ÷ 0.246 × 100 = **21.95 %**\n- % H = 2/18 × 0.1014 ÷ 0.246 × 100 = **4.58 %**\n\nThe water tube must stand **first**, because KOH would hold both gases. 🚰"
+  },
+  {
+    "title": "Dumas: count the N₂",
+    "content": "Burn with CuO, take the CO₂ away with KOH and measure the N₂ gas. Change the volume to STP first!\n\n**Example:** 0.3 g gives 50 mL N₂ at 300 K and 715 mm Hg (water vapour 15 mm).\n\n- pressure of N₂: 715 − 15 = 700 mm\n- V at STP = 700 × 50 × 273 ÷ (300 × 760) = **41.9 mL**\n- % N = 28 × 41.9 ÷ 22400 ÷ 0.3 × 100 = **17.5 %**"
+  },
+  {
+    "title": "Kjeldahl: the food method",
+    "content": "Cook with H₂SO₄: N → (NH₄)₂SO₄. Add NaOH: ammonia leaves and uses up acid.\n\n$$\\%\\,N = \\frac{1.4 \\times M \\times 2V}{m}$$\n\nM and V belong to the H₂SO₄ that was used up.\n\n**Example:** ammonia from 0.5 g uses 10 mL of 1 M H₂SO₄: 1.4 × 1 × 20 ÷ 0.5 = **56 %**\n\nIt fails for –NO₂, –N=N– and ring nitrogen like pyridine. 🥛 Dairies use it to find protein: % protein ≈ 6.25 × % N (milk: 6.38)."
+  },
+  {
+    "title": "Carius: weigh the silver salt",
+    "content": "The sample is heated with fuming nitric acid and AgNO₃ in a closed hard glass tube.\n\n**Example:** 0.15 g gives 0.12 g AgBr.\n\n- Br in it: 80/188 × 0.12 = 0.0511 g\n- % Br = 0.0511 ÷ 0.15 × 100 = **34.0 %**\n\n**Sulphur:** 0.157 g gives 0.4813 g BaSO₄.\n\n% S = 32/233 × 0.4813 ÷ 0.157 × 100 = **42.1 %**\n\nThe solid is heavier than the sample! No magic: it contains barium and oxygen too. 😮"
+  },
+  {
+    "title": "Oxygen and the formula",
+    "content": "Oxygen is usually what is missing:\n\n**% O = 100 − (all other elements)**\n\n**Example:** C 40.0 %, H 6.7 %, rest O = 53.3 %\n\n| Element | % ÷ atomic mass | Ratio |\n|---|---|---|\n| C | 40.0 ÷ 12 = 3.33 | 1 |\n| H | 6.7 ÷ 1 = 6.7 | 2 |\n| O | 53.3 ÷ 16 = 3.33 | 1 |\n\nSimplest formula **CH₂O**. Glucose, for example!\n\n**In the lab:** burn unknown powders and find their names, catch Kjeldahl making a mistake, and weigh silver salts."
+  }
+]

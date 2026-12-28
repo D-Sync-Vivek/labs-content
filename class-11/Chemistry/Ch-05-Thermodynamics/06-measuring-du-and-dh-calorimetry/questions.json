@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does a bomb calorimeter measure directly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Entropy"
+        },
+        {
+          "label": "B",
+          "text": "Work"
+        },
+        {
+          "label": "C",
+          "text": "ΔU"
+        },
+        {
+          "label": "D",
+          "text": "ΔH"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The volume is fixed, so w = 0 and q = ΔU."
+    },
+    {
+      "type": "single_choice",
+      "question": "A calorimeter with C = 10 kJ/°C warms by 2.5 °C. How much heat did it take?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 kJ"
+        },
+        {
+          "label": "B",
+          "text": "12.5 kJ"
+        },
+        {
+          "label": "C",
+          "text": "25 kJ"
+        },
+        {
+          "label": "D",
+          "text": "2.5 kJ"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "q = 10 × 2.5 = 25 kJ."
+    },
+    {
+      "type": "single_choice",
+      "question": "A salt dissolves and the water becomes colder. What is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ΔH is negative"
+        },
+        {
+          "label": "B",
+          "text": "No heat moves"
+        },
+        {
+          "label": "C",
+          "text": "ΔH is zero"
+        },
+        {
+          "label": "D",
+          "text": "ΔH is positive"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The salt takes heat from the water: endothermic."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes a simple calorimeter better?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A thin metal cup without a lid"
+        },
+        {
+          "label": "B",
+          "text": "A larger gap above the flame"
+        },
+        {
+          "label": "C",
+          "text": "A lid"
+        },
+        {
+          "label": "D",
+          "text": "A foam wall"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both keep the heat inside."
+    },
+    {
+      "type": "true_false",
+      "question": "If heat escapes, the measured heat of burning is too small.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The water becomes less warm than it should."
+    },
+    {
+      "type": "true_false",
+      "question": "A foam cup with an open top measures ΔU.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The pressure is constant, so it measures ΔH."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Measuring heat with a thermometer and known water is called ______.",
+      "correct_answer": [
+        "calorimetry"
+      ],
+      "marks": 1,
+      "explanation": "From the Latin word for heat, calor."
+    },
+    {
+      "type": "short_answer",
+      "question": "2 g of a fuel give 60 kJ. The molar mass is 30 g/mol. How much heat in kJ does one mole give?",
+      "correct_answer": [
+        "900"
+      ],
+      "marks": 1,
+      "explanation": "60 ÷ 2 = 30 kJ per gram, times 30 = 900 kJ."
+    },
+    {
+      "type": "short_answer",
+      "question": "100 g of water warm by 10 °C. How much heat in kJ did it take? Use c = 4.2 J/(g °C).",
+      "correct_answer": [
+        "4.2"
+      ],
+      "marks": 1,
+      "explanation": "100 × 4.2 × 10 = 4200 J = 4.2 kJ."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for HCl + NaOH in a cup?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The value depends on the kind of strong acid"
+        },
+        {
+          "label": "B",
+          "text": "The water becomes warmer"
+        },
+        {
+          "label": "C",
+          "text": "ΔH is positive"
+        },
+        {
+          "label": "D",
+          "text": "ΔH is about −57 kJ/mol"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It is always H⁺ + OH⁻ → H₂O."
+    }
+  ]
+}

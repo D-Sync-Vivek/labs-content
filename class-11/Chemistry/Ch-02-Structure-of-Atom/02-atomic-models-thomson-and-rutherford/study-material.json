@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A pudding or a planet system?",
+    "content": "Once electrons were found, everyone asked the same thing: how is an atom built? 🤔\n\nTwo famous answers came from J. J. **Thomson** and from his former student Ernest **Rutherford**. One of them was knocked out by a sheet of gold thinner than a soap film."
+  },
+  {
+    "title": "Thomson: seeds in a watermelon",
+    "content": "Thomson (1898) said an atom is a ball of **positive charge** about $10^{-10}$ m in radius, with **electrons** set in it like seeds in a watermelon.\n\n- It explains why an atom is **neutral**: the charges cancel.\n- The mass is spread evenly through the atom.\n\nIf this is right, a fast alpha particle should pass through with hardly any turn."
+  },
+  {
+    "title": "The gold foil surprise",
+    "content": "Geiger and Marsden fired **alpha particles** ($\\text{He}^{2+}$) at gold foil about 100 nm thick, and watched for tiny flashes all around it.\n\n| What they saw | What it means |\n|---|---|\n| Most went straight through | Most of the atom is **empty space** |\n| A few turned by small angles | The positive charge is **concentrated** |\n| About 1 in 20,000 bounced back | The nucleus is **tiny, heavy and positive** |\n\nRutherford said it was as if you fired a shell at tissue paper and it came back and hit you! 💥"
+  },
+  {
+    "title": "Rutherford: a tiny, heavy centre",
+    "content": "In Rutherford's **nuclear model**:\n\n1. The positive charge and nearly all the mass sit in a tiny **nucleus**.\n2. **Electrons** move round the nucleus in circular paths called orbits.\n3. **Electrostatic attraction** holds them together.\n\nThe atom is about $10^{-10}$ m in radius, the nucleus about $10^{-15}$ m. That is **100,000 times** smaller. If a cricket ball were the nucleus, the atom would have a radius of about **5 km**."
+  },
+  {
+    "title": "How close can it get?",
+    "content": "A head-on alpha particle stops when its kinetic energy $E$ has all become electrical energy:\n\n$$d = \\frac{2Ze^2}{4\\pi\\varepsilon_0 E}$$\n\nWith $E$ in MeV this is $d = \\frac{2.88\\,Z}{E}$ fm.\n\n**Example:** gold ($Z = 79$) and $E = 6$ MeV give $d = \\frac{2.88 \\times 79}{6} = 37.9$ fm $= 3.8 \\times 10^{-14}$ m. The nucleus must be smaller than this."
+  },
+  {
+    "title": "The crack in the model",
+    "content": "A charge that keeps changing direction must give out light and **lose energy** (Maxwell). So an electron in orbit should spiral into the nucleus in about $10^{-11}$ s. ⏳\n\nBut atoms last! The model also says nothing about **how the electrons are arranged** or what energies they have. Bohr would fix that next.\n\n**In the lab:** put the detector at 150°, almost behind the gun, and predict the count before you press Count."
+  }
+]

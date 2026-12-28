@@ -1,0 +1,30 @@
+{
+  "slug": "percentage-composition-and-formulae-c11",
+  "title": "Percentage composition, empirical and molecular formulae",
+  "description": "Measure the water in crystals, estimate the percentage of iron in four ores, and turn percentages into empirical and molecular formulae.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 9,
+    "topic": "Percentage composition, empirical and molecular formulae"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Formula Detective",
+    "description": "Can turn percentages into empirical and molecular formulae.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Heat crystals to constant mass and count their water",
+    "Estimate and check the iron in four ores",
+    "Find empirical and molecular formulae of four samples",
+    "Solve five problems with percentages"
+  ]
+}

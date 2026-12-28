@@ -1,0 +1,30 @@
+{
+  "slug": "kinds-of-enthalpy-c11",
+  "title": "Enthalpy of formation, combustion, bonds and solution",
+  "description": "Compare formation enthalpies, count broken and made bonds and predict whether a salt warms or cools water.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 7,
+    "topic": "Enthalpy of formation, combustion, bonds and solution"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Bond Banker",
+    "description": "Can use formation and bond enthalpies to find the heat of a reaction.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare both sides of four reactions",
+    "Count bonds that break and form",
+    "Dissolve four salts in water",
+    "Solve five problems about enthalpies"
+  ]
+}

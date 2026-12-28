@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A wave made of two fields",
+    "content": "Light is a wave, but nothing solid is shaking. 🌊\n\nIn 1864 James Clerk Maxwell worked out that a moving charge can send out an **electric field** and a **magnetic field** that rise and fall together.\n\n- The two fields are at **right angles** to each other.\n- Both are at right angles to the direction of travel.\n- They need **no material**. That is how sunlight crosses empty space."
+  },
+  {
+    "title": "Four numbers for every wave",
+    "content": "| Quantity | Symbol | Meaning | Unit |\n|---|---|---|---|\n| Wavelength | λ | length of one wave | m or nm |\n| Frequency | ν | waves passing per second | Hz or s⁻¹ |\n| Speed | c | distance travelled per second | m s⁻¹ |\n| Wavenumber | ν̄ | waves in one metre or centimetre | m⁻¹ or cm⁻¹ |\n\n$$c = \\nu\\lambda \\qquad \\bar{\\nu} = \\frac{1}{\\lambda}$$\n\nIn vacuum, **every** electromagnetic wave has $c = 3.00 \\times 10^{8}$ m/s."
+  },
+  {
+    "title": "Work it out: a radio station",
+    "content": "Vividh Bharati in Delhi broadcast at **1368 kHz**. How long is its wave?\n\n$$\\lambda = \\frac{c}{\\nu} = \\frac{3.00 \\times 10^{8}\\ \\text{m s}^{-1}}{1368 \\times 10^{3}\\ \\text{s}^{-1}} = 219.3\\ \\text{m}$$\n\nThat is about twice as long as a football field! 📻\n\n**Check yourself:** visible light runs from 400 nm to 750 nm. Its frequency goes from $7.50 \\times 10^{14}$ Hz (violet) down to $4.00 \\times 10^{14}$ Hz (red)."
+  },
+  {
+    "title": "The whole family",
+    "content": "From low frequency to high frequency:\n\n**Radio → Microwave → Infrared → Visible → Ultraviolet → X-ray → Gamma ray**\n\n- 📡 Radio, about 10⁶ Hz: broadcasting\n- 🍲 Microwave, about 10¹⁰ Hz: ovens and radar\n- 🔥 Infrared, about 10¹³ Hz: heating\n- 👀 Visible, about 10¹⁵ Hz: the only part we can see\n- ☀️ Ultraviolet, about 10¹⁶ Hz: part of sunlight\n\n**Remember:** \"**R**ed **M**angoes **I**n **V**ery **U**nusual e**X**otic **G**ardens\"."
+  },
+  {
+    "title": "How do we know it is a wave?",
+    "content": "Two things that only waves do:\n\n1. **Diffraction:** a wave bends round an edge or spreads out after a narrow gap.\n2. **Interference:** two waves add up. Crest on crest gives **bright**. Crest on trough gives **dark**.\n\nSo light + light can give **darkness**. Tiny solid balls could never do that.\n\nFor two slits a distance $d$ apart and a screen at distance $D$, the bands are $\\dfrac{\\lambda D}{d}$ apart."
+  },
+  {
+    "title": "Light you cannot see",
+    "content": "In 1800 William Herschel moved a thermometer through the colours of a prism. Then he put it in the dark space beside **one** end of the rainbow, and got a surprise. 🌡️\n\nA year later Johann Ritter tested the **other** end with paper that darkens in light.\n\n**In the lab:** find out which invisible end is the hottest and which one darkens the paper fastest."
+  }
+]

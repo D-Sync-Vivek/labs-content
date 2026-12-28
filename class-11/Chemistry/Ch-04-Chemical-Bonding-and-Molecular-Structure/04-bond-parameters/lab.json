@@ -1,0 +1,30 @@
+{
+  "slug": "bond-parameters-c11",
+  "title": "Bond parameters",
+  "description": "Find the bond length at the lowest energy, measure bond enthalpies with light pulses, and read the bond angles of five molecules.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 4,
+    "topic": "Bond parameters"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Bond Surveyor",
+    "description": "Can find the length, the strength and the angle of a bond.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the distance with the lowest energy",
+    "Break seven bonds with light pulses",
+    "Measure the bond angles of five molecules",
+    "Solve five problems about bond parameters"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "quantitative-analysis-of-organic-compounds-c11",
+  "title": "Quantitative analysis of organic compounds",
+  "description": "Find the percentages of carbon, hydrogen, nitrogen, halogens and sulphur from real measurements.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 10,
+    "topic": "Quantitative analysis of organic compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Percent Pro",
+    "description": "Turns grams into percentages.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the carbon in four unknown powders",
+    "Compare Dumas and Kjeldahl with four samples",
+    "Find halogens and sulphur by weighing a solid",
+    "Solve five percentage problems"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "40 nC is spread evenly along a 20 cm thread. Its linear charge density is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5 nC/cm"
+        },
+        {
+          "label": "B",
+          "text": "2 nC/cm"
+        },
+        {
+          "label": "C",
+          "text": "20 nC/cm"
+        },
+        {
+          "label": "D",
+          "text": "800 nC/cm"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "λ = Q/L = 40 nC ÷ 20 cm = 2 nC/cm."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charged thread is cut in half. The linear charge density of each half",
+      "options": [
+        {
+          "label": "A",
+          "text": "halves"
+        },
+        {
+          "label": "B",
+          "text": "doubles"
+        },
+        {
+          "label": "C",
+          "text": "stays the same"
+        },
+        {
+          "label": "D",
+          "text": "becomes zero"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Charge and length both halve, so their ratio does not change."
+    },
+    {
+      "type": "single_choice",
+      "question": "The same charge is spread through a ball of twice the radius. The volume charge density becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/2"
+        },
+        {
+          "label": "B",
+          "text": "1/4"
+        },
+        {
+          "label": "C",
+          "text": "1/6"
+        },
+        {
+          "label": "D",
+          "text": "1/8"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Volume grows as r³, so it is 8 times larger."
+    },
+    {
+      "type": "single_choice",
+      "question": "The electric field at the centre of an evenly charged ring is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "kQ/R²"
+        },
+        {
+          "label": "C",
+          "text": "2kQ/R²"
+        },
+        {
+          "label": "D",
+          "text": "infinite"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Each piece is cancelled by the piece opposite to it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are correct units of charge density?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C/m"
+        },
+        {
+          "label": "B",
+          "text": "C/m²"
+        },
+        {
+          "label": "C",
+          "text": "C/m³"
+        },
+        {
+          "label": "D",
+          "text": "C·m"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "C·m is the unit of dipole moment."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For a point on the axis of a charged ring, away from its centre,",
+      "options": [
+        {
+          "label": "A",
+          "text": "the field is always zero"
+        },
+        {
+          "label": "B",
+          "text": "the sideways parts of the field cancel"
+        },
+        {
+          "label": "C",
+          "text": "the field lies in the plane of the ring"
+        },
+        {
+          "label": "D",
+          "text": "the parts along the axis add up"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Sideways parts from opposite pieces cancel. Parts along the axis add up."
+    },
+    {
+      "type": "true_false",
+      "question": "Very far from a charged rod, its field is nearly the same as that of a point charge.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "From far away the whole rod is almost at the same distance."
+    },
+    {
+      "type": "true_false",
+      "question": "Surface charge density is measured in C/m.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is charge per unit area, so the unit is C/m²."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A sheet of area 0.02 m² carries 4 × 10⁻⁸ C. Its surface charge density is ______ × 10⁻⁶ C/m².",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "4 × 10⁻⁸ ÷ 0.02 = 2 × 10⁻⁶ C/m²."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which Greek letter is used for surface charge density?",
+      "correct_answer": [
+        "σ (sigma)"
+      ],
+      "marks": 1,
+      "explanation": "λ is for a line and ρ is for a volume."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Sour and soapy",
+    "content": "Lemon, vinegar and yoghurt are **sour**: they contain acids. 🍋 Soap and baking soda feel **slippery**: they are basic.\n\n| | Acid | Base |\n|---|---|---|\n| Litmus | red | blue |\n| Taste | sour | bitter |\n| Example | HCl in your stomach | lime water |\n\nAcid + base → **salt + water**. The word \"acid\" comes from the Latin *acidus*, sour.\n\nNever taste chemicals in a lab!"
+  },
+  {
+    "title": "Arrhenius: H⁺ and OH⁻",
+    "content": "**1884, Svante Arrhenius:**\n\n- Acid: gives **H⁺** in water\n- Base: gives **OH⁻** in water\n\nH⁺ + OH⁻ → H₂O\n\n**Example:** 10 mmol H₂SO₄ gives **20** mmol H⁺. So you need **20 mmol** NaOH, but only 10 mmol Ca(OH)₂.\n\nA bare H⁺ cannot live alone in water. It sits on a water molecule: **H₃O⁺**, the hydronium ion.\n\nProblem: NH₃ is a base, but has no OH. 🤔"
+  },
+  {
+    "title": "Brønsted and Lowry: pass the proton",
+    "content": "**1923:** An acid **gives** a proton, a base **takes** it. 🏈\n\nNH₃ + H₂O ⇌ NH₄⁺ + OH⁻\n\nHere water gives H⁺: water is the **acid**!\n\nHCl + H₂O → Cl⁻ + H₃O⁺\n\nHere water takes H⁺: water is the **base**.\n\nA particle that can do both is called **amphoteric**. Water, HCO₃⁻ and HSO₄⁻ can do both."
+  },
+  {
+    "title": "Conjugate pairs",
+    "content": "Acid − H⁺ = its **conjugate base**.\n\n| Acid | Conjugate base |\n|---|---|\n| HCl | Cl⁻ |\n| H₂SO₄ | HSO₄⁻ |\n| NH₄⁺ | NH₃ |\n| H₂O | OH⁻ |\n| H₃O⁺ | H₂O |\n\nThe two always differ by **one** H⁺.\n\n**Rule:** strong acid → very weak conjugate base. HCl gives its proton gladly, so Cl⁻ does not want it back."
+  },
+  {
+    "title": "Lewis: share the pair",
+    "content": "**G. N. Lewis** looked at electrons:\n\n- Lewis **acid** takes an electron pair\n- Lewis **base** gives an electron pair\n\nBF₃ + :NH₃ → F₃B–NH₃\n\nBF₃ has no H at all! But boron has only **6 electrons** and wants two more. NH₃ has a free pair. 🤝\n\nLewis acids: BF₃, AlCl₃, H⁺, Mg²⁺. Lewis bases: NH₃, H₂O, OH⁻, F⁻."
+  },
+  {
+    "title": "Which idea should you use?",
+    "content": "| Idea | Good for | Cannot explain |\n|---|---|---|\n| Arrhenius | solutions in water | NH₃, reactions without water |\n| Brønsted–Lowry | every proton transfer | BF₃ |\n| Lewis | nearly everything | how strong an acid is |\n\nEach new idea contains the older one. HCl is an acid in all three.\n\n**In the lab:** neutralise two acids, follow the proton between five pairs, and find out who shares an electron pair."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One home for all electrons",
+    "content": "In valence bond theory each atom keeps its own orbitals. **Molecular orbital (MO) theory** (Hund and Mulliken, 1932) sees it differently: when atoms combine, their orbitals become orbitals of the **whole molecule**. 🏠\n\nAn electron in an atom belongs to one nucleus. An electron in a molecular orbital belongs to **two or more** nuclei.\n\nThe filling rules stay the same: Aufbau, Pauli and Hund."
+  },
+  {
+    "title": "Add or subtract",
+    "content": "Orbitals are waves. We combine them in two ways (LCAO method):\n\n$$\\psi_{MO} = \\psi_A \\pm \\psi_B$$\n\n- **Plus:** the waves strengthen each other between the nuclei. **Bonding** orbital, **lower** energy: σ\n- **Minus:** they cancel. There is a **node** in the middle. **Antibonding** orbital, **higher** energy: σ*\n\nTwo atomic orbitals always give **two** molecular orbitals."
+  },
+  {
+    "title": "Who may combine?",
+    "content": "Three conditions:\n\n1. **Nearly equal energy.** 1s + 1s works, 1s + 2s does not.\n2. **Same symmetry** about the axis between the nuclei. 2pz + 2pz works, 2pz + 2px does not.\n3. **Large overlap.** The atoms must come close.\n\nHead-on gives **σ**, side by side gives **π**."
+  },
+  {
+    "title": "Bond order",
+    "content": "$$\\text{Bond order} = \\tfrac{1}{2}\\,(N_b - N_a)$$\n\nN_b: electrons in bonding orbitals. N_a: electrons in antibonding orbitals.\n\n| Particle | σ1s | σ*1s | Bond order | Exists? |\n|---|---|---|---|---|\n| H₂⁺ | 1 | 0 | ½ | yes |\n| H₂ | 2 | 0 | 1 | yes |\n| He₂⁺ | 2 | 1 | ½ | yes |\n| He₂ | 2 | 2 | 0 | **no** |\n\nThat is why helium is a gas of single atoms. 🎈"
+  },
+  {
+    "title": "What the number tells",
+    "content": "- **Positive** bond order: the molecule is stable.\n- **Zero or negative:** it does not exist.\n- **1, 2, 3** mean single, double and triple bond.\n- **Higher** bond order: more bond energy and **shorter** bond.\n- All electrons paired: **diamagnetic**. Unpaired electrons: **paramagnetic**.\n\n**Example:** H₂ (order 1) is 74 pm long with 436 kJ/mol. H₂⁺ (order ½) is 106 pm long with only 256 kJ/mol. ✔️"
+  },
+  {
+    "title": "Half a bond?",
+    "content": "Lewis drawings need **pairs**. So Lewis cannot draw H₂⁺, which has only **one** electron. But this ion exists. It is made in gas discharges and even in space! 🌌\n\nMO theory has no problem with it: one bonding electron gives bond order ½.\n\nThis is a big advantage of the theory. It also explains why O₂ is magnetic, which you will see in the next topic.\n\n**In the lab:** add and subtract two waves, find out why helium is alone, and judge six pairs of orbitals."
+  }
+]

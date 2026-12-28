@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Rolling into the valley",
+    "content": "Put a ball on a hill. It rolls down and stops at the **lowest point**. A reaction does the same with its Gibbs energy. ⛰️\n\nFor A ⇌ B the lowest point is almost never at pure A or pure B. It is a **mixture**. Mixing itself lowers G.\n\n- Left of the valley: A → B runs\n- Right of the valley: B → A runs\n- At the lowest point: **ΔG = 0, equilibrium**\n\nYou reach the same point from both sides."
+  },
+  {
+    "title": "ΔG and ΔG° are not the same",
+    "content": "This small circle ° makes a big difference!\n\n| Symbol | Meaning | At equilibrium |\n|---|---|---|\n| ΔG° | all substances in the standard state | fixed value |\n| ΔG | the mixture **right now** | **zero** |\n\n$$\\Delta G = \\Delta G^\\circ + RT\\ln Q$$\n\nQ is the reaction quotient of the mixture now. While the reaction runs, Q changes, and ΔG moves to zero. ΔG° never moves."
+  },
+  {
+    "title": "The famous formula",
+    "content": "At equilibrium ΔG = 0 and Q = K. So:\n\n$$\\Delta G^\\circ = -RT\\ln K = -2.303\\,RT\\log K$$\n\n**Example:** K = 100 at 298 K\n\n- log K = 2\n- ΔG° = −2.303 × 8.314 × 298 × 2 = −11 400 J/mol\n- ΔG° = **−11.4 kJ/mol**\n\nUse R = 8.314 J/(K mol) and change J to kJ at the end. ✍️"
+  },
+  {
+    "title": "5.7 kJ for a factor of ten",
+    "content": "At 298 K every 5.7 kJ/mol changes K **ten times**:\n\n| ΔG° in kJ/mol | K |\n|---|---|\n| +11.4 | 0.01 |\n| +5.7 | 0.1 |\n| 0 | 1 |\n| −5.7 | 10 |\n| −11.4 | 100 |\n| −34.2 | 1 000 000 |\n\nSmall steps in energy, huge steps in K! 🚀 At a higher temperature one step needs more energy: at 1000 K it is 19 kJ/mol."
+  },
+  {
+    "title": "Plus does not mean nothing",
+    "content": "N₂O₄ ⇌ 2 NO₂ has ΔG° = **+4.8 kJ/mol**. Does no brown NO₂ form? 🟤\n\nIt does! K = 0.14 is small, but **not zero**. If you start with N₂O₄ and very little NO₂, Q is smaller than K, so ΔG is **minus** and NO₂ forms.\n\n**Example:** N₂O₄ 1.5 bar, NO₂ 0.1 bar: Q = 0.1² ÷ 1.5 = 0.007. This is below 0.14, so the flask gets darker."
+  },
+  {
+    "title": "Which way now?",
+    "content": "| Compare | ΔG | Direction |\n|---|---|---|\n| Q < K | minus | forward → |\n| Q = K | zero | equilibrium |\n| Q > K | plus | back ← |\n\n**Example:** K = 5, Q = 20. There are too many products. The reaction runs **back** until Q is 5.\n\nYour body never lets its reactions reach equilibrium. A cell with ΔG = 0 everywhere is dead. 🧬\n\n**In the lab:** let a mixture roll into its valley, find the step that makes K ten times larger, and predict the colour of a brown gas."
+  }
+]

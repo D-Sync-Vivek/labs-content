@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is true at equilibrium between water and its vapour?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No molecule moves"
+        },
+        {
+          "label": "B",
+          "text": "Molecules leave and return equally fast"
+        },
+        {
+          "label": "C",
+          "text": "All the water is vapour"
+        },
+        {
+          "label": "D",
+          "text": "Only evaporation runs"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Equilibrium is dynamic."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where can water and vapour reach equilibrium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In an open cup"
+        },
+        {
+          "label": "B",
+          "text": "In a closed bottle"
+        },
+        {
+          "label": "C",
+          "text": "On a drying shirt"
+        },
+        {
+          "label": "D",
+          "text": "On a wet road"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The vapour must not escape."
+    },
+    {
+      "type": "single_choice",
+      "question": "You double the pressure of CO₂ over water. How much gas dissolves?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The same"
+        },
+        {
+          "label": "B",
+          "text": "Twice as much"
+        },
+        {
+          "label": "C",
+          "text": "Four times as much"
+        },
+        {
+          "label": "D",
+          "text": "Half as much"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Henry: proportional to the pressure."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for ice and water at 0 °C and 1 bar in a closed, insulated flask?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Half of it must be ice"
+        },
+        {
+          "label": "B",
+          "text": "The molecules stand still"
+        },
+        {
+          "label": "C",
+          "text": "The amount of ice stays constant"
+        },
+        {
+          "label": "D",
+          "text": "Melting and freezing are equally fast"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Any amounts are possible."
+    },
+    {
+      "type": "true_false",
+      "question": "At equilibrium the amounts of ice and water must be equal.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The rates are equal, not the amounts."
+    },
+    {
+      "type": "true_false",
+      "question": "Cold water can hold more CO₂ than warm water.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is why warm soda goes flat faster."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An equilibrium in which both directions still run is called ______.",
+      "correct_answer": [
+        "dynamic"
+      ],
+      "marks": 1,
+      "explanation": "Dynamic means moving."
+    },
+    {
+      "type": "short_answer",
+      "question": "1.5 g of CO₂ dissolve in 1 L of water at 1 bar. How many grams dissolve at 5 bar?",
+      "correct_answer": [
+        "7.5"
+      ],
+      "marks": 1,
+      "explanation": "5 × 1.5 = 7.5 g."
+    },
+    {
+      "type": "short_answer",
+      "question": "At which temperature in °C are ice and water in equilibrium at 1 bar?",
+      "correct_answer": [
+        "0"
+      ],
+      "marks": 1,
+      "explanation": "It is the normal melting point."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes raise the vapour pressure of a liquid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adding more of the same liquid"
+        },
+        {
+          "label": "B",
+          "text": "Heating it"
+        },
+        {
+          "label": "C",
+          "text": "Taking a liquid with weaker forces"
+        },
+        {
+          "label": "D",
+          "text": "Taking a larger bottle"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It depends only on the liquid and the temperature."
+    }
+  ]
+}

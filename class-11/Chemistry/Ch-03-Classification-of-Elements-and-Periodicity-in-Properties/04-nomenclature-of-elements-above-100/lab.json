@@ -1,0 +1,30 @@
+{
+  "slug": "nomenclature-of-elements-above-100-c11",
+  "title": "Nomenclature of elements with atomic number above 100",
+  "description": "Build IUPAC names from the digits of the atomic number, fuse nuclei into new elements and learn who or what they honour.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 3,
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topicNo": 4,
+    "topic": "Nomenclature of elements with atomic number above 100"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Element Namer",
+    "description": "Can write the IUPAC name and symbol of any element above 100.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build the IUPAC name from three digits",
+    "Fuse two nuclei and predict the atomic number",
+    "Find out who or what is behind 18 names",
+    "Solve five problems of the naming office"
+  ]
+}

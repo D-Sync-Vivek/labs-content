@@ -1,0 +1,30 @@
+{
+  "slug": "redox-reactions-in-terms-of-electron-transfer-c11",
+  "title": "Redox reactions in terms of electron transfer",
+  "description": "Dip metals into salt solutions, match electrons with free places and find the rank of an unknown metal.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 7,
+    "chapter": "Redox Reactions",
+    "topicNo": 2,
+    "topic": "Redox reactions in terms of electron transfer"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Electron Trader",
+    "description": "Can follow electrons from one substance to another.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict which metal grows on a strip",
+    "Choose atoms so that no electron is left",
+    "Find the place of an unknown metal with few tests",
+    "Solve five problems about electrons"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Insoluble? Not quite!",
+    "content": "We say silver chloride does not dissolve. But 1 litre of water takes **1.9 mg** of it. The rest lies on the bottom. 🪨\n\nThen there is an equilibrium:\n\nAgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)\n\nIons leave the crystal, and other ions come back, equally fast. The water is **saturated**: full."
+  },
+  {
+    "title": "The solubility product",
+    "content": "The solid does not stand in K. So:\n\n$$K_{sp} = [Ag^+][Cl^-] = 1.8 \\times 10^{-10}$$\n\n| Salt | Ksp | Formula |\n|---|---|---|\n| AgCl | 1.8 × 10⁻¹⁰ | [Ag⁺][Cl⁻] |\n| BaSO₄ | 1.1 × 10⁻¹⁰ | [Ba²⁺][SO₄²⁻] |\n| PbI₂ | 7.1 × 10⁻⁹ | [Pb²⁺][I⁻]² |\n| CaF₂ | 5.3 × 10⁻⁹ | [Ca²⁺][F⁻]² |\n\nThe numbers of the formula become **powers**, as always."
+  },
+  {
+    "title": "From Ksp to solubility",
+    "content": "S = how many moles dissolve per litre.\n\n**Type AB:** Ksp = S × S → **S = √Ksp**\n\nAgCl: √(1.8 × 10⁻¹⁰) = 1.3 × 10⁻⁵ mol/L. Times 143.3 g/mol = **1.9 mg/L**\n\n**Type AB₂:** Ksp = S × (2S)² = 4S³ → **S = ∛(Ksp ÷ 4)**\n\nCaF₂: ∛(5.3 × 10⁻⁹ ÷ 4) = 1.1 × 10⁻³ mol/L = **86 mg/L**\n\n⚠️ Compare Ksp values directly only for salts of the same type!"
+  },
+  {
+    "title": "Golden rain",
+    "content": "Mix two clear liquids, lead nitrate and potassium iodide. Golden crystals fall like snow! ✨\n\nCalculate **Q** with the concentrations after mixing:\n\n- Q > Ksp → a solid falls out\n- Q < Ksp → it stays clear\n\n**Example:** both 0.01 mol/L, equal volumes. After mixing 0.005 each.\n\nQ = 0.005 × 0.005² = 1.25 × 10⁻⁷. Ksp = 7.1 × 10⁻⁹. Q is **18 times** larger → golden rain!\n\nDo not forget: mixing **halves** the concentrations."
+  },
+  {
+    "title": "Push it back",
+    "content": "AgCl in salt water: there is already a lot of Cl⁻.\n\n$$S = \\frac{K_{sp}}{[Cl^-]} = \\frac{1.8 \\times 10^{-10}}{0.1} = 1.8 \\times 10^{-9} \\text{ mol/L}$$\n\nIn pure water it was 1.3 × 10⁻⁵. So **7000 times less** dissolves! This is the common ion effect again.\n\nIn a laboratory you wash a solid with a solution of the same ion, and nearly nothing gets lost. 🧫"
+  },
+  {
+    "title": "Where you meet it",
+    "content": "- **Kidney stones**: calcium oxalate falls out when you drink too little water 💧\n- **Caves**: CaCO₃ grows as stalactites, drop by drop\n- **X-ray of the stomach**: you drink BaSO₄. Ba²⁺ is poisonous, but so little dissolves that it is safe\n- **Teeth**: fluoride makes the enamel less soluble 🦷\n\n**In the lab:** find out how much of five salts really dissolves, make golden rain, and push ions back with a second salt."
+  }
+]

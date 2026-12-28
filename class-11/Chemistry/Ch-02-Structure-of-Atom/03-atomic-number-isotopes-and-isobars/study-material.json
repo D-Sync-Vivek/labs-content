@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The ID card of an atom",
+    "content": "Every atom carries an ID card with two numbers. 🪪\n\n- **Atomic number, Z** = number of **protons**. This is the element's identity. Six protons is always carbon.\n- **Mass number, A** = protons + **neutrons**. Together these are called **nucleons**.\n\n$$A = Z + n$$\n\nIn a **neutral** atom the number of electrons is also Z."
+  },
+  {
+    "title": "Reading a symbol",
+    "content": "We write the symbol as $^{A}_{Z}\\text{X}$.\n\n**Example:** $^{80}_{35}\\text{Br}$ is bromine with\n\n- protons $= 35$\n- electrons $= 35$, because it is neutral\n- neutrons $= 80 - 35 = 45$\n\nFor an **ion**, only the electrons change. $^{23}_{11}\\text{Na}^{+}$ has 11 protons, 12 neutrons and **10** electrons."
+  },
+  {
+    "title": "Isotopes: same element, different mass",
+    "content": "**Isotopes** have the **same Z** but **different A**. Only the neutrons differ.\n\n| Isotope of hydrogen | Protons | Neutrons | Share |\n|---|---|---|---|\n| Protium, ¹H | 1 | 0 | 99.985% |\n| Deuterium, ²H or D | 1 | 1 | 0.015% |\n| Tritium, ³H or T | 1 | 2 | only a trace |\n\nChemistry depends on **electrons**, so isotopes react in almost the same way."
+  },
+  {
+    "title": "Why is chlorine 35.5?",
+    "content": "No chlorine atom has a mass of 35.5 u! It is an **average**. 🎯\n\nAbout 75.76% of chlorine atoms are chlorine-35 (34.97 u) and 24.24% are chlorine-37 (36.97 u):\n\n$$0.7576 \\times 34.97 + 0.2424 \\times 36.97 = 35.45\\ \\text{u}$$\n\nThe average sits nearer the **more common** isotope."
+  },
+  {
+    "title": "Isobars: same mass, different element",
+    "content": "**Isobars** have the **same A** but **different Z**. They are different elements, so they behave differently.\n\n- $^{14}_{6}\\text{C}$ and $^{14}_{7}\\text{N}$\n- $^{40}_{18}\\text{Ar}$ and $^{40}_{20}\\text{Ca}$\n\n**Memory trick:** iso**top**es share the **p**roton number. Iso**bar**s would level a balance **bar**. ⚖️"
+  },
+  {
+    "title": "Heavy water, heavy ice",
+    "content": "Water made with deuterium, $\\text{D}_2\\text{O}$, is called **heavy water**. Each molecule has a mass of 20 u in place of 18 u.\n\nIt looks like water and freezes at 3.8 °C. Its ice is about 11% denser than ordinary ice. That is just enough for something odd to happen.\n\n**In the lab:** drop a cube of heavy ice into ordinary water. Decide first: float or sink?"
+  }
+]

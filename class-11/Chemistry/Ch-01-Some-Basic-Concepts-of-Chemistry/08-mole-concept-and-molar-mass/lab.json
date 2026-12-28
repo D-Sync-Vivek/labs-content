@@ -1,0 +1,30 @@
+{
+  "slug": "mole-concept-and-molar-mass-c11",
+  "title": "Mole concept and molar mass",
+  "description": "Weigh out one mole of six substances, compare the number of atoms in two metals, and measure the volume of a mole of gas.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 8,
+    "topic": "Mole concept and molar mass"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mole Master",
+    "description": "Can count particles by weighing, using the mole and molar mass.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Weigh out one mole of six substances",
+    "Guess and count which metal has more atoms",
+    "Fill a balloon with a mole of different gases",
+    "Solve five problems with moles"
+  ]
+}

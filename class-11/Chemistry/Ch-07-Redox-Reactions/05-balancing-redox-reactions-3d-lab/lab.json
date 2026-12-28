@@ -1,0 +1,30 @@
+{
+  "slug": "balancing-redox-reactions-3d-lab-c11",
+  "title": "Balancing redox reactions — oxidation number and half-reaction methods",
+  "description": "Multiply half-reactions until the electrons match, repair half-reactions with water, H⁺ and electrons, and titrate iron with permanganate.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 7,
+    "chapter": "Redox Reactions",
+    "topicNo": 5,
+    "topic": "Balancing redox reactions — oxidation number and half-reaction methods"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Balance Artist",
+    "description": "Can balance redox equations with both methods.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Make lost and taken electrons equal",
+    "Repair five half-reactions in three steps",
+    "Find the iron in three samples by titration",
+    "Solve five problems about balancing"
+  ]
+}

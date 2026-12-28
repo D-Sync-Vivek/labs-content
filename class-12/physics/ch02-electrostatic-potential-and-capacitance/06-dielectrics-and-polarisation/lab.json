@@ -1,0 +1,30 @@
+{
+  "slug": "06-dielectrics-and-polarisation-c12",
+  "title": "Dielectrics and polarisation",
+  "description": "Line up molecules with a field, measure the weaker field inside a slab, and find the voltage at which insulators break down.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 6,
+    "topic": "Dielectrics and polarisation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Dipole Drill",
+    "description": "Can explain polarisation, use the dielectric constant and respect the breakdown limit.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Turn the molecules",
+    "Slide in a slab",
+    "Break it down"
+  ]
+}

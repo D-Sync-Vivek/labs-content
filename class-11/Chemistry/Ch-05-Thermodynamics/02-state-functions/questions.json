@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which of these is NOT a state function?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Internal energy"
+        },
+        {
+          "label": "B",
+          "text": "Pressure"
+        },
+        {
+          "label": "C",
+          "text": "Work"
+        },
+        {
+          "label": "D",
+          "text": "Temperature"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Work depends on the path."
+    },
+    {
+      "type": "single_choice",
+      "question": "A gas goes from state A to state B on two ways. What is the same?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The time"
+        },
+        {
+          "label": "B",
+          "text": "w"
+        },
+        {
+          "label": "C",
+          "text": "ΔU"
+        },
+        {
+          "label": "D",
+          "text": "q"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "U is a state function."
+    },
+    {
+      "type": "single_choice",
+      "question": "A system goes through a cycle and comes back to its start. What is ΔU?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Equal to q"
+        },
+        {
+          "label": "B",
+          "text": "Zero"
+        },
+        {
+          "label": "C",
+          "text": "Always positive"
+        },
+        {
+          "label": "D",
+          "text": "Equal to w"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Same state, same internal energy."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which quantities are state functions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Volume"
+        },
+        {
+          "label": "B",
+          "text": "Heat"
+        },
+        {
+          "label": "C",
+          "text": "Work"
+        },
+        {
+          "label": "D",
+          "text": "Enthalpy"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Heat and work are path functions."
+    },
+    {
+      "type": "true_false",
+      "question": "Hot water contains more heat than cold water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has more internal energy. Heat is only energy on its way."
+    },
+    {
+      "type": "true_false",
+      "question": "Water can be warmed without heating, by stirring it.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Joule showed this with falling weights."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Heat and work depend on the way. They are called ______ functions.",
+      "correct_answer": [
+        "path"
+      ],
+      "marks": 1,
+      "explanation": "State functions do not depend on the way."
+    },
+    {
+      "type": "short_answer",
+      "question": "On one way q = 20 kJ and w = −8 kJ. What is ΔU on any other way between the same states, in kJ?",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "20 − 8 = 12 kJ, the same for every way."
+    },
+    {
+      "type": "short_answer",
+      "question": "ΔU between two states is 6 kJ. On one way w = −4 kJ. What is q in kJ?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "q = ΔU − w = 6 + 4 = 10 kJ."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What describes the state of a gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its temperature"
+        },
+        {
+          "label": "B",
+          "text": "The way it came"
+        },
+        {
+          "label": "C",
+          "text": "Its pressure"
+        },
+        {
+          "label": "D",
+          "text": "The heat it took"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A gas has no memory of its way."
+    }
+  ]
+}

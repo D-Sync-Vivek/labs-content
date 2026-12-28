@@ -1,0 +1,32 @@
+{
+  "slug": "laws-of-chemical-combination-3d-lab-c11",
+  "title": "Laws of chemical combination",
+  "description": "Weigh reactions in open and sealed flasks, find the fixed recipe of copper oxide, balance oxygen in whole-number steps, react gases by volume and compare equal volumes of gases.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 5,
+    "topic": "Laws of chemical combination"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Law Finder",
+    "description": "Can use the five laws of chemical combination to find missing masses, proportions and gas volumes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Weigh three reactions in an open and in a sealed flask",
+    "Take the oxygen out of four copper oxides and compare them",
+    "Balance the oxygen of two compounds with whole blocks",
+    "Let two gases react and measure all volumes",
+    "Count and weigh equal volumes of different gases",
+    "Solve five cases, one for each law"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which series of hydrogen has lines in the visible region?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pfund"
+        },
+        {
+          "label": "B",
+          "text": "Balmer"
+        },
+        {
+          "label": "C",
+          "text": "Lyman"
+        },
+        {
+          "label": "D",
+          "text": "Paschen"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "In the Balmer series the electron lands on n = 2, and four of its lines are visible."
+    },
+    {
+      "type": "single_choice",
+      "question": "The red line of hydrogen at 656 nm comes from the jump",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 → 3"
+        },
+        {
+          "label": "B",
+          "text": "2 → 1"
+        },
+        {
+          "label": "C",
+          "text": "3 → 2"
+        },
+        {
+          "label": "D",
+          "text": "4 → 2"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "109,677 (1/4 − 1/9) = 15,233 cm⁻¹, which is 656 nm."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for an emission spectrum of a gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has bright lines on a dark background"
+        },
+        {
+          "label": "B",
+          "text": "It contains every colour"
+        },
+        {
+          "label": "C",
+          "text": "It forms when electrons jump up"
+        },
+        {
+          "label": "D",
+          "text": "It is different for every element"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Electrons fall down and give out only certain wavelengths."
+    },
+    {
+      "type": "true_false",
+      "question": "The dark lines of a gas have the same wavelengths as its bright lines.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The same energy gaps are used for taking in and giving out light."
+    },
+    {
+      "type": "fill_blank",
+      "question": "When electrons land on n = 1 in hydrogen, the lines belong to the ______ series.",
+      "correct_answer": [
+        "Lyman"
+      ],
+      "marks": 1,
+      "explanation": "The Lyman series lies in the ultraviolet."
+    },
+    {
+      "type": "single_choice",
+      "question": "Many hydrogen atoms are in n = 4. How many different lines can they give as they return to n = 1?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "n(n − 1)/2 = 4 × 3 ÷ 2 = 6."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which series lie in the infrared?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lyman"
+        },
+        {
+          "label": "B",
+          "text": "Balmer"
+        },
+        {
+          "label": "C",
+          "text": "Brackett"
+        },
+        {
+          "label": "D",
+          "text": "Paschen"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Jumps that land on n = 3, 4 or 5 have small gaps and give infrared."
+    },
+    {
+      "type": "true_false",
+      "question": "Within one series, the lines get farther apart towards shorter wavelengths.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They crowd together and end at the series limit."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which element was found in sunlight before it was found on Earth?",
+      "correct_answer": [
+        "helium"
+      ],
+      "marks": 1,
+      "explanation": "Its yellow line was seen in 1868."
+    },
+    {
+      "type": "short_answer",
+      "question": "A Balmer line comes from n₂ = 4. What is its wavelength in nm, to the nearest whole number?",
+      "correct_answer": [
+        "486"
+      ],
+      "marks": 1,
+      "explanation": "109,677 (1/4 − 1/16) = 20,564 cm⁻¹, which is 486 nm."
+    }
+  ]
+}

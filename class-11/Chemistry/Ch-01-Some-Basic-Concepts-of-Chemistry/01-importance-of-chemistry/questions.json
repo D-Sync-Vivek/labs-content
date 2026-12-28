@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Why is alum added to muddy water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It kills all the germs"
+        },
+        {
+          "label": "B",
+          "text": "It removes dissolved salt"
+        },
+        {
+          "label": "C",
+          "text": "It adds minerals"
+        },
+        {
+          "label": "D",
+          "text": "It makes fine mud clump and settle"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Alum makes the tiny particles stick together so that they sink."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which step kills germs in a water works?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Filtering through sand"
+        },
+        {
+          "label": "B",
+          "text": "Adding chlorine"
+        },
+        {
+          "label": "C",
+          "text": "Adding alum"
+        },
+        {
+          "label": "D",
+          "text": "Letting it settle"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Chlorine kills germs that pass through a filter."
+    },
+    {
+      "type": "single_choice",
+      "question": "An antacid works because it is a",
+      "options": [
+        {
+          "label": "A",
+          "text": "base"
+        },
+        {
+          "label": "B",
+          "text": "sugar"
+        },
+        {
+          "label": "C",
+          "text": "salt of gold"
+        },
+        {
+          "label": "D",
+          "text": "acid"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A base neutralises the extra acid in the stomach."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which gas in air is used to make fertiliser?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen"
+        },
+        {
+          "label": "B",
+          "text": "Nitrogen"
+        },
+        {
+          "label": "C",
+          "text": "Carbon monoxide"
+        },
+        {
+          "label": "D",
+          "text": "Argon"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Nitrogen is turned into ammonia and then into fertilisers."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are main plant nutrients in fertilisers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gold"
+        },
+        {
+          "label": "B",
+          "text": "Potassium"
+        },
+        {
+          "label": "C",
+          "text": "Helium"
+        },
+        {
+          "label": "D",
+          "text": "Nitrogen"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The main three are nitrogen, phosphorus and potassium."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which medicines are used to treat cancer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cisplatin"
+        },
+        {
+          "label": "B",
+          "text": "Alum"
+        },
+        {
+          "label": "C",
+          "text": "Taxol"
+        },
+        {
+          "label": "D",
+          "text": "Urea"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Cisplatin and taxol are both used in cancer treatment."
+    },
+    {
+      "type": "true_false",
+      "question": "Water that looks perfectly clear is always safe to drink.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Germs and dissolved poisons cannot be seen."
+    },
+    {
+      "type": "true_false",
+      "question": "CFCs damaged the ozone layer.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They were once used in fridges and sprays, and have been replaced."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Designing chemical processes that waste and pollute less is called ______ chemistry.",
+      "correct_answer": [
+        "green"
+      ],
+      "marks": 1,
+      "explanation": "Green chemistry aims to prevent waste and harm."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which acid is found in the stomach?",
+      "correct_answer": [
+        "hydrochloric acid"
+      ],
+      "marks": 1,
+      "explanation": "Its formula is HCl."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "electronic-effects-in-organic-molecules-c11",
+  "title": "Inductive, resonance and electromeric effects, hyperconjugation",
+  "description": "Measure the pull of chlorine, the resonance of a ring, the electromeric effect and the help of C–H bonds.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 7,
+    "topic": "Inductive, resonance and electromeric effects, hyperconjugation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Effect Expert",
+    "description": "Knows the four electronic effects in molecules.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure how far chlorine pulls",
+    "Find where the electrons go in a ring",
+    "Bring a reagent near a double bond",
+    "Count the C–H bonds that help",
+    "Solve five problems about electron effects"
+  ]
+}

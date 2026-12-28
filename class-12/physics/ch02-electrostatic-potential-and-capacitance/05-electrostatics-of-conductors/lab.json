@@ -1,0 +1,30 @@
+{
+  "slug": "05-electrostatics-of-conductors-c12",
+  "title": "Electrostatics of conductors",
+  "description": "Join two charged balls, see why sharp points leak charge first, and use a metal cage to keep a field out or in.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 5,
+    "topic": "Electrostatics of conductors"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Metal Shield",
+    "description": "Can explain shielding, sharp points and why a conductor has one potential.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Join two balls",
+    "Sharp points",
+    "Metal cage"
+  ]
+}

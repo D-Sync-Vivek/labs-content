@@ -1,0 +1,30 @@
+{
+  "slug": "ionisation-of-acids-and-bases-the-ph-scale-c11",
+  "title": "Ionisation of acids and bases, the pH scale",
+  "description": "Measure the pH of nine liquids, dilute strong and weak acids and titrate drop by drop with three indicators.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 10,
+    "topic": "Ionisation of acids and bases, the pH scale"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "pH Reader",
+    "description": "Can measure and calculate the pH of acids and bases.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Guess and measure the pH of nine liquids",
+    "Dilute three acids up to 10⁸ times",
+    "Find the end point and the right indicator",
+    "Solve five problems about pH"
+  ]
+}

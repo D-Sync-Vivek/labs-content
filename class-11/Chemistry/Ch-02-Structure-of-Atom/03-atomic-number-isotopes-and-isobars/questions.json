@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "An atom has 17 protons and 20 neutrons. Its mass number is",
+      "options": [
+        {
+          "label": "A",
+          "text": "20"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "17"
+        },
+        {
+          "label": "D",
+          "text": "37"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A = protons + neutrons = 17 + 20 = 37."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many electrons are in the ion ²⁷₁₃Al³⁺?",
+      "options": [
+        {
+          "label": "A",
+          "text": "14"
+        },
+        {
+          "label": "B",
+          "text": "16"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The atom has 13 electrons. A charge of 3+ means 3 are lost: 13 − 3 = 10."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs are isobars?",
+      "options": [
+        {
+          "label": "A",
+          "text": "¹²C and ¹⁴C"
+        },
+        {
+          "label": "B",
+          "text": "⁴⁰Ar and ⁴⁰Ca"
+        },
+        {
+          "label": "C",
+          "text": "³⁵Cl and ³⁷Cl"
+        },
+        {
+          "label": "D",
+          "text": "¹⁴C and ¹⁴N"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Isobars have the same mass number but different atomic numbers."
+    },
+    {
+      "type": "true_false",
+      "question": "Isotopes of an element have almost the same chemical properties.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Chemical properties depend on the electrons, and isotopes have the same number of electrons."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Atoms of the same element with different numbers of neutrons are called ______.",
+      "correct_answer": [
+        "isotopes"
+      ],
+      "marks": 1,
+      "explanation": "They have the same Z but different A."
+    },
+    {
+      "type": "single_choice",
+      "question": "Boron is 20% boron-10 and 80% boron-11. Its average atomic mass is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "11.0 u"
+        },
+        {
+          "label": "B",
+          "text": "10.2 u"
+        },
+        {
+          "label": "C",
+          "text": "10.5 u"
+        },
+        {
+          "label": "D",
+          "text": "10.8 u"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "0.20 × 10 + 0.80 × 11 = 10.8 u."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is the same in ¹H and ²H?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The mass number"
+        },
+        {
+          "label": "B",
+          "text": "The number of neutrons"
+        },
+        {
+          "label": "C",
+          "text": "The number of protons"
+        },
+        {
+          "label": "D",
+          "text": "The number of electrons"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Deuterium has one extra neutron, so only the neutrons and the mass number differ."
+    },
+    {
+      "type": "true_false",
+      "question": "If you add one proton to a nucleus, the element stays the same.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The number of protons decides the element, so adding one gives a new element."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many neutrons are in ⁸⁰₃₅Br?",
+      "correct_answer": [
+        "45"
+      ],
+      "marks": 1,
+      "explanation": "n = A − Z = 80 − 35 = 45."
+    },
+    {
+      "type": "short_answer",
+      "question": "Name the isotope of hydrogen that has one neutron.",
+      "correct_answer": [
+        "deuterium"
+      ],
+      "marks": 1,
+      "explanation": "Deuterium, ²H or D, has one proton and one neutron."
+    }
+  ]
+}

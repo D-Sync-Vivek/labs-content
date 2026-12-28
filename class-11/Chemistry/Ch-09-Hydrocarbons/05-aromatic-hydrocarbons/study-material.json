@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The riddle of benzene",
+    "content": "C₆H₆ has very few H atoms, so chemists expected it to add bromine at once. It does not! Kekulé drew a ring with three double bonds in 1865. But then the bonds should be long and short in turn. 📏\n\n| Bond | Length |\n|---|---|\n| C–C single | 154 pm |\n| C=C double | 134 pm |\n| **all six in benzene** | **139 pm** |\n\nThe six π electrons belong to the whole ring. Benzene is about **150 kJ/mol** calmer than three separate double bonds."
+  },
+  {
+    "title": "Hückel's rule",
+    "content": "A ring is **aromatic** if\n\n1. it is flat,\n2. the electrons can run all the way round,\n3. it has **4n + 2** π electrons: 2, 6, 10, 14 …\n\n**Example:** naphthalene has 5 double bonds: 10 electrons. 4 × 2 + 2 = 10 ✔️\n\n**Example:** cyclooctatetraene has 8. No whole n fits ✖️. The ring bends like a tub and behaves like a normal alkene.\n\nA minus on a carbon brings 2 electrons: C₅H₅⁻ has 4 + 2 = 6, aromatic. ⭕"
+  },
+  {
+    "title": "Swap, do not add",
+    "content": "The ring gives electrons, so a strong plus (**E⁺**) attacks. Three steps:\n\n1. A helper makes E⁺.\n2. E⁺ sits down on the ring. The ring has a plus for a moment.\n3. H⁺ leaves. The calm ring is back.\n\n| Reaction | Reagent | E⁺ |\n|---|---|---|\n| Nitration | HNO₃ + H₂SO₄ | NO₂⁺ |\n| Halogenation | Br₂ + FeBr₃ | Br⁺ |\n| Sulphonation | fuming H₂SO₄ | SO₃ |\n| Friedel–Crafts | RCl + AlCl₃ | R⁺ |\n| Acylation | RCOCl + AlCl₃ | RCO⁺ |"
+  },
+  {
+    "title": "Who chooses the seat?",
+    "content": "A group that is already there decides where the next one sits. 💺\n\n| First group | Next goes to | Ring becomes |\n|---|---|---|\n| –OH, –NH₂, –CH₃, –OCH₃ | ortho and para | faster |\n| –Cl, –Br | ortho and para | slower |\n| –NO₂, –COOH, –CHO, –CN, –SO₃H | meta | slower |\n\n**Example:** nitrating methylbenzene gives about 59 % ortho, 4 % meta and 37 % para. Ortho has **two** seats, para only one."
+  },
+  {
+    "title": "The order matters",
+    "content": "**Example 1:** benzene, first Br, then NO₂. Br sends to ortho and para: 2- and 4-bromonitrobenzene.\n\n**Example 2:** benzene, first NO₂, then Br. NO₂ sends to meta: **3-bromonitrobenzene**.\n\nSame reagents, other order, other product! 🔀\n\nFriedel–Crafts does not work on nitrobenzene: the ring is too poor in electrons."
+  },
+  {
+    "title": "Making and breaking the ring",
+    "content": "**Making benzene:**\n- 3 C₂H₂ → C₆H₆ in a red hot iron tube\n- C₆H₅COONa + NaOH → C₆H₆ + Na₂CO₃ with CaO\n- C₆H₅OH + Zn → C₆H₆ + ZnO\n\n**With force the ring does add:**\n- 3 H₂ with Ni and heat → cyclohexane\n- 3 Cl₂ with UV light → C₆H₆Cl₆\n\nIt burns with a sooty flame, because it has so much carbon: 2 C₆H₆ + 15 O₂ → 12 CO₂ + 6 H₂O. 🕯️\n\n**In the lab:** count π electrons, make nitrobenzene at the right temperature, put six groups on the ring and send 100 NO₂⁺ to their seats."
+  }
+]

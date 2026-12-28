@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which molecule makes hydrogen bonds with molecules of its own kind?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₄"
+        },
+        {
+          "label": "B",
+          "text": "H₂S"
+        },
+        {
+          "label": "C",
+          "text": "NH₃"
+        },
+        {
+          "label": "D",
+          "text": "HCl"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Hydrogen must be bonded to N, O or F."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does ice float on water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its hydrogen bonds build an open structure"
+        },
+        {
+          "label": "B",
+          "text": "It contains air"
+        },
+        {
+          "label": "C",
+          "text": "Ice is colder"
+        },
+        {
+          "label": "D",
+          "text": "Ice molecules are lighter"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The open cage makes ice less dense: 0.917 g/cm³."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does o-nitrophenol boil at a lower temperature than p-nitrophenol?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has no O–H group"
+        },
+        {
+          "label": "B",
+          "text": "It has more hydrogen bonds between molecules"
+        },
+        {
+          "label": "C",
+          "text": "It is lighter"
+        },
+        {
+          "label": "D",
+          "text": "Its hydrogen bond is inside the molecule"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It does not hold its neighbours."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which atoms can hydrogen be bonded to in a hydrogen bond?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chlorine"
+        },
+        {
+          "label": "B",
+          "text": "Carbon"
+        },
+        {
+          "label": "C",
+          "text": "Oxygen"
+        },
+        {
+          "label": "D",
+          "text": "Fluorine"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Nitrogen, oxygen and fluorine."
+    },
+    {
+      "type": "true_false",
+      "question": "A hydrogen bond is as strong as a normal covalent bond.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has only 10 to 40 kJ/mol."
+    },
+    {
+      "type": "true_false",
+      "question": "Water has its highest density at 4 °C.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Below 4 °C it expands again."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A hydrogen bond between two different molecules is called ______.",
+      "correct_answer": [
+        "intermolecular"
+      ],
+      "marks": 1,
+      "explanation": "Inside one molecule it is intramolecular."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which boils at a higher temperature, ethanol or dimethyl ether?",
+      "correct_answer": [
+        "Ethanol"
+      ],
+      "marks": 1,
+      "explanation": "78 °C against −24 °C. Only ethanol has an O–H group."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many hydrogen bonds does each water molecule have in ice?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "Two with its own H atoms and two with its lone pairs."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do hydrogen bonds explain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The colour of copper sulphate"
+        },
+        {
+          "label": "B",
+          "text": "The high boiling point of water"
+        },
+        {
+          "label": "C",
+          "text": "The boiling point of methane"
+        },
+        {
+          "label": "D",
+          "text": "The shape of DNA"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Methane has no hydrogen bonds."
+    }
+  ]
+}

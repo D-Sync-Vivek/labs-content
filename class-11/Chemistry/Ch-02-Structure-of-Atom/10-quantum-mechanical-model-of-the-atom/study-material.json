@@ -1,0 +1,26 @@
+[
+  {
+    "title": "From orbit to cloud",
+    "content": "Bohr’s model had two weak points. It ignored that the electron is a **wave**, and it gave the electron an exact path, which Heisenberg’s principle forbids.\n\nIn **1926** Erwin Schrödinger found a new way. He treated the electron as a wave in three dimensions. The result is the **quantum mechanical model**. There are no tracks in it, only a **cloud of chances**. ☁️"
+  },
+  {
+    "title": "Schrödinger’s equation in one line",
+    "content": "$$\\hat{H}\\psi = E\\psi$$\n\nYou do not need to solve it now. Just know what the letters say:\n\n- $\\hat{H}$ stands for the total energy of the system: how the electron moves and how it is pulled.\n- $E$ is an **allowed energy**.\n- $\\psi$ (say \"psy\") is the **wave function** of the electron.\n\nOnly certain values of $E$ give a sensible $\\psi$. So energy levels come out **by themselves**. Nobody has to put them in by hand!"
+  },
+  {
+    "title": "What does ψ mean?",
+    "content": "$\\psi$ itself has **no** physical meaning. But its square does:\n\n$$|\\psi|^2 = \\text{probability density}$$\n\nIt tells you how likely it is to find the electron at a point. Large $|\\psi|^2$ means a dense cloud. Where $|\\psi|^2 = 0$ there is a **node**, and the electron is never found there.\n\nAn **orbital** is a one-electron wave function. We picture it as the region where the electron is found about 90% of the time."
+  },
+  {
+    "title": "Orbit or orbital?",
+    "content": "One letter pair makes a big difference:\n\n| | Orbit (Bohr) | Orbital (quantum model) |\n|---|---|---|\n| What it is | an exact circular path | a region of high probability |\n| Shape | flat circle | three-dimensional, many shapes |\n| Position and speed | both exact | never both exact |\n| Electrons | 2n² in each orbit | at most 2 in each orbital |\n| Agrees with Heisenberg? | no | **yes** |"
+  },
+  {
+    "title": "Why whole numbers?",
+    "content": "Take a guitar string. 🎸 It can only sing notes whose waves **fit** between its two ends. All other waves die at once.\n\nAn electron wave round a nucleus must fit too. On a ring of radius $r$:\n\n$$2\\pi r = n\\lambda \\qquad n = 1, 2, 3, \\dots$$\n\nWith de Broglie’s $\\lambda = h/mv$ this gives $mvr = \\dfrac{nh}{2\\pi}$, which is exactly Bohr’s strange rule! He guessed it. The wave picture **explains** it."
+  },
+  {
+    "title": "Where is the electron most of the time?",
+    "content": "For a 1s electron, $|\\psi|^2$ is largest **at the nucleus**. So is it mostly there? No!\n\nThink of a dartboard. 🎯 Darts are densest at the centre, but the tiny centre holds only a few of them. The wide rings around it hold many more.\n\nThe chance at distance $r$ is $4\\pi r^2 |\\psi|^2$. For 1s its top is at **52.9 pm**.\n\n**In the lab:** move the shell outwards through the 2s cloud. Predict whether there is a distance where the electron is never found."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "05-forces-between-multiple-charges-c12",
+  "title": "Forces between multiple charges",
+  "description": "Predict where a charge will move, hunt for the spot with zero force, and use symmetry to skip long sums.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 5,
+    "topic": "Forces between multiple charges, superposition"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Vector Master",
+    "description": "Can add the forces from several charges as vectors and use symmetry.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Aim the arrow",
+    "Zero-force spot",
+    "Triangle and square"
+  ]
+}

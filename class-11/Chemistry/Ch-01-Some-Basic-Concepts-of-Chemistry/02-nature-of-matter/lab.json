@@ -1,0 +1,30 @@
+{
+  "slug": "nature-of-matter-c11",
+  "title": "Nature of matter",
+  "description": "Trace the heating curve of ice, tell pure substances from mixtures with two tests, and turn iron and sulphur into a compound.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 2,
+    "topic": "Nature of matter"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Matter Detective",
+    "description": "Can describe the states of matter and tell mixtures, elements and compounds apart.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Heat ice to steam and find the two flat parts",
+    "Filter and boil four samples to find the pure one",
+    "Compare a mixture of iron and sulphur with their compound",
+    "Solve five problems about kinds of matter"
+  ]
+}

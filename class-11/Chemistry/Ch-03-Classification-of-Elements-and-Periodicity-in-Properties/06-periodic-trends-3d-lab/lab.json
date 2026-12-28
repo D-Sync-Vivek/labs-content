@@ -1,0 +1,32 @@
+{
+  "slug": "periodic-trends-3d-lab-c11",
+  "title": "Periodic trends — radii, ionisation enthalpy, electron gain enthalpy, electronegativity, valency",
+  "description": "Measure how size, ionisation enthalpy, electron gain enthalpy and electronegativity change across the table, and find the exceptions.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 3,
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topicNo": 6,
+    "topic": "Periodic trends — atomic and ionic radii, ionisation enthalpy, electron gain enthalpy, electronegativity, valency"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Trend Tracker",
+    "description": "Can predict size, ionisation enthalpy, electron gain enthalpy, electronegativity and valency.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure and compare the size of atoms",
+    "Turn atoms into ions and watch the size",
+    "Find the ionisation enthalpy with an energy dial",
+    "Give an atom one more electron and measure the heat",
+    "Let two atoms pull on a shared pair",
+    "Solve five problems with trends and valency"
+  ]
+}

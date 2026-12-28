@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which orbital has n = 3 and l = 1?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1p"
+        },
+        {
+          "label": "B",
+          "text": "3s"
+        },
+        {
+          "label": "C",
+          "text": "3d"
+        },
+        {
+          "label": "D",
+          "text": "3p"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "l = 1 means p, so the orbital is 3p."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many orbitals are there in the shell n = 3?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "18"
+        },
+        {
+          "label": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "n² = 9: one 3s, three 3p and five 3d orbitals."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which orbitals do not exist?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1p"
+        },
+        {
+          "label": "B",
+          "text": "2d"
+        },
+        {
+          "label": "C",
+          "text": "4s"
+        },
+        {
+          "label": "D",
+          "text": "3d"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "l must be smaller than n. 1p would need l = 1 with n = 1, and 2d would need l = 2 with n = 2."
+    },
+    {
+      "type": "true_false",
+      "question": "For l = 2 the magnetic quantum number can be +3.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "For l = 2 it goes only from −2 to +2."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A p orbital has the shape of a ______.",
+      "correct_answer": [
+        "dumb-bell"
+      ],
+      "marks": 1,
+      "explanation": "It has two lobes on opposite sides of the nucleus."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many radial nodes does a 3s orbital have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "n − l − 1 = 3 − 0 − 1 = 2."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for the 2p orbital?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a sphere"
+        },
+        {
+          "label": "B",
+          "text": "There are three such orbitals"
+        },
+        {
+          "label": "C",
+          "text": "It has one angular node"
+        },
+        {
+          "label": "D",
+          "text": "It has one radial node"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "l = 1 gives one angular node and 2l + 1 = 3 orbitals. Radial nodes: 2 − 1 − 1 = 0."
+    },
+    {
+      "type": "true_false",
+      "question": "An electron can have only two values of spin.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They are +½ and −½. That is why silver atoms give two spots."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the largest number of electrons in the shell n = 4?",
+      "correct_answer": [
+        "32"
+      ],
+      "marks": 1,
+      "explanation": "2n² = 2 × 16 = 32."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the value of l for a d orbital?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "s, p, d and f stand for l = 0, 1, 2 and 3."
+    }
+  ]
+}

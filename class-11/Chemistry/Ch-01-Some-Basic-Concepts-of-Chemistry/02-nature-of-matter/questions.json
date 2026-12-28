@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In which state are particles far apart and free to move?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Solid"
+        },
+        {
+          "label": "B",
+          "text": "Liquid"
+        },
+        {
+          "label": "C",
+          "text": "Crystal"
+        },
+        {
+          "label": "D",
+          "text": "Gas"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Gas particles are widely spaced and fly about freely."
+    },
+    {
+      "type": "single_choice",
+      "question": "While ice melts at 0 °C, the heat supplied is used to",
+      "options": [
+        {
+          "label": "A",
+          "text": "raise the temperature"
+        },
+        {
+          "label": "B",
+          "text": "loosen the particles from their places"
+        },
+        {
+          "label": "C",
+          "text": "increase the mass"
+        },
+        {
+          "label": "D",
+          "text": "make new atoms"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The energy pulls the particles away from their fixed positions."
+    },
+    {
+      "type": "single_choice",
+      "question": "Salt water is",
+      "options": [
+        {
+          "label": "A",
+          "text": "a compound"
+        },
+        {
+          "label": "B",
+          "text": "an element"
+        },
+        {
+          "label": "C",
+          "text": "a homogeneous mixture"
+        },
+        {
+          "label": "D",
+          "text": "a heterogeneous mixture"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is the same all through, but its proportions can vary."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these is a compound?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper"
+        },
+        {
+          "label": "B",
+          "text": "Brass"
+        },
+        {
+          "label": "C",
+          "text": "Water"
+        },
+        {
+          "label": "D",
+          "text": "Air"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Water is hydrogen and oxygen joined in a fixed ratio."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are pure substances?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Milk"
+        },
+        {
+          "label": "B",
+          "text": "Gold"
+        },
+        {
+          "label": "C",
+          "text": "Air"
+        },
+        {
+          "label": "D",
+          "text": "Carbon dioxide"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Gold is an element and carbon dioxide is a compound."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true of iron sulphide, FeS?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a mixture"
+        },
+        {
+          "label": "B",
+          "text": "It can be separated by filtering"
+        },
+        {
+          "label": "C",
+          "text": "It is not pulled apart by a magnet"
+        },
+        {
+          "label": "D",
+          "text": "It has a fixed composition"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It is a compound, with its own properties."
+    },
+    {
+      "type": "true_false",
+      "question": "A mixture can contain its parts in any proportion.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Only compounds have a fixed proportion."
+    },
+    {
+      "type": "true_false",
+      "question": "A liquid has a fixed shape.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has a fixed volume but takes the shape of its container."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A mixture that is not the same all through is called ______.",
+      "correct_answer": [
+        "heterogeneous"
+      ],
+      "marks": 1,
+      "explanation": "Muddy water is an example."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which method would you use to get salt back from salt water?",
+      "correct_answer": [
+        "evaporation"
+      ],
+      "marks": 1,
+      "explanation": "The water leaves and the salt stays behind."
+    }
+  ]
+}

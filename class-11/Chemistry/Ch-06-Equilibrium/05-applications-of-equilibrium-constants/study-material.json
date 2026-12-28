@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What can K tell you?",
+    "content": "One number answers three questions:\n\n1. **How far** does the reaction go?\n2. **Which way** does it run now?\n3. **How much** product do I get?\n\nBut K does **not** tell how fast it is. H₂ and O₂ have a gigantic K, yet the mixture can wait for years, until a spark comes. 💥"
+  },
+  {
+    "title": "How far?",
+    "content": "| K | At the end |\n|---|---|\n| over 1000 | nearly only products |\n| between 0.001 and 1000 | a real mixture |\n| below 0.001 | nearly only reactants |\n\n**Examples:**\n\n- H₂ + Cl₂ ⇌ 2 HCl: 4 × 10³¹ → complete\n- H₂ + I₂ ⇌ 2 HI: 57 at 700 K → mixture\n- N₂ + O₂ ⇌ 2 NO: about 5 × 10⁻³¹ at 298 K → nothing. Good for us, we breathe this mixture! 🌬️"
+  },
+  {
+    "title": "Which way?",
+    "content": "Put the concentrations **right now** into the formula. The result is called **Q**, the reaction quotient.\n\n| | Direction |\n|---|---|\n| Q < K | forward → |\n| Q = K | equilibrium |\n| Q > K | back ← |\n\n**NCERT example:** H₂ + I₂ ⇌ 2 HI, K = 57. [H₂] = 0.10, [I₂] = 0.20, [HI] = 0.40.\n\nQ = 0.40² ÷ (0.10 × 0.20) = 0.16 ÷ 0.02 = **8**. Below 57 → **forward**. ➡️"
+  },
+  {
+    "title": "Start, change, end",
+    "content": "Make a table with three rows. **Example:** CO + H₂O ⇌ CO₂ + H₂, K = 4.24, start 0.10 mol/L of CO and steam.\n\n| | CO | H₂O | CO₂ | H₂ |\n|---|---|---|---|---|\n| start | 0.10 | 0.10 | 0 | 0 |\n| change | −x | −x | +x | +x |\n| end | 0.10 − x | 0.10 − x | x | x |\n\nx² ÷ (0.10 − x)² = 4.24. Take the root: x ÷ (0.10 − x) = 2.06 → **x = 0.067**\n\nSo 67 % has reacted. ✅"
+  },
+  {
+    "title": "When you need the quadratic formula",
+    "content": "PCl₅ ⇌ PCl₃ + Cl₂, K = 1.8, start 3.0 mol/L.\n\nx² ÷ (3 − x) = 1.8 → x² + 1.8 x − 5.4 = 0\n\n$$x = \\frac{-1.8 + \\sqrt{1.8^2 + 21.6}}{2} = 1.59$$\n\nEnd: PCl₅ 1.41, PCl₃ 1.59, Cl₂ 1.59 mol/L.\n\nThe second solution is negative: impossible, throw it away. 🗑️\n\n**Always check:** 1.59² ÷ 1.41 = 1.79 ✅"
+  },
+  {
+    "title": "Dilute and split more",
+    "content": "Take PCl₅ again, but start with only 0.3 mol/L. Then x = 0.26: **87 %** splits instead of 53 %.\n\nOne molecule becomes two. With more space, the side with **more particles** is favoured. K is the same in both cases!\n\n**Tip for exams:** first compare Q and K. Then you know the sign of x.\n\n**In the lab:** move K over twelve powers of ten, send Q towards K, and find x by testing."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "sign-convention-mirror-formula-and-magnification-c10",
+  "title": "Sign convention, mirror formula and magnification",
+  "description": "Find the sign of each distance, move a paper until the image is sharp to find the focal length of two mirrors, and follow the magnification of a concave and a convex mirror on a graph.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 5,
+    "topic": "Sign convention, mirror formula and magnification"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sign Keeper",
+    "description": "Can use the mirror formula with the correct signs.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the sign of u, f, v and the image height",
+    "Catch sharp images and find two focal lengths",
+    "Follow the magnification on a graph",
+    "Solve five problems with the formulas"
+  ]
+}

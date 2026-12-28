@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The configuration of sulphur (Z = 16) is",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Ne] 3s² 3p⁶"
+        },
+        {
+          "label": "B",
+          "text": "[Ar] 3s² 3p⁴"
+        },
+        {
+          "label": "C",
+          "text": "[Ne] 3s² 3p⁴"
+        },
+        {
+          "label": "D",
+          "text": "[Ne] 3p⁶"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "10 + 2 + 4 = 16."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which is the real configuration of copper (Z = 29)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Ar] 3d¹⁰ 4s¹"
+        },
+        {
+          "label": "B",
+          "text": "[Ar] 3d¹¹"
+        },
+        {
+          "label": "C",
+          "text": "[Ar] 3d⁹ 4s²"
+        },
+        {
+          "label": "D",
+          "text": "[Ar] 3d⁸ 4s² 4p¹"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A full 3d subshell is extra stable."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which particles have 10 electrons?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na⁺"
+        },
+        {
+          "label": "B",
+          "text": "Cl⁻"
+        },
+        {
+          "label": "C",
+          "text": "O²⁻"
+        },
+        {
+          "label": "D",
+          "text": "Mg"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Na⁺: 11 − 1 = 10. O²⁻: 8 + 2 = 10. Cl⁻ has 18 and Mg has 12."
+    },
+    {
+      "type": "true_false",
+      "question": "When iron forms Fe²⁺, the two electrons leave from 3d.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They leave from 4s, which has the higher shell number."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Particles with the same number of electrons are called ______.",
+      "correct_answer": [
+        "isoelectronic"
+      ],
+      "marks": 1,
+      "explanation": "For example O²⁻, F⁻, Ne, Na⁺ and Mg²⁺."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which element has the configuration [Ar] 4s²?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Potassium"
+        },
+        {
+          "label": "B",
+          "text": "Zinc"
+        },
+        {
+          "label": "C",
+          "text": "Magnesium"
+        },
+        {
+          "label": "D",
+          "text": "Calcium"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "18 + 2 = 20, which is calcium."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why is 3d⁵ 4s¹ more stable than 3d⁴ 4s² for chromium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There are more exchange pairs"
+        },
+        {
+          "label": "B",
+          "text": "The electron cloud is more symmetrical"
+        },
+        {
+          "label": "C",
+          "text": "The nucleus becomes heavier"
+        },
+        {
+          "label": "D",
+          "text": "The atom has fewer electrons"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Half-filled subshells gain from symmetry and from exchange."
+    },
+    {
+      "type": "true_false",
+      "question": "Lithium, sodium and potassium all have one electron in the outer shell.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Their configurations end in 2s¹, 3s¹ and 4s¹."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many unpaired electrons does Fe³⁺ have?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "Fe³⁺ is [Ar] 3d⁵ with one electron in each d orbital."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many electrons does a chlorine atom (Z = 17) have in its outer shell?",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "[Ne] 3s² 3p⁵: 2 + 5 = 7."
+    }
+  ]
+}

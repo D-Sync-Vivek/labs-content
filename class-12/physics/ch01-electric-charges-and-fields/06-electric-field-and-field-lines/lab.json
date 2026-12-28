@@ -1,0 +1,30 @@
+{
+  "slug": "06-electric-field-and-field-lines-c12",
+  "title": "Electric field and field lines",
+  "description": "Map the field of a charged ball, see field lines with floating seeds, and aim ink drops like a printer.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 1,
+    "chapter": "Electric Charges and Fields",
+    "topicNo": 6,
+    "topic": "Electric field and electric field lines"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Field Mapper",
+    "description": "Can measure an electric field, read field lines and predict the path of a charge.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Map the field",
+    "Seeds in oil",
+    "Steer an ink drop"
+  ]
+}

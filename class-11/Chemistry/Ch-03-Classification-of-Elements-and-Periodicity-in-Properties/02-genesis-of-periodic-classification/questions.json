@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Who arranged elements in triads?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mendeleev"
+        },
+        {
+          "label": "B",
+          "text": "Döbereiner"
+        },
+        {
+          "label": "C",
+          "text": "Newlands"
+        },
+        {
+          "label": "D",
+          "text": "Moseley"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Döbereiner found groups of three similar elements in 1829."
+    },
+    {
+      "type": "single_choice",
+      "question": "Newlands’ law of octaves worked only up to",
+      "options": [
+        {
+          "label": "A",
+          "text": "iodine"
+        },
+        {
+          "label": "B",
+          "text": "iron"
+        },
+        {
+          "label": "C",
+          "text": "calcium"
+        },
+        {
+          "label": "D",
+          "text": "sodium"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "After calcium, the eighth element was no longer similar."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What did Mendeleev do in his table?",
+      "options": [
+        {
+          "label": "A",
+          "text": "He placed iodine after tellurium because of its properties"
+        },
+        {
+          "label": "B",
+          "text": "He ordered the elements by atomic number"
+        },
+        {
+          "label": "C",
+          "text": "He left gaps for unknown elements"
+        },
+        {
+          "label": "D",
+          "text": "He included the noble gases in 1869"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "He used atomic weights but gave more importance to properties. Noble gases were not known then."
+    },
+    {
+      "type": "true_false",
+      "question": "Alkali metals stand on the peaks of Meyer’s curve of atomic volumes.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Li, Na, K and Rb have the largest volume of their neighbourhood."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Mendeleev called the unknown element below silicon eka-______.",
+      "correct_answer": [
+        "silicon"
+      ],
+      "marks": 1,
+      "explanation": "It was found in 1886 and named germanium."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which set is a triad?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na, Mg, Al"
+        },
+        {
+          "label": "B",
+          "text": "F, Cl, Br"
+        },
+        {
+          "label": "C",
+          "text": "Li, Be, B"
+        },
+        {
+          "label": "D",
+          "text": "Cl, Br, I"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "(35.5 + 127) ÷ 2 = 81.25, close to 80 for bromine."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which elements did Mendeleev predict before they were found?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Germanium"
+        },
+        {
+          "label": "B",
+          "text": "Sodium"
+        },
+        {
+          "label": "C",
+          "text": "Iron"
+        },
+        {
+          "label": "D",
+          "text": "Gallium"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "He called them eka-aluminium and eka-silicon."
+    },
+    {
+      "type": "true_false",
+      "question": "Mendeleev’s periodic law was based on atomic numbers.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It was based on atomic weights. Atomic numbers came later, with Moseley."
+    },
+    {
+      "type": "short_answer",
+      "question": "Calcium has 40 and barium 137. Which atomic weight does the triad rule give for strontium?",
+      "correct_answer": [
+        "88.5"
+      ],
+      "marks": 1,
+      "explanation": "(40 + 137) ÷ 2 = 88.5. The real value is 88."
+    },
+    {
+      "type": "short_answer",
+      "question": "One mole of an element has a mass of 24 g and its density is 2 g/cm³. What is its volume in cm³?",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "24 ÷ 2 = 12."
+    }
+  ]
+}

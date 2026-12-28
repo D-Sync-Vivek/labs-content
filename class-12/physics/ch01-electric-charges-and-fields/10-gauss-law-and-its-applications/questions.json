@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A ball-shaped surface around a point charge is made twice as big. The total flux through it",
+      "options": [
+        {
+          "label": "A",
+          "text": "doubles"
+        },
+        {
+          "label": "B",
+          "text": "stays the same"
+        },
+        {
+          "label": "C",
+          "text": "becomes four times"
+        },
+        {
+          "label": "D",
+          "text": "becomes one fourth"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Flux depends only on the charge inside."
+    },
+    {
+      "type": "single_choice",
+      "question": "The field at 10 cm from a very long charged wire is 9 kN/C. At 20 cm it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "9 kN/C"
+        },
+        {
+          "label": "B",
+          "text": "2.25 kN/C"
+        },
+        {
+          "label": "C",
+          "text": "4.5 kN/C"
+        },
+        {
+          "label": "D",
+          "text": "18 kN/C"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "For a long wire E is proportional to 1/r."
+    },
+    {
+      "type": "single_choice",
+      "question": "The field near a very large charged sheet is 9 kN/C at 10 cm. At 20 cm it is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "9 kN/C"
+        },
+        {
+          "label": "B",
+          "text": "4.5 kN/C"
+        },
+        {
+          "label": "C",
+          "text": "2.25 kN/C"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "E = σ/2ε₀ does not depend on distance."
+    },
+    {
+      "type": "single_choice",
+      "question": "A hollow shell of radius 10 cm carries 20 nC on its surface. The field 5 cm from the centre is",
+      "options": [
+        {
+          "label": "A",
+          "text": "72 kN/C"
+        },
+        {
+          "label": "B",
+          "text": "18 kN/C"
+        },
+        {
+          "label": "C",
+          "text": "9 kN/C"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A surface inside the shell encloses no charge."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The flux through a closed surface depends on",
+      "options": [
+        {
+          "label": "A",
+          "text": "the total charge inside"
+        },
+        {
+          "label": "B",
+          "text": "the size of the surface"
+        },
+        {
+          "label": "C",
+          "text": "the charges outside"
+        },
+        {
+          "label": "D",
+          "text": "the medium (ε₀ for vacuum)"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Size, shape and outside charges make no difference."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Outside a charged shell of radius R, the field",
+      "options": [
+        {
+          "label": "A",
+          "text": "is zero"
+        },
+        {
+          "label": "B",
+          "text": "falls as 1/r²"
+        },
+        {
+          "label": "C",
+          "text": "is the same as for a point charge at the centre"
+        },
+        {
+          "label": "D",
+          "text": "grows with distance"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All the charge is enclosed, so it acts like a point charge at the centre."
+    },
+    {
+      "type": "true_false",
+      "question": "If the total flux through a closed surface is zero, the field must be zero everywhere on it.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A charge outside gives a field on the surface but zero total flux."
+    },
+    {
+      "type": "true_false",
+      "question": "Inside an evenly charged solid ball, the field grows in proportion to the distance from the centre.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The charge inside grows as r³ and the area as r²."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The best imaginary surface for a long straight charged wire is a ______.",
+      "correct_answer": [
+        "cylinder"
+      ],
+      "marks": 1,
+      "explanation": "The field is the same all over its curved side."
+    },
+    {
+      "type": "short_answer",
+      "question": "A closed surface has +5 nC and −5 nC inside it. What is the total flux through it?",
+      "correct_answer": [
+        "Zero"
+      ],
+      "marks": 1,
+      "explanation": "The total charge inside is zero."
+    }
+  ]
+}

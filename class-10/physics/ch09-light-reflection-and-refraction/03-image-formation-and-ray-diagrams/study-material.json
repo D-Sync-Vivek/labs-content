@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Meet the mirror",
+    "content": "A **spherical mirror** is a piece of a hollow ball. 🪞\n\n| Word | Meaning |\n|---|---|\n| Pole **P** | middle of the mirror |\n| Centre **C** | centre of the ball |\n| Focus **F** | where parallel rays meet |\n| Radius **R** | distance PC |\n| Focal length **f** | distance PF |\n\n**Concave** = curved in, like the inside of a spoon. **Convex** = bulging out.\n\nF lies half-way between P and C, so **R = 2f**."
+  },
+  {
+    "title": "Four rays you can trust",
+    "content": "You do not need all rays. **Two** are enough to find an image. ✌️\n\n1. **Parallel** to the axis → comes back **through F**\n2. **Through F** → comes back **parallel**\n3. **Through C** → comes back on the **same path**\n4. **To the pole P** → comes back with an **equal angle**\n\nRays 1 and 2 are the same path, only backwards. That is a general rule: light can always run back along its own way."
+  },
+  {
+    "title": "The concave mirror",
+    "content": "Walk towards the mirror and the image changes completely:\n\n| Object is | Image is | Size | Kind |\n|---|---|---|---|\n| very far away | at F | a point | real, inverted |\n| beyond C | between F and C | smaller | real, inverted |\n| at C | at C | same | real, inverted |\n| between C and F | beyond C | larger | real, inverted |\n| at F | very far away | very large | real, inverted |\n| between F and P | behind the mirror | larger | **virtual, upright** |\n\nTry it with a shiny steel spoon! 🥄"
+  },
+  {
+    "title": "Real or virtual?",
+    "content": "**Real image:** the rays really meet. A screen can catch it. It is upside down.\n\n**Virtual image:** the rays only *seem* to come from a point behind the mirror. Your eye sees it, but **no screen can catch it**. It is upright.\n\nA ray diagram shows this: full lines for real light, dotted lines for the part that is only thought. 👀"
+  },
+  {
+    "title": "The convex mirror",
+    "content": "It is simple, because it always does the same:\n\n- the image is **upright**\n- the image is **smaller**\n- it is **virtual**, behind the mirror, between P and F\n\nYou can come as near as you like. The image grows, but it never gets as large as you. 🚗 That is why cars use it as a side mirror."
+  },
+  {
+    "title": "Practise",
+    "content": "A concave mirror has f = 15 cm. Where is the image of a candle at 30 cm?\n\n1. C is at 2 × 15 = **30 cm**. So the candle stands at C.\n2. The image is also at C: **30 cm** in front of the mirror.\n3. It has the **same size** and is **upside down**.\n\nAnd at 10 cm? That is nearer than F: **upright, larger, behind the mirror**.\n\n**In the lab:** send a laser at the mirror in four ways, walk a candle along the bench, and try to get a large image from a convex mirror."
+  }
+]

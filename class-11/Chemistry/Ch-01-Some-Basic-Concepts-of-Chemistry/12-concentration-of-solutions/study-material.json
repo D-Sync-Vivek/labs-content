@@ -1,0 +1,26 @@
+[
+  {
+    "title": "How strong is your tea?",
+    "content": "\"Strong\" and \"weak\" are fine for tea, but not for medicine! Chemists need a number. ☕\n\n- **Solute**: what dissolves (sugar)\n- **Solvent**: what it dissolves in (water)\n- **Solution**: both together\n\n**Concentration** tells you how much solute there is."
+  },
+  {
+    "title": "Molarity",
+    "content": "The most common way:\n\n$$M = \\frac{\\text{moles of solute}}{\\text{litres of solution}}$$\n\n**Example:** 4 g of NaOH (0.1 mol) in 250 mL of solution gives 0.1 ÷ 0.25 = **0.4 mol/L**.\n\n⚠️ It is the volume of the **whole solution**, not of the water you added."
+  },
+  {
+    "title": "Making it properly",
+    "content": "1. **Weigh** the solid.\n2. **Dissolve** it in a little water.\n3. **Pour** it into a volumetric flask and add the rinsings.\n4. **Fill** to the mark and mix.\n\nA solution whose concentration is known exactly is a **standard solution**. 🧪"
+  },
+  {
+    "title": "Adding water",
+    "content": "Dilution spreads the same solute through more water, so the moles don't change:\n\n$$M_1V_1 = M_2V_2$$\n\n**Example:** 20 mL of 0.5 mol/L made up to 100 mL gives 0.5 × 20 ÷ 100 = **0.1 mol/L**.\n\n⚠️ Always add **acid to water**, never water to acid. The heat can make it spit."
+  },
+  {
+    "title": "Three more ways",
+    "content": "| Name | Meaning |\n|---|---|\n| **Mass percent** | mass of solute ÷ mass of solution × 100 |\n| **Mole fraction** | moles of solute ÷ total moles |\n| **Molality (m)** | moles of solute ÷ **kg of solvent** |\n\n20 g of salt in 180 g of water is **10%** by mass, because the solution is 200 g."
+  },
+  {
+    "title": "The one that changes",
+    "content": "Warm a solution and it expands. Its volume grows but its masses don't. 🌡️\n\nSo **molarity falls a little**, while mass percent, mole fraction and molality stay the **same**. They don't use volume.\n\n**In the lab:** match three labels, then warm a solution and watch which of the four numbers cannot keep still."
+  }
+]

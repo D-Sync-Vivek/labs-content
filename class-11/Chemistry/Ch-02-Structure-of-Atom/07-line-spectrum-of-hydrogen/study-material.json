@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A barcode made of light",
+    "content": "Pass white light through a prism and you get every colour, with no gaps. That is a **continuous spectrum**. 🌈\n\nNow do the same with the light of a glowing gas. You see only a few thin, bright **lines** on black. That is a **line spectrum**.\n\nEvery element has its own set of lines. It works like a barcode: read the lines and you know the element."
+  },
+  {
+    "title": "Bright lines and dark lines",
+    "content": "| | Emission | Absorption |\n|---|---|---|\n| How | the gas itself glows | white light passes through the gas |\n| You see | bright lines on black | dark lines on colour |\n| Electrons | fall down | jump up |\n\nThe dark lines are at **exactly** the same wavelengths as the bright ones. A gas takes in what it can give out.\n\n☀️ In 1868 astronomers saw a yellow line in sunlight that fitted no known element. They named the new element **helium**, after *helios*, the Sun."
+  },
+  {
+    "title": "Four numbers and a schoolteacher",
+    "content": "Hydrogen shows four visible lines: **656, 486, 434 and 410 nm**.\n\nIn 1885 Johann Balmer, a teacher in Switzerland, found that they all fit one formula. Johannes Rydberg then made it work for every line of hydrogen:\n\n$$\\bar{\\nu} = 109{,}677\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)\\ \\text{cm}^{-1}$$\n\nHere $n_2$ is where the electron starts and $n_1$ is where it lands."
+  },
+  {
+    "title": "Five families",
+    "content": "| Series | n₁ | n₂ | Region |\n|---|---|---|---|\n| Lyman | 1 | 2, 3, … | ultraviolet |\n| Balmer | 2 | 3, 4, … | visible |\n| Paschen | 3 | 4, 5, … | infrared |\n| Brackett | 4 | 5, 6, … | infrared |\n| Pfund | 5 | 6, 7, … | infrared |\n\n**Memory line:** \"**L**ittle **B**oys **P**lay **B**asketball **P**roperly\". 🏀"
+  },
+  {
+    "title": "Work it out: the red line",
+    "content": "For the jump $3 \\rightarrow 2$:\n\n$$\\bar{\\nu} = 109{,}677\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = 15{,}233\\ \\text{cm}^{-1}$$\n\n$$\\lambda = \\frac{1}{15{,}233\\ \\text{cm}^{-1}} = 6.565 \\times 10^{-5}\\ \\text{cm} = 656\\ \\text{nm}$$\n\n**How many lines?** If many atoms start at level $n$ and fall in all possible ways to the ground state, you can get $\\dfrac{n(n-1)}{2}$ different lines. For $n = 4$ that is **6**."
+  },
+  {
+    "title": "Why lines at all?",
+    "content": "If an electron could have any energy, a gas would give out every colour. Lines mean that only **certain** energies are allowed. Each line is one jump between two levels:\n\n$$\\Delta E = h\\nu = \\frac{hc}{\\lambda}$$\n\nSo a line spectrum is direct evidence that energy in an atom is **quantised**.\n\n**In the lab:** go through the lines of one series, number after number. Predict what will happen to the gaps between them."
+  }
+]

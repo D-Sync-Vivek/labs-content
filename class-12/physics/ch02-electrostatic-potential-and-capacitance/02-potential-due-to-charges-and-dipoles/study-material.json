@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Easier than arrows",
+    "content": "Adding electric fields is hard work. They are arrows, so you need angles.\n\nPotential is just a **number**, with a plus or a minus sign. To get the total, **add the numbers**. That is why physicists love it! 😍"
+  },
+  {
+    "title": "One point charge",
+    "content": "$$V = \\frac{kQ}{r}$$\n\n- Near a **positive** charge: $V$ is positive, a hill.\n- Near a **negative** charge: $V$ is negative, a well.\n- Same distance in any direction: same $V$.\n\n**Example:** 20 nC, 10 cm away.\n\n$$V = \\frac{9 \\times 10^9 \\times 20 \\times 10^{-9}}{0.10} = 1800\\ V$$"
+  },
+  {
+    "title": "Do not mix them up",
+    "content": "| | Field $E$ | Potential $V$ |\n|---|---|---|\n| Formula (point charge) | $kQ/r^2$ | $kQ/r$ |\n| Kind | Arrow (vector) | Number (scalar) |\n| Twice as far | One fourth | **Half** |\n| Unit | N/C or V/m | V |\n\nHalf the distance? $V$ doubles, but $E$ becomes four times bigger."
+  },
+  {
+    "title": "The dipole surprise",
+    "content": "Take $+q$ and $-q$ close together. Stand anywhere on the line through the middle, at right angles to the dipole. You are equally far from both, so\n\n$$V = +\\frac{kq}{r} - \\frac{kq}{r} = 0$$\n\nZero volts! But the **field is not zero** there. A positive charge placed on that line still feels a push.\n\nFar away, at an angle $\\theta$ from $\\vec p$:\n\n$$V = \\frac{kp\\cos\\theta}{r^2}$$"
+  },
+  {
+    "title": "Many charges",
+    "content": "Just add:\n\n$$V = k\\left(\\frac{q_1}{r_1} + \\frac{q_2}{r_2} + \\frac{q_3}{r_3} + \\dots\\right)$$\n\n**Example:** Four corners of a square carry $+2$, $-1$, $+2$ and $-3$ nC. Each is 10 cm from the centre. The sum of the charges is 0, and all distances are equal, so $V = 0$ at the centre. Done in one line!"
+  },
+  {
+    "title": "Two traps",
+    "content": "**Trap 1:** \"$V = 0$, so $E = 0$.\" Wrong! Think of the dipole.\n\n**Trap 2:** \"$E = 0$, so $V = 0$.\" Wrong too! Midway between two equal positive charges the field is zero, but the potential is high. It is a flat spot on a ridge.\n\nThe field is the **slope** of the landscape. The potential is its **height**.\n\n**In the lab:** use two positive charges to make a place where the marble does not know where to go."
+  }
+]

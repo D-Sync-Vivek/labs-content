@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two ways to move energy",
+    "content": "Energy can enter or leave a system in two ways:\n\n- **Heat (q)**: because of a temperature difference. 🔥\n- **Work (w)**: because something is pushed or moved. 💪\n\nThe energy inside the system is the **internal energy U**.\n\n| Sign | Meaning |\n|---|---|\n| q plus | heat goes into the system |\n| q minus | heat goes out |\n| w plus | work is done **on** the system |\n| w minus | the system does work |\n\nRule: **into the system is plus**."
+  },
+  {
+    "title": "Work of a piston",
+    "content": "A gas pushes a piston against an outside pressure p. The volume changes by ΔV.\n\n$$w = -p_{ext}\\,\\Delta V$$\n\n**Example:** a gas expands from 20 L to 30 L against 2 bar.\n\nw = −2 × 10 = −20 bar L. With 1 bar L = 100 J this is **−2 kJ**. The gas gave energy away.\n\nIf you compress it from 20 L to 10 L at 2 bar, w = **+2 kJ**.\n\nOn a graph of p and V, the work is the **area** under the line."
+  },
+  {
+    "title": "Pushing against nothing",
+    "content": "A gas expands into a **vacuum**. How much work does it do?\n\nThe outside pressure is zero, so w = −0 × ΔV = **0**. 😮\n\nThis is **free expansion**. The gas gets much bigger, but it has nothing to push. No work!\n\nRemember: for the work we always use the **outside** pressure, not the pressure of the gas."
+  },
+  {
+    "title": "Slowly gives more",
+    "content": "One mole of gas expands from 10 L to 40 L at 25 °C.\n\n| Way | Work given |\n|---|---|\n| all weight away at once | 1.86 kJ |\n| in 2 steps | 2.4 kJ |\n| in 4 steps | 2.8 kJ |\n| grain by grain | **3.44 kJ** |\n\nIn the last way, inside and outside pressure are always almost equal. This is a **reversible** process, and it gives the **maximum work**:\n\n$$w = -2.303\\,nRT \\log\\frac{V_2}{V_1}$$"
+  },
+  {
+    "title": "Heat and temperature",
+    "content": "Heat is **energy** in joule. Temperature tells how hot something is. They are not the same!\n\n$$q = m \\times c \\times \\Delta T$$\n\nc is the **specific heat capacity**: the heat for 1 g and 1 °C.\n\n| Substance | c in J/(g °C) | 6 kJ warm 200 g by |\n|---|---|---|\n| Water | 4.18 | 7 °C |\n| Sand | 0.83 | 36 °C |\n| Copper | 0.385 | 78 °C |\n\nWater has a very high value. That is why the sea stays cool when the sand burns your feet. 🏖️"
+  },
+  {
+    "title": "Heat capacity of gases",
+    "content": "A gas can be heated in two ways.\n\n- At **constant volume**: all heat goes into U. Molar heat capacity C_V.\n- At **constant pressure**: the gas also does work. It needs more heat: C_P.\n\nFor one mole of an ideal gas:\n\n$$C_P - C_V = R = 8.314\\ \\text{J/(K mol)}$$\n\n**Example helium:** C_V = 12.5, C_P = 20.8 J/(K mol).\n\n**In the lab:** push a piston and watch the area, take weights away in steps, and give the same heat to four substances."
+  }
+]

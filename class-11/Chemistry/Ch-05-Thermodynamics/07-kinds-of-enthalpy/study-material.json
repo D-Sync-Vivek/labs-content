@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Enthalpy of reaction",
+    "content": "The **reaction enthalpy** ΔᵣH is the heat of a reaction as it is written, at constant pressure.\n\n$$\\Delta_r H = \\sum H(\\text{products}) - \\sum H(\\text{reactants})$$\n\nTo compare values, we use the **standard state**: pure substances at 1 bar, usually at 298 K. The sign for it is a small circle: ΔH°.\n\nIf you write the equation twice as large, ΔᵣH is twice as large too."
+  },
+  {
+    "title": "Formation and combustion",
+    "content": "**Enthalpy of formation ΔfH°**: the heat when **1 mol of a compound** forms **from its elements**. For elements in their normal state it is **zero**.\n\n**Enthalpy of combustion ΔcH°**: the heat when **1 mol of a substance burns** completely. It is always negative. 🔥\n\n| Substance | ΔfH° in kJ/mol |\n|---|---|\n| O₂, N₂, H₂, graphite | 0 |\n| H₂O(l) | −285.8 |\n| CO₂ | −393.5 |\n| CH₄ | −74.8 |\n| CaCO₃ | −1206.9 |"
+  },
+  {
+    "title": "Use the table",
+    "content": "With formation enthalpies you can calculate **any** reaction:\n\nΔᵣH = sum(products) − sum(reactants)\n\n**Example:** CH₄ + 2 O₂ → CO₂ + 2 H₂O\n\n- Products: −393.5 + 2 × (−285.8) = −965.1\n- Reactants: −74.8 + 0 = −74.8\n- ΔᵣH = −965.1 − (−74.8) = **−890.3 kJ** ✔️\n\nDo not forget to multiply by the numbers in the equation!"
+  },
+  {
+    "title": "Atomisation and bond enthalpy",
+    "content": "**Enthalpy of atomisation**: all bonds of 1 mol are broken, only gas atoms are left.\n\nCH₄ → C + 4 H, ΔaH = +1665 kJ/mol. Four equal bonds, so the average C–H bond is 1665 ÷ 4 = **416 kJ/mol**.\n\nBreaking **costs** energy, making **pays**. For gases:\n\nΔᵣH = bonds broken − bonds made\n\n**Example:** H₂ + Cl₂ → 2 HCl: 436 + 242 − 2 × 431 = **−184 kJ** 💥"
+  },
+  {
+    "title": "Enthalpy of solution",
+    "content": "When a salt dissolves, two things happen:\n\n1. The crystal breaks: **lattice enthalpy**, plus.\n2. Water surrounds the ions: **hydration enthalpy**, minus. 💧\n\n| Salt | Lattice | Hydration | ΔsolH in kJ/mol |\n|---|---|---|---|\n| NaCl | +788 | −784 | **+4** |\n| KCl | +717 | −700 | **+17** |\n| LiCl | +853 | −890 | **−37** |\n| NaOH | +887 | −932 | **−45** |\n\nTwo very large numbers, one small rest!"
+  },
+  {
+    "title": "Safety and a surprise",
+    "content": "NaOH gives much heat in water. Always add it slowly **to water**, never water to it. The same rule holds for concentrated acids. ⚠️\n\nSurprise: NaCl and KCl take heat, but they still dissolve easily. So \"gives heat\" is **not** the reason why things happen. More about this in the next topics.\n\n**In the lab:** compare how deep both sides of a reaction lie, count broken and made bonds, and predict if a salt makes water warm or cold."
+  }
+]

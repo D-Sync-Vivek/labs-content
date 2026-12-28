@@ -1,0 +1,30 @@
+{
+  "slug": "hydrogen-bonding-c11",
+  "title": "Hydrogen bonding",
+  "description": "Compare the boiling points of hydrogen compounds, follow the density of water and ice, and find out how hydrogen bonds separate equal formulas.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 12,
+    "topic": "Hydrogen bonding"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Ice Explorer",
+    "description": "Can explain how hydrogen bonds change boiling points and make ice float.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict and measure boiling points in four groups",
+    "Follow the density of water from 90 to −20 °C",
+    "Heat pairs of liquids with the same formula",
+    "Solve five problems about hydrogen bonds"
+  ]
+}

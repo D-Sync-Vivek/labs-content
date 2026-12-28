@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which mirror is used as a rear-view mirror?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Convex"
+        },
+        {
+          "label": "B",
+          "text": "Plane only"
+        },
+        {
+          "label": "C",
+          "text": "Any mirror with f = 0"
+        },
+        {
+          "label": "D",
+          "text": "Concave"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It gives an upright image and a wide view."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where is the lamp in a headlight with a concave mirror?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At the focus"
+        },
+        {
+          "label": "B",
+          "text": "Behind the mirror"
+        },
+        {
+          "label": "C",
+          "text": "At the pole"
+        },
+        {
+          "label": "D",
+          "text": "At the centre of curvature"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Light from F leaves parallel."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a dentist use a concave mirror?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It shows more teeth"
+        },
+        {
+          "label": "B",
+          "text": "It makes the tooth cold"
+        },
+        {
+          "label": "C",
+          "text": "It shows the tooth larger"
+        },
+        {
+          "label": "D",
+          "text": "It gives an inverted image"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The tooth is nearer than F, so the image is upright and enlarged."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where are concave mirrors used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Side mirror of a car"
+        },
+        {
+          "label": "B",
+          "text": "Torch"
+        },
+        {
+          "label": "C",
+          "text": "Solar furnace"
+        },
+        {
+          "label": "D",
+          "text": "Mirror at a blind road corner"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They collect light or make a parallel beam."
+    },
+    {
+      "type": "true_false",
+      "question": "Cars look nearer in a convex mirror than they really are.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They look smaller, so they seem further away."
+    },
+    {
+      "type": "true_false",
+      "question": "A plane mirror shows you in your true size.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The magnification is 1."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In a solar cooker the pot is placed at the ______ of the mirror.",
+      "correct_answer": [
+        "focus"
+      ],
+      "marks": 1,
+      "explanation": "Parallel sunlight meets there."
+    },
+    {
+      "type": "short_answer",
+      "question": "A solar cooker has a mirror with R = 120 cm. How far from the mirror, in cm, must the pot be?",
+      "correct_answer": [
+        "60"
+      ],
+      "marks": 1,
+      "explanation": "f = R/2 = 60 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "A shaving mirror has f = 40 cm. Is a face at 60 cm seen upright? Answer yes or no.",
+      "correct_answer": [
+        "no"
+      ],
+      "marks": 1,
+      "explanation": "Beyond F the image is inverted."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for the image in the side mirror of a motorcycle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is real"
+        },
+        {
+          "label": "B",
+          "text": "It is larger than the object"
+        },
+        {
+          "label": "C",
+          "text": "It is upright"
+        },
+        {
+          "label": "D",
+          "text": "It is smaller than the object"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A convex mirror always gives a virtual, upright, smaller image."
+    }
+  ]
+}

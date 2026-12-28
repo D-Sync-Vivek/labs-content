@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is equal at chemical equilibrium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The masses"
+        },
+        {
+          "label": "B",
+          "text": "The amounts of all substances"
+        },
+        {
+          "label": "C",
+          "text": "The rates of both directions"
+        },
+        {
+          "label": "D",
+          "text": "The colours"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Rates, not amounts."
+    },
+    {
+      "type": "single_choice",
+      "question": "You start with pure HI. What happens in the hot flask?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nothing"
+        },
+        {
+          "label": "B",
+          "text": "Some HI splits and purple I₂ appears"
+        },
+        {
+          "label": "C",
+          "text": "The gas turns green"
+        },
+        {
+          "label": "D",
+          "text": "All HI splits"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The equilibrium is reached from the other side."
+    },
+    {
+      "type": "single_choice",
+      "question": "D₂ is put into an ammonia mixture at equilibrium. Why do you find D in the ammonia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ammonia dissolves D₂"
+        },
+        {
+          "label": "B",
+          "text": "Both reactions still run"
+        },
+        {
+          "label": "C",
+          "text": "The equilibrium was wrong"
+        },
+        {
+          "label": "D",
+          "text": "D₂ is heavier"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Atoms are exchanged all the time."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true at equilibrium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both reactions run"
+        },
+        {
+          "label": "B",
+          "text": "The concentrations are constant"
+        },
+        {
+          "label": "C",
+          "text": "All concentrations are equal"
+        },
+        {
+          "label": "D",
+          "text": "The forward reaction has stopped"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It is dynamic."
+    },
+    {
+      "type": "true_false",
+      "question": "You reach the same equilibrium from reactants and from products.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "If the atoms and the temperature are the same."
+    },
+    {
+      "type": "true_false",
+      "question": "At equilibrium the rate of the forward reaction is zero.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is equal to the backward rate."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A catalyst does not change the equilibrium, it is only reached ______.",
+      "correct_answer": [
+        "faster"
+      ],
+      "marks": 1,
+      "explanation": "Both directions get faster."
+    },
+    {
+      "type": "short_answer",
+      "question": "Two tanks hold 9 L. The left cup takes 20 %, the right cup 10 %. How many litres are on the right at the end?",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "Right ÷ left = 20 ÷ 10 = 2, so 6 L and 3 L."
+    },
+    {
+      "type": "short_answer",
+      "question": "At equilibrium the forward rate is 4 units. What is the backward rate?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "Both are equal."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens on the way to equilibrium if you start with reactants only?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The backward rate grows"
+        },
+        {
+          "label": "B",
+          "text": "The backward rate stays zero"
+        },
+        {
+          "label": "C",
+          "text": "The forward rate grows"
+        },
+        {
+          "label": "D",
+          "text": "The forward rate falls"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Reactants get less, products get more."
+    }
+  ]
+}

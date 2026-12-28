@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the IUPAC name of the element with atomic number 120?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ununbium"
+        },
+        {
+          "label": "B",
+          "text": "Unbinilium"
+        },
+        {
+          "label": "C",
+          "text": "Unbiunium"
+        },
+        {
+          "label": "D",
+          "text": "Unnilbium"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "1 un, 2 bi, 0 nil, and then ium."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which root stands for the digit 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "nil"
+        },
+        {
+          "label": "B",
+          "text": "enn"
+        },
+        {
+          "label": "C",
+          "text": "un"
+        },
+        {
+          "label": "D",
+          "text": "oct"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Nil means nothing. Enn stands for 9."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which names belong to the element with atomic number 109?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Meitnerium"
+        },
+        {
+          "label": "B",
+          "text": "Mendelevium"
+        },
+        {
+          "label": "C",
+          "text": "Ununennium"
+        },
+        {
+          "label": "D",
+          "text": "Unnilennium"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Unnilennium was the temporary name. Ununennium is 119."
+    },
+    {
+      "type": "true_false",
+      "question": "The temporary symbol of an element above 100 has three letters.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "One letter for each digit, for example Uuq for 114."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The temporary symbol of element 118 was ______.",
+      "correct_answer": [
+        "Uuo"
+      ],
+      "marks": 1,
+      "explanation": "Un, un, oct: Ununoctium. Its permanent symbol is Og."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the atomic number of unnilhexium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "66"
+        },
+        {
+          "label": "B",
+          "text": "106"
+        },
+        {
+          "label": "C",
+          "text": "160"
+        },
+        {
+          "label": "D",
+          "text": "116"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "un 1, nil 0, hex 6. It is seaborgium today."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which elements are named after a scientist?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nihonium"
+        },
+        {
+          "label": "B",
+          "text": "Meitnerium"
+        },
+        {
+          "label": "C",
+          "text": "Bohrium"
+        },
+        {
+          "label": "D",
+          "text": "Darmstadtium"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Nihon means Japan, and Darmstadt is a German city."
+    },
+    {
+      "type": "true_false",
+      "question": "The permanent name of a new element is approved by IUPAC.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The discoverers propose it, and IUPAC approves it."
+    },
+    {
+      "type": "short_answer",
+      "question": "A calcium nucleus (Z = 20) fuses with a curium nucleus (Z = 96). What is the atomic number of the product?",
+      "correct_answer": [
+        "116"
+      ],
+      "marks": 1,
+      "explanation": "20 + 96 = 116, livermorium."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which atomic number has the element ununtrium?",
+      "correct_answer": [
+        "113"
+      ],
+      "marks": 1,
+      "explanation": "un 1, un 1, tri 3. It is nihonium today."
+    }
+  ]
+}

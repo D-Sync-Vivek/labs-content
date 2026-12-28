@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "According to Dalton, what happens to atoms in a chemical reaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are created"
+        },
+        {
+          "label": "B",
+          "text": "They change into other elements"
+        },
+        {
+          "label": "C",
+          "text": "They are rearranged"
+        },
+        {
+          "label": "D",
+          "text": "They are destroyed"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Atoms only change partners."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dalton’s theory explains the conservation of mass because",
+      "options": [
+        {
+          "label": "A",
+          "text": "all atoms have the same mass"
+        },
+        {
+          "label": "B",
+          "text": "gases have no mass"
+        },
+        {
+          "label": "C",
+          "text": "atoms get lighter when joined"
+        },
+        {
+          "label": "D",
+          "text": "no atoms are lost or gained"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The same atoms are present before and after the reaction."
+    },
+    {
+      "type": "single_choice",
+      "question": "12 g of carbon joins with 16 g of oxygen in CO. How much oxygen joins it in CO₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "24 g"
+        },
+        {
+          "label": "B",
+          "text": "16 g"
+        },
+        {
+          "label": "C",
+          "text": "32 g"
+        },
+        {
+          "label": "D",
+          "text": "8 g"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "There are twice as many oxygen atoms for each carbon atom."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which discovery showed that atoms of one element are not all identical?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Molecules"
+        },
+        {
+          "label": "B",
+          "text": "Crystals"
+        },
+        {
+          "label": "C",
+          "text": "Isotopes"
+        },
+        {
+          "label": "D",
+          "text": "Alloys"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Isotopes are atoms of one element with different masses."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of Dalton’s ideas have been corrected?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All atoms of an element have the same mass"
+        },
+        {
+          "label": "B",
+          "text": "Reactions rearrange atoms"
+        },
+        {
+          "label": "C",
+          "text": "Matter is made of atoms"
+        },
+        {
+          "label": "D",
+          "text": "Atoms cannot be divided"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Atoms contain smaller particles, and isotopes exist."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs show the law of multiple proportions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CO and CO₂"
+        },
+        {
+          "label": "B",
+          "text": "O₂ and N₂"
+        },
+        {
+          "label": "C",
+          "text": "H₂O and H₂O₂"
+        },
+        {
+          "label": "D",
+          "text": "NaCl and KCl"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Each pair must be two compounds of the same two elements."
+    },
+    {
+      "type": "true_false",
+      "question": "A compound can contain half an atom of an element in each molecule.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Atoms join in whole numbers."
+    },
+    {
+      "type": "true_false",
+      "question": "Dalton published his atomic theory in 1808.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It appeared in his book A New System of Chemical Philosophy."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In a compound, atoms combine in fixed, simple ______-number ratios.",
+      "correct_answer": [
+        "whole"
+      ],
+      "marks": 1,
+      "explanation": "For example, 2 : 1 in water."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many oxygen atoms are in 3 molecules of CO₂? (number)",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "Each molecule has 2, and 3 × 2 = 6."
+    }
+  ]
+}

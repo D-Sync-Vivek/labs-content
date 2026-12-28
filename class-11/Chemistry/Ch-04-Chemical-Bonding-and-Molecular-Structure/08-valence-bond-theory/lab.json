@@ -1,0 +1,30 @@
+{
+  "slug": "valence-bond-theory-c11",
+  "title": "Valence bond theory",
+  "description": "Move orbitals together with equal and opposite signs, turn the ends of single and double bonds, and count σ and π bonds in seven molecules.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 8,
+    "topic": "Valence bond theory"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Overlap Explorer",
+    "description": "Can tell σ bonds from π bonds and count them in a molecule.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Overlap orbitals with equal and opposite signs",
+    "Twist a single and a double bond",
+    "Count σ and π bonds in seven molecules",
+    "Solve five problems about overlap"
+  ]
+}

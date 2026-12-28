@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What type is 2 H₂O₂ → 2 H₂O + O₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Disproportionation"
+        },
+        {
+          "label": "B",
+          "text": "No redox reaction"
+        },
+        {
+          "label": "C",
+          "text": "Combination"
+        },
+        {
+          "label": "D",
+          "text": "Metal displacement"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "O goes from −1 to −2 and to 0."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which decomposition is not a redox reaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 H₂O → 2 H₂ + O₂"
+        },
+        {
+          "label": "B",
+          "text": "2 NaH → 2 Na + H₂"
+        },
+        {
+          "label": "C",
+          "text": "CaCO₃ → CaO + CO₂"
+        },
+        {
+          "label": "D",
+          "text": "2 KClO₃ → 2 KCl + 3 O₂"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "No oxidation number changes."
+    },
+    {
+      "type": "single_choice",
+      "question": "Bromine water is shaken with KI and hexane. Which colour has the hexane?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Violet"
+        },
+        {
+          "label": "B",
+          "text": "Green"
+        },
+        {
+          "label": "C",
+          "text": "Orange"
+        },
+        {
+          "label": "D",
+          "text": "No colour"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Bromine sets iodine free."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which metals give hydrogen with dilute HCl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iron"
+        },
+        {
+          "label": "B",
+          "text": "Magnesium"
+        },
+        {
+          "label": "C",
+          "text": "Silver"
+        },
+        {
+          "label": "D",
+          "text": "Copper"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "They stand above hydrogen."
+    },
+    {
+      "type": "true_false",
+      "question": "Iodine can set bromine free from KBr.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Iodine is weaker than bromine."
+    },
+    {
+      "type": "true_false",
+      "question": "ClO₄⁻ cannot disproportionate.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Chlorine is already at +7 and cannot go up."
+    },
+    {
+      "type": "fill_blank",
+      "question": "V₂O₅ + 5 Ca → 2 V + 5 CaO is a metal ______ reaction.",
+      "correct_answer": [
+        "displacement"
+      ],
+      "marks": 1,
+      "explanation": "Calcium takes the place of vanadium."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many mmol of H₂ do 20 mmol of sodium give with water?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "2 Na give 1 H₂."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the oxidation number of Cl in NaClO?",
+      "correct_answer": [
+        "1"
+      ],
+      "marks": 1,
+      "explanation": "+1 + x − 2 = 0."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for Cl₂ + 2 NaOH → NaCl + NaClO + H₂O?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen is reduced"
+        },
+        {
+          "label": "B",
+          "text": "Chlorine is oxidised"
+        },
+        {
+          "label": "C",
+          "text": "Chlorine is reduced"
+        },
+        {
+          "label": "D",
+          "text": "Sodium is oxidised"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Chlorine goes to +1 and to −1."
+    }
+  ]
+}

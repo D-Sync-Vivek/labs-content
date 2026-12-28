@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Nothing happens? Look closer!",
+    "content": "A closed bottle of water stands on the table. The level never changes. Is it asleep? 💤\n\nNo! Every second billions of molecules **leave** the water, and billions **come back**. Both rates are equal. This is called **equilibrium**.\n\n- The amounts stay constant\n- The molecules never stop\n\nIt is a **dynamic** equilibrium: \"dynamic\" means moving."
+  },
+  {
+    "title": "Liquid and vapour",
+    "content": "In a closed bottle the vapour gets thicker until the return rate is equal to the leave rate. The pressure is then the **vapour pressure**.\n\n| Liquid at 25 °C | Vapour pressure |\n|---|---|\n| Water | 3.2 kPa |\n| Alcohol | 7.8 kPa |\n| Acetone | 31 kPa |\n\nAcetone has weak forces between its molecules, so many of them escape. That is why nail polish remover smells so strong. 💅\n\nIn an **open** cup the vapour flies away: no equilibrium, the cup dries."
+  },
+  {
+    "title": "Ice and water",
+    "content": "Put ice into water and wait. The thermometer shows **0 °C** as long as both are there.\n\n- Warmer room: ice melts, still 0 °C 🧊\n- Colder room: water freezes, still 0 °C\n- Exactly 0 °C outside: nothing changes\n\nAt 0 °C and 1 bar: **melting rate = freezing rate**. The amounts can be different, 20 g ice with 80 g water is just as good as 50 and 50."
+  },
+  {
+    "title": "Gas in water: Henry",
+    "content": "A soda bottle hides a lot of CO₂. **Henry's law**: the dissolved gas is proportional to its pressure.\n\n| CO₂ pressure at 25 °C | Dissolved per litre |\n|---|---|\n| 1 bar | 1.5 g |\n| 2 bar | 2.9 g |\n| 4 bar | 5.9 g |\n\nYou open the bottle → the pressure is gone → the gas must leave. Pssshhh! 🥤\n\n**Cold** water holds more gas. So fish have less oxygen in a warm pond."
+  },
+  {
+    "title": "Calculate: soda",
+    "content": "**Question:** 1.5 g of CO₂ dissolve in 1 L at 1 bar. How much dissolves at 3 bar?\n\nThree times the pressure → three times the gas: 3 × 1.5 = **4.5 g**\n\n**In moles:** 4.5 ÷ 44 = 0.10 mol\n\n**As a gas at 25 °C:** 0.10 × 24.5 = about **2.5 litres** from one litre of soda!\n\nNow you know why you burp. 😄"
+  },
+  {
+    "title": "What all have in common",
+    "content": "| Equilibrium | What stays constant |\n|---|---|\n| Solid ⇌ liquid | melting point |\n| Liquid ⇌ vapour | vapour pressure |\n| Solid ⇌ solution | solubility |\n| Gas ⇌ solution | gas ÷ pressure |\n\nRules for all:\n\n1. Only in a **closed system**\n2. At a **given temperature**\n3. Both directions run **equally fast**\n4. Nothing you can measure changes any more\n\n**In the lab:** close and open a bottle, watch ice water for an hour, and measure how much gas is hidden in soda."
+  }
+]

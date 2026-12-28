@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Capacitors of 2 µF, 3 µF and 6 µF are joined in series. The total is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 µF"
+        },
+        {
+          "label": "B",
+          "text": "11 µF"
+        },
+        {
+          "label": "C",
+          "text": "3.7 µF"
+        },
+        {
+          "label": "D",
+          "text": "36 µF"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "1/2 + 1/3 + 1/6 = 1, so C = 1 µF."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two 6 µF capacitors in series are joined in parallel with a third 6 µF. The total is",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 µF"
+        },
+        {
+          "label": "B",
+          "text": "18 µF"
+        },
+        {
+          "label": "C",
+          "text": "9 µF"
+        },
+        {
+          "label": "D",
+          "text": "2 µF"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The series pair is 3 µF, and 3 + 6 = 9 µF."
+    },
+    {
+      "type": "single_choice",
+      "question": "2 µF and 4 µF are in series across 12 V. The voltage on the 2 µF capacitor is",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 V"
+        },
+        {
+          "label": "B",
+          "text": "6 V"
+        },
+        {
+          "label": "C",
+          "text": "12 V"
+        },
+        {
+          "label": "D",
+          "text": "8 V"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "C = 4/3 µF, Q = 16 µC, so V = 16 ÷ 2 = 8 V. The smaller one gets more volts."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charged 4 µF capacitor at 12 V is joined to an empty 8 µF capacitor. The common voltage is",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 V"
+        },
+        {
+          "label": "B",
+          "text": "4 V"
+        },
+        {
+          "label": "C",
+          "text": "3 V"
+        },
+        {
+          "label": "D",
+          "text": "8 V"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "V = 48 µC ÷ 12 µF = 4 V."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for capacitors in series on a battery?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each has the same charge"
+        },
+        {
+          "label": "B",
+          "text": "Each has the same voltage"
+        },
+        {
+          "label": "C",
+          "text": "The total is larger than the largest"
+        },
+        {
+          "label": "D",
+          "text": "The voltages add up to the battery voltage"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Charge is the same on each, and the voltages add up."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for capacitors in parallel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each has the same charge, whatever its size"
+        },
+        {
+          "label": "B",
+          "text": "Each has the same voltage"
+        },
+        {
+          "label": "C",
+          "text": "The capacitances add"
+        },
+        {
+          "label": "D",
+          "text": "The total is smaller than the smallest"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They share one voltage, and the charges and capacitances add."
+    },
+    {
+      "type": "true_false",
+      "question": "Adding one more capacitor in series makes the total capacitance larger.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "In series the total always becomes smaller."
+    },
+    {
+      "type": "true_false",
+      "question": "When a charged capacitor is joined to an empty one, some energy is lost even if the wire is very good.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The loss does not depend on the resistance of the wire."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Three 6 µF capacitors in parallel give a total of ______ µF.",
+      "correct_answer": [
+        "18"
+      ],
+      "marks": 1,
+      "explanation": "6 + 6 + 6 = 18."
+    },
+    {
+      "type": "short_answer",
+      "question": "You have three 6 µF capacitors. How would you join them to get 2 µF?",
+      "correct_answer": [
+        "All three in series"
+      ],
+      "marks": 1,
+      "explanation": "1/C = 3/6, so C = 2 µF."
+    }
+  ]
+}

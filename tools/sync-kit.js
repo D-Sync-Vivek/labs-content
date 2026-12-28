@@ -58,6 +58,10 @@ function badgePage(meta) {
 let n = 0;
 for (const lab of labs(ROOT)) {
   const meta = JSON.parse(fs.readFileSync(path.join(lab, "lab.json"), "utf8"));
+  if (meta.simulation?.framework === "lab3d") {
+    console.log("kept LAB3D runtime", path.relative(ROOT, lab));
+    continue;
+  }
   for (const f of ["css/style.css", "js/common.js", "js/main.js"]) copy(path.join(KIT, "simulation", f), path.join(lab, "simulation", f));
   for (const f of ["three.min.js", "three.LICENSE.txt", "badge-engine.js"]) copy(path.join(KIT, "badge/js", f), path.join(lab, "badge/js", f));
   const badgeJs = path.join(lab, "badge/js/badge.js");

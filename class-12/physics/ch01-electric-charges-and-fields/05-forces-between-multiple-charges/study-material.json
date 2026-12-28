@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two friends, one push",
+    "content": "Two friends push a table, one to the east and one to the north. Which way does it go? **North-east**, of course. 🧭\n\nForces from charges add in just the same way. To find the total force on a charge, add the **arrows**, not just the numbers."
+  },
+  {
+    "title": "Everyone minds their own business",
+    "content": "Put many charges around one test charge. Each one pushes or pulls it **as if the others were not there**.\n\nThis is the **principle of superposition**:\n\n$$\\vec F = \\vec F_1 + \\vec F_2 + \\vec F_3 + \\dots$$\n\nSo even a crowd of charges needs only Coulomb’s law, used again and again."
+  },
+  {
+    "title": "Adding two arrows",
+    "content": "For forces $F_1$ and $F_2$ with angle $\\theta$ between them:\n\n$$F = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\theta}$$\n\n| Angle | Total for two equal forces F |\n|---|---|\n| 0° | 2F |\n| 60° | 1.73F |\n| 90° | 1.41F |\n| 120° | F |\n| 180° | 0 |\n\n**Example:** 360 µN and 360 µN at 90° give $360\\sqrt2 = 509$ µN, at 45°."
+  },
+  {
+    "title": "The spot with no force",
+    "content": "Put a bead on the line between two like charges. One pushes it right, the other pushes it left. Somewhere they **cancel**.\n\n**Example:** $+10$ nC and $+40$ nC are 30 cm apart. Let the spot be $x$ from the 10 nC charge.\n\n$$\\frac{10}{x^2} = \\frac{40}{(30-x)^2} \\Rightarrow \\frac{30-x}{x} = 2 \\Rightarrow x = 10\\ cm$$\n\nThe spot is always nearer to the **smaller** charge. For unlike charges, look **outside** the pair."
+  },
+  {
+    "title": "Let symmetry do the work",
+    "content": "Six equal charges sit at the corners of a hexagon. What is the force on a charge in the centre?\n\nNo sums needed! Each push is cancelled by the one from the opposite corner. The answer is **zero**.\n\nNow remove one charge. The other five must give exactly what the missing one would have cancelled. So the force equals **one push**, and points **towards the gap**. Beautiful, isn’t it?"
+  },
+  {
+    "title": "Three charges in a triangle",
+    "content": "Three equal charges $q$ sit at the corners of a triangle of side $l$. Each one feels two pushes at 60° to each other:\n\n$$F = \\sqrt3\\,\\frac{kq^2}{l^2}$$\n\nMake the triangle bigger and the force falls, but the factor $\\sqrt3$ stays.\n\n**In the lab:** make two positive charges push *less* than one alone. It is possible!"
+  }
+]

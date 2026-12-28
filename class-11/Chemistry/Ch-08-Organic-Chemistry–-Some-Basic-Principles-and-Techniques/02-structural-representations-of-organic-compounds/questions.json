@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What stands at the free end of a line in a bond-line drawing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₃"
+        },
+        {
+          "label": "B",
+          "text": "O"
+        },
+        {
+          "label": "C",
+          "text": "H"
+        },
+        {
+          "label": "D",
+          "text": "CH₂"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "One line, so three H are needed."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which formula is (CH₃)₂CHCH₂OH?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C₄H₁₀O"
+        },
+        {
+          "label": "B",
+          "text": "C₃H₈O"
+        },
+        {
+          "label": "C",
+          "text": "C₄H₈O"
+        },
+        {
+          "label": "D",
+          "text": "C₅H₁₂O"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "2 CH₃ + CH + CH₂ + OH."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does a solid wedge show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A weak bond"
+        },
+        {
+          "label": "B",
+          "text": "A bond behind the paper"
+        },
+        {
+          "label": "C",
+          "text": "A double bond"
+        },
+        {
+          "label": "D",
+          "text": "A bond that comes out of the paper"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It points to you."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is left out in a bond-line drawing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H atoms on oxygen"
+        },
+        {
+          "label": "B",
+          "text": "H atoms on carbon"
+        },
+        {
+          "label": "C",
+          "text": "O atoms"
+        },
+        {
+          "label": "D",
+          "text": "The letter C"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only carbon and its hydrogen are hidden."
+    },
+    {
+      "type": "true_false",
+      "question": "A plain hexagon without a circle is cyclohexane.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "With a circle or three double bonds it is benzene."
+    },
+    {
+      "type": "true_false",
+      "question": "H on oxygen is not written in a bond-line drawing.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is always written: OH."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A dashed wedge shows a bond that goes ______ the paper.",
+      "correct_answer": [
+        "behind"
+      ],
+      "marks": 1,
+      "explanation": "The solid wedge comes to the front."
+    },
+    {
+      "type": "short_answer",
+      "question": "A zigzag has 5 single lines in a row. How many carbon atoms are there?",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "4 corners and 2 ends."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many H atoms has CH₃(CH₂)₄CH₃?",
+      "correct_answer": [
+        "14"
+      ],
+      "marks": 1,
+      "explanation": "3 + 8 + 3."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are condensed formulas of butane?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₃CH(CH₃)₂"
+        },
+        {
+          "label": "B",
+          "text": "CH₃(CH₂)₂CH₃"
+        },
+        {
+          "label": "C",
+          "text": "CH₂=CHCH₂CH₃"
+        },
+        {
+          "label": "D",
+          "text": "CH₃CH₂CH₂CH₃"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Four carbon atoms in one chain, only single bonds."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "line-spectrum-of-hydrogen-c11",
+  "title": "Line spectrum of hydrogen",
+  "description": "Compare the spectra of five gases, measure the four visible lines of hydrogen with a grating and explore the Rydberg formula.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 7,
+    "topic": "Line spectrum of hydrogen"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Light Detective",
+    "description": "Can read line spectra and use the Rydberg formula for hydrogen.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare bright-line and dark-line spectra of five gases",
+    "Measure four hydrogen lines with a grating",
+    "Explore the five series of hydrogen with one formula",
+    "Identify gases and jumps from their light"
+  ]
+}

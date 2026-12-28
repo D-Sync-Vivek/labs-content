@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two words to know",
+    "content": "**Toxic** means poisonous. It can harm you today or after some years.\n\n**Carcinogenic** means it can cause cancer. Often this shows only after 10 to 30 years.\n\nDanger depends on three things: ☠️\n\n1. **what** the substance is,\n2. **how much** of it you take in,\n3. **how long** and how often.\n\nBenzene harms the bone marrow, where blood is made. It can cause blood cancer (leukaemia)."
+  },
+  {
+    "title": "Rings that share a side",
+    "content": "Fused rings share two carbon atoms. They are called **PAH**: polycyclic aromatic hydrocarbons.\n\n| Molecule | Rings | WHO group |\n|---|---|---|\n| benzene | 1 | 1, proven |\n| naphthalene | 2 | 2B, possible |\n| phenanthrene | 3 | 3, not shown |\n| 1,2,5,6-dibenzanthracene | 5 | 2A, probable |\n| benzo[a]pyrene | 5 | 1, proven |\n\nMany of those with **more than two** fused rings are dangerous. But the shape matters too, not only the number. 🔬"
+  },
+  {
+    "title": "How a ring attacks",
+    "content": "Benzo[a]pyrene does not dissolve in water. The body wants to get rid of it and adds oxygen, so that it dissolves better.\n\nBut one of these new molecules is a strong attacker. It sticks to **DNA**, the book of instructions in the cell. The cell copies a wrong letter. Sometimes it begins to divide without end: cancer. 🧬\n\nSo the body itself makes the dangerous form. A helper becomes a trap."
+  },
+  {
+    "title": "Where they come from",
+    "content": "PAH form when things with carbon burn with **too little air**.\n\n- tobacco smoke 🚬\n- wood and dung fires in closed kitchens\n- diesel engines\n- coal tar and used engine oil\n- black burnt parts on grilled food\n\n**Example:** a wood fire gives a day mean of 875 µg/m³ of fine dust with the window open. The Indian limit is 60 µg/m³: 875 ÷ 60 = **about 15 times too much**.\n\nLPG burns almost completely. That is why clean stoves save lives."
+  },
+  {
+    "title": "Less poison in the lab",
+    "content": "Think in this order: 🧤\n\n1. **Replace** it: toluene or cyclohexane in place of benzene.\n2. **Close** it: lid, small amounts, fume hood.\n3. **Air** the room.\n4. **Protect** yourself: glasses, coat, gloves.\n\n**Example:** in the lab model, an open dish of benzene gives 9.5 ppm in the air. The limit there is 0.5 ppm: 9.5 ÷ 0.5 = **19 times too much**. In the fume hood only 1 % reaches you: 0.095 ppm, below the limit. ✔️\n\nGloves come last: benzene passes thin gloves in minutes."
+  },
+  {
+    "title": "What you can do",
+    "content": "- Do not smoke, and stay away from the smoke of others.\n- Cook with a clean stove and an open window.\n- Never siphon petrol with your mouth. It contains benzene.\n- Do not burn plastic or leaves.\n- Cut the black parts off burnt food.\n\n| Limit in India, whole year | Value |\n|---|---|\n| benzene in outside air | 5 µg/m³ |\n| benzo[a]pyrene in outside air | 1 ng/m³ |\n\n1 ng is a billionth of a gram! 🌬️\n\n**In the lab:** count fused rings and guess their danger, bring a smoky kitchen below the limit and find three safe ways to dissolve fat."
+  }
+]

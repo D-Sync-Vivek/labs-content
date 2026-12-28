@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The identity card of an atom",
+    "content": "Every element has its own **electronic configuration**: a list that says how many electrons live in each subshell. 🪪\n\n**Sodium, Z = 11:** $1s^2\\ 2s^2\\ 2p^6\\ 3s^1$\n\nRead it like this: 2 electrons in 1s, 2 in 2s, 6 in 2p and 1 in 3s. The small numbers add up to $2 + 2 + 6 + 1 = 11$. Always check this sum!"
+  },
+  {
+    "title": "The short form",
+    "content": "Long lists are boring. So we write the last **noble gas** in brackets:\n\n- Sodium: $[Ne]\\ 3s^1$\n- Iron: $[Ar]\\ 3d^6\\ 4s^2$\n\n**Work it out, Z = 16:** neon has 10, so 6 electrons are left. 3s takes 2 and 3p takes 4. Sulphur is $[Ne]\\ 3s^2\\ 3p^4$.\n\nThe electrons in the outer shell are **valence electrons**. Sulphur has $2 + 4 = 6$ of them. They decide how the atom reacts."
+  },
+  {
+    "title": "Families of elements",
+    "content": "Look at the outer electrons in this table. Do you see the pattern?\n\n| Element | Z | Configuration | Outer electrons |\n|---|---|---|---|\n| Lithium | 3 | [He] 2s¹ | 1 |\n| Sodium | 11 | [Ne] 3s¹ | 1 |\n| Potassium | 19 | [Ar] 4s¹ | 1 |\n| Fluorine | 9 | [He] 2s² 2p⁵ | 7 |\n| Chlorine | 17 | [Ne] 3s² 3p⁵ | 7 |\n\nLi, Na and K all react wildly with water. 💥 The same outer electrons give similar chemistry. This is the secret of the periodic table!"
+  },
+  {
+    "title": "Two rebels: chromium and copper",
+    "content": "By the plain order, chromium would be $[Ar]\\ 3d^4\\ 4s^2$. The real atom is\n\n$$\\text{Cr: } [Ar]\\ 3d^5\\ 4s^1 \\qquad \\text{Cu: } [Ar]\\ 3d^{10}\\ 4s^1$$\n\n**Half-filled** and **full** subshells are extra stable, for two reasons:\n1. The electron cloud is evenly shared out (**symmetry**).\n2. Electrons with the same spin can swap places (**exchange**). Five equal spins give $\\dfrac{5 \\times 4}{2} = 10$ pairs, but four give only $\\dfrac{4 \\times 3}{2} = 6$."
+  },
+  {
+    "title": "Ions: last in, but not first out",
+    "content": "4s is filled **before** 3d. So 3d should be emptied first, right? **No!** Electrons leave from the **highest shell number** first.\n\n- Fe: $[Ar]\\ 3d^6\\ 4s^2$\n- Fe²⁺: $[Ar]\\ 3d^6$ (both 4s electrons are gone)\n- Fe³⁺: $[Ar]\\ 3d^5$ (half-filled!)\n\nNegative ions take electrons into the next free place: O²⁻ is $1s^2\\ 2s^2\\ 2p^6$, just like neon. Such particles are **isoelectronic**."
+  },
+  {
+    "title": "Your checklist",
+    "content": "1. Find the number of electrons. For an ion, subtract the positive charge or add the negative one.\n2. Fill in the order 1s 2s 2p 3s 3p 4s 3d 4p.\n3. Watch out for Cr and Cu.\n4. For positive ions, write the **atom** first and then remove electrons from the highest shell.\n5. Add up the small numbers.\n\n**In the lab:** move one 4s electron into 3d for five metals. Predict which two of them will keep it there."
+  }
+]

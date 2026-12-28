@@ -1,0 +1,31 @@
+{
+  "slug": "alkanes-c11",
+  "title": "Alkanes",
+  "description": "Explore conformations, boiling points, preparation and burning of alkanes.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 9,
+    "chapter": "Hydrocarbons",
+    "topicNo": 2,
+    "topic": "Alkanes"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Alkane Ace",
+    "description": "Turns, builds and burns alkanes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Turn the bond of ethane and butane",
+    "Compare the boiling points of alkanes",
+    "Choose the right way to make an alkane",
+    "Set the air for a clean flame",
+    "Solve five problems about alkanes"
+  ]
+}

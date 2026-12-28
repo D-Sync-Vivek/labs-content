@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "According to the modern periodic law, properties are periodic functions of the",
+      "options": [
+        {
+          "label": "A",
+          "text": "density"
+        },
+        {
+          "label": "B",
+          "text": "atomic number"
+        },
+        {
+          "label": "C",
+          "text": "atomic mass"
+        },
+        {
+          "label": "D",
+          "text": "number of neutrons"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Moseley showed that the atomic number is the basic property."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many elements are in the fourth period?",
+      "options": [
+        {
+          "label": "A",
+          "text": "32"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "8"
+        },
+        {
+          "label": "D",
+          "text": "18"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "4s, 3d and 4p have 9 orbitals, which gives 18 elements."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for elements of the same group?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They have the same atomic number"
+        },
+        {
+          "label": "B",
+          "text": "They all have the same number of shells"
+        },
+        {
+          "label": "C",
+          "text": "They have similar chemical properties"
+        },
+        {
+          "label": "D",
+          "text": "They have the same outer electronic configuration"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Going down a group, each element has one more shell but the same outer configuration."
+    },
+    {
+      "type": "true_false",
+      "question": "Moseley’s graph of √ν against atomic mass is a perfect straight line.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The straight line appears only with the atomic number."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The horizontal rows of the periodic table are called ______.",
+      "correct_answer": [
+        "periods"
+      ],
+      "marks": 1,
+      "explanation": "There are seven. The columns are called groups."
+    },
+    {
+      "type": "single_choice",
+      "question": "In which period and group is the element with Z = 17?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Period 3, group 17"
+        },
+        {
+          "label": "B",
+          "text": "Period 3, group 7"
+        },
+        {
+          "label": "C",
+          "text": "Period 2, group 17"
+        },
+        {
+          "label": "D",
+          "text": "Period 4, group 17"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "17 − 10 = 7. In period 3 add 10: group 17, chlorine."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which atomic numbers belong to noble gases?",
+      "options": [
+        {
+          "label": "A",
+          "text": "18"
+        },
+        {
+          "label": "B",
+          "text": "35"
+        },
+        {
+          "label": "C",
+          "text": "19"
+        },
+        {
+          "label": "D",
+          "text": "54"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The noble gases are 2, 10, 18, 36, 54, 86 and 118."
+    },
+    {
+      "type": "true_false",
+      "question": "The period number equals the number of the outermost shell.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "For example, sodium [Ne] 3s¹ is in period 3."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the atomic number of the element just below chlorine (Z = 17)?",
+      "correct_answer": [
+        "35"
+      ],
+      "marks": 1,
+      "explanation": "17 + 18 = 35, bromine."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many groups does the present periodic table have?",
+      "correct_answer": [
+        "18"
+      ],
+      "marks": 1,
+      "explanation": "They are numbered from 1 to 18."
+    }
+  ]
+}

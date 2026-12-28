@@ -1,0 +1,30 @@
+{
+  "slug": "polarity-of-bonds-and-dipole-moment-c11",
+  "title": "Polarity and dipole moment",
+  "description": "Compare the dipole moments of five gases, find out why some molecules with polar bonds are nonpolar, and test liquids with a charged rod.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 6,
+    "topic": "Polarity and dipole moment"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Dipole Detective",
+    "description": "Can tell polar from nonpolar molecules by adding bond arrows.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Line up molecules in an electric field",
+    "Add the bond arrows of seven molecules",
+    "Bend liquid streams with a charged rod",
+    "Solve five problems about polarity"
+  ]
+}

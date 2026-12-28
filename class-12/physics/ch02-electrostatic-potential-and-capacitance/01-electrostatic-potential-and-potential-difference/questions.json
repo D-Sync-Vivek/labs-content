@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "18 µJ of work is done in bringing 2 nC from very far away to a point. The potential there is",
+      "options": [
+        {
+          "label": "A",
+          "text": "36 V"
+        },
+        {
+          "label": "B",
+          "text": "9000 V"
+        },
+        {
+          "label": "C",
+          "text": "0.9 V"
+        },
+        {
+          "label": "D",
+          "text": "90 000 V"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "V = W/q = 18 × 10⁻⁶ ÷ 2 × 10⁻⁹ = 9000 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charge is taken from A to B by a straight road and by a longer curved road. The work done is",
+      "options": [
+        {
+          "label": "A",
+          "text": "the same for both"
+        },
+        {
+          "label": "B",
+          "text": "more on the curved road"
+        },
+        {
+          "label": "C",
+          "text": "less on the curved road"
+        },
+        {
+          "label": "D",
+          "text": "zero on both"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Work done against the electrostatic force depends only on the two ends."
+    },
+    {
+      "type": "single_choice",
+      "question": "A bird sits safely on a high-voltage wire because",
+      "options": [
+        {
+          "label": "A",
+          "text": "its feet are insulators"
+        },
+        {
+          "label": "B",
+          "text": "birds do not conduct at all"
+        },
+        {
+          "label": "C",
+          "text": "the wire is at zero potential"
+        },
+        {
+          "label": "D",
+          "text": "there is almost no potential difference between its feet"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Its feet are on the same wire, so the difference between them is only a few millivolts."
+    },
+    {
+      "type": "single_choice",
+      "question": "5 J of work moves 2 C from A to B. The potential difference V(B) − V(A) is",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 V"
+        },
+        {
+          "label": "B",
+          "text": "0.4 V"
+        },
+        {
+          "label": "C",
+          "text": "2.5 V"
+        },
+        {
+          "label": "D",
+          "text": "7 V"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "ΔV = W/q = 5 ÷ 2 = 2.5 V."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about electric potential are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a scalar"
+        },
+        {
+          "label": "B",
+          "text": "It is measured in N/C"
+        },
+        {
+          "label": "C",
+          "text": "It can be negative"
+        },
+        {
+          "label": "D",
+          "text": "It depends on the charge you bring"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Potential has no direction, and it is measured in J/C, not N/C."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For which of these would a bird on wire 1 be in danger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its other foot is on the same wire"
+        },
+        {
+          "label": "B",
+          "text": "Its wing touches a second wire at another potential"
+        },
+        {
+          "label": "C",
+          "text": "Its wing touches the earthed metal pole"
+        },
+        {
+          "label": "D",
+          "text": "It sings loudly"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both give a large potential difference across the bird."
+    },
+    {
+      "type": "true_false",
+      "question": "The work done in taking a charge round a closed path in an electrostatic field is zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "You return to the same potential, so the total work is zero."
+    },
+    {
+      "type": "true_false",
+      "question": "A free positive charge moves by itself from low potential to high potential.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It moves from high to low potential, like a ball rolling downhill."
+    },
+    {
+      "type": "fill_blank",
+      "question": "1 volt is equal to 1 joule per ______.",
+      "correct_answer": [
+        "coulomb"
+      ],
+      "marks": 1,
+      "explanation": "V = W/q, so 1 V = 1 J/C."
+    },
+    {
+      "type": "short_answer",
+      "question": "What do we call a force for which the work done does not depend on the path?",
+      "correct_answer": [
+        "Conservative force"
+      ],
+      "marks": 1,
+      "explanation": "Gravity and the electrostatic force are both conservative."
+    }
+  ]
+}

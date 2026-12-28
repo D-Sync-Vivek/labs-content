@@ -1,0 +1,31 @@
+{
+  "slug": "aufbau-pauli-and-hund-c11",
+  "title": "Aufbau principle, Pauli exclusion principle, Hund’s rule",
+  "description": "Place electrons in orbital boxes by hand, discover the three filling rules and test them with a magnet balance.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 12,
+    "topic": "Aufbau principle, Pauli exclusion principle, Hund’s rule"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Rule Keeper",
+    "description": "Can fill orbitals with the Aufbau principle, the Pauli principle and Hund’s rule.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill the energy levels one electron at a time",
+    "Compare two subshells with the n + l rule",
+    "Place electrons in three equal boxes",
+    "Count unpaired electrons with a magnet balance",
+    "Repair five atoms with the three rules"
+  ]
+}

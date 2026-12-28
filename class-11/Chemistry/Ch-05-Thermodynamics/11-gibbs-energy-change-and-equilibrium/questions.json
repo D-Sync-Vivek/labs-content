@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is zero when a reaction is at equilibrium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "K"
+        },
+        {
+          "label": "B",
+          "text": "ΔG"
+        },
+        {
+          "label": "C",
+          "text": "ΔG°"
+        },
+        {
+          "label": "D",
+          "text": "Q"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "ΔG = 0. ΔG° is a fixed value."
+    },
+    {
+      "type": "single_choice",
+      "question": "ΔG° of a reaction is 0. What is K?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10"
+        },
+        {
+          "label": "B",
+          "text": "0"
+        },
+        {
+          "label": "C",
+          "text": "100"
+        },
+        {
+          "label": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "ln K = 0, so K = 1."
+    },
+    {
+      "type": "single_choice",
+      "question": "K is 5 and Q is 20. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The reaction runs back"
+        },
+        {
+          "label": "B",
+          "text": "K becomes 20"
+        },
+        {
+          "label": "C",
+          "text": "The reaction runs forward"
+        },
+        {
+          "label": "D",
+          "text": "Nothing"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Q must become smaller."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true if ΔG° is negative?",
+      "options": [
+        {
+          "label": "A",
+          "text": "K is smaller than 1"
+        },
+        {
+          "label": "B",
+          "text": "K is larger than 1"
+        },
+        {
+          "label": "C",
+          "text": "The reaction is always fast"
+        },
+        {
+          "label": "D",
+          "text": "Products are preferred"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "ΔG° = −RT ln K."
+    },
+    {
+      "type": "true_false",
+      "question": "A reaction with positive ΔG° forms no product at all.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "K is small, but not zero."
+    },
+    {
+      "type": "true_false",
+      "question": "You reach the same equilibrium from pure A and from pure B.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The lowest point of G is the same."
+    },
+    {
+      "type": "fill_blank",
+      "question": "When Q is equal to K, the reaction is at ______.",
+      "correct_answer": [
+        "equilibrium"
+      ],
+      "marks": 1,
+      "explanation": "Then ΔG = 0."
+    },
+    {
+      "type": "short_answer",
+      "question": "At 298 K one power of ten in K is 5.7 kJ/mol. What is ΔG° in kJ/mol for K = 100?",
+      "correct_answer": [
+        "-11.4"
+      ],
+      "marks": 1,
+      "explanation": "−2 × 5.7 = −11.4 kJ/mol."
+    },
+    {
+      "type": "short_answer",
+      "question": "N₂O₄ is 1.0 bar and NO₂ is 0.5 bar. What is Q for N₂O₄ ⇌ 2 NO₂?",
+      "correct_answer": [
+        "0.25"
+      ],
+      "marks": 1,
+      "explanation": "0.5² ÷ 1.0 = 0.25."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "When does a reaction run forward?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q is smaller than K"
+        },
+        {
+          "label": "B",
+          "text": "ΔG is negative"
+        },
+        {
+          "label": "C",
+          "text": "ΔG is positive"
+        },
+        {
+          "label": "D",
+          "text": "Q is larger than K"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Both say the same."
+    }
+  ]
+}

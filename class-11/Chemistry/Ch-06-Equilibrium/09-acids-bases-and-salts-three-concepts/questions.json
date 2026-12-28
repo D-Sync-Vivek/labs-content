@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. What is water here?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A Lewis acid with an empty place"
+        },
+        {
+          "label": "B",
+          "text": "A Brønsted base"
+        },
+        {
+          "label": "C",
+          "text": "A salt"
+        },
+        {
+          "label": "D",
+          "text": "A Brønsted acid"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It gives a proton."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the conjugate base of H₂SO₄?",
+      "options": [
+        {
+          "label": "A",
+          "text": "OH⁻"
+        },
+        {
+          "label": "B",
+          "text": "HSO₄⁻"
+        },
+        {
+          "label": "C",
+          "text": "SO₄²⁻"
+        },
+        {
+          "label": "D",
+          "text": "H₃SO₄⁺"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Take away one H⁺."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is BF₃ a Lewis acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Boron has only 6 electrons"
+        },
+        {
+          "label": "B",
+          "text": "It gives H⁺"
+        },
+        {
+          "label": "C",
+          "text": "It has a lone pair on B"
+        },
+        {
+          "label": "D",
+          "text": "It dissolves in water"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It can take an electron pair."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which particles are amphoteric?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂O"
+        },
+        {
+          "label": "B",
+          "text": "Cl⁻"
+        },
+        {
+          "label": "C",
+          "text": "HCO₃⁻"
+        },
+        {
+          "label": "D",
+          "text": "NH₄⁺"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They can give and take a proton."
+    },
+    {
+      "type": "true_false",
+      "question": "A conjugate pair differs by exactly one proton.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "For example NH₄⁺ and NH₃."
+    },
+    {
+      "type": "true_false",
+      "question": "A reaction needs water to be an acid–base reaction.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "NH₃ and HCl react in air."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A Lewis base gives an electron ______.",
+      "correct_answer": [
+        "pair"
+      ],
+      "marks": 1,
+      "explanation": "The acid takes it."
+    },
+    {
+      "type": "short_answer",
+      "question": "15 mmol of H₂SO₄ are neutralised with NaOH. How many mmol of NaOH do you need?",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "Each H₂SO₄ gives two H⁺."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many electrons are around boron in BF₃?",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "Three bonds with two electrons each."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these can be a Lewis base?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₄"
+        },
+        {
+          "label": "B",
+          "text": "BF₃"
+        },
+        {
+          "label": "C",
+          "text": "F⁻"
+        },
+        {
+          "label": "D",
+          "text": "NH₃"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They have lone pairs to give."
+    }
+  ]
+}

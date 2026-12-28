@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Same bricks, other house",
+    "content": "Give two children the same 20 LEGO bricks. One builds a car, one a boat. Same bricks, different things! 🚗⛵\n\n**Isomers** have the **same molecular formula** but a **different structure**.\n\nC₂H₆O can be:\n\n- CH₃CH₂OH, ethanol: a liquid in hand cleaner\n- CH₃–O–CH₃, methoxymethane: a gas in spray cans"
+  },
+  {
+    "title": "The family tree",
+    "content": "| | What is different? |\n|---|---|\n| **Structural isomers** | who is joined to whom |\n| – chain | the carbon skeleton |\n| – position | the place of the group |\n| – functional | the family |\n| – metamers | chains on both sides of the group |\n| **Stereoisomers** | the places in space |\n| – geometrical | cis and trans |\n| – optical | like left and right hand |"
+  },
+  {
+    "title": "Find all isomers of C₆H₁₄",
+    "content": "Go step by step, then you will not forget one:\n\n1. Chain of 6: hexane\n2. Chain of 5 + CH₃: on 2, on 3 (on 4 = on 2!)\n3. Chain of 4 + 2 CH₃: 2,2 and 2,3\n\n**Total: 5** ✅\n\n| Formula | Isomers |\n|---|---|\n| C₄H₁₀ | 2 |\n| C₅H₁₂ | 3 |\n| C₆H₁₄ | 5 |\n| C₇H₁₆ | 9 |\n| C₁₀H₂₂ | 75 |"
+  },
+  {
+    "title": "Shape and boiling point",
+    "content": "| C₅H₁₂ | Boils at |\n|---|---|\n| pentane (long) | 36.1 °C |\n| 2-methylbutane | 27.8 °C |\n| 2,2-dimethylpropane (ball) | 9.5 °C |\n\nLong molecules lie side by side like pencils and touch a lot. Balls touch only at one point. ⚽\n\nSo: **more branches → lower boiling point**. In petrol, branched chains burn more quietly. That is why isooctane has octane number 100."
+  },
+  {
+    "title": "Position, function, metamers",
+    "content": "- **Position:** propan-1-ol and propan-2-ol\n- **Functional:** propanone and propanal, both C₃H₆O\n- **Functional:** ethanoic acid and methyl methanoate, both C₂H₄O₂\n- **Metamers:** CH₃–O–C₃H₇ and C₂H₅–O–C₂H₅\n\n**How to decide:** name both molecules.\n\n1. Same name → the same molecule\n2. Other family → functional\n3. Only another number → position\n4. Other main chain → chain"
+  },
+  {
+    "title": "When a bond cannot turn",
+    "content": "A single bond turns freely. Butane bends millions of times each second, but it is always butane.\n\nA **double bond** cannot turn. So CH₃–CH=CH–CH₃ is two substances:\n\n- **cis:** both CH₃ on the same side, boils at 4 °C\n- **trans:** on opposite sides, boils at 1 °C\n\nIn your eye, light changes **cis**-retinal into **trans**. This is the first step of seeing! 👁️\n\n**In the lab:** heat isomers with the same formula, name the kind of six pairs, and test if two models are the same."
+  }
+]

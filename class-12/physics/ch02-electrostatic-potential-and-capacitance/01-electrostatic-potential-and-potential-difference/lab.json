@@ -1,0 +1,30 @@
+{
+  "slug": "01-electrostatic-potential-and-potential-difference-c12",
+  "title": "Electrostatic potential and potential difference",
+  "description": "Push a charge up an electric hill, compare three roads from A to B, and find out why a bird can sit on a power line.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 2,
+    "chapter": "Electrostatic Potential and Capacitance",
+    "topicNo": 1,
+    "topic": "Electrostatic potential and potential difference"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Volt Climber",
+    "description": "Can explain potential as work per unit charge and why only potential difference drives a current.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Push it uphill",
+    "Three paths",
+    "Bird on a wire"
+  ]
+}

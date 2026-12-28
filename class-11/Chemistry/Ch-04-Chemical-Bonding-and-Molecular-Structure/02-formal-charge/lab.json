@@ -1,0 +1,30 @@
+{
+  "slug": "formal-charge-c11",
+  "title": "Formal charge",
+  "description": "Find the formal charge of atoms in six particles, compare Lewis structures, and build molecules and ions from bonds and lone pairs.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 2,
+    "topic": "Formal charge"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Charge Counter",
+    "description": "Can find formal charges and choose the best Lewis structure.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count valence, lone and bonding electrons",
+    "Choose the best Lewis structure of three",
+    "Build molecules and ions with a full octet",
+    "Solve five problems about formal charge"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A problem with hot things",
+    "content": "Heat an iron rod. It glows red, then orange, then yellow, then white. 🔥\n\nThe old wave theory could not explain this. It said that every warm object should pour out **endless ultraviolet**. You do not get sunburn from a cup of tea, so something was wrong.\n\nIn **1900** Max Planck found the way out: energy is given out and taken in only in small packets. He called each packet a **quantum**."
+  },
+  {
+    "title": "Planck’s packets",
+    "content": "The energy of one quantum depends only on the frequency:\n\n$$E = h\\nu = \\frac{hc}{\\lambda} \\qquad h = 6.626 \\times 10^{-34}\\ \\text{J s}$$\n\nIt is like a staircase. You can stand on step 1 or step 2, but never on step 1½. 🪜\n\n| Light | λ | Energy of one photon |\n|---|---|---|\n| Red | 700 nm | 1.77 eV |\n| Yellow | 580 nm | 2.14 eV |\n| Violet | 400 nm | 3.10 eV |\n\n**Shortcut:** $E\\ (\\text{eV}) = 1240 \\div \\lambda\\ (\\text{nm})$, and $1\\ \\text{eV} = 1.602 \\times 10^{-19}$ J."
+  },
+  {
+    "title": "The photoelectric effect",
+    "content": "In 1887 Heinrich Hertz found that light can knock electrons out of a metal. Three facts puzzled everyone:\n\n1. The electrons leave **at once**. There is no waiting.\n2. Brighter light gives **more** electrons, but **not faster** ones.\n3. Below a certain **threshold frequency** ν₀, **no** electron leaves, however bright the light.\n\nA wave should be able to \"fill up\" an electron slowly. It never does."
+  },
+  {
+    "title": "Einstein’s answer",
+    "content": "In 1905 Albert Einstein said: light itself comes in packets, now called **photons**. One photon hits **one** electron and gives it everything.\n\n$$h\\nu = W_0 + \\tfrac{1}{2} m_e v^2$$\n\n- $W_0 = h\\nu_0$ is the **work function**, the price an electron pays to leave.\n- What is left over becomes energy of motion.\n\nThink of a vending machine. 🥤 A drink costs ₹20. A hundred ₹10 notes, put in **one at a time with no memory**, will never buy it. One ₹50 note will."
+  },
+  {
+    "title": "Work it out",
+    "content": "Light of **300 nm** falls on sodium, $W_0 = 2.30$ eV.\n\n**Photon:** $1240 \\div 300 = 4.13$ eV\n\n**Left over:** $4.13 - 2.30 = 1.83$ eV $= 2.94 \\times 10^{-19}$ J\n\n**Speed:** $v = \\sqrt{\\dfrac{2 \\times 2.94 \\times 10^{-19}}{9.11 \\times 10^{-31}}} = 8.0 \\times 10^{5}$ m/s\n\n**One mole of these photons** carries $4.13 \\times 96.5 = 399$ kJ. That is enough to break many chemical bonds."
+  },
+  {
+    "title": "So is light a wave or a particle?",
+    "content": "**Both!** Light travels like a wave, with interference and diffraction. It meets matter like a stream of particles. This is its **dual behaviour**.\n\nSolar panels, camera sensors and automatic doors all depend on photons freeing electrons. 📷\n\n**In the lab:** shine very bright red light on potassium, then very dim blue light. Predict which one makes the meter move."
+  }
+]
