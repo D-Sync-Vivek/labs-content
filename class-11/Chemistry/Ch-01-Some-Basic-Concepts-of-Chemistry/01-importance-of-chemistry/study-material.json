@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Chemistry before breakfast",
+    "content": "You brushed with toothpaste, washed with soap, drank clean water and maybe ate toast. That was four pieces of chemistry before school! 🪥\n\n**Chemistry** is the study of what matter is made of, how it behaves and how it changes. It sits between physics and biology, which is why it is often called the **central science**."
+  },
+  {
+    "title": "Making water safe",
+    "content": "River water carries mud and germs. A water works deals with them in order:\n\n1. **Alum** makes fine mud clump together and sink.\n2. **Filtering** removes the clumps.\n3. **Chlorine** kills the germs that are too small to filter out.\n\n⚠️ Clear water is not always safe water. Germs are invisible!"
+  },
+  {
+    "title": "Medicines",
+    "content": "Your stomach contains hydrochloric acid. Too much of it burns, so an **antacid** uses it up:\n\n$$\\text{Mg(OH)}_2 + 2\\text{HCl} \\rightarrow \\text{MgCl}_2 + 2\\text{H}_2\\text{O}$$\n\nChemists have also given us medicines such as **cisplatin** and **taxol** for cancer, and **AZT** for people with HIV."
+  },
+  {
+    "title": "Food for billions",
+    "content": "Plants need **nitrogen, phosphorus and potassium** (N, P and K).\n\nAir is 78% nitrogen, but plants can't use it directly. So factories turn it into ammonia and then into fertilisers such as **urea**. 🌾\n\nMore is not better. Too much fertiliser damages roots and washes into rivers."
+  },
+  {
+    "title": "Which fertiliser is the richest?",
+    "content": "A farmer pays for the whole sack, but the plant wants the **nitrogen** in it.\n\n$$\\%\\,\\text{N} = \\frac{\\text{mass of N in 1 mol}}{\\text{molar mass}} \\times 100$$\n\n| Fertiliser | Formula | N in 1 mol | Molar mass | % N |\n|---|---|---|---|---|\n| Urea | CO(NH₂)₂ | 28 g | 60 g/mol | 46.7 |\n| Ammonium sulphate | (NH₄)₂SO₄ | 28 g | 132 g/mol | 21.2 |\n| Potassium nitrate | KNO₃ | 14 g | 101 g/mol | 13.9 |\n\n**Example:** 26 g of urea give 26 × 0.467 = **12 g** of nitrogen. With ammonium sulphate you would need 57 g!"
+  },
+  {
+    "title": "Chemistry has a conscience",
+    "content": "Some useful chemicals turned out to do harm. **CFCs** from old fridges damaged the ozone layer.\n\nChemists found the problem, and chemists made safer replacements. Making things in ways that waste less and pollute less is called **green chemistry**.\n\n**In the lab:** make river water safe without spoiling its taste, then find the mass of urea that gives the tallest plants."
+  }
+]

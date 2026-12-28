@@ -1,0 +1,30 @@
+{
+  "slug": "molecular-orbital-theory-c11",
+  "title": "Molecular orbital theory",
+  "description": "Combine two 1s waves and follow the energy, fill bonding and antibonding orbitals of four particles and judge which atomic orbitals can combine.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 10,
+    "topic": "Molecular orbital theory"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Orbital Architect",
+    "description": "Can fill molecular orbitals and find the bond order of a small molecule.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Add and subtract two 1s waves",
+    "Fill bonding and antibonding orbitals",
+    "Judge six pairs of atomic orbitals",
+    "Solve five problems about bond order"
+  ]
+}

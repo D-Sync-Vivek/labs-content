@@ -1,0 +1,30 @@
+{
+  "slug": "enthalpy-and-hess-s-law-c11",
+  "title": "Enthalpy and Hess's law",
+  "description": "Burn carbon in one or two steps, build methane from three burning reactions and see why ΔH and ΔU can differ.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 5,
+    "topic": "Enthalpy and Hess's law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Hess Hiker",
+    "description": "Can calculate the enthalpy of reactions that nobody can measure directly.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Burn carbon in one or two steps",
+    "Combine three reactions to reach a target",
+    "Compare ΔH and ΔU of four reactions",
+    "Solve five problems with Hess's law"
+  ]
+}

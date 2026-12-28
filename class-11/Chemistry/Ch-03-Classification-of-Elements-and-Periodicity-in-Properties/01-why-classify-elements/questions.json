@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many elements were known in 1865?",
+      "options": [
+        {
+          "label": "A",
+          "text": "118"
+        },
+        {
+          "label": "B",
+          "text": "31"
+        },
+        {
+          "label": "C",
+          "text": "63"
+        },
+        {
+          "label": "D",
+          "text": "92"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "31 elements were known in 1800 and 63 in 1865."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the main reason for classifying elements?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To make elements heavier"
+        },
+        {
+          "label": "B",
+          "text": "To study many elements in an orderly way"
+        },
+        {
+          "label": "C",
+          "text": "To give elements shorter names"
+        },
+        {
+          "label": "D",
+          "text": "To make new elements"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "With order, we need not study each element separately."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are typical properties of metals?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They can be hammered into sheets"
+        },
+        {
+          "label": "B",
+          "text": "They conduct electricity"
+        },
+        {
+          "label": "C",
+          "text": "They break under a hammer"
+        },
+        {
+          "label": "D",
+          "text": "They are all gases"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Metals are good conductors and malleable."
+    },
+    {
+      "type": "true_false",
+      "question": "Graphite is a non-metal that conducts electricity.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is one reason why two simple groups are not enough."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Elements such as silicon, which stand between metals and non-metals, are called ______.",
+      "correct_answer": [
+        "metalloids"
+      ],
+      "marks": 1,
+      "explanation": "They show some properties of both groups."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which three elements belong to one family?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H, Fe, Au"
+        },
+        {
+          "label": "B",
+          "text": "Li, C, O"
+        },
+        {
+          "label": "C",
+          "text": "Li, Na, K"
+        },
+        {
+          "label": "D",
+          "text": "Na, Cl, Ar"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Lithium, sodium and potassium are soft metals that react with water."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does a good classification allow?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Predicting the properties of unknown elements"
+        },
+        {
+          "label": "B",
+          "text": "Finding information quickly"
+        },
+        {
+          "label": "C",
+          "text": "Making all elements react alike"
+        },
+        {
+          "label": "D",
+          "text": "Changing one element into another"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It orders knowledge and makes predictions possible."
+    },
+    {
+      "type": "true_false",
+      "question": "If neighbours in a family are known, nothing can be said about the element between them.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Its properties usually lie between those of its neighbours."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many elements are known today?",
+      "correct_answer": [
+        "118"
+      ],
+      "marks": 1,
+      "explanation": "The last places of the seventh period were filled in 2016."
+    },
+    {
+      "type": "short_answer",
+      "question": "Two neighbours in a family boil at 20 °C and 60 °C. What boiling point in °C do you predict for the element between them?",
+      "correct_answer": [
+        "40"
+      ],
+      "marks": 1,
+      "explanation": "(20 + 60) ÷ 2 = 40."
+    }
+  ]
+}

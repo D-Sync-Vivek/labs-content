@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which carbon–carbon bond is the shortest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C≡C"
+        },
+        {
+          "label": "B",
+          "text": "C=C"
+        },
+        {
+          "label": "C",
+          "text": "All are equal"
+        },
+        {
+          "label": "D",
+          "text": "C–C"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A higher bond order pulls the atoms closer."
+    },
+    {
+      "type": "single_choice",
+      "question": "Covalent radii: H 37 pm, Cl 99 pm. What bond length do you expect for H–Cl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "136 pm"
+        },
+        {
+          "label": "B",
+          "text": "62 pm"
+        },
+        {
+          "label": "C",
+          "text": "99 pm"
+        },
+        {
+          "label": "D",
+          "text": "198 pm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "37 + 99 = 136 pm. The measured value is 127 pm."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the bond angle in water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "90°"
+        },
+        {
+          "label": "B",
+          "text": "180°"
+        },
+        {
+          "label": "C",
+          "text": "104.5°"
+        },
+        {
+          "label": "D",
+          "text": "109.5°"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Two lone pairs squeeze the bonds."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens when the bond order increases?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The bond becomes stronger"
+        },
+        {
+          "label": "B",
+          "text": "The bond enthalpy becomes smaller"
+        },
+        {
+          "label": "C",
+          "text": "The bond becomes shorter"
+        },
+        {
+          "label": "D",
+          "text": "The bond becomes longer"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More shared pairs hold the atoms closer and harder."
+    },
+    {
+      "type": "true_false",
+      "question": "A C=C bond is exactly twice as strong as a C–C bond.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "614 is less than 2 × 348 = 696 kJ/mol."
+    },
+    {
+      "type": "true_false",
+      "question": "The bond length is the distance with the lowest energy.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Closer, the atoms push. Further away, they pull."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The bond order of N₂ is ______.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Two nitrogen atoms share three pairs."
+    },
+    {
+      "type": "short_answer",
+      "question": "The bonds of a molecule AB₂ break with 400 and 360 kJ/mol. What is the mean bond enthalpy in kJ/mol?",
+      "correct_answer": [
+        "380"
+      ],
+      "marks": 1,
+      "explanation": "(400 + 360) ÷ 2 = 380."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which has the higher bond enthalpy, O₂ or N₂?",
+      "correct_answer": [
+        "N₂"
+      ],
+      "marks": 1,
+      "explanation": "946 against 498 kJ/mol."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which methods show bond lengths?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A school balance"
+        },
+        {
+          "label": "B",
+          "text": "Spectra of molecules"
+        },
+        {
+          "label": "C",
+          "text": "X-ray diffraction"
+        },
+        {
+          "label": "D",
+          "text": "A thermometer"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both use the way light or X-rays act on molecules."
+    }
+  ]
+}

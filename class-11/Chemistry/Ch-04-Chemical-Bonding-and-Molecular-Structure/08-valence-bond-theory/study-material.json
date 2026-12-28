@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Bonds from overlap",
+    "content": "VSEPR predicts shapes. But **why** does a bond form at all?\n\n**Valence bond theory** (Heitler and London, 1927; later Pauling) says: two atoms come close, and their **half-filled orbitals overlap**. The two electrons with opposite spins pair up between the nuclei. 🤝\n\nFor H₂ the energy falls by **436 kJ/mol**, and the atoms stop at 74 pm. More overlap means a stronger bond."
+  },
+  {
+    "title": "Same sign or opposite sign?",
+    "content": "An orbital is a wave. Waves have positive and negative parts.\n\n- **Equal signs** meet: the waves add up. Many electrons are between the nuclei: **bond**. ✔️\n- **Opposite signs** meet: they cancel. The nuclei repel: **no bond**. ❌\n- Half and half: **zero overlap**, for example an s orbital beside the middle of a p orbital.\n\nThe colours in the lab show the sign. They are **not** electric charges!"
+  },
+  {
+    "title": "σ bond",
+    "content": "A **sigma (σ) bond** forms when orbitals meet **head-on**, along the line between the nuclei.\n\n- s + s: H₂\n- s + p: HF\n- p + p: F₂\n\nThe cloud is round about the axis. So the ends can **turn freely**, as in ethane: only about 12 kJ/mol.\n\nHead-on overlap is large, so σ bonds are strong."
+  },
+  {
+    "title": "π bond",
+    "content": "A **pi (π) bond** forms when two p orbitals stand **side by side**. The cloud lies above and below the axis.\n\n| | σ bond | π bond |\n|---|---|---|\n| Overlap | head-on | side by side |\n| Strength | strong | weaker |\n| Free turning | yes | no |\n| Alone? | yes | only beside a σ bond |\n\nIf you turn one end by 90°, the π bond breaks. That costs about 270 kJ/mol."
+  },
+  {
+    "title": "How to count",
+    "content": "- Single bond: **1 σ**\n- Double bond: **1 σ + 1 π**\n- Triple bond: **1 σ + 2 π**\n\n**Example:** ethene, C₂H₄. Four C–H bonds: 4 σ. One C=C: 1 σ + 1 π.\n\nTotal: **5 σ and 1 π**. ✔️\n\n**Example:** N₂ has 1 σ and 2 π. That is why it is so hard to break."
+  },
+  {
+    "title": "What the theory cannot explain",
+    "content": "Carbon has only **two** half-filled p orbitals. Simple overlap would give CH₂ with an angle of 90°. But methane is **CH₄** with 109.5°! 🤔\n\nWater should also have 90°, but it has 104.5°.\n\nSo the orbitals must change before they form bonds. This idea is called **hybridisation**, the next topic.\n\n**In the lab:** let orbitals overlap with equal and opposite signs, twist a double bond until it breaks, and count σ and π in seven molecules."
+  }
+]

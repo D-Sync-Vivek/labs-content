@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A photo you can never take",
+    "content": "Take a photo of a flying ball with a very short flash. It is perfectly sharp, so you know **where** the ball is. But can you tell how fast it moves? No.\n\nNow use a long flash. The ball becomes a streak. You see its **motion**, but not its exact place. 📸\n\nFor an electron this is not a problem of the camera. It is a **law of nature**. Werner Heisenberg found it in 1927."
+  },
+  {
+    "title": "The principle",
+    "content": "It is impossible to know **exactly and at the same time** both the position and the momentum of an electron:\n\n$$\\Delta x \\cdot \\Delta p \\geq \\frac{h}{4\\pi} \\qquad \\text{or} \\qquad \\Delta x \\cdot \\Delta v \\geq \\frac{h}{4\\pi m}$$\n\n- $\\Delta x$ is how uncertain the **position** is.\n- $\\Delta p$ is how uncertain the **momentum** is.\n- $h/4\\pi = 5.27 \\times 10^{-35}$ J s.\n\nThink of a balloon. 🎈 Squeeze it on one side and it bulges on the other."
+  },
+  {
+    "title": "Why looking disturbs an electron",
+    "content": "To see something, light must bounce off it. To find an electron, you need light with a very **short** wavelength.\n\nBut short wavelength means **high momentum**, $p = h/\\lambda$. The photon hits the electron like a hammer, and its speed changes.\n\nUse gentle light with a long wavelength, and the electron stays calm. But then the picture is blurred. You cannot win both ways."
+  },
+  {
+    "title": "Work it out: find Δv",
+    "content": "A microscope finds an electron to within **0.1 Å** $= 1.0 \\times 10^{-11}$ m. How uncertain is its velocity?\n\n$$\\Delta v = \\frac{h}{4\\pi m \\Delta x} = \\frac{6.626 \\times 10^{-34}}{4 \\times 3.14 \\times 9.11 \\times 10^{-31} \\times 1.0 \\times 10^{-11}} = 5.79 \\times 10^{6}\\ \\text{m/s}$$\n\nThat is nearly **six million** metres per second of not knowing!"
+  },
+  {
+    "title": "Ball or electron?",
+    "content": "| Object | Mass | Δx · Δv is at least | Does it matter? |\n|---|---|---|---|\n| Milligram grain | 10⁻⁶ kg | 5 × 10⁻²⁹ m²/s | no |\n| Cricket ball | 0.16 kg | 3 × 10⁻³⁴ m²/s | no |\n| Electron | 9.1 × 10⁻³¹ kg | 6 × 10⁻⁵ m²/s | **yes** |\n\nYou can follow the path of a ball. You **cannot** follow the path of an electron."
+  },
+  {
+    "title": "What this did to Bohr’s model",
+    "content": "Bohr drew electrons on exact circles, with an exact radius **and** an exact speed. Heisenberg’s principle says that this is impossible.\n\nSo we must give up the word **orbit**. The best that we can say is **how likely** it is to find the electron at each place. That is where the modern picture of the atom begins. ☁️\n\n**In the lab:** make the slit narrower and narrower. Will the electron beam behind it get narrower too?"
+  }
+]

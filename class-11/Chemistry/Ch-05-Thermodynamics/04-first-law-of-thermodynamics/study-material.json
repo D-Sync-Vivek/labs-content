@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Energy is never lost",
+    "content": "The **first law of thermodynamics** says: energy can change its form and move, but it is **never made and never lost**.\n\n$$\\Delta U = q + w$$\n\n- ΔU: change of the internal energy\n- q: heat into the system\n- w: work done on the system\n\nThink of a bank account 💰: two ways to pay in, two ways to take out. ΔU is the change of your balance."
+  },
+  {
+    "title": "Watch the signs",
+    "content": "**Example 1:** a system takes in 701 J of heat and does 394 J of work.\n\nq = +701 J, w = −394 J, so ΔU = 701 − 394 = **307 J**\n\n**Example 2:** a gas takes in 3 kJ of heat and does 6 kJ of work.\n\nΔU = 3 − 6 = **−3 kJ**. It took heat, but it became **colder**! 😮\n\n| | plus | minus |\n|---|---|---|\n| q | heat in | heat out |\n| w | gas is pressed | gas expands |"
+  },
+  {
+    "title": "Four special ways",
+    "content": "| Process | What is constant? | First law |\n|---|---|---|\n| **Isothermal** | temperature | ΔU = 0 (ideal gas), q = −w |\n| **Adiabatic** | no heat passes, q = 0 | ΔU = w |\n| **Isochoric** | volume, w = 0 | ΔU = q |\n| **Isobaric** | pressure | ΔU = q − pΔV |\n\nIn an ideal gas, U depends only on the temperature. So the same temperature means the same U."
+  },
+  {
+    "title": "Fire without a match",
+    "content": "A **fire piston** is an old tool from South-East Asia. You put a bit of cotton in a tube and push the piston down fast. 🔥\n\nThere is no time for heat to leave: q = 0. All your work becomes internal energy, and the air gets hotter than 410 °C. The cotton burns!\n\nIf you push very slowly, the heat escapes. The air stays at 25 °C and nothing burns.\n\nA **diesel engine** lights its fuel in the same way. It has no spark plug."
+  },
+  {
+    "title": "Locked or free?",
+    "content": "Give 3 kJ of heat to 1 mol of helium.\n\n**Locked piston** (constant volume): w = 0, so q = ΔU = 3 kJ. It gets **241 °C** warmer.\n\n**Free piston** (constant pressure): the gas also lifts the piston. 1.2 kJ go into work, only 1.8 kJ stay. It gets **144 °C** warmer.\n\nAt constant pressure we use a new quantity, the **enthalpy H**:\n\n$$\\Delta H = \\Delta U + p\\Delta V = q_p$$"
+  },
+  {
+    "title": "Problems step by step",
+    "content": "1. Name the system.\n2. Write q with its sign.\n3. Write w with its sign.\n4. Add them.\n\n**Example:** an ideal gas takes in 300 J at constant temperature. Find w.\n\nΔU = 0, so 0 = 300 + w and w = **−300 J**. The gas gave all the heat away as work.\n\n**Example:** 250 J of work press a gas in an insulated cylinder. q = 0, so ΔU = **+250 J**.\n\n**In the lab:** play with the energy account, make fire with a piston and heat a locked and a free gas."
+  }
+]

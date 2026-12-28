@@ -1,0 +1,31 @@
+{
+  "slug": "genesis-of-periodic-classification-c11",
+  "title": "Genesis of periodic classification",
+  "description": "Follow Döbereiner, Newlands, Meyer and Mendeleev: test triads and octaves, draw a periodic curve and fill the gaps.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 3,
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topicNo": 2,
+    "topic": "Genesis of periodic classification"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Table Pioneer",
+    "description": "Can explain triads, octaves, Meyer’s curve and the predictions of Mendeleev.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Test the rule of triads on a balance",
+    "Count octaves on a row of keys",
+    "Measure the volume of one mole and draw a curve",
+    "Predict gallium and germanium from their neighbours",
+    "Solve five problems of the pioneers"
+  ]
+}

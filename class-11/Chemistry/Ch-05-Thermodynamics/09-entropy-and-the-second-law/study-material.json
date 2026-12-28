@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why do things spread?",
+    "content": "Open a bottle of perfume. Soon the whole room smells. The perfume never goes back into the bottle. 🌸\n\nNobody pushes the molecules. They simply fly around, and there are **many more ways** to be spread out than to be together.\n\n**Entropy S** measures how much particles and energy are **spread out**. More possible arrangements → more entropy. Its unit is J/(K mol)."
+  },
+  {
+    "title": "It is a matter of chance",
+    "content": "Each particle in a box is in the left or right half with chance ½.\n\n| Particles | Chance: all on the left |\n|---|---|\n| 1 | 1 in 2 |\n| 4 | 1 in 16 |\n| 10 | 1 in 1024 |\n| 20 | 1 in 1 048 576 |\n| 60 | 1 in 10¹⁸ |\n\nA real gas has about 10²² particles. It is not **forbidden** that all go left. But you will never see it. 🎲"
+  },
+  {
+    "title": "Solid, liquid, gas",
+    "content": "| 1 mol of H₂O | Entropy in J/(K mol) |\n|---|---|\n| Ice, 0 °C | 41 |\n| Water, 0 °C | 63 |\n| Water, 100 °C | 87 |\n| Steam, 100 °C | **196** |\n\n- Melting is a small jump: +22\n- Boiling is a **huge** jump: +109 💨\n- Warming always makes S a little larger\n\nQuick rule for reactions: **more moles of gas → ΔS plus. Fewer moles of gas → ΔS minus.**"
+  },
+  {
+    "title": "Calculate ΔS",
+    "content": "$$\\Delta S = \\frac{q_{rev}}{T}$$\n\nT must be in **kelvin**!\n\n**Example melting:** 6010 J ÷ 273 K = **22.0 J/(K mol)**\n\n**Example boiling:** 40 660 J ÷ 373 K = **109 J/(K mol)**\n\nS is a **state function**. A perfect crystal at 0 K has S = 0. This is the **third law** of thermodynamics."
+  },
+  {
+    "title": "The second law",
+    "content": "**In every spontaneous process the total entropy grows.**\n\n$$\\Delta S_{total} = \\Delta S_{system} + \\Delta S_{surroundings} > 0$$\n\nThe surroundings get heat from the reaction: ΔS(surroundings) = −ΔH ÷ T\n\n**Example: limestone, CaCO₃ → CaO + CO₂**, ΔH = +178 300 J, ΔS = +160.5 J/K\n\n- 300 K: 160.5 − 594 = **−434**. It does not run.\n- 1300 K: 160.5 − 137 = **+23**. It runs! 🏭"
+  },
+  {
+    "title": "But a tree grows!",
+    "content": "A plant builds sugar from CO₂ and water. Water freezes to beautiful crystals. Order grows. Is the second law broken? 🌳\n\n**No.** The **system** may become more ordered if the **surroundings** become even more disordered. Freezing gives heat to the air. The plant uses sunlight and gives off heat.\n\nYou can tidy your room too. But you sweat, and the total entropy grows. 😅\n\n**In the lab:** open a wall and count particles, follow the entropy of water from ice to steam, and add up system and surroundings."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A better idea",
+    "content": "2 Na + Cl₂ → 2 NaCl. No oxygen, no hydrogen. Still a redox reaction! 🧂\n\nLook at the **electrons**:\n\n- Na → Na⁺ + e⁻: sodium **loses** an electron\n- Cl₂ + 2 e⁻ → 2 Cl⁻: chlorine **takes** electrons\n\n**Oxidation = losing electrons. Reduction = taking electrons.**\n\nRemember **OIL RIG**: *Oxidation Is Loss, Reduction Is Gain*. 🛢️"
+  },
+  {
+    "title": "Zinc in blue water",
+    "content": "Dip zinc into blue CuSO₄. After some time the strip has a red-brown coat, and the blue is gone.\n\n| Half-reaction | |\n|---|---|\n| Zn → Zn²⁺ + 2 e⁻ | oxidation |\n| Cu²⁺ + 2 e⁻ → Cu | reduction |\n\nTogether: Zn + Cu²⁺ → Zn²⁺ + Cu\n\nNow try copper in ZnSO₄: **nothing**. Zinc gives its electrons more easily than copper. 🔵➡️⚪"
+  },
+  {
+    "title": "Two confusing words",
+    "content": "- **Reducing agent**: gives electrons. It is **oxidised** itself.\n- **Oxidising agent**: takes electrons. It is **reduced** itself.\n\nIn Zn + Cu²⁺:\n\n- Zn is the reducing agent\n- Cu²⁺ is the oxidising agent\n\nThink of a **shop agent**: he does something for others. An oxidising agent oxidises *the other one*. 😉"
+  },
+  {
+    "title": "Every electron needs a home",
+    "content": "Electrons lost = electrons taken. Always!\n\n**Example:** Al gives 3, O takes 2.\n\n- 2 Al give 2 × 3 = **6**\n- 3 O take 3 × 2 = **6** ✅\n\nSo the formula is **Al₂O₃**.\n\n| Partners | Atoms | Salt |\n|---|---|---|\n| Na, Cl | 1 : 1 | NaCl |\n| Mg, Cl | 1 : 2 | MgCl₂ |\n| Al, F | 1 : 3 | AlF₃ |"
+  },
+  {
+    "title": "The ladder of metals",
+    "content": "| Metal | Gives electrons |\n|---|---|\n| Mg | very easily |\n| Zn | easily |\n| Fe | quite easily |\n| Cu | hardly |\n| Ag | very hardly |\n\nA metal reacts with the **ions of every metal below it**.\n\n**Question:** iron nail in AgNO₃? Fe stands above Ag → silver grows! ✨\n\n**Question:** silver spoon in CuSO₄? Ag stands below Cu → nothing. This list is called the **activity series**."
+  },
+  {
+    "title": "Weigh the change",
+    "content": "10 mmol of Cu²⁺ react with zinc.\n\n- Zinc lost: 10 mmol × 65.4 = **0.654 g**\n- Copper gained: 10 mmol × 63.5 = **0.635 g**\n- Electrons moved: **20 mmol**\n\nThe strip gets a tiny bit lighter: 0.019 g.\n\nWith silver it is different: one Cu gives **2** electrons and makes **2** Ag. 63.5 g go, 215.8 g come. The strip gets much heavier! ⚖️\n\n**In the lab:** dip five metals in four solutions, match electrons, and find the place of an unknown metal."
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does Hess's law say?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All reactions give heat"
+        },
+        {
+          "label": "B",
+          "text": "Heat is never lost in water"
+        },
+        {
+          "label": "C",
+          "text": "The total ΔH does not depend on the way"
+        },
+        {
+          "label": "D",
+          "text": "ΔH is always equal to ΔU"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Enthalpy is a state function."
+    },
+    {
+      "type": "single_choice",
+      "question": "C + O₂ → CO₂ has ΔH = −393.5 kJ. What is ΔH for CO₂ → C + O₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−393.5 kJ"
+        },
+        {
+          "label": "B",
+          "text": "+393.5 kJ"
+        },
+        {
+          "label": "C",
+          "text": "0 kJ"
+        },
+        {
+          "label": "D",
+          "text": "+787 kJ"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Turn the reaction round and change the sign."
+    },
+    {
+      "type": "single_choice",
+      "question": "For which reaction is ΔH equal to ΔU?",
+      "options": [
+        {
+          "label": "A",
+          "text": "N₂ + 3 H₂ → 2 NH₃"
+        },
+        {
+          "label": "B",
+          "text": "CaCO₃ → CaO + CO₂"
+        },
+        {
+          "label": "C",
+          "text": "H₂O(l) → H₂O(g)"
+        },
+        {
+          "label": "D",
+          "text": "C + O₂ → CO₂"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "One mole of gas on both sides."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which processes are exothermic?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Melting ice"
+        },
+        {
+          "label": "B",
+          "text": "Burning carbon"
+        },
+        {
+          "label": "C",
+          "text": "Burning methane"
+        },
+        {
+          "label": "D",
+          "text": "Boiling water"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Burning gives heat. Melting and boiling need heat."
+    },
+    {
+      "type": "true_false",
+      "question": "If a reaction is multiplied by 2, its ΔH is also multiplied by 2.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Twice the substance, twice the heat."
+    },
+    {
+      "type": "true_false",
+      "question": "Solids must be counted in Δn when you change ΔU into ΔH.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only gases count."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The heat of a reaction at constant pressure is the change of ______.",
+      "correct_answer": [
+        "enthalpy"
+      ],
+      "marks": 1,
+      "explanation": "At constant pressure q = ΔH."
+    },
+    {
+      "type": "short_answer",
+      "question": "A → B: ΔH = −40 kJ. B → C: ΔH = +15 kJ. What is ΔH for A → C in kJ?",
+      "correct_answer": [
+        "-25"
+      ],
+      "marks": 1,
+      "explanation": "−40 + 15 = −25 kJ."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is Δn(gas) for N₂ + 3 H₂ → 2 NH₃?",
+      "correct_answer": [
+        "-2"
+      ],
+      "marks": 1,
+      "explanation": "2 − (1 + 3) = −2."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What may you do with reactions in a Hess puzzle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Change the sign without turning them"
+        },
+        {
+          "label": "B",
+          "text": "Turn them round and change the sign"
+        },
+        {
+          "label": "C",
+          "text": "Multiply them together with ΔH"
+        },
+        {
+          "label": "D",
+          "text": "Leave out a substance on one side only"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Every change of the reaction also changes ΔH."
+    }
+  ]
+}

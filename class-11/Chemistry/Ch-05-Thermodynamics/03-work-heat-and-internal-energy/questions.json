@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A gas expands by 10 L against 1 bar. How much work is w? (1 bar L = 100 J)",
+      "options": [
+        {
+          "label": "A",
+          "text": "−1000 J"
+        },
+        {
+          "label": "B",
+          "text": "0 J"
+        },
+        {
+          "label": "C",
+          "text": "+1000 J"
+        },
+        {
+          "label": "D",
+          "text": "−10 J"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "w = −1 × 10 = −10 bar L = −1000 J."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the work when a gas expands into a vacuum?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Negative"
+        },
+        {
+          "label": "B",
+          "text": "Positive"
+        },
+        {
+          "label": "C",
+          "text": "Maximum"
+        },
+        {
+          "label": "D",
+          "text": "Zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The outside pressure is zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which expansion gives the most work?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In one step"
+        },
+        {
+          "label": "B",
+          "text": "Into a vacuum"
+        },
+        {
+          "label": "C",
+          "text": "In two steps"
+        },
+        {
+          "label": "D",
+          "text": "Reversible"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The outside pressure is as high as possible all the time."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which cases is w positive?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A gas expands into a vacuum"
+        },
+        {
+          "label": "B",
+          "text": "A gas is compressed"
+        },
+        {
+          "label": "C",
+          "text": "A pump presses air together"
+        },
+        {
+          "label": "D",
+          "text": "A gas expands against air"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Work is done on the system."
+    },
+    {
+      "type": "true_false",
+      "question": "Heat and temperature are the same thing.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Heat is energy that moves, temperature tells how hot something is."
+    },
+    {
+      "type": "true_false",
+      "question": "The same heat warms 200 g of copper more than 200 g of water.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Copper has a much smaller heat capacity."
+    },
+    {
+      "type": "fill_blank",
+      "question": "On a graph of pressure and volume, the work is the ______ under the line.",
+      "correct_answer": [
+        "area"
+      ],
+      "marks": 1,
+      "explanation": "Pressure times change of volume."
+    },
+    {
+      "type": "short_answer",
+      "question": "How much heat in kJ warms 500 g of water by 20 °C? Use c = 4.2 J/(g °C).",
+      "correct_answer": [
+        "42"
+      ],
+      "marks": 1,
+      "explanation": "500 × 4.2 × 20 = 42 000 J = 42 kJ."
+    },
+    {
+      "type": "short_answer",
+      "question": "A gas is compressed by 4 L at 5 bar. What is w in kJ?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "w = −5 × (−4) = 20 bar L = 2 kJ."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about gases are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C_V is larger than C_P"
+        },
+        {
+          "label": "B",
+          "text": "C_P is zero"
+        },
+        {
+          "label": "C",
+          "text": "C_P − C_V = R for one mole of ideal gas"
+        },
+        {
+          "label": "D",
+          "text": "C_P is larger than C_V"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "At constant pressure the gas also does work, so it needs more heat."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "classification-of-hydrocarbons-c11",
+  "title": "Classification of hydrocarbons",
+  "description": "Sort hydrocarbons into saturated, unsaturated and aromatic families, test them with bromine and separate crude oil into fractions.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 9,
+    "chapter": "Hydrocarbons",
+    "topicNo": 1,
+    "topic": "Classification of hydrocarbons"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Family Finder",
+    "description": "Sorts every hydrocarbon into its family.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sort molecules into their families",
+    "Test liquids with bromine water",
+    "Catch the fractions in an oil tower",
+    "Solve five problems about hydrocarbon families"
+  ]
+}

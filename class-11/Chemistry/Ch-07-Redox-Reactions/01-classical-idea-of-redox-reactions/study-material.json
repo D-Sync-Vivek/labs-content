@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Rust, fire and breath",
+    "content": "A nail rusts. A candle burns. You breathe. 🔥 All three are **redox** reactions!\n\nThe oldest idea is simple: **oxidation = a substance takes oxygen**.\n\n2 Mg + O₂ → 2 MgO\n\nS + O₂ → SO₂\n\n4 Fe + 3 O₂ → 2 Fe₂O₃ (rust, a bit simplified)\n\nThe name comes from *oxygen*."
+  },
+  {
+    "title": "Heavier after burning!",
+    "content": "Paper gets lighter when it burns. But magnesium gets **heavier**. Why?\n\n| Before | Oxygen | After |\n|---|---|---|\n| Mg 2.43 g | 1.60 g | MgO 4.03 g |\n| Fe 5.58 g | 2.14 g | Fe₃O₄ 7.72 g |\n| S 3.21 g | 3.20 g | SO₂ 6.41 g (gas) |\n\nThe oxygen from the air is added. With paper and sulphur the products are **gases** and fly away. If you catch them, they are heavier too! ⚖️"
+  },
+  {
+    "title": "Reduction: give the oxygen back",
+    "content": "**Reduction = a substance loses oxygen.**\n\nCuO + H₂ → Cu + H₂O\n\nBlack copper oxide turns into red copper. The hydrogen takes the oxygen.\n\n- CuO loses O → **reduced**\n- H₂ takes O → **oxidised**\n\nOne cannot happen without the other. So we say **red-ox**. 🤝\n\n*Reduce* means \"lead back\": back to the metal."
+  },
+  {
+    "title": "Hydrogen and chlorine count too",
+    "content": "The idea was made wider:\n\n| Oxidation | Reduction |\n|---|---|\n| + oxygen | − oxygen |\n| − hydrogen | + hydrogen |\n| + chlorine (or F, S…) | − chlorine |\n| − metal | + metal |\n\n**Example:** 2 H₂S + O₂ → 2 S + 2 H₂O. H₂S **loses hydrogen**: oxidised.\n\n**Example:** CH₂=CH₂ + H₂ → CH₃–CH₃. Ethene **takes hydrogen**: reduced."
+  },
+  {
+    "title": "Metals from stones",
+    "content": "Iron comes out of the earth as **oxide**. A blast furnace takes the oxygen away:\n\nFe₂O₃ + 3 CO → 2 Fe + 3 CO₂ 🏭\n\nIndian railways weld rails with aluminium:\n\n2 Al + Fe₂O₃ → Al₂O₃ + 2 Fe\n\n- Fe₂O₃ is reduced\n- Al is oxidised\n\nIt gets so hot (over 2000 °C) that the iron flows into the gap between the rails."
+  },
+  {
+    "title": "Practise",
+    "content": "Who is oxidised, who is reduced?\n\n1. **PbO + C → Pb + CO**: C oxidised, PbO reduced\n2. **2 Na + Cl₂ → 2 NaCl**: Na oxidised (takes chlorine), Cl₂ reduced\n3. **3 Fe₃O₄ + 8 Al → 9 Fe + 4 Al₂O₃**: Al oxidised, Fe₃O₄ reduced\n\nBut what about 2 Na + H₂ → 2 NaH? Here the old idea gets difficult. We need a better one: **electrons**. 💡\n\n**In the lab:** burn five substances on a balance, take the oxygen out of metal oxides, and judge six reactions."
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which compound is alicyclic?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cyclohexane"
+        },
+        {
+          "label": "B",
+          "text": "Benzene"
+        },
+        {
+          "label": "C",
+          "text": "Pyridine"
+        },
+        {
+          "label": "D",
+          "text": "Hexane"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A ring of carbon with ordinary bonds."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the family of CH₃–CO–CH₃?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ketone"
+        },
+        {
+          "label": "B",
+          "text": "Aldehyde"
+        },
+        {
+          "label": "C",
+          "text": "Ester"
+        },
+        {
+          "label": "D",
+          "text": "Ether"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "C=O between two carbons."
+    },
+    {
+      "type": "single_choice",
+      "question": "By how much do neighbours in a homologous series differ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₄"
+        },
+        {
+          "label": "B",
+          "text": "CH₃"
+        },
+        {
+          "label": "C",
+          "text": "H₂"
+        },
+        {
+          "label": "D",
+          "text": "CH₂"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "14 g/mol."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which rings are heterocyclic?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Benzene"
+        },
+        {
+          "label": "B",
+          "text": "Pyridine"
+        },
+        {
+          "label": "C",
+          "text": "Furan"
+        },
+        {
+          "label": "D",
+          "text": "Cyclopropane"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They have O or N in the ring."
+    },
+    {
+      "type": "true_false",
+      "question": "Members of a homologous series have the same functional group.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "So they have similar chemistry."
+    },
+    {
+      "type": "true_false",
+      "question": "Methanol boils lower than ethane.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Hydrogen bonds hold methanol together."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The group –COOH belongs to the carboxylic ______.",
+      "correct_answer": [
+        "acids"
+      ],
+      "marks": 1,
+      "explanation": "Vinegar is one of them."
+    },
+    {
+      "type": "short_answer",
+      "question": "Propane has 44 g/mol. How many g/mol has butane?",
+      "correct_answer": [
+        "58"
+      ],
+      "marks": 1,
+      "explanation": "44 + 14 = 58."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many H atoms has the alkane with 10 carbon atoms?",
+      "correct_answer": [
+        "22"
+      ],
+      "marks": 1,
+      "explanation": "2 × 10 + 2."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which groups contain C=O?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aldehyde"
+        },
+        {
+          "label": "B",
+          "text": "Ester"
+        },
+        {
+          "label": "C",
+          "text": "Amine"
+        },
+        {
+          "label": "D",
+          "text": "Ether"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Ketones, acids and amides have it too."
+    }
+  ]
+}

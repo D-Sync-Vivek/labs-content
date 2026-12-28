@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which acid is the strongest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₃CH₂COOH"
+        },
+        {
+          "label": "B",
+          "text": "CH₃COOH"
+        },
+        {
+          "label": "C",
+          "text": "ClCH₂COOH"
+        },
+        {
+          "label": "D",
+          "text": "CCl₃COOH"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Three Cl atoms pull."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which effect needs a reagent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hyperconjugation"
+        },
+        {
+          "label": "B",
+          "text": "Inductive"
+        },
+        {
+          "label": "C",
+          "text": "Resonance"
+        },
+        {
+          "label": "D",
+          "text": "Electromeric"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It works only on demand."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which places of the ring change by the +R effect?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ortho and para"
+        },
+        {
+          "label": "B",
+          "text": "All places equally"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        },
+        {
+          "label": "D",
+          "text": "Only meta"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Every second atom gets electrons."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which groups have a −R effect?",
+      "options": [
+        {
+          "label": "A",
+          "text": "–NH₂"
+        },
+        {
+          "label": "B",
+          "text": "–CHO"
+        },
+        {
+          "label": "C",
+          "text": "–OH"
+        },
+        {
+          "label": "D",
+          "text": "–NO₂"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They have a double bond to oxygen that pulls."
+    },
+    {
+      "type": "true_false",
+      "question": "The inductive effect gets weaker with the distance.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "After three bonds it is nearly gone."
+    },
+    {
+      "type": "true_false",
+      "question": "Atoms change their places in resonance structures.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only electrons move."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The effect of α-H atoms on a double bond is called ______.",
+      "correct_answer": [
+        "hyperconjugation"
+      ],
+      "marks": 1,
+      "explanation": "Also no-bond resonance."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many α-H atoms has propene, CH₃–CH=CH₂?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "The CH₃ group next to C=C."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many α-H atoms has the tert-butyl cation (CH₃)₃C⁺?",
+      "correct_answer": [
+        "9"
+      ],
+      "marks": 1,
+      "explanation": "Three methyl groups with 3 hydrogen atoms each."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for chlorine on a benzene ring?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It gives by +I"
+        },
+        {
+          "label": "B",
+          "text": "It has no effect"
+        },
+        {
+          "label": "C",
+          "text": "It pulls by −I"
+        },
+        {
+          "label": "D",
+          "text": "It gives by +R"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both effects work at the same time."
+    }
+  ]
+}

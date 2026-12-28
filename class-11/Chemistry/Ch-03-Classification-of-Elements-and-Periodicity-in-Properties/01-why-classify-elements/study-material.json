@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A library without shelves",
+    "content": "Imagine a library where 100,000 books lie in one big heap. 📚 You need one of them. Good luck!\n\nChemists had the same problem. They kept finding new elements, and each element forms many compounds. Without order, nobody could remember it all.\n\nSo they did what librarians do: they **classified**. Classification means putting things that are alike together."
+  },
+  {
+    "title": "The number keeps growing",
+    "content": "| Year | Elements known |\n|---|---|\n| 1800 | 31 |\n| 1865 | 63 |\n| today | 118 |\n\nIn a mixed-up store with $N$ jars you must open about $\\dfrac{N + 1}{2}$ jars to find one.\n\n**Example:** with 31 jars that is $\\dfrac{32}{2} = 16$ jars. With 118 jars it is $\\dfrac{119}{2} = 59.5$, so about **60** jars. 😓"
+  },
+  {
+    "title": "First try: metals and non-metals",
+    "content": "The oldest idea was to make two groups.\n\n- **Metals** shine, conduct electricity and can be hammered into sheets.\n- **Non-metals** are mostly poor conductors, and the solid ones are brittle.\n\nBut some elements refuse to obey. **Graphite** (carbon) conducts, yet it breaks. **Silicon** shines, but conducts only a little. Such in-between elements as silicon are called **metalloids**. Two groups are simply not enough."
+  },
+  {
+    "title": "Families are better",
+    "content": "Look at lithium, sodium and potassium. All three are soft metals, float on water, react with it and form similar salts: LiCl, NaCl and KCl. They are clearly one **family**. 👨‍👩‍👧\n\nIf you know one member well, you already know a lot about the others. So you learn a few families instead of 118 single elements."
+  },
+  {
+    "title": "Predicting the unknown",
+    "content": "Inside a family, properties change **step by step**. This lets you predict!\n\n**Example:** chlorine boils at −34 °C and iodine at 184 °C. Bromine stands between them.\n\n$$\\frac{-34 + 184}{2} = 75\\ ^\\circ\\text{C}$$\n\nBromine really boils at 59 °C. That is not exact, but the prediction is close. It tells us that bromine is a liquid that boils easily."
+  },
+  {
+    "title": "What a good classification does",
+    "content": "1. It **saves time**: you know where to look.\n2. It **orders** what we know.\n3. It **shows patterns** that nobody noticed before.\n4. It **predicts** elements and compounds that nobody has seen yet.\n\nThis is how the periodic table was born.\n\n**In the lab:** search for gold among 118 mixed jars. Predict how many jars you must open when families stand together."
+  }
+]

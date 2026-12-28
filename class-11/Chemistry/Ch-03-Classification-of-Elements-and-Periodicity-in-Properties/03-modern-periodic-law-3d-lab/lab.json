@@ -1,0 +1,31 @@
+{
+  "slug": "modern-periodic-law-3d-lab-c11",
+  "title": "Modern periodic law and the present periodic table",
+  "description": "Measure the X-rays of metals like Moseley, fill the seven periods, find the seat of any element and jump down the groups.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 3,
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topicNo": 3,
+    "topic": "Modern periodic law and the present periodic table"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Table Master",
+    "description": "Can state the modern periodic law and find the period and group of an element.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure the X-ray frequency of nine metals",
+    "Fill the seven periods and compare their lengths",
+    "Find the period and group from the atomic number",
+    "Jump down a group and find the magic numbers",
+    "Solve five problems without a list of names"
+  ]
+}

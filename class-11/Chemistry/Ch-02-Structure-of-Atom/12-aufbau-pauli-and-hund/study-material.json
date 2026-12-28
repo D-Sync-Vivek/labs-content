@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Moving into a tall building",
+    "content": "Imagine a building where every tenant is lazy and a little shy. 🏢 Everybody wants the **lowest** floor. A room holds at most **two** people. And if there are several free rooms on a floor, each person first takes a room **alone**.\n\nElectrons behave just like that. The three habits have names: the **Aufbau** principle, the **Pauli** principle and **Hund’s** rule."
+  },
+  {
+    "title": "Aufbau: lowest first",
+    "content": "*Aufbau* is German for \"building up\". Electrons fill orbitals in the order of rising energy:\n\n$$1s,\\ 2s,\\ 2p,\\ 3s,\\ 3p,\\ 4s,\\ 3d,\\ 4p,\\ 5s,\\ \\dots$$\n\n**The n + l rule**\n1. The lower $n + l$ is filled first.\n2. If $n + l$ is equal, the lower $n$ is filled first.\n\n| Subshell | n + l | Place in the order |\n|---|---|---|\n| 3p | 3 + 1 = 4 | before 4s (lower n) |\n| 4s | 4 + 0 = 4 | before 3d |\n| 3d | 3 + 2 = 5 | before 4p (lower n) |\n| 4p | 4 + 1 = 5 | after 3d |"
+  },
+  {
+    "title": "Pauli: no twins allowed",
+    "content": "**No two electrons in an atom can have the same set of four quantum numbers.** (Wolfgang Pauli, 1925)\n\nTwo electrons in the 1s orbital share $n = 1,\\ l = 0,\\ m_l = 0$. So the fourth number must differ: one has $+\\tfrac{1}{2}$ and the other $-\\tfrac{1}{2}$.\n\nA third electron would have to copy one of them. That is forbidden, so **one orbital holds at most two electrons**, with opposite spins: ↑↓."
+  },
+  {
+    "title": "Hund: one each, then pairs",
+    "content": "Orbitals of **equal** energy first get one electron each, all with the **same** spin. Only then do pairs form.\n\n**Nitrogen, 2p³:** ↑ | ↑ | ↑ gives 3 unpaired electrons.\n**Oxygen, 2p⁴:** ↑↓ | ↑ | ↑ gives 2 unpaired electrons.\n\nWhy? Electrons repel each other. In separate orbitals they stay farther apart. Think of passengers on a bus: they take an empty bench first. 🚌"
+  },
+  {
+    "title": "Can we see unpaired electrons?",
+    "content": "Yes, with a magnet! 🧲 Each unpaired electron is a tiny magnet. With $n$ unpaired electrons the magnetic moment is\n\n$$\\mu = \\sqrt{n(n+2)}\\ \\text{BM}$$\n\n**Example, Fe²⁺ (3d⁶):** one pair and 4 single electrons.\n$\\mu = \\sqrt{4 \\times 6} = \\sqrt{24} = 4.90\\ \\text{BM}$\n\nAtoms and ions with unpaired electrons are **paramagnetic**. If all electrons are paired, they are **diamagnetic**."
+  },
+  {
+    "title": "Find the mistake",
+    "content": "Which rule is broken?\n\n1. 1s² 2s² 3s¹ for boron → **Aufbau**: 2p is still empty.\n2. ↑↑ in one box → **Pauli**: equal spins.\n3. ↑↓ | □ | □ for 2p² → **Hund**: a pair was made too early.\n\n**In the lab:** fill an atom up to 18 electrons. Then predict where number 19 goes, into 3d or 4s, and try it."
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "One atomic mass unit is one twelfth of the mass of an atom of",
+      "options": [
+        {
+          "label": "A",
+          "text": "carbon-14"
+        },
+        {
+          "label": "B",
+          "text": "carbon-12"
+        },
+        {
+          "label": "C",
+          "text": "hydrogen-1"
+        },
+        {
+          "label": "D",
+          "text": "oxygen-16"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Carbon-12 is given a mass of exactly 12 u."
+    },
+    {
+      "type": "single_choice",
+      "question": "Isotopes of an element have different numbers of",
+      "options": [
+        {
+          "label": "A",
+          "text": "protons"
+        },
+        {
+          "label": "B",
+          "text": "electrons in the neutral atom"
+        },
+        {
+          "label": "C",
+          "text": "neutrons"
+        },
+        {
+          "label": "D",
+          "text": "nuclei"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The number of protons fixes the element. Only the neutrons differ."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the molecular mass of CO₂? (C = 12, O = 16)",
+      "options": [
+        {
+          "label": "A",
+          "text": "44 u"
+        },
+        {
+          "label": "B",
+          "text": "32 u"
+        },
+        {
+          "label": "C",
+          "text": "28 u"
+        },
+        {
+          "label": "D",
+          "text": "60 u"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "12 + 2 × 16 = 44 u."
+    },
+    {
+      "type": "single_choice",
+      "question": "The average atomic mass of chlorine is closer to 35 than to 37 because",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cl-35 is more common"
+        },
+        {
+          "label": "B",
+          "text": "Cl-35 has more protons"
+        },
+        {
+          "label": "C",
+          "text": "it is measured in air"
+        },
+        {
+          "label": "D",
+          "text": "Cl-37 is not stable"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The average is weighted by how common each isotope is."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For which substances do we use formula mass rather than molecular mass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "KBr"
+        },
+        {
+          "label": "B",
+          "text": "CO₂"
+        },
+        {
+          "label": "C",
+          "text": "NaCl"
+        },
+        {
+          "label": "D",
+          "text": "H₂O"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Ionic solids have no separate molecules."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true about a mass spectrometer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It counts protons with a balance"
+        },
+        {
+          "label": "B",
+          "text": "It works only for metals"
+        },
+        {
+          "label": "C",
+          "text": "Lighter ions bend more in the magnet"
+        },
+        {
+          "label": "D",
+          "text": "It sorts ions by mass"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Charged atoms take different paths according to their mass."
+    },
+    {
+      "type": "true_false",
+      "question": "There are chlorine atoms with a mass of exactly 35.45 u.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is only the average of two isotopes."
+    },
+    {
+      "type": "true_false",
+      "question": "In solid sodium chloride each Na⁺ ion is surrounded by six Cl⁻ ions.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The ions form a repeating three-dimensional pattern."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Atoms of the same element with different masses are called ______.",
+      "correct_answer": [
+        "isotopes"
+      ],
+      "marks": 1,
+      "explanation": "Cl-35 and Cl-37 are examples."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the molecular mass of methane, CH₄, in u? (C = 12, H = 1; number)",
+      "correct_answer": [
+        "16"
+      ],
+      "marks": 1,
+      "explanation": "12 + 4 × 1 = 16 u."
+    }
+  ]
+}

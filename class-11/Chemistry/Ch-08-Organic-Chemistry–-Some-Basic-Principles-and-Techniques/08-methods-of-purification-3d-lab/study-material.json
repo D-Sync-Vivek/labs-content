@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why purify at all?",
+    "content": "A substance from a plant or a flask is never clean. A little dirt changes the melting point, the colour and even the smell.\n\n**First question:** what is different between my substance and the dirt?\n\n| Difference | Method |\n|---|---|\n| turns directly to gas | sublimation |\n| solubility when hot and cold | crystallisation |\n| boiling point | distillation |\n| likes another liquid | extraction |\n| speed on a plate | chromatography |\n\nFind the difference, and you have the method! 🔎"
+  },
+  {
+    "title": "Crystallisation",
+    "content": "Hot water dissolves much, cold water little. When it cools, crystals grow and the dirt stays in the water. 💎\n\n**Example, benzoic acid:** 5.0 g in 100 mL hot water. At 10 °C only 0.21 g stays dissolved.\n\nYou save 5.0 − 0.21 = **4.79 g**, that is 96 %.\n\nWith 400 mL you lose 4 × 0.21 = 0.84 g. So use **as little hot solvent as possible**.\n\nColoured dirt? Add a little activated charcoal and filter while hot."
+  },
+  {
+    "title": "Four kinds of distillation",
+    "content": "| Kind | Use it when | Example |\n|---|---|---|\n| Simple | boiling points far apart | chloroform (61 °C) + aniline (184 °C) |\n| Fractional | close together | petrol from crude oil |\n| Low pressure | it breaks down when hot | glycerol |\n| Steam | it does not mix with water | aniline, rose oil |\n\nIn the **column** the vapour condenses and boils again many times. Each time it gets richer in the liquid that boils lower."
+  },
+  {
+    "title": "The steam trick",
+    "content": "Two liquids that do not mix both push with their full vapour pressure. The mixture boils when\n\n**p(water) + p(aniline) = 1 atm**\n\n- At 98.5 °C water gives 720 mm Hg\n- aniline gives 40 mm Hg\n- together 760 mm Hg: it boils!\n\nSo aniline comes over below 100 °C, although its own boiling point is 184 °C. Perfume makers get rose oil in this way. 🌹"
+  },
+  {
+    "title": "Chromatography: a race",
+    "content": "Dyes run up a plate with a liquid. Each dye runs at its own speed. 🏃\n\n$$R_f = \\frac{\\text{way of the spot}}{\\text{way of the liquid}}$$\n\n**Example:** the spot moved 3.0 cm, the liquid 7.5 cm. Rf = 3.0 ÷ 7.5 = **0.40**\n\n- Rf has no unit and is between 0 and 1\n- same dye, same liquid, same plate: same Rf\n- colourless spots become visible under UV light or with iodine"
+  },
+  {
+    "title": "Extraction: shake and split",
+    "content": "Shake the water with ether. The substance moves into the layer it likes more. Then open the tap and separate the layers.\n\n**Many small portions are better than one large one!** Say half of the substance moves with each 50 mL:\n\n| Portions | Left in the water |\n|---|---|\n| 1 | 50 % |\n| 2 | 25 % |\n| 3 | 12.5 % |\n\n**In the lab:** grow clean crystals with little water, find the best distillation for four mixtures, and find the hidden dyes in four pens."
+  }
+]

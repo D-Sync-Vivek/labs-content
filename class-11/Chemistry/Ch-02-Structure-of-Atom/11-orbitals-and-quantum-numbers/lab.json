@@ -1,0 +1,31 @@
+{
+  "slug": "orbitals-and-quantum-numbers-c11",
+  "title": "Orbitals and quantum numbers, shapes of orbitals",
+  "description": "Test sets of quantum numbers, turn s, p and d orbitals in 3D, count nodes in slices and find electron spin with a magnet.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 11,
+    "topic": "Orbitals and quantum numbers, shapes of orbitals"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Orbital Architect",
+    "description": "Can use the four quantum numbers and recognise s, p and d orbitals.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find which sets of quantum numbers exist",
+    "Turn s, p and d orbitals and compare their shapes",
+    "Count radial and angular nodes in a slice",
+    "Split a beam of silver atoms and find the spin",
+    "Give the right quantum numbers for five electrons"
+  ]
+}

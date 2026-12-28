@@ -1,0 +1,30 @@
+{
+  "slug": "buffer-solutions-c11",
+  "title": "Buffer solutions",
+  "description": "Compare water with a buffer, mix buffers for an ordered pH and control the breathing of a runner.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 11,
+    "topic": "Buffer solutions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Buffer Builder",
+    "description": "Can mix a buffer and explain how blood keeps its pH.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Add acid and base to water and to a buffer",
+    "Mix a buffer for an ordered pH",
+    "Keep the pH of blood between 7.35 and 7.45",
+    "Solve five problems about buffers"
+  ]
+}

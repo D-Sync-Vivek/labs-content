@@ -1,0 +1,30 @@
+{
+  "slug": "spontaneity-c11",
+  "title": "Spontaneity",
+  "description": "Run events forward and backward, let ice decide at different temperatures and wake up slow reactions with a spark or a catalyst.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 8,
+    "topic": "Spontaneity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Arrow of Nature",
+    "description": "Can tell which way a change runs by itself, and why it may still be slow.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Run three events forward and backward",
+    "Find the temperature where ice does not change",
+    "Help three sleeping reactions",
+    "Solve five problems about spontaneity"
+  ]
+}

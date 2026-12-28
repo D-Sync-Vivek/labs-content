@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Give me space!",
+    "content": "Imagine four people in a small lift. Everybody moves as far from the others as possible. 🛗\n\nElectron pairs round an atom do the same. They are all negative, so they **repel** each other and move apart.\n\nThis idea is called **VSEPR**: *Valence Shell Electron Pair Repulsion*. With it you can predict the shape of a molecule, just by counting pairs."
+  },
+  {
+    "title": "Five basic shapes",
+    "content": "| Pairs | Shape | Angle | Example |\n|---|---|---|---|\n| 2 | linear | 180° | BeCl₂ |\n| 3 | trigonal planar | 120° | BF₃ |\n| 4 | tetrahedral | 109.5° | CH₄ |\n| 5 | trigonal bipyramidal | 90°, 120° | PCl₅ |\n| 6 | octahedral | 90° | SF₆ |\n\nMethane is **not** a flat cross. In a cross the angle would be only 90°. In space each pair gets 109.5°."
+  },
+  {
+    "title": "Lone pairs push harder",
+    "content": "A bond pair is pulled by **two** nuclei, so it is narrow. A lone pair has only **one** nucleus, so it is wide and needs more space.\n\n$$\\text{lone–lone} > \\text{lone–bond} > \\text{bond–bond}$$\n\n**Example:** all three have four pairs:\n\n- CH₄, no lone pair: **109.5°**\n- NH₃, one lone pair: **107°**\n- H₂O, two lone pairs: **104.5°**"
+  },
+  {
+    "title": "Shape means atoms",
+    "content": "Lone pairs decide the shape, but the **name** describes only the atoms.\n\n| Bonds | Lone pairs | Shape | Example |\n|---|---|---|---|\n| 3 | 1 | trigonal pyramid | NH₃ |\n| 2 | 2 | bent | H₂O |\n| 4 | 1 | see-saw | SF₄ |\n| 3 | 2 | T-shape | ClF₃ |\n| 2 | 3 | linear | XeF₂ |\n| 4 | 2 | square planar | XeF₄ |"
+  },
+  {
+    "title": "Count without a table",
+    "content": "For single bonds there is a quick way:\n\n$$\\text{Lone pairs} = \\frac{\\text{outer electrons} - \\text{bonds}}{2}$$\n\n**Example SF₄:** sulphur has 6 outer electrons and 4 bonds.\n\n(6 − 4) ÷ 2 = **1** lone pair. Pairs in all: 4 + 1 = 5.\n\nFive pairs, one is lone: a **see-saw**. ✔️\n\nFor ions, add one electron for each minus charge and take one away for each plus charge."
+  },
+  {
+    "title": "Where do lone pairs sit?",
+    "content": "With **four** pairs all places are equal.\n\nWith **five** pairs they are not. The places round the middle have more space (two neighbours at 90°, not three). So lone pairs go **there**.\n\nWith **six** pairs, two lone pairs sit **opposite** each other. That makes XeF₄ a flat square.\n\nVSEPR works very well for main-group elements. It does not explain *why* bonds form. For that we need the next topics.\n\n**In the lab:** tie balloons together, squeeze bonds with lone pairs and build eight real molecules."
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "K of a reaction is 10²⁰. What do you find at the end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nothing can be said"
+        },
+        {
+          "label": "B",
+          "text": "Nearly only products"
+        },
+        {
+          "label": "C",
+          "text": "Half and half"
+        },
+        {
+          "label": "D",
+          "text": "Nearly only reactants"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "K is far above 1000."
+    },
+    {
+      "type": "single_choice",
+      "question": "Q is larger than K. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The reaction runs forward"
+        },
+        {
+          "label": "B",
+          "text": "K grows"
+        },
+        {
+          "label": "C",
+          "text": "Nothing"
+        },
+        {
+          "label": "D",
+          "text": "The reaction runs back"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "There is too much product."
+    },
+    {
+      "type": "single_choice",
+      "question": "H₂ + I₂ ⇌ 2 HI, K = 57. [H₂] = 0.1, [I₂] = 0.2, [HI] = 0.4. What is Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "0.8"
+        },
+        {
+          "label": "C",
+          "text": "20"
+        },
+        {
+          "label": "D",
+          "text": "57"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "0.16 ÷ 0.02 = 8."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does K tell you?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Which catalyst you need"
+        },
+        {
+          "label": "B",
+          "text": "How far a reaction goes"
+        },
+        {
+          "label": "C",
+          "text": "The direction, if you compare it with Q"
+        },
+        {
+          "label": "D",
+          "text": "How fast it is"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "K says nothing about the speed."
+    },
+    {
+      "type": "true_false",
+      "question": "A reaction with a very large K is always fast.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "H₂ and O₂ can wait for years."
+    },
+    {
+      "type": "true_false",
+      "question": "If Q = K, the mixture is at equilibrium.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Then nothing changes any more."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The formula of K with the concentrations of now gives the reaction ______ Q.",
+      "correct_answer": [
+        "quotient"
+      ],
+      "marks": 1,
+      "explanation": "It is compared with K."
+    },
+    {
+      "type": "short_answer",
+      "question": "A ⇌ B, K = 3. You start with 4 mol/L of A. How many mol/L of B are there at the end?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "x ÷ (4 − x) = 3, so x = 3."
+    },
+    {
+      "type": "short_answer",
+      "question": "A ⇌ B, [A] = 0.5 and [B] = 2 mol/L. What is Q?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "2 ÷ 0.5 = 4."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "PCl₅ ⇌ PCl₃ + Cl₂. You start with x reacted. What is right at the end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[PCl₃] = start + x"
+        },
+        {
+          "label": "B",
+          "text": "[PCl₅] = x"
+        },
+        {
+          "label": "C",
+          "text": "[PCl₅] = start − x"
+        },
+        {
+          "label": "D",
+          "text": "[Cl₂] = x"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Start minus x, products plus x."
+    }
+  ]
+}

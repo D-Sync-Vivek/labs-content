@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the formal charge of nitrogen in NH₄⁺?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+1"
+        },
+        {
+          "label": "B",
+          "text": "−1"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "+4"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "5 − 0 − ½ × 8 = +1."
+    },
+    {
+      "type": "single_choice",
+      "question": "An oxygen atom has three lone pairs and one single bond. What is its formal charge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "+1"
+        },
+        {
+          "label": "C",
+          "text": "−2"
+        },
+        {
+          "label": "D",
+          "text": "−1"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "6 − 6 − 1 = −1."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the formal charge of the middle oxygen atom in ozone?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+2"
+        },
+        {
+          "label": "B",
+          "text": "+1"
+        },
+        {
+          "label": "C",
+          "text": "−1"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "6 − 2 − 3 = +1."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bonding electrons count fully for both atoms"
+        },
+        {
+          "label": "B",
+          "text": "Lone electrons count fully for the atom"
+        },
+        {
+          "label": "C",
+          "text": "Formal charge is the real charge of the atom"
+        },
+        {
+          "label": "D",
+          "text": "The best structure has small formal charges"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Bonding electrons count half, and formal charge is only a count."
+    },
+    {
+      "type": "true_false",
+      "question": "The formal charges in a neutral molecule add up to zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The sum is always the charge of the particle."
+    },
+    {
+      "type": "true_false",
+      "question": "In a good Lewis structure a negative charge sits on the less electronegative atom.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It should sit on the more electronegative atom."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Formal charge = V − L − ______ × B",
+      "correct_answer": [
+        "½"
+      ],
+      "marks": 1,
+      "explanation": "Each atom gets half of the bonding electrons."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the formal charge of carbon in carbon monoxide? (It has one lone pair and three bonds.)",
+      "correct_answer": [
+        "-1"
+      ],
+      "marks": 1,
+      "explanation": "4 − 2 − 3 = −1."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the sum of all formal charges in the sulphate ion?",
+      "correct_answer": [
+        "-2"
+      ],
+      "marks": 1,
+      "explanation": "It equals the charge of SO₄²⁻."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which atoms have a formal charge of zero?",
+      "options": [
+        {
+          "label": "A",
+          "text": "O in OH⁻"
+        },
+        {
+          "label": "B",
+          "text": "N in NH₄⁺"
+        },
+        {
+          "label": "C",
+          "text": "C in CO₂"
+        },
+        {
+          "label": "D",
+          "text": "O in H₂O"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Oxygen in OH⁻ has −1 and nitrogen in NH₄⁺ has +1."
+    }
+  ]
+}

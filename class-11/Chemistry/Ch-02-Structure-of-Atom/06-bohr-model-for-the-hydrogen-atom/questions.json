@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The radius of the first orbit of hydrogen is 52.9 pm. The radius of the third orbit is",
+      "options": [
+        {
+          "label": "A",
+          "text": "476 pm"
+        },
+        {
+          "label": "B",
+          "text": "212 pm"
+        },
+        {
+          "label": "C",
+          "text": "159 pm"
+        },
+        {
+          "label": "D",
+          "text": "17.6 pm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "r = 52.9 × 3² = 476 pm."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the energy of the electron in the second orbit of hydrogen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−13.6 eV"
+        },
+        {
+          "label": "B",
+          "text": "−3.40 eV"
+        },
+        {
+          "label": "C",
+          "text": "−6.80 eV"
+        },
+        {
+          "label": "D",
+          "text": "+3.40 eV"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "E = −13.6 ÷ 2² = −3.40 eV."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For which can Bohr’s formulas be used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "He"
+        },
+        {
+          "label": "B",
+          "text": "Li⁺"
+        },
+        {
+          "label": "C",
+          "text": "He⁺"
+        },
+        {
+          "label": "D",
+          "text": "Li²⁺"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They work only for atoms and ions with one electron. He and Li⁺ have two."
+    },
+    {
+      "type": "true_false",
+      "question": "A hydrogen atom in its ground state can absorb a photon of 11.0 eV.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It fits no gap: 10.2 eV leads to n = 2 and 12.1 eV to n = 3."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The state with the lowest energy, n = 1, is called the ______ state.",
+      "correct_answer": [
+        "ground"
+      ],
+      "marks": 1,
+      "explanation": "All higher states are excited states."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which jump in hydrogen gives light with the shortest wavelength?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 → 2"
+        },
+        {
+          "label": "B",
+          "text": "2 → 1"
+        },
+        {
+          "label": "C",
+          "text": "4 → 3"
+        },
+        {
+          "label": "D",
+          "text": "6 → 2"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The biggest gap gives the shortest wavelength. 2 → 1 is 10.2 eV."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "As n increases in hydrogen, what happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The energy becomes less negative"
+        },
+        {
+          "label": "B",
+          "text": "The gaps between levels become larger"
+        },
+        {
+          "label": "C",
+          "text": "The radius increases"
+        },
+        {
+          "label": "D",
+          "text": "The electron moves faster"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The orbit grows as n² and the electron is held less tightly. It also moves more slowly."
+    },
+    {
+      "type": "true_false",
+      "question": "An electron gives out no energy while it stays in an allowed orbit.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is why Bohr called these orbits stationary states."
+    },
+    {
+      "type": "short_answer",
+      "question": "How much energy, in eV, sets free an electron from the ground state of hydrogen?",
+      "correct_answer": [
+        "13.6"
+      ],
+      "marks": 1,
+      "explanation": "The electron has −13.6 eV, and a free electron has 0."
+    },
+    {
+      "type": "short_answer",
+      "question": "The energy of the first orbit of He⁺ is how many times that of hydrogen?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "E depends on Z², and 2² = 4."
+    }
+  ]
+}

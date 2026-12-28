@@ -1,0 +1,30 @@
+{
+  "slug": "vsepr-theory-c11",
+  "title": "VSEPR theory",
+  "description": "Find the shapes that electron pairs form, see how lone pairs change bond angles, and build eight real molecules by counting electrons.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 7,
+    "topic": "VSEPR theory"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Shape Predictor",
+    "description": "Can predict the shape of a molecule from its electron pairs.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Let two to six balloons find their places",
+    "Replace bonds by lone pairs and compare angles",
+    "Build eight real molecules by counting",
+    "Solve five problems about shapes"
+  ]
+}

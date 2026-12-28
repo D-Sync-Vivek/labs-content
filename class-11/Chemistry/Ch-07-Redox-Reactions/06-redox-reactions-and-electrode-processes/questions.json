@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What happens at the anode?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only heating"
+        },
+        {
+          "label": "B",
+          "text": "Oxidation"
+        },
+        {
+          "label": "C",
+          "text": "Nothing"
+        },
+        {
+          "label": "D",
+          "text": "Reduction"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "An Ox: Anode Oxidation."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the voltage of a cell from Zn (−0.76 V) and Cu (+0.34 V)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.42 V"
+        },
+        {
+          "label": "B",
+          "text": "0.26 V"
+        },
+        {
+          "label": "C",
+          "text": "−0.42 V"
+        },
+        {
+          "label": "D",
+          "text": "1.10 V"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "0.34 + 0.76 = 1.10 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does the cell need a salt bridge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To cool the cell"
+        },
+        {
+          "label": "B",
+          "text": "To carry electrons"
+        },
+        {
+          "label": "C",
+          "text": "To keep both solutions neutral"
+        },
+        {
+          "label": "D",
+          "text": "To dissolve the copper"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Its ions balance the charge."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens in a Daniell cell?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electrons run from zinc to copper"
+        },
+        {
+          "label": "B",
+          "text": "The copper strip gets lighter"
+        },
+        {
+          "label": "C",
+          "text": "The zinc strip gets lighter"
+        },
+        {
+          "label": "D",
+          "text": "Electrons swim through the salt bridge"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Zinc is the anode."
+    },
+    {
+      "type": "true_false",
+      "question": "The standard hydrogen electrode has the potential 0.00 V.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "All chemists agreed on it."
+    },
+    {
+      "type": "true_false",
+      "question": "You can store CuSO₄ solution in an iron pot without damage.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Iron gives electrons to Cu²⁺ and dissolves."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In a cell, copper ions become metal at the ______.",
+      "correct_answer": [
+        "cathode"
+      ],
+      "marks": 1,
+      "explanation": "Reduction happens there."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ag has +0.80 V and Cu +0.34 V. What is the voltage of the cell in volt?",
+      "correct_answer": [
+        "0.46"
+      ],
+      "marks": 1,
+      "explanation": "0.80 − 0.34 = 0.46 V."
+    },
+    {
+      "type": "short_answer",
+      "question": "20 mmol of electrons flow in a Daniell cell. How many mmol of zinc dissolve?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "Each Zn gives 2 electrons."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which metals give hydrogen with dilute acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper, E° = +0.34 V"
+        },
+        {
+          "label": "B",
+          "text": "Silver, E° = +0.80 V"
+        },
+        {
+          "label": "C",
+          "text": "Zinc, E° = −0.76 V"
+        },
+        {
+          "label": "D",
+          "text": "Iron, E° = −0.44 V"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Their E° is below zero."
+    }
+  ]
+}

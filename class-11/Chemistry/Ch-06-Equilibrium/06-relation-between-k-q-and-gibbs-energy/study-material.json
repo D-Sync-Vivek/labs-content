@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Three letters, one story",
+    "content": "| Letter | It tells |\n|---|---|\n| Q | what is in the flask **now** |\n| K | what is there at **equilibrium** |\n| ΔG | how strongly the reaction wants to go from Q to K |\n\n$$\\Delta G = RT \\ln\\frac{Q}{K}$$\n\n- Q < K → ΔG **minus** → forward ➡️\n- Q = K → ΔG **zero** → stop\n- Q > K → ΔG **plus** → back ⬅️"
+  },
+  {
+    "title": "ΔG° gives K",
+    "content": "When all substances are in the standard state, Q = 1. Then\n\n$$\\Delta G^\\circ = -RT\\ln K$$\n\n**NCERT example:** glucose + phosphate → glucose phosphate + water, ΔG° = +13.8 kJ/mol at 298 K.\n\nln K = −13 800 ÷ (8.314 × 298) = −5.57\n\nK = e^(−5.57) = **3.8 × 10⁻³**\n\nVery little product. How does your body still do it? 🤔"
+  },
+  {
+    "title": "Trick one: a small Q",
+    "content": "ΔG = ΔG° + RT ln Q. If the cell **removes the product** at once, Q gets tiny, and ln Q is a large minus number.\n\n**Example:** ΔG° = +13.8 kJ, Q = 10⁻⁴\n\n- RT ln Q = 2.48 × (−9.21) = −22.8 kJ\n- ΔG = 13.8 − 22.8 = **−9.0 kJ** ✅\n\nIt runs forward, although ΔG° is plus! Factories do the same: they take the ammonia out of the gas again and again."
+  },
+  {
+    "title": "Trick two: couple with ATP",
+    "content": "A strong reaction can pull a weak one:\n\n| Reaction | ΔG° |\n|---|---|\n| glucose + phosphate → glucose phosphate | +13.8 kJ |\n| ATP → ADP + phosphate | −30.5 kJ |\n| **together** | **−16.7 kJ** |\n\nThe two reactions must **share** a molecule, here phosphate.\n\nWhen you add reactions, you **add** ΔG° and **multiply** K. Your body makes and uses about its own weight of ATP every day! 💪"
+  },
+  {
+    "title": "K changes with temperature",
+    "content": "$$\\log\\frac{K_2}{K_1} = \\frac{\\Delta H^\\circ}{2.303\\,R}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)$$\n\n- ΔH **minus** (gives heat): heating makes K **smaller**\n- ΔH **plus** (takes heat): heating makes K **larger**\n\n**Example ammonia**, ΔH = −92.2 kJ: at 300 K log K = 5.7, at 700 K log K = −3.5. K falls by more than nine powers of ten! 📉\n\nThis is **van 't Hoff's** equation."
+  },
+  {
+    "title": "Put it together",
+    "content": "**Question:** ΔG° = −5.7 kJ/mol at 298 K. Now Q = 100. Which way?\n\n1. log K = 5.7 ÷ 5.7 = 1 → K = 10\n2. Q = 100 is larger than K\n3. The reaction runs **back**\n\nCheck: ΔG = −5.7 + 2 × 5.7 = **+5.7 kJ** ✅ plus, so back.\n\nYou can always check one way with the other. 👍\n\n**In the lab:** make an unwilling reaction run with a small Q, pull a reaction with ATP, and follow K from 280 to 900 K."
+  }
+]

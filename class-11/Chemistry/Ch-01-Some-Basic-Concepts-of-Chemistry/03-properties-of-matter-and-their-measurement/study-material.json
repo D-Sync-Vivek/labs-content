@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two kinds of property",
+    "content": "How would you describe sugar to someone who has never seen it? White, sweet, melts, dissolves... and burns if you forget the pan! 🍬\n\n- **Physical property**: can be seen or measured **without making a new substance**. Colour, melting point, density.\n- **Chemical property**: only shows when the substance **changes into something else**. Burning, reacting with acid."
+  },
+  {
+    "title": "Speaking the same language",
+    "content": "Scientists all over the world use **SI units**. The seven base units are:\n\n| Quantity | Unit |\n|---|---|\n| Length | metre (m) |\n| Mass | kilogram (kg) |\n| Time | second (s) |\n| Electric current | ampere (A) |\n| Temperature | kelvin (K) |\n| Amount of substance | mole (mol) |\n| Light intensity | candela (cd) |\n\nEverything else, such as volume and density, is built from these."
+  },
+  {
+    "title": "Mass is not weight",
+    "content": "**Mass** is how much matter you have. **Weight** is how hard gravity pulls it.\n\nOn the Moon your weight drops to about one sixth, but your mass is the same. 🌙\n\nFor volume, remember: **1 mL = 1 cm³** and **1 L = 1000 cm³**."
+  },
+  {
+    "title": "Density",
+    "content": "$$\\text{density} = \\frac{\\text{mass}}{\\text{volume}}$$\n\n**Example:** a 27 g block of aluminium pushes water from 40 mL up to 50 mL. Its volume is 10 cm³, so its density is **2.7 g/cm³**.\n\nA bigger block has the same density. That's why density helps to identify a metal."
+  },
+  {
+    "title": "Small and large units",
+    "content": "Nobody measures a hair in metres. **Prefixes** make units bigger or smaller:\n\n| Prefix | Symbol | Factor |\n|---|---|---|\n| kilo | k | 10³ |\n| centi | c | 10⁻² |\n| milli | m | 10⁻³ |\n| micro | μ | 10⁻⁶ |\n| nano | n | 10⁻⁹ |\n\n**Example:** copper has 8.96 g/cm³. In SI units:\n\n$$8.96\\ \\frac{\\text{g}}{\\text{cm}^3} \\times \\frac{1\\ \\text{kg}}{1000\\ \\text{g}} \\times \\frac{10^6\\ \\text{cm}^3}{1\\ \\text{m}^3} = 8960\\ \\frac{\\text{kg}}{\\text{m}^3}$$\n\nSo one cubic metre of copper is as heavy as six cars! 🚗"
+  },
+  {
+    "title": "Three thermometers",
+    "content": "$$°\\text{F} = \\tfrac{9}{5}(°\\text{C}) + 32 \\qquad \\text{K} = °\\text{C} + 273.15$$\n\n| | °C | °F | K |\n|---|---|---|---|\n| Ice melts | 0 | 32 | 273.15 |\n| Water boils | 100 | 212 | 373.15 |\n\nThe kelvin scale has no negative values.\n\n**In the lab:** name the mystery metal from its density, and find the one temperature where °C and °F agree."
+  }
+]

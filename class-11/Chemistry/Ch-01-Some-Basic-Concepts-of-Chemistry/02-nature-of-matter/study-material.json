@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Everything is stuff",
+    "content": "**Matter** is anything that has mass and takes up space. Your desk is matter. So is the air in your lungs. A shadow is not. 👤\n\nWe can sort matter in two ways: by its **state**, or by **what it is made of**."
+  },
+  {
+    "title": "Three states",
+    "content": "| | Solid | Liquid | Gas |\n|---|---|---|---|\n| **Particles** | Close, in order | Close, no order | Far apart |\n| **Movement** | Vibrate | Slide past each other | Fly freely |\n| **Shape** | Fixed | Takes the container's | Fills the container |\n| **Volume** | Fixed | Fixed | Not fixed |\n\nThe particles themselves do not change. Only their **spacing and movement** do."
+  },
+  {
+    "title": "Why the thermometer gets stuck",
+    "content": "Heat ice and the temperature stops at **0 °C** until all of it has melted. It stops again at **100 °C** while the water boils (at normal pressure).\n\nWhere does the heat go? Into **pulling the particles apart**, not into making them move faster. 🧊"
+  },
+  {
+    "title": "Pure or a mixture?",
+    "content": "**Pure substances** have a fixed composition:\n- **Elements** have one kind of atom, like iron.\n- **Compounds** have two or more elements chemically joined, like water.\n\n**Mixtures** can have any proportions:\n- **Homogeneous**: the same all through, like salt water or air.\n- **Heterogeneous**: not the same all through, like muddy water.\n\nSalt water passes through filter paper, but evaporation gives it away."
+  },
+  {
+    "title": "How much heat does it take?",
+    "content": "Here is the bill for **50 g** of ice from the freezer at −20 °C:\n\n| Step | Heat |\n|---|---|\n| Warm the ice to 0 °C | 2.1 kJ |\n| Melt it at 0 °C | 16.7 kJ |\n| Warm the water to 100 °C | 20.9 kJ |\n| Boil it all away at 100 °C | 112.9 kJ |\n\n**Example:** melting takes 334 J for each gram, so 50 × 334 = 16 700 J = **16.7 kJ**.\n\nBoiling needs almost seven times as much as melting. In a liquid the particles still touch. In a gas they must be pulled **completely** apart. 💨"
+  },
+  {
+    "title": "Mixed is not joined",
+    "content": "Mix iron and sulphur powder. A magnet still pulls out the iron.\n\nHeat them, and they glow and become **iron sulphide**. Now the magnet has nothing to pull!\n\n$$\\text{Fe} + \\text{S} \\rightarrow \\text{FeS}$$\n\nA compound has **new properties** and a **fixed ratio** by mass. Physical methods such as filtering can't separate it.\n\n**In the lab:** find the two places where the thermometer refuses to move, then the masses of iron and sulphur that leave nothing over."
+  }
+]

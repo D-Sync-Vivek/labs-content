@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A ray parallel to the axis hits a concave mirror. Where does it go?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Along the axis"
+        },
+        {
+          "label": "B",
+          "text": "Through C"
+        },
+        {
+          "label": "C",
+          "text": "Through F"
+        },
+        {
+          "label": "D",
+          "text": "Back on its own path"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All parallel rays near the axis meet at the focus."
+    },
+    {
+      "type": "single_choice",
+      "question": "A candle stands between C and F of a concave mirror. The image is …",
+      "options": [
+        {
+          "label": "A",
+          "text": "larger and inverted"
+        },
+        {
+          "label": "B",
+          "text": "the same size"
+        },
+        {
+          "label": "C",
+          "text": "smaller and inverted"
+        },
+        {
+          "label": "D",
+          "text": "larger and upright"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It lies beyond C, real and enlarged."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which image can a convex mirror form of a real object?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Real, inverted, smaller"
+        },
+        {
+          "label": "B",
+          "text": "Virtual, upright, smaller"
+        },
+        {
+          "label": "C",
+          "text": "Virtual, upright, larger"
+        },
+        {
+          "label": "D",
+          "text": "Real, inverted, larger"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "This is true for every distance."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a real image in a mirror?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is inverted"
+        },
+        {
+          "label": "B",
+          "text": "The rays do not really meet"
+        },
+        {
+          "label": "C",
+          "text": "It is behind the mirror"
+        },
+        {
+          "label": "D",
+          "text": "A screen can catch it"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Real rays meet in front of the mirror."
+    },
+    {
+      "type": "true_false",
+      "question": "A ray through C of a concave mirror comes back on the same path.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It meets the mirror at 90°."
+    },
+    {
+      "type": "true_false",
+      "question": "A concave mirror always forms an inverted image.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Nearer than F the image is upright and virtual."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The focal length is half of the ______ of curvature.",
+      "correct_answer": [
+        "radius"
+      ],
+      "marks": 1,
+      "explanation": "R = 2f, so f is R divided by 2."
+    },
+    {
+      "type": "short_answer",
+      "question": "A concave mirror has a radius of curvature of 36 cm. What is its focal length in cm?",
+      "correct_answer": [
+        "18"
+      ],
+      "marks": 1,
+      "explanation": "f = R/2 = 18 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "A concave mirror has f = 12 cm. At which distance in cm must a candle stand to get an image of the same size?",
+      "correct_answer": [
+        "24"
+      ],
+      "marks": 1,
+      "explanation": "At C, which is 2f = 24 cm away."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where can the candle stand so that a concave mirror gives a smaller image?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Between C and F"
+        },
+        {
+          "label": "B",
+          "text": "Beyond C"
+        },
+        {
+          "label": "C",
+          "text": "Very far away"
+        },
+        {
+          "label": "D",
+          "text": "Between F and P"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Only beyond C is the image smaller."
+    }
+  ]
+}

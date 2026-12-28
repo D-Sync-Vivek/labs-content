@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why does salt water carry current?",
+    "content": "Pure water hardly conducts. Add salt and the bulb is bright! 💡\n\nSalt falls apart into **ions**: Na⁺ and Cl⁻. They swim to the plates and carry the current.\n\nSugar dissolves too, but as **whole molecules** without charge. The bulb stays dark.\n\nMichael Faraday sorted substances into **electrolytes** and **non-electrolytes**."
+  },
+  {
+    "title": "Strong, weak or nothing",
+    "content": "| Type | Split | Bulb | Examples |\n|---|---|---|---|\n| Strong | 100 % | bright | NaCl, HCl, NaOH |\n| Weak | a few % | dim | acetic acid, NH₃ |\n| Non-electrolyte | 0 % | dark | sugar, alcohol |\n\nIn a weak electrolyte there is an **equilibrium**:\n\nCH₃COOH ⇌ CH₃COO⁻ + H⁺\n\nIn a strong one everything is split, so we write only →."
+  },
+  {
+    "title": "How much splits?",
+    "content": "For a weak acid with concentration c and split share α:\n\n$$K_a = \\frac{c\\,\\alpha^2}{1-\\alpha} \\approx c\\,\\alpha^2$$\n\n**Example:** 0.1 mol/L acetic acid, Ka = 1.8 × 10⁻⁵\n\n- α² = 1.8 × 10⁻⁵ ÷ 0.1 = 1.8 × 10⁻⁴\n- α = 0.0134 = **1.3 %**\n\nOut of 1000 molecules only 13 are split! That is why you can eat vinegar, but not drink HCl. 🥗"
+  },
+  {
+    "title": "Add water",
+    "content": "| Acetic acid | Split | [H⁺] |\n|---|---|---|\n| 1 mol/L | 0.4 % | 0.0042 |\n| 0.01 mol/L | 4.2 % | 0.00042 |\n| 0.00001 mol/L | 72 % | 0.000007 |\n\nTwo things happen at once:\n\n- the **share** that splits grows ⬆️\n- but **[H⁺]** still falls ⬇️\n\nThis is **Ostwald's dilution law**. More space favours the side with more particles."
+  },
+  {
+    "title": "One ion too many",
+    "content": "Acetic acid ⇌ H⁺ + acetate⁻. Now add **sodium acetate**. It brings a lot of acetate⁻.\n\nLe Chatelier: the equilibrium goes **back**. H⁺ disappears.\n\n**Example:** 0.1 mol/L acid + 0.1 mol/L acetate\n\n- before: [H⁺] = 1.33 × 10⁻³\n- after: [H⁺] = 1.8 × 10⁻⁵\n\nThat is **74 times less**! This is the **common ion effect**. Every buffer uses it. 🛡️"
+  },
+  {
+    "title": "Electrolytes in you",
+    "content": "Your nerves send signals with Na⁺ and K⁺ ions. ⚡ When you sweat, you lose salt. Then muscles can get cramps. So sport drinks contain **electrolytes**.\n\n**Careful:** weak does not mean thin!\n\n- *strong / weak*: how much **splits**\n- *concentrated / diluted*: how much is **dissolved**\n\nA strong acid can be very diluted. A weak acid can be concentrated.\n\n**In the lab:** test six solutions with a bulb, dilute a weak acid, and push ions back with a salt."
+  }
+]

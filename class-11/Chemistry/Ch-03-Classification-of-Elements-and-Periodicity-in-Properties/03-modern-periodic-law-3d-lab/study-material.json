@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Henry Moseley’s great idea",
+    "content": "In **1913** a young physicist, Henry Moseley, fired electrons at metals. Each metal sent out its own **X-rays**. ⚡ He measured their frequency $\\nu$ and found\n\n$$\\sqrt{\\nu} = a(Z - b)$$\n\nA graph of $\\sqrt{\\nu}$ against the **atomic number** is a straight line. Against the atomic **mass** it is not.\n\nSo the atomic number is not just a place in a list. It is the number of protons, a real property of the atom."
+  },
+  {
+    "title": "The modern periodic law",
+    "content": "**The physical and chemical properties of the elements are periodic functions of their atomic numbers.**\n\nThis solved old puzzles at once:\n\n| Pair | Atomic mass | Atomic number |\n|---|---|---|\n| Cobalt, nickel | 58.93, 58.69 | 27, 28 |\n| Tellurium, iodine | 127.6, 126.9 | 52, 53 |\n| Argon, potassium | 39.95, 39.10 | 18, 19 |\n\nBy mass, all three pairs would stand the wrong way round. By atomic number, they are right. And **isotopes** need no extra places, because they have the same atomic number."
+  },
+  {
+    "title": "Rows and columns",
+    "content": "The present table has\n\n- **7 periods** (rows). The period number is the **outermost shell** $n$.\n- **18 groups** (columns). Elements in a group have the **same outer configuration**.\n\nLithium [He] 2s¹, sodium [Ne] 3s¹ and potassium [Ar] 4s¹ all stand in group 1. 👨‍👩‍👧‍👦\n\nThe 14 lanthanoids and the 14 actinoids stand in two rows below, only to save space."
+  },
+  {
+    "title": "Why 2, 8, 8, 18, 18, 32, 32?",
+    "content": "Each period fills a set of orbitals, and each orbital takes **two** electrons.\n\n- Period 2: 2s, 2p → 4 orbitals → **8** elements\n- Period 4: 4s, 3d, 4p → 9 orbitals → **18** elements\n- Period 6: 6s, 4f, 5d, 6p → 16 orbitals → **32** elements\n\n**Check period 6:** $1 + 7 + 5 + 3 = 16$ orbitals and $16 \\times 2 = 32$. ✅"
+  },
+  {
+    "title": "Find any element’s seat",
+    "content": "Learn the noble gases: **2, 10, 18, 36, 54, 86, 118**. They are the ends of the rows.\n\n**Example, Z = 35:** the noble gas before is argon (18). So it is in **period 4**. $35 - 18 = 17$, so **group 17**. It is bromine.\n\n**Example, Z = 15:** after neon (10), so **period 3**. $15 - 10 = 5$. In the short periods add 10 after group 2: $5 + 10 =$ **group 15**. It is phosphorus.\n\n**Example, Z = 82:** after xenon (54), so **period 6**. $82 - 54 = 28$ and $28 - 14 =$ **group 14**. It is lead."
+  },
+  {
+    "title": "Steps down the ladder",
+    "content": "Go down a group and add these numbers: **8, 8, 18, 18, 32**.\n\nLi 3 → Na 11 → K 19 → Rb 37 → Cs 55 → Fr 87\n\nSimilar elements come back after a fixed number of steps. That is exactly what **periodic** means, like Mondays in a calendar. 📅\n\n**In the lab:** measure the X-rays of cobalt and nickel. Predict which one has the higher frequency, although cobalt is the heavier one."
+  }
+]

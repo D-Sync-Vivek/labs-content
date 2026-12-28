@@ -1,0 +1,30 @@
+{
+  "slug": "ionic-or-electrovalent-bond-and-lattice-enthalpy-c11",
+  "title": "Ionic bond and lattice enthalpy",
+  "description": "Find lattice enthalpies with the Born–Haber cycle, compare crystals by charge and size in a furnace, and decide which solids can form.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 3,
+    "topic": "Ionic bond and lattice enthalpy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Lattice Builder",
+    "description": "Can close a Born–Haber cycle and compare the strength of ionic crystals.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Close the Born–Haber cycle of four salts",
+    "Heat two crystals and see which melts first",
+    "Do the energy sum for five imagined solids",
+    "Solve five problems about lattices"
+  ]
+}

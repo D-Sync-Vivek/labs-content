@@ -1,0 +1,31 @@
+{
+  "slug": "electronic-configuration-and-blocks-c11",
+  "title": "Electronic configuration and types of elements — s, p, d and f blocks",
+  "description": "Find the block and group of an element from its electrons, see which ions are coloured and tell metals from metalloids.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 3,
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topicNo": 5,
+    "topic": "Electronic configuration and types of elements — s, p, d and f blocks"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Block Expert",
+    "description": "Can find the block, period and group of an element from its electronic configuration.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Follow the last electron to its block",
+    "Find period and group from the outer electrons",
+    "Dissolve salts and find which ions are coloured",
+    "Heat a rod and tell metals from metalloids",
+    "Solve five problems with configurations"
+  ]
+}

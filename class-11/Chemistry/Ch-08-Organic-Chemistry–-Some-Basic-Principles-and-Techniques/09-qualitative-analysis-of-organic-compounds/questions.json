@@ -1,0 +1,187 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does milky lime water show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbon"
+        },
+        {
+          "label": "B",
+          "text": "Nitrogen"
+        },
+        {
+          "label": "C",
+          "text": "Hydrogen"
+        },
+        {
+          "label": "D",
+          "text": "Sulphur"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "CO₂ makes CaCO₃."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is seen when nitrogen and sulphur are both present in the iron test?",
+      "options": [
+        {
+          "label": "A",
+          "text": "White solid"
+        },
+        {
+          "label": "B",
+          "text": "Prussian blue"
+        },
+        {
+          "label": "C",
+          "text": "Blood red"
+        },
+        {
+          "label": "D",
+          "text": "Violet"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "SCN⁻ with Fe³⁺ is blood red."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which silver salt does not dissolve in ammonia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AgCl"
+        },
+        {
+          "label": "B",
+          "text": "All dissolve"
+        },
+        {
+          "label": "C",
+          "text": "AgI"
+        },
+        {
+          "label": "D",
+          "text": "AgF"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "AgI is yellow and stays solid."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which tests show sulphur?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AgNO₃: yellow"
+        },
+        {
+          "label": "B",
+          "text": "Nitroprusside: violet"
+        },
+        {
+          "label": "C",
+          "text": "Lime water: milky"
+        },
+        {
+          "label": "D",
+          "text": "Lead acetate: black"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both react with S²⁻."
+    },
+    {
+      "type": "true_false",
+      "question": "White copper sulphate turns blue with water.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It takes up 5 H₂O."
+    },
+    {
+      "type": "true_false",
+      "question": "You can test chlorobenzene directly with AgNO₃ at room temperature.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The chlorine is not an ion yet. First melt with sodium."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Before the silver test the extract is boiled with ______ acid.",
+      "correct_answer": [
+        "nitric"
+      ],
+      "marks": 1,
+      "explanation": "It removes CN⁻ and S²⁻."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which metal is melted with the sample in the Lassaigne test?",
+      "correct_answer": [
+        "Sodium"
+      ],
+      "marks": 1,
+      "explanation": "It turns N, S and halogens into ions."
+    },
+    {
+      "type": "short_answer",
+      "question": "Phosphate gives which colour with ammonium molybdate?",
+      "correct_answer": [
+        "Yellow"
+      ],
+      "marks": 1,
+      "explanation": "A yellow solid appears."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which elements are found with the sodium fusion extract?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bromine"
+        },
+        {
+          "label": "B",
+          "text": "Oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Nitrogen"
+        },
+        {
+          "label": "D",
+          "text": "Sulphur"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "There is no simple direct test for oxygen."
+    }
+  ]
+}

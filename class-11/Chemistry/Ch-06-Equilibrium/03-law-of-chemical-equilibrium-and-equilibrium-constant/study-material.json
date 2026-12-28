@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A number that never changes",
+    "content": "Mix H₂ and I₂ in any amounts at 731 K and wait. The amounts at the end are always different. But one formula always gives the **same number**:\n\n$$K = \\frac{[HI]^2}{[H_2][I_2]} = 47$$\n\nIn 1864 the Norwegians **Guldberg and Waage** found this law: the **law of chemical equilibrium**. 🇳🇴\n\n[HI] means: concentration of HI in mol/L."
+  },
+  {
+    "title": "How to write K",
+    "content": "For a A + b B ⇌ c C + d D:\n\n$$K_c = \\frac{[C]^c [D]^d}{[A]^a [B]^b}$$\n\n- **Products on top**, reactants below\n- Numbers in front become **powers**\n\n| Reaction | K |\n|---|---|\n| H₂ + I₂ ⇌ 2 HI | [HI]² ÷ ([H₂][I₂]) |\n| N₂ + 3 H₂ ⇌ 2 NH₃ | [NH₃]² ÷ ([N₂][H₂]³) |\n| 2 SO₂ + O₂ ⇌ 2 SO₃ | [SO₃]² ÷ ([SO₂]²[O₂]) |"
+  },
+  {
+    "title": "Calculate K",
+    "content": "**NCERT example:** N₂ + 3 H₂ ⇌ 2 NH₃ at 500 K. At equilibrium:\n\n- [N₂] = 1.5 × 10⁻² mol/L\n- [H₂] = 3.0 × 10⁻² mol/L\n- [NH₃] = 1.2 × 10⁻² mol/L\n\nK = (1.2 × 10⁻²)² ÷ (1.5 × 10⁻² × (3.0 × 10⁻²)³)\n\nK = 1.44 × 10⁻⁴ ÷ 4.05 × 10⁻⁷ = **3.6 × 10²** ✅\n\nDo not forget the power 3 of hydrogen!"
+  },
+  {
+    "title": "Where the law comes from",
+    "content": "At equilibrium both rates are equal:\n\n- forward: k₁[H₂][I₂]\n- backward: k₂[HI]²\n\n$$k_1[H_2][I_2] = k_2[HI]^2 \\Rightarrow K = \\frac{k_1}{k_2} = \\frac{[HI]^2}{[H_2][I_2]}$$\n\nSo K compares the speed of the two directions. Large K → the forward reaction has the stronger \"engine\". 🚗\n\nK depends only on the **temperature**."
+  },
+  {
+    "title": "Change the equation, change K",
+    "content": "| You write the equation | New constant |\n|---|---|\n| turned round | 1 ÷ K |\n| doubled | K² |\n| halved | √K |\n| two added | K₁ × K₂ |\n\n**Example:** H₂ + I₂ ⇌ 2 HI has K = 49.\n\n- 2 HI ⇌ H₂ + I₂: 1 ÷ 49 = **0.020**\n- ½ H₂ + ½ I₂ ⇌ HI: √49 = **7**\n\nThe gas is the same! Only our way of writing changed. So always give the equation together with K."
+  },
+  {
+    "title": "Typical mistakes",
+    "content": "❌ Reactants on top\n❌ Powers forgotten\n❌ Start amounts instead of **equilibrium** amounts\n❌ K without the equation\n\n**Check yourself:** 0.2 mol/L of A gives 0.1 mol/L of B: A ⇌ B. At equilibrium [A] = 0.1. K = 0.1 ÷ 0.1 = **1**, not 0.1 ÷ 0.2 = 0.5!\n\n**In the lab:** record different mixtures and find the right formula, choose the powers for four reactions, and turn equations round."
+  }
+]

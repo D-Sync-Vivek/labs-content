@@ -1,0 +1,30 @@
+{
+  "slug": "atomic-and-molecular-masses-c11",
+  "title": "Atomic and molecular masses",
+  "description": "Separate isotopes in a mass spectrometer, calculate the average atomic mass, and add up molecular and formula masses.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 7,
+    "topic": "Atomic and molecular masses"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mass Finder",
+    "description": "Can work out average atomic masses and molecular masses.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Bend ions with a magnet and find the isotopes",
+    "Mix two isotopes until the average is right",
+    "Build a molecule and add up its mass",
+    "Solve five problems with masses in u"
+  ]
+}

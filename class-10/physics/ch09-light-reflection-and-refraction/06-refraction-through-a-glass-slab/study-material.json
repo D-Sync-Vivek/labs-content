@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why light bends",
+    "content": "Light is very fast in air, but **slower in water and glass**. When it changes its speed at an angle, it changes its direction. This is **refraction**. 🌈\n\nThink of a cart that rolls from the road into sand at an angle. One wheel gets slow first, and the cart turns.\n\n| Goes into | Speed | Bends |\n|---|---|---|\n| denser medium (glass) | slower | **towards** the normal |\n| rarer medium (air) | faster | **away** from the normal |"
+  },
+  {
+    "title": "Through a glass slab",
+    "content": "A slab has two parallel faces, so light bends **twice**:\n\n1. Air → glass: towards the normal\n2. Glass → air: away from the normal, by the same amount\n\nSo the ray that comes out is **parallel** to the ray that went in: **e = i**. It is only **shifted to the side**. The shift grows with the thickness and with the angle. 📏"
+  },
+  {
+    "title": "The laws of refraction",
+    "content": "1. The ray that goes in, the ray that bends and the normal lie in **one plane**.\n2. **Snell's law:** for two given media and one colour of light\n\n**sin i / sin r = constant**\n\n| i | r in glass | sin i / sin r |\n|---|---|---|\n| 30° | 19.2° | 1.52 |\n| 50° | 30.3° | 1.52 |\n| 70° | 38.2° | 1.52 |\n\nThe angles change, the ratio stays. This constant is the **refractive index**."
+  },
+  {
+    "title": "Straight on: no bending",
+    "content": "Light that falls **along the normal** (i = 0°) runs straight through. It gets slower, but it does not turn. ➡️\n\nSo for bending you need two things: a new medium **and** an angle."
+  },
+  {
+    "title": "Tricks of water",
+    "content": "- A **pool** looks less deep than it is. 🏊 Careful!\n- A **pencil** in a glass of water looks broken. ✏️\n- A **coin** in a bowl becomes visible when you pour water\n- A **lemon** in a glass of water looks larger 🍋\n\nLight from the coin bends away from the normal when it leaves the water. Your eye thinks that light always runs straight, so it sees the coin higher up."
+  },
+  {
+    "title": "Practise",
+    "content": "A ray enters a slab at i = 45°. The constant is 1.5.\n\n1. sin r = sin 45° / 1.5 = 0.707 / 1.5 = 0.471\n2. **r = 28.1°**\n3. It leaves at **e = 45°**\n\nSeen from above, a pool with n = 1.33 that is 2 m deep seems to be 2/1.33 = **1.5 m** deep.\n\n**In the lab:** measure the angles at a glass slab, find the constant ratio with a graph, and pour water until a hidden coin appears."
+  }
+]

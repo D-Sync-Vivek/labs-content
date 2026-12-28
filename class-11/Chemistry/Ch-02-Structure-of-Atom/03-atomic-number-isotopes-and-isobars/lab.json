@@ -1,0 +1,31 @@
+{
+  "slug": "atomic-number-isotopes-and-isobars-c11",
+  "title": "Atomic number, isotopes and isobars",
+  "description": "Build atoms and ions, sort isotopes by mass with a magnet, make heavy ice sink and compare isotopes with isobars.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 3,
+    "topic": "Atomic number, isotopes and isobars"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Isotope Sorter",
+    "description": "Can work with atomic number and mass number, and tell isotopes from isobars.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build atoms and ions and read their symbols",
+    "Sort isotopes with a magnet and find the average atomic mass",
+    "Test whether heavy ice floats or sinks",
+    "Compare pairs of atoms and name them isotopes or isobars",
+    "Build five atoms and ions to order"
+  ]
+}

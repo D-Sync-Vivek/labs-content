@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Which elements are inside?",
+    "content": "Qualitative analysis asks **what**, not how much. The tests change hidden elements into something you can see. 🕵️\n\n| Element | Changed into | You see |\n|---|---|---|\n| C | CO₂ | lime water gets milky |\n| H | H₂O | white CuSO₄ gets blue |\n| N | CN⁻ | Prussian blue |\n| S | S²⁻ | violet |\n| Cl, Br, I | X⁻ | solid with AgNO₃ |"
+  },
+  {
+    "title": "Carbon and hydrogen",
+    "content": "Heat the dry sample with black copper oxide.\n\n- C + 2 CuO → CO₂ + 2 Cu\n- 2 H + CuO → H₂O + Cu\n\nThen:\n\n- CO₂ + Ca(OH)₂ → CaCO₃ + H₂O (milky)\n- CuSO₄ (white) + 5 H₂O → CuSO₄·5H₂O (blue)\n\n**Why must everything be dry?** A wet sample would turn CuSO₄ blue, even without any hydrogen in the substance. 💧"
+  },
+  {
+    "title": "Lassaigne: melt with sodium",
+    "content": "In organic molecules N, S and halogens sit in covalent bonds, so normal ion tests fail. Hot sodium makes ions:\n\n- Na + C + N → NaCN\n- 2 Na + S → Na₂S\n- Na + X → NaX\n\nThe red hot tube is broken in water and boiled. This liquid is the **sodium fusion extract**.\n\n⚠️ Only a teacher does this. Sodium burns with water!"
+  },
+  {
+    "title": "Nitrogen and sulphur",
+    "content": "**Nitrogen:** boil with FeSO₄, then add sulphuric acid → **Prussian blue** Fe₄[Fe(CN)₆]₃\n\n**Sulphur:**\n\n- sodium nitroprusside → **violet**\n- lead acetate → **black** PbS\n\n**Both together:** NaSCN forms. With Fe³⁺ it gives **blood red** [Fe(SCN)]²⁺, and no blue!\n\nSo if you see no blue, it does not always mean \"no nitrogen\". 🩸"
+  },
+  {
+    "title": "Halogens with silver",
+    "content": "First boil with nitric acid. It drives out CN⁻ and S²⁻, which would also give a solid with silver.\n\n| Solid | Colour | In ammonia |\n|---|---|---|\n| AgCl | white | dissolves |\n| AgBr | pale yellow | dissolves a little |\n| AgI | yellow | does not dissolve |\n\n**Example:** a pale yellow solid that dissolves only a little → **bromine**."
+  },
+  {
+    "title": "Phosphorus, and a good plan",
+    "content": "Phosphorus is changed to phosphate. Ammonium molybdate then gives a **yellow** solid.\n\n**A clever order for an unknown:**\n\n1. Iron test: blue = N, blood red = N and S\n2. No red? Do the sulphur test\n3. Boil with HNO₃, then the silver test\n\nA blood red colour answers two questions with one test. That saves time and money. 💡\n\n**In the lab:** find C and H with two colour signs, test six samples after sodium fusion, and solve five unknown bottles with as few tests as possible."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "tetravalence-of-carbon-and-shapes-of-organic-compounds-c11",
+  "title": "Tetravalence of carbon and shapes of organic compounds",
+  "description": "Join atoms to carbon until all four bonds are used, measure bond angles and count sigma and pi bonds.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 1,
+    "topic": "Tetravalence of carbon and shapes of organic compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Carbon Builder",
+    "description": "Knows the four bonds and three shapes of carbon.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find how many hydrogen atoms fit on carbon",
+    "Choose the hybrid and measure the angle",
+    "Count sigma and pi bonds in six molecules",
+    "Solve five problems about carbon"
+  ]
+}

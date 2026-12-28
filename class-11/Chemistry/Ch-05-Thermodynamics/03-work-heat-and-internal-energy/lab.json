@@ -1,0 +1,30 @@
+{
+  "slug": "work-heat-and-internal-energy-c11",
+  "title": "Work, heat and internal energy",
+  "description": "Move a piston against different pressures, let a gas expand in one or many steps and give equal heat to four substances.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 3,
+    "topic": "Work, heat and internal energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Piston Master",
+    "description": "Can calculate work and heat and knows how to get the most work from a gas.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Move a piston and measure the work",
+    "Expand a gas in one step, in many steps and reversibly",
+    "Give the same heat to four substances",
+    "Solve five problems about work and heat"
+  ]
+}

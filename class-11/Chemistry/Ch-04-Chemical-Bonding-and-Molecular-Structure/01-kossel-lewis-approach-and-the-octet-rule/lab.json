@@ -1,0 +1,30 @@
+{
+  "slug": "kossel-lewis-approach-and-the-octet-rule-c11",
+  "title": "Kössel–Lewis approach and the octet rule",
+  "description": "Move outer electrons between atoms to find ionic formulas, choose shared pairs for full shells, and count electrons in molecules that break the octet rule.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 4,
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topicNo": 1,
+    "topic": "Kössel–Lewis approach and the octet rule"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Octet Hero",
+    "description": "Can predict which atoms give, take or share electrons, and knows when the octet rule fails.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Transfer electrons and find the formula of nine compounds",
+    "Choose single, double or triple bonds for seven molecules",
+    "Count the electrons round the middle atom",
+    "Solve five problems about full shells"
+  ]
+}

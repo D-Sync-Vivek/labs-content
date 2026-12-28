@@ -1,0 +1,30 @@
+{
+  "slug": "entropy-and-the-second-law-c11",
+  "title": "Entropy and the second law",
+  "description": "Count flying particles, follow the entropy of water from ice to steam and add the entropies of system and surroundings.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 9,
+    "topic": "Entropy and the second law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Entropy Explorer",
+    "description": "Can explain why things spread out and use the second law.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count how often all particles come back",
+    "Follow the entropy of ice, water and steam",
+    "Add the entropy of system and surroundings",
+    "Solve five problems about entropy"
+  ]
+}

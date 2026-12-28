@@ -1,0 +1,30 @@
+{
+  "slug": "law-of-chemical-equilibrium-and-equilibrium-constant-c11",
+  "title": "Law of chemical equilibrium and equilibrium constant",
+  "description": "Find the formula for K from measured mixtures, choose the right powers and see how K changes when you rewrite the equation.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 3,
+    "topic": "Law of chemical equilibrium and equilibrium constant"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Constant Finder",
+    "description": "Can write and calculate the equilibrium constant K.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the formula that stays constant",
+    "Choose the powers and test them with two mixtures",
+    "Predict K for a rewritten equation",
+    "Solve five problems with K"
+  ]
+}

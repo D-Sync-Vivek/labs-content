@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many electrons does MnO₄⁻ take in acid when it becomes Mn²⁺?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Mn goes from +7 to +2."
+    },
+    {
+      "type": "single_choice",
+      "question": "What do you add for missing oxygen in acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂O"
+        },
+        {
+          "label": "B",
+          "text": "OH⁻"
+        },
+        {
+          "label": "C",
+          "text": "H⁺"
+        },
+        {
+          "label": "D",
+          "text": "O₂"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Then the hydrogen is balanced with H⁺."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which equation is balanced?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu"
+        },
+        {
+          "label": "B",
+          "text": "Al + Cu²⁺ → Al³⁺ + Cu"
+        },
+        {
+          "label": "C",
+          "text": "3 Al + 2 Cu²⁺ → 3 Al³⁺ + 2 Cu"
+        },
+        {
+          "label": "D",
+          "text": "2 Al + Cu²⁺ → 2 Al³⁺ + Cu"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Atoms and charge (+6) are equal."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What must be equal on both sides?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number of ions"
+        },
+        {
+          "label": "B",
+          "text": "The number of molecules"
+        },
+        {
+          "label": "C",
+          "text": "The number of each kind of atom"
+        },
+        {
+          "label": "D",
+          "text": "The total charge"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Atoms and charge, nothing else."
+    },
+    {
+      "type": "true_false",
+      "question": "Electrons may stand in the final equation of a redox reaction.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They must cancel."
+    },
+    {
+      "type": "true_false",
+      "question": "In a KMnO₄ titration you need no other indicator.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The first pink that stays shows the end."
+    },
+    {
+      "type": "fill_blank",
+      "question": "To change an equation from acid to base you add ______ ions on both sides.",
+      "correct_answer": [
+        "hydroxide"
+      ],
+      "marks": 1,
+      "explanation": "OH⁻ and H⁺ make water."
+    },
+    {
+      "type": "short_answer",
+      "question": "One half gives 2 electrons, the other takes 5. How many electrons are exchanged in the balanced equation?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "The smallest common multiple of 2 and 5."
+    },
+    {
+      "type": "short_answer",
+      "question": "3 mmol of MnO₄⁻ react in acid. How many mmol of Fe²⁺ are oxidised?",
+      "correct_answer": [
+        "15"
+      ],
+      "marks": 1,
+      "explanation": "3 × 5 = 15."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is right for Cr₂O₇²⁻ + 14 H⁺ + x e⁻ → 2 Cr³⁺ + 7 H₂O?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each Cr takes 3 electrons"
+        },
+        {
+          "label": "B",
+          "text": "Cr is oxidised"
+        },
+        {
+          "label": "C",
+          "text": "x is 12"
+        },
+        {
+          "label": "D",
+          "text": "x is 6"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "+12 − 6 = +6."
+    }
+  ]
+}

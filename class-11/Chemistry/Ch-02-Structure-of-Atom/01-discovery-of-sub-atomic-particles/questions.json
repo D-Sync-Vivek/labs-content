@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Cathode rays bend towards a positive plate. This shows that they",
+      "options": [
+        {
+          "label": "A",
+          "text": "are a kind of light"
+        },
+        {
+          "label": "B",
+          "text": "have no mass"
+        },
+        {
+          "label": "C",
+          "text": "carry negative charge"
+        },
+        {
+          "label": "D",
+          "text": "carry positive charge"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Opposite charges attract, so rays drawn to the positive plate are negative."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about cathode rays are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are the same for every gas in the tube"
+        },
+        {
+          "label": "B",
+          "text": "They travel in straight lines when there is no field"
+        },
+        {
+          "label": "C",
+          "text": "They are made of protons"
+        },
+        {
+          "label": "D",
+          "text": "They start at the anode"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "They leave the cathode, travel straight, and do not depend on the gas or the electrodes."
+    },
+    {
+      "type": "single_choice",
+      "question": "An electric field of 6.0 × 10³ V/m and a magnetic field of 3.0 × 10⁻⁴ T together leave a cathode ray straight. Its speed is",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0 × 10⁻⁸ m/s"
+        },
+        {
+          "label": "B",
+          "text": "2.0 × 10³ m/s"
+        },
+        {
+          "label": "C",
+          "text": "1.8 × 10⁰ m/s"
+        },
+        {
+          "label": "D",
+          "text": "2.0 × 10⁷ m/s"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "v = E ÷ B = 6.0 × 10³ ÷ 3.0 × 10⁻⁴ = 2.0 × 10⁷ m/s."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which charge could NOT be found on an oil drop?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.8 × 10⁻¹⁹ C"
+        },
+        {
+          "label": "B",
+          "text": "8.0 × 10⁻¹⁹ C"
+        },
+        {
+          "label": "C",
+          "text": "3.2 × 10⁻¹⁹ C"
+        },
+        {
+          "label": "D",
+          "text": "4.0 × 10⁻¹⁹ C"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Charge comes in whole steps of 1.6 × 10⁻¹⁹ C. 4.0 ÷ 1.6 = 2.5, which is not a whole number."
+    },
+    {
+      "type": "true_false",
+      "question": "Canal rays are the same whichever gas is in the tube.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They are positive ions of the gas, so their charge ÷ mass changes with the gas."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The lightest positive ion, found in canal rays of hydrogen, is called the ______.",
+      "correct_answer": [
+        "proton"
+      ],
+      "marks": 1,
+      "explanation": "A hydrogen atom that loses its electron leaves a proton."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why was the neutron the last of the three to be found?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is not found in atoms"
+        },
+        {
+          "label": "B",
+          "text": "It hardly disturbs the gas in a counter"
+        },
+        {
+          "label": "C",
+          "text": "It is not bent by electric or magnetic fields"
+        },
+        {
+          "label": "D",
+          "text": "It is lighter than an electron"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It has no charge, so the usual ways of seeing particles miss it."
+    },
+    {
+      "type": "true_false",
+      "question": "A neutron is slightly heavier than a proton.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The neutron is 1.0087 u and the proton is 1.0073 u."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which metal did Chadwick bombard with alpha particles to get neutrons?",
+      "correct_answer": [
+        "beryllium"
+      ],
+      "marks": 1,
+      "explanation": "Alpha particles hitting a thin beryllium sheet knock neutrons out."
+    },
+    {
+      "type": "short_answer",
+      "question": "A drop of weight 3.2 × 10⁻¹⁴ N stands still in a field of 1.0 × 10⁵ V/m. How many extra electrons does it carry?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "q = W ÷ E = 3.2 × 10⁻¹⁹ C, and 3.2 ÷ 1.6 = 2."
+    }
+  ]
+}

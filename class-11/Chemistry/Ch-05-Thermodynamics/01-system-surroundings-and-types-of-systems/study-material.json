@@ -1,0 +1,26 @@
+[
+  {
+    "title": "System and surroundings",
+    "content": "Thermodynamics is about energy. First we must say **what we look at**.\n\n- **System**: the part we study, for example the tea.\n- **Surroundings**: everything else, the cup, the table, the air.\n- **Boundary**: the border between them. It can be a real wall or an imagined line.\n\n**System + surroundings = universe** 🌍\n\nYou choose the border. But once you have chosen it, keep it!"
+  },
+  {
+    "title": "Three types of systems",
+    "content": "Ask two questions: can **matter** cross the border? Can **energy** cross it?\n\n| Type | Matter | Energy | Example |\n|---|---|---|---|\n| **Open** | yes | yes | tea in an open cup |\n| **Closed** | no | yes | tea in a closed bottle |\n| **Isolated** | no | no | tea in a thermos (nearly) |\n\nA perfect isolated system does not exist. Even a good thermos gets cold after a day. ☕"
+  },
+  {
+    "title": "Follow the numbers",
+    "content": "How do you find the type in an experiment? Use a balance and a thermometer.\n\n**Example:** 200 g of tea at 80 °C stands for one hour.\n\n- Open cup: the mass falls **and** the temperature falls. Matter and energy leave.\n- Closed bottle: the mass stays, the temperature falls. Only energy leaves.\n- Thermos: both stay nearly the same.\n\nMass tells you about matter. Temperature tells you about energy."
+  },
+  {
+    "title": "Walls",
+    "content": "- A **diathermic** wall lets heat pass. Copper is very good, glass is slower.\n- An **adiabatic** wall lets no heat pass. Foam and a vacuum come close.\n\nTwo gases that touch through a diathermic wall reach the **same temperature**. This is **thermal equilibrium**.\n\n**Example:** equal amounts of the same gas at 160 °C and 20 °C end at (160 + 20) ÷ 2 = **90 °C**.\n\nWith an adiabatic wall they stay different."
+  },
+  {
+    "title": "Same event, different sign",
+    "content": "A hot metal block falls into cold water. 7 kJ of heat move from the metal to the water.\n\n| My system | Change of the system | Change of the surroundings |\n|---|---|---|\n| the metal | −7 kJ | +7 kJ |\n| the water | +7 kJ | −7 kJ |\n| both | 0 | 0 |\n\nAll three rows are right! 😮 The sum is always zero, because energy is never lost.\n\nSo start each problem with the words: \"My system is…\""
+  },
+  {
+    "title": "Systems around you",
+    "content": "- **Your body**: open. Food and air go in, heat goes out.\n- **Pressure cooker** with a shut valve: closed. Its wall is hot, but no steam leaves.\n- **The Earth**: almost closed. Sunlight comes in, heat goes out, but very little matter crosses.\n- **An ice box** made of foam: tries to be isolated. 🧊\n\n**In the lab:** let three teas stand for one hour, join two gases through different walls, and draw the border of a system yourself."
+  }
+]

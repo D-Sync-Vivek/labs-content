@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two things must fit",
+    "content": "An equation is like a bank account: nothing may disappear. 🏦\n\nIn a redox equation **two** things must be equal on both sides:\n\n1. all **atoms**\n2. the **charge**\n\nAl + Cu²⁺ → Al³⁺ + Cu looks good, but the charge is +2 on the left and +3 on the right. ❌\n\n2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu: +6 and +6 ✅"
+  },
+  {
+    "title": "Method one: oxidation numbers",
+    "content": "**Fe²⁺ + MnO₄⁻ → Fe³⁺ + Mn²⁺** in acid\n\n1. Find what changes: Fe +2 → +3 (**1 up**), Mn +7 → +2 (**5 down**)\n2. Make up = down: **5 Fe²⁺** for **1 MnO₄⁻**\n3. Charge: left +10 − 1 = +9, right +15 + 2 = +17. Add **8 H⁺** left\n4. Add water: **4 H₂O** right\n\n5 Fe²⁺ + MnO₄⁻ + 8 H⁺ → 5 Fe³⁺ + Mn²⁺ + 4 H₂O ✅"
+  },
+  {
+    "title": "Method two: half-reactions",
+    "content": "Cut the reaction into two halves. Repair each half in this order:\n\n| Step | Use |\n|---|---|\n| 1. Main atoms | numbers |\n| 2. Oxygen | H₂O |\n| 3. Hydrogen | H⁺ |\n| 4. Charge | e⁻ |\n\n**Example Cr₂O₇²⁻ → Cr³⁺:**\n\n- 2 Cr³⁺, then + 7 H₂O, then 14 H⁺ on the left\n- charge: +12 and +6 → **6 e⁻** left\n\nCr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O"
+  },
+  {
+    "title": "Add the halves",
+    "content": "The electrons must cancel. Look for the smallest common number.\n\n**I⁻ and MnO₄⁻:**\n\n- 2 I⁻ → I₂ + **2 e⁻** (times 5)\n- MnO₄⁻ + 8 H⁺ + **5 e⁻** → Mn²⁺ + 4 H₂O (times 2)\n\nBoth have **10 e⁻** now. Add:\n\n10 I⁻ + 2 MnO₄⁻ + 16 H⁺ → 5 I₂ + 2 Mn²⁺ + 8 H₂O\n\nCheck the charge: −10 − 2 + 16 = **+4**, right 2 × 2 = **+4** ✅ 🎉"
+  },
+  {
+    "title": "In basic solution",
+    "content": "There is hardly any H⁺ in a base. The trick:\n\n1. Balance as if it were acid\n2. Add **OH⁻ on both sides**, as many as there are H⁺\n3. H⁺ + OH⁻ → H₂O, then cancel water\n\n**Example:** MnO₄⁻ → MnO₂\n\n- acid: MnO₄⁻ + 4 H⁺ + 3 e⁻ → MnO₂ + 2 H₂O\n- add 4 OH⁻: MnO₄⁻ + 4 H₂O + 3 e⁻ → MnO₂ + 2 H₂O + 4 OH⁻\n- cancel: **MnO₄⁻ + 2 H₂O + 3 e⁻ → MnO₂ + 4 OH⁻**"
+  },
+  {
+    "title": "Titrate with purple",
+    "content": "KMnO₄ is deep purple, Mn²⁺ has nearly no colour. So it shows the end by itself: the first pink that **stays**. 💜\n\n**Example:** 25 mL Fe²⁺ need 20 mL of 0.020 mol/L KMnO₄.\n\n- MnO₄⁻: 20 × 0.020 = 0.40 mmol\n- Fe²⁺: 5 × 0.40 = **2.0 mmol**\n- c = 2.0 ÷ 25 = **0.080 mol/L**\n\nHospitals and food labs use such titrations, for example for iron tablets. 💊\n\n**In the lab:** make two piles of electrons equal, repair half-reactions, and find the iron in three samples."
+  }
+]

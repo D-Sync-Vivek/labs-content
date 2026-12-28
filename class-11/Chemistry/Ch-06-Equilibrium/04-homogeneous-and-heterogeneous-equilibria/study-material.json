@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One phase or more",
+    "content": "**Homogeneous:** all substances are in the same phase, for example only gases.\n\nH₂(g) + I₂(g) ⇌ 2 HI(g)\n\n**Heterogeneous:** there are different phases. 🪨💨\n\nCaCO₃(s) ⇌ CaO(s) + CO₂(g)\n\nLook at the small letters: (s) solid, (l) liquid, (g) gas, (aq) in water. One look tells you the type."
+  },
+  {
+    "title": "Why solids disappear from K",
+    "content": "1 cm³ of limestone always contains the same number of particles, whether you have one stone or a mountain. Its \"concentration\" is **fixed**. ⛰️\n\nSo it is put into K, and we do not write it any more:\n\n$$K_p = p(CO_2)$$\n\n**Pure solids and pure liquids never stand in K.** Gases and dissolved substances do.\n\nBut some solid must be **there**, otherwise there is no equilibrium."
+  },
+  {
+    "title": "The lime kiln",
+    "content": "Heat limestone in a closed kiln:\n\n| Temperature | CO₂ pressure at equilibrium |\n|---|---|\n| 900 K | 0.01 bar |\n| 1000 K | 0.12 bar |\n| 1100 K | 0.83 bar |\n| 1200 K | 4.2 bar |\n\n50 g or 100 g of stone: the pressure is **the same**! Only the temperature counts.\n\nReal kilns are open. The CO₂ is blown away, so the reaction never reaches equilibrium and all the stone turns into lime. 🏭"
+  },
+  {
+    "title": "Kc and Kp",
+    "content": "Gases can be measured in mol/L (Kc) or in bar (Kp):\n\n$$K_p = K_c (RT)^{\\Delta n}$$\n\nΔn = gas moles right − gas moles left. R = 0.0831 bar L/(mol K)\n\n| Reaction | Δn | |\n|---|---|---|\n| H₂ + I₂ ⇌ 2 HI | 0 | Kp = Kc |\n| N₂O₄ ⇌ 2 NO₂ | +1 | Kp = Kc × RT |\n| N₂ + 3 H₂ ⇌ 2 NH₃ | −2 | Kp = Kc ÷ (RT)² |\n\nCount only **gases**!"
+  },
+  {
+    "title": "Worked example",
+    "content": "**NCERT:** 2 NOCl(g) ⇌ 2 NO(g) + Cl₂(g), Kc = 3.75 × 10⁻⁶ at 1069 K. What is Kp?\n\n- Δn = (2 + 1) − 2 = **+1**\n- RT = 0.0831 × 1069 = 88.8\n- Kp = 3.75 × 10⁻⁶ × 88.8 = **3.3 × 10⁻⁴** ✅\n\n**Second example:** NH₄HS(s) ⇌ NH₃(g) + H₂S(g), Kp = 0.16. Only solid at the start, so both gases have the same pressure p: p² = 0.16, **p = 0.4 bar** each."
+  },
+  {
+    "title": "Clean nickel with a gas",
+    "content": "Ni(s) + 4 CO(g) ⇌ Ni(CO)₄(g)\n\nAt 60 °C dirty nickel turns into a **gas**. At 200 °C the gas gives back very **pure nickel**. This is the Mond process. ✨\n\n$$K_p = \\frac{p(Ni(CO)_4)}{p(CO)^4}$$\n\nNickel is solid, so it is not in the formula. Its surface only makes the reaction faster.\n\n**In the lab:** run a lime kiln, choose the right K for five reactions, and compare Kp with Kc."
+  }
+]

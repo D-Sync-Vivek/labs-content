@@ -1,0 +1,30 @@
+{
+  "slug": "first-law-of-thermodynamics-c11",
+  "title": "First law of thermodynamics",
+  "description": "Give and take energy as heat and work, light cotton with a fast piston and heat a locked and a free gas.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 5,
+    "chapter": "Thermodynamics",
+    "topicNo": 4,
+    "topic": "First law of thermodynamics"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Energy Accountant",
+    "description": "Can use the first law for heat, work and internal energy.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Balance heat and work of a gas",
+    "Light cotton by pressing air",
+    "Give the same heat to a locked and a free gas",
+    "Solve five problems with the first law"
+  ]
+}

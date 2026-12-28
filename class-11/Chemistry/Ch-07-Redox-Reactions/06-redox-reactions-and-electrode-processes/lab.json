@@ -1,0 +1,30 @@
+{
+  "slug": "redox-reactions-and-electrode-processes-c11",
+  "title": "Redox reactions and electrode processes",
+  "description": "Build cells from five metals, let a Daniell cell run for hours and measure metals against the hydrogen electrode.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 7,
+    "chapter": "Redox Reactions",
+    "topicNo": 6,
+    "topic": "Redox reactions and electrode processes"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Cell Engineer",
+    "description": "Can build a cell and calculate its voltage.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict the voltage of a cell",
+    "Weigh both strips after hours of current",
+    "Measure five metals against hydrogen",
+    "Solve five problems about cells"
+  ]
+}

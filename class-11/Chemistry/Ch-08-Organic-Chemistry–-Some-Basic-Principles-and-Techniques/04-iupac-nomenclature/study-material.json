@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why we need rules",
+    "content": "In old times people gave names as they liked: formic acid comes from ants (*formica*), because it was found in them. 🐜\n\nWith millions of compounds this does not work. So **IUPAC** made rules: one structure → one name, all over the world.\n\nA name has parts: **prefix + chain + bond + ending**\n\n2-methyl + but + an + 1-ol → 2-methylbutan-1-ol"
+  },
+  {
+    "title": "Chain names",
+    "content": "| C atoms | Word | Alkane | as side chain |\n|---|---|---|---|\n| 1 | meth | methane | methyl |\n| 2 | eth | ethane | ethyl |\n| 3 | prop | propane | propyl |\n| 4 | but | butane | butyl |\n| 5 | pent | pentane | |\n| 6 | hex | hexane | |\n| 7, 8, 9, 10 | hept, oct, non, dec | | |\n\nBonds: **-an-** single, **-en-** double, **-yn-** triple."
+  },
+  {
+    "title": "Four steps for alkanes",
+    "content": "1. Find the **longest chain** (it may go round a corner!)\n2. Number it so that side chains get the **lowest numbers**\n3. Same side chains: **di, tri, tetra**\n4. Different side chains: in **ABC order**. Di and tri do not count for ABC\n\n**Example:** CH₃–CH(CH₃)–CH₂–CH₂–CH₃\n\nChain of 5, CH₃ on 2 (not 4) → **2-methylpentane** ✅\n\nEthyl comes before methyl: 3-ethyl-2-methylpentane"
+  },
+  {
+    "title": "Groups give the ending",
+    "content": "| Group | Ending | Example |\n|---|---|---|\n| –COOH | -oic acid | ethanoic acid |\n| –CHO | -al | ethanal |\n| >C=O | -one | propanone |\n| –OH | -ol | ethanol |\n| –NH₂ | -amine | ethanamine |\n\nCl, Br, NO₂ and alkyl are **always** only in front: 1-chloropropane.\n\nThe group with the ending gets the lowest number."
+  },
+  {
+    "title": "Two groups: who is the boss?",
+    "content": "Order: **–COOH > –COOR > –CONH₂ > –CN > –CHO > >C=O > –OH > –NH₂**\n\nThe boss gives the ending. The others become prefixes: **hydroxy** (OH), **oxo** (C=O), **amino** (NH₂).\n\n**HO–CH₂–CH₂–COOH**\n\n- boss: COOH → carbon 1 → propanoic acid\n- OH on carbon 3 → 3-hydroxy\n\n**3-hydroxypropanoic acid** 👑"
+  },
+  {
+    "title": "Rings and benzene",
+    "content": "- ring: **cyclo** in front: cyclohexane\n- one group on a ring: no number needed: methylcyclohexane\n- benzene with two groups: **1,2** = ortho, **1,3** = meta, **1,4** = para\n\n| Name | also called |\n|---|---|\n| methylbenzene | toluene |\n| hydroxybenzene | phenol |\n| aminobenzene | aniline |\n\n**From name to drawing:** hexan-3-ol → draw 6 carbons, put OH on number 3. Done! ✏️\n\n**In the lab:** find the longest chain, build four molecules from their names, and decide who the boss is."
+  }
+]

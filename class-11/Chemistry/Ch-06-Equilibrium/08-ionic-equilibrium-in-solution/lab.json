@@ -1,0 +1,30 @@
+{
+  "slug": "ionic-equilibrium-in-solution-c11",
+  "title": "Ionic equilibrium in solution",
+  "description": "Test six solutions with a bulb, dilute a weak acid and push ions back with a common ion.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 8,
+    "topic": "Ionic equilibrium in solution"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Ion Detective",
+    "description": "Can tell strong, weak and non-electrolytes apart.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sort six solutions with a bulb",
+    "Dilute a weak acid step by step",
+    "Add a common ion and predict the change",
+    "Solve five problems about electrolytes"
+  ]
+}

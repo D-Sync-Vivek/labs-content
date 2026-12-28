@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A teacher with a big idea",
+    "content": "In 1808 an English teacher called **John Dalton** published an idea that changed science: matter is made of tiny particles called **atoms**. ⚛️\n\nThe ancient Greeks and the Indian thinker **Kanada** had imagined such particles long before. Dalton was the first to link them to **measurements**."
+  },
+  {
+    "title": "What Dalton said",
+    "content": "1. Matter is made of **atoms that cannot be divided**.\n2. All atoms of one element are **identical**, with the same mass. Atoms of different elements have different masses.\n3. Compounds form when atoms join in a **fixed, whole-number ratio**.\n4. Chemical reactions only **rearrange** atoms. None are made or destroyed."
+  },
+  {
+    "title": "What it explained",
+    "content": "- **Conservation of mass:** the same atoms are there before and after, so the mass can't change.\n- **Constant proportions:** water always has 2 H to 1 O, so the ratio by mass is always the same.\n\n$$2\\text{H}_2 + \\text{O}_2 \\rightarrow 2\\text{H}_2\\text{O}$$\n\nCount the atoms: 4 H and 2 O on each side. ✅"
+  },
+  {
+    "title": "One atom more",
+    "content": "Carbon and oxygen make two gases:\n\n| Gas | Oxygen for 12 g of carbon |\n|---|---|\n| CO (poisonous) | 16 g |\n| CO₂ (in fizzy drinks) | 32 g |\n\nThe ratio is exactly **1 : 2**. This is the **law of multiple proportions**. You can add one more oxygen atom, but never half of one."
+  },
+  {
+    "title": "Five compounds, one pattern",
+    "content": "Nitrogen and oxygen make five compounds. Take **28 g of nitrogen** each time:\n\n| Compound | Oxygen | In steps of 16 g |\n|---|---|---|\n| N₂O | 16 g | 1 |\n| NO | 32 g | 2 |\n| N₂O₃ | 48 g | 3 |\n| NO₂ | 64 g | 4 |\n| N₂O₅ | 80 g | 5 |\n\nOne, two, three, four, five! If matter were like dough, any amount would be possible. These neat steps exist because oxygen comes in **whole atoms**. This is the **law of multiple proportions**. 🧱"
+  },
+  {
+    "title": "Where Dalton was wrong",
+    "content": "Science improves by finding its own mistakes:\n\n- Atoms **can** be divided, into protons, neutrons and electrons.\n- Atoms of one element **can** have different masses. They are called **isotopes**.\n- His theory couldn't explain why gases react in simple **volumes**. Avogadro solved that.\n\nBut the main idea, whole atoms being rearranged, is still true today.\n\n**In the lab:** find all five compounds of nitrogen and oxygen, then vote on which of Dalton’s ideas are still true."
+  }
+]

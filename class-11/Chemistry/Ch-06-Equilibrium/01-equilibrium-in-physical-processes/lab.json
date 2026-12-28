@@ -1,0 +1,30 @@
+{
+  "slug": "equilibrium-in-physical-processes-c11",
+  "title": "Equilibrium in physical processes",
+  "description": "Compare the rates of evaporation and return, keep ice and water together at 0 °C and measure how much gas hides in soda.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 6,
+    "chapter": "Equilibrium",
+    "topicNo": 1,
+    "topic": "Equilibrium in physical processes"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Balance Watcher",
+    "description": "Can explain the equilibrium between solid, liquid and gas.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Watch both rates in a closed and an open bottle",
+    "Keep ice and water together for one hour",
+    "Predict the gas that leaves a soda bottle",
+    "Solve five problems about physical equilibrium"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does homolytic fission give?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ions"
+        },
+        {
+          "label": "B",
+          "text": "Only heat"
+        },
+        {
+          "label": "C",
+          "text": "A nucleophile and an electrophile"
+        },
+        {
+          "label": "D",
+          "text": "Free radicals"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Each side takes one electron."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which carbocation is the most stable?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(CH₃)₃C⁺"
+        },
+        {
+          "label": "B",
+          "text": "CH₃CH₂⁺"
+        },
+        {
+          "label": "C",
+          "text": "(CH₃)₂CH⁺"
+        },
+        {
+          "label": "D",
+          "text": "CH₃⁺"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Three alkyl groups push electrons to it."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where does CN⁻ attack CH₂=O?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At hydrogen"
+        },
+        {
+          "label": "B",
+          "text": "Nowhere"
+        },
+        {
+          "label": "C",
+          "text": "At carbon"
+        },
+        {
+          "label": "D",
+          "text": "At oxygen"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Carbon is δ+."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are nucleophiles?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NH₃"
+        },
+        {
+          "label": "B",
+          "text": "OH⁻"
+        },
+        {
+          "label": "C",
+          "text": "BF₃"
+        },
+        {
+          "label": "D",
+          "text": "H⁺"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "They have a lone pair to give."
+    },
+    {
+      "type": "true_false",
+      "question": "A curved arrow starts at the electrons.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It shows where the pair goes."
+    },
+    {
+      "type": "true_false",
+      "question": "A carbocation has 8 electrons round its plus carbon.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has only 6."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A species that takes a pair of electrons is called an ______.",
+      "correct_answer": [
+        "electrophile"
+      ],
+      "marks": 1,
+      "explanation": "Like H⁺ or NO₂⁺."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many electrons does a half arrow (fish hook) move?",
+      "correct_answer": [
+        "1"
+      ],
+      "marks": 1,
+      "explanation": "A full arrow moves 2."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many electrons has the carbon of a CH₃• radical round it?",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "Three bonds and one single electron."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps a bond to break into ions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A polar bond"
+        },
+        {
+          "label": "B",
+          "text": "A polar solvent like water"
+        },
+        {
+          "label": "C",
+          "text": "A nonpolar bond"
+        },
+        {
+          "label": "D",
+          "text": "No solvent at all"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Water holds the ions apart."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Electrons are never at rest",
+    "content": "Atoms in a molecule pull and push electrons all the time. These four effects explain why one acid is strong and another weak.\n\n| Effect | Moves | Through | Always there? |\n|---|---|---|---|\n| Inductive | σ electrons, a little | single bonds | yes |\n| Resonance | π and lone pairs | double bonds next door | yes |\n| Electromeric | a π pair, completely | one double bond | only with a reagent |\n| Hyperconjugation | C–H electrons | next to C=C or C⁺ | yes |"
+  },
+  {
+    "title": "Inductive: the tug-of-war",
+    "content": "Cl pulls the electrons of C–Cl. This carbon gets poorer and pulls at the next one, but weaker. After three bonds it is nearly over. 🪢\n\n- **−I** (pull): NO₂, CN, F, Cl, Br, I\n- **+I** (push): CH₃, C₂H₅, (CH₃)₃C\n\n| Acid | pKa |\n|---|---|\n| butanoic | 4.82 |\n| 4-chloro | 4.52 |\n| 3-chloro | 4.05 |\n| 2-chloro | 2.86 |\n\npKa 2 smaller = 100 times stronger!"
+  },
+  {
+    "title": "Resonance: share with the ring",
+    "content": "**+R:** the group **gives** a lone pair: –OH, –OR, –NH₂, –Cl\n\n**−R:** the group **takes**: –NO₂, –CHO, –COOH, –CN\n\nThe change comes only to **ortho** and **para**, never to meta.\n\nRules for resonance drawings:\n\n1. Atoms stay, only electrons move\n2. Never break a single bond\n3. Never more than 8 electrons on C, N, O\n\nThe most stable drawing has full octets and few charges."
+  },
+  {
+    "title": "Electromeric: on demand",
+    "content": "The π pair jumps **completely** to one atom, but only when a reagent comes. When it leaves, the pair comes back. Like a cat that runs only when you open the fridge! 🐱\n\n- **+E:** the pair goes to the atom that gets the reagent. Example: H⁺ on ethene\n- **−E:** the pair goes to the **other** atom. Example: CN⁻ on C=O, the pair goes to O\n\nIf I and E work against each other, E usually wins."
+  },
+  {
+    "title": "Hyperconjugation: little helpers",
+    "content": "C–H bonds next to C=C or C⁺ share a bit of their electrons. **More α-H = more stable.**\n\n| Alkene | α-H | Heat with H₂ |\n|---|---|---|\n| ethene | 0 | 137 kJ/mol |\n| propene | 3 | 126 |\n| trans-but-2-ene | 6 | 116 |\n| 2,3-dimethylbut-2-ene | 12 | 111 |\n\n**Carbocations:** CH₃⁺ 0, C₂H₅⁺ 3, (CH₃)₂CH⁺ 6, (CH₃)₃C⁺ **9**"
+  },
+  {
+    "title": "Use all four",
+    "content": "**Why is CCl₃COOH so strong?** Three Cl pull: −I. pKa 0.66.\n\n**Why does aniline react at ortho and para?** +R of NH₂.\n\n**Why does HCN add to methanal?** −E: the pair goes to O, C takes CN⁻.\n\n**Why is but-2-ene more stable than but-1-ene?** Count α-H: 6 against 2.\n\nAnd **–Cl on benzene?** It pulls by I and gives by R. The pull is stronger, so the ring gets slower, but o and p are still the best places. Tricky! 🤔\n\n**In the lab:** measure acids, share electrons with a ring, bring a reagent close, and count the little helpers."
+  }
+]

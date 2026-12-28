@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is Ksp of PbI₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Pb²⁺][I⁻]"
+        },
+        {
+          "label": "B",
+          "text": "[Pb²⁺][I⁻]²"
+        },
+        {
+          "label": "C",
+          "text": "[PbI₂]"
+        },
+        {
+          "label": "D",
+          "text": "[Pb²⁺]²[I⁻]"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "One Pb²⁺ and two I⁻."
+    },
+    {
+      "type": "single_choice",
+      "question": "Q is larger than Ksp. What do you see?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nothing"
+        },
+        {
+          "label": "B",
+          "text": "The water boils"
+        },
+        {
+          "label": "C",
+          "text": "The solid dissolves"
+        },
+        {
+          "label": "D",
+          "text": "A solid falls out"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "There are too many ions."
+    },
+    {
+      "type": "single_choice",
+      "question": "AgCl is stirred in salt water instead of pure water. How much dissolves?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Much less"
+        },
+        {
+          "label": "B",
+          "text": "Much more"
+        },
+        {
+          "label": "C",
+          "text": "The same"
+        },
+        {
+          "label": "D",
+          "text": "All of it"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Cl⁻ is the common ion."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a saturated solution of AgCl with solid AgCl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More AgCl would raise [Ag⁺]"
+        },
+        {
+          "label": "B",
+          "text": "[Ag⁺][Cl⁻] = Ksp"
+        },
+        {
+          "label": "C",
+          "text": "Ions leave and return equally fast"
+        },
+        {
+          "label": "D",
+          "text": "No ion moves"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is a dynamic equilibrium."
+    },
+    {
+      "type": "true_false",
+      "question": "If you add more solid AgCl to a full solution, more of it dissolves.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The amount of solid does not matter."
+    },
+    {
+      "type": "true_false",
+      "question": "BaSO₄ is safe for X-ray pictures because very little Ba²⁺ dissolves.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its Ksp is only 1.1 × 10⁻¹⁰."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A solution that cannot dissolve any more is called ______.",
+      "correct_answer": [
+        "saturated"
+      ],
+      "marks": 1,
+      "explanation": "It is full."
+    },
+    {
+      "type": "short_answer",
+      "question": "A salt AB has Ksp = 4 × 10⁻¹⁰. S = n × 10⁻⁵ mol/L. What is n?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "√(4 × 10⁻¹⁰) = 2 × 10⁻⁵."
+    },
+    {
+      "type": "short_answer",
+      "question": "You mix equal volumes. AgNO₃ had 0.02 mol/L. What is [Ag⁺] in mol/L just after mixing?",
+      "correct_answer": [
+        "0.01"
+      ],
+      "marks": 1,
+      "explanation": "The volume is doubled."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What lowers the solubility of CaF₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adding CaCl₂"
+        },
+        {
+          "label": "B",
+          "text": "Adding NaF"
+        },
+        {
+          "label": "C",
+          "text": "Adding more solid CaF₂"
+        },
+        {
+          "label": "D",
+          "text": "Adding pure water"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Both bring a common ion."
+    }
+  ]
+}

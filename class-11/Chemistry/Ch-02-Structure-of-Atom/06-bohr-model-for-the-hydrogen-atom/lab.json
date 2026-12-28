@@ -1,0 +1,30 @@
+{
+  "slug": "bohr-model-for-the-hydrogen-atom-c11",
+  "title": "Bohr’s model for the hydrogen atom",
+  "description": "Explore the allowed orbits of H, He⁺ and Li²⁺, lift an electron with photons and see the light it gives out when it falls.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 6,
+    "topic": "Bohr’s model for the hydrogen atom"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Orbit Pilot",
+    "description": "Can use Bohr’s model to find radius, energy and the light of each jump.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure radius, energy and speed in the allowed orbits",
+    "Fire photons at hydrogen and see which ones are taken",
+    "Let the electron fall and see the colour of each jump",
+    "Solve five problems with Bohr’s formulas"
+  ]
+}

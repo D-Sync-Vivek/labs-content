@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the energy of a photon of wavelength 620 nm? (E in eV = 1240 ÷ λ in nm)",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.1 eV"
+        },
+        {
+          "label": "B",
+          "text": "0.5 eV"
+        },
+        {
+          "label": "C",
+          "text": "2.0 eV"
+        },
+        {
+          "label": "D",
+          "text": "6.2 eV"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "1240 ÷ 620 = 2.0 eV."
+    },
+    {
+      "type": "single_choice",
+      "question": "Light above the threshold frequency is made brighter. What increases?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The speed of the electrons"
+        },
+        {
+          "label": "B",
+          "text": "The number of electrons"
+        },
+        {
+          "label": "C",
+          "text": "The work function"
+        },
+        {
+          "label": "D",
+          "text": "The threshold frequency"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Brighter light has more photons, so more electrons leave. Each photon has the same energy."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which facts can the wave theory not explain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There is a threshold frequency"
+        },
+        {
+          "label": "B",
+          "text": "Light shows diffraction"
+        },
+        {
+          "label": "C",
+          "text": "Light shows interference"
+        },
+        {
+          "label": "D",
+          "text": "Electrons leave without any delay"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A wave should free electrons at any frequency after some time, but this does not happen."
+    },
+    {
+      "type": "true_false",
+      "question": "Very bright red light can free electrons from a metal whose threshold is in the blue.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Each red photon has too little energy. More of them do not help."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The smallest energy needed to free an electron from a metal is its work ______.",
+      "correct_answer": [
+        "function"
+      ],
+      "marks": 1,
+      "explanation": "The work function W₀ equals hν₀."
+    },
+    {
+      "type": "single_choice",
+      "question": "Photons of 5.0 eV fall on a metal with W₀ = 2.3 eV. The greatest kinetic energy of the electrons is",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.3 eV"
+        },
+        {
+          "label": "B",
+          "text": "2.7 eV"
+        },
+        {
+          "label": "C",
+          "text": "5.0 eV"
+        },
+        {
+          "label": "D",
+          "text": "7.3 eV"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "KE = 5.0 − 2.3 = 2.7 eV."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for a photon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its energy is hν"
+        },
+        {
+          "label": "B",
+          "text": "It gives its energy to many electrons at once"
+        },
+        {
+          "label": "C",
+          "text": "Its energy depends on brightness"
+        },
+        {
+          "label": "D",
+          "text": "Its energy is greater for violet than for red light"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "E = hν depends only on frequency, and one photon meets one electron."
+    },
+    {
+      "type": "true_false",
+      "question": "As a body gets hotter, its strongest radiation moves to shorter wavelengths.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is why a rod turns from red to orange and then to yellow-white."
+    },
+    {
+      "type": "short_answer",
+      "question": "Potassium has W₀ = 2.25 eV. How many volts stop the fastest electrons when 3.10 eV photons fall on it?",
+      "correct_answer": [
+        "0.85"
+      ],
+      "marks": 1,
+      "explanation": "3.10 − 2.25 = 0.85 eV, so 0.85 V stops them."
+    },
+    {
+      "type": "short_answer",
+      "question": "Who explained the photoelectric effect in 1905?",
+      "correct_answer": [
+        "Einstein"
+      ],
+      "marks": 1,
+      "explanation": "Albert Einstein used Planck’s idea of quanta."
+    }
+  ]
+}

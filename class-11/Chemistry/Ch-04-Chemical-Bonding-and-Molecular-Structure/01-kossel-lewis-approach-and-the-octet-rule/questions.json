@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many valence electrons has an oxygen atom?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "8"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Oxygen is in group 16: 2s² 2p⁴ gives six."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which formula do aluminium and oxygen form?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Al₃O₂"
+        },
+        {
+          "label": "B",
+          "text": "AlO₂"
+        },
+        {
+          "label": "C",
+          "text": "Al₂O₃"
+        },
+        {
+          "label": "D",
+          "text": "AlO"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Two Al give 6 electrons, and three O take 6."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many shared pairs are there in N₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Each nitrogen needs three more electrons."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which molecules does the middle atom have fewer than 8 electrons?",
+      "options": [
+        {
+          "label": "A",
+          "text": "BeH₂"
+        },
+        {
+          "label": "B",
+          "text": "NH₃"
+        },
+        {
+          "label": "C",
+          "text": "BCl₃"
+        },
+        {
+          "label": "D",
+          "text": "SF₆"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Be has 4 and B has 6. N has 8 and S has 12."
+    },
+    {
+      "type": "true_false",
+      "question": "A shared pair of electrons counts for both atoms.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is why both chlorine atoms in Cl₂ have an octet."
+    },
+    {
+      "type": "true_false",
+      "question": "The octet rule tells us the shape of a molecule.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It says nothing about shape. VSEPR theory does."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The bond formed by the transfer of electrons is called the electrovalent or ______ bond.",
+      "correct_answer": [
+        "ionic"
+      ],
+      "marks": 1,
+      "explanation": "Ions of opposite charge attract each other."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many valence electrons must be shown in the Lewis structure of the carbonate ion, CO₃²⁻?",
+      "correct_answer": [
+        "24"
+      ],
+      "marks": 1,
+      "explanation": "4 + 18 + 2 = 24."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many electrons surround the sulphur atom in SF₆?",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "Six bonds with two electrons each."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these have an odd number of electrons?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NO₂"
+        },
+        {
+          "label": "B",
+          "text": "N₂"
+        },
+        {
+          "label": "C",
+          "text": "NO"
+        },
+        {
+          "label": "D",
+          "text": "CO₂"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "NO has 11 and NO₂ has 17 valence electrons."
+    }
+  ]
+}

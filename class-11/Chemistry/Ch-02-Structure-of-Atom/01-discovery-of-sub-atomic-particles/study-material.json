@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The unbreakable atom breaks",
+    "content": "For most of the 1800s, atoms were thought to be the smallest things there are. Then scientists put high voltage across glass tubes with almost no gas inside, and something came flying out. ⚡\n\nBy 1932 the \"unbreakable\" atom had three parts: the **electron**, the **proton** and the **neutron**. Each one was found by a clever experiment. You will do all three."
+  },
+  {
+    "title": "Rays from the negative plate",
+    "content": "At very low pressure and high voltage, **cathode rays** stream from the cathode (−) towards the anode (+).\n\n- They travel in **straight lines**.\n- They bend towards a **positive** plate, so they are **negative**.\n- They are the same **whatever the gas or the metal** of the electrodes.\n\nThat last point is the big one. The same particle must be inside **every** atom. We call it the **electron**."
+  },
+  {
+    "title": "Thomson: two pushes, one answer",
+    "content": "In 1897 J. J. Thomson bent the ray with electric plates, then pushed it straight again with a magnet. When the two pushes balance:\n\n$$v = \\frac{E}{B}$$\n\n**Example:** $E = 1.00 \\times 10^4$ V/m and $B = 3.77 \\times 10^{-4}$ T give $v = 2.65 \\times 10^7$ m/s. That is about 9% of the speed of light!\n\nThe tube voltage $V$ gave the ray its speed, so:\n\n$$\\frac{e}{m_e} = \\frac{v^2}{2V} = \\frac{(2.65 \\times 10^7)^2}{2 \\times 2000} = 1.76 \\times 10^{11}\\ \\text{C/kg}$$"
+  },
+  {
+    "title": "Millikan: a charge you can see",
+    "content": "R. A. Millikan held tiny charged **oil drops** still between two plates. The electric push up equals the weight down, so $q = \\frac{mgd}{V}$.\n\nThe charges were always whole-number multiples of one value:\n\n$$q = n e, \\quad e = 1.602 \\times 10^{-19}\\ \\text{C}$$\n\nNow the electron's mass is easy:\n\n$$m_e = \\frac{1.602 \\times 10^{-19}}{1.759 \\times 10^{11}} = 9.11 \\times 10^{-31}\\ \\text{kg}$$"
+  },
+  {
+    "title": "The positive side",
+    "content": "Swap the thinking: if electrons leave a gas atom, a **positive ion** is left behind. These ions form **canal rays**, which pass through a hole in the cathode.\n\nUnlike cathode rays, canal rays **depend on the gas**. The lightest ones come from **hydrogen**. That smallest positive ion is the **proton**. 🎯"
+  },
+  {
+    "title": "The particle that hid",
+    "content": "Neutral particles do not bend and hardly show up in a counter. In 1932 **James Chadwick** fired alpha particles at **beryllium** and found one: the **neutron**.\n\n| Particle | Charge | Mass / kg | Mass / u |\n|---|---|---|---|\n| **Electron** | −1 | 9.109 × 10⁻³¹ | 0.00055 |\n| **Proton** | +1 | 1.673 × 10⁻²⁷ | 1.0073 |\n| **Neutron** | 0 | 1.675 × 10⁻²⁷ | 1.0087 |\n\nA proton is about **1836 times** heavier than an electron.\n\n**In the lab:** put a block of wax in front of the mystery ray. Will the count go up or down?"
+  }
+]

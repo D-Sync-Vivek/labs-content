@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A tug of war",
+    "content": "Two atoms share a pair of electrons. But do they share **fairly**? 🪢\n\nIn H₂ both atoms are the same, so the pair stays in the middle. The bond is **nonpolar**.\n\nIn HF, fluorine pulls much harder. The pair moves towards F. Now F is a little negative (**δ−**) and H a little positive (**δ+**). This is a **polar covalent bond**.\n\nThe larger the gap in **electronegativity**, the more polar the bond."
+  },
+  {
+    "title": "Dipole moment",
+    "content": "The **dipole moment** tells how strong the two poles are:\n\n$$\\mu = Q \\times r$$\n\nQ is the charge and r the distance between the poles.\n\nThe unit is the **debye (D)**:\n\n$$1\\ \\text{D} = 3.336 \\times 10^{-30}\\ \\text{C m}$$\n\n**Example:** charges of +e and −e, 100 pm apart, give 4.8 D. HCl (127 pm) would have 6.1 D if it were fully ionic. Measured: 1.07 D. So HCl has about **18 % ionic character**."
+  },
+  {
+    "title": "Arrows that cancel",
+    "content": "A dipole moment has a **direction**. In chemistry the arrow points to the **negative** end. For a molecule, add all bond arrows.\n\n**CO₂**: two strong arrows, exactly opposite. Sum: **0**. 🤝\n\n**H₂O**: bent, so the arrows do not cancel. Sum: **1.85 D**.\n\nSo a molecule can have very polar bonds and still be nonpolar!"
+  },
+  {
+    "title": "Shape decides",
+    "content": "| Molecule | Shape | Dipole moment in D |\n|---|---|---|\n| CO₂ | linear | 0 |\n| BF₃ | flat, 120° | 0 |\n| CCl₄ | tetrahedron | 0 |\n| CHCl₃ | tetrahedron, one H | 1.04 |\n| NH₃ | pyramid | 1.47 |\n| H₂O | bent | 1.85 |\n\nSymmetric shapes with equal atoms: always **zero**."
+  },
+  {
+    "title": "NH₃ against NF₃",
+    "content": "Both are pyramids with one lone pair. Fluorine pulls hard, so NF₃ should be more polar. But it is not! 😮\n\n- In **NH₃** the bond arrows point **to** nitrogen, the same way as the lone pair. They add: **1.47 D**.\n- In **NF₃** the bond arrows point **away** from nitrogen, against the lone pair. They nearly cancel: **0.23 D**.\n\nThis is a favourite exam question."
+  },
+  {
+    "title": "Why it matters",
+    "content": "Polar molecules turn in an electric field. That is how a **microwave oven** heats food: the field changes 2.45 billion times in a second and pushes the water molecules. 🍲\n\nPolar liquids mix well with polar liquids, nonpolar ones with nonpolar ones: *\"like dissolves like\"*. Oil does not mix with water.\n\nA bond is never perfectly covalent or perfectly ionic. There is always a bit of both.\n\n**In the lab:** switch on a field, add the arrows of seven molecules and bend a stream of water with a charged rod."
+  }
+]

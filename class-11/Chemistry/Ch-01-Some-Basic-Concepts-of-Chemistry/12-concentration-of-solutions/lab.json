@@ -1,0 +1,30 @@
+{
+  "slug": "concentration-of-solutions-c11",
+  "title": "Concentration of solutions",
+  "description": "Prepare a solution of a wanted molarity, dilute a stock solution, and compare mass percent, mole fraction, molality and molarity.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 12,
+    "topic": "Concentration of solutions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Solution Maker",
+    "description": "Can make, dilute and describe solutions of known concentration.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Prepare solutions with a wanted molarity",
+    "Dilute a stock solution and count the particles",
+    "Compare four ways to state a concentration",
+    "Solve five problems with solutions"
+  ]
+}

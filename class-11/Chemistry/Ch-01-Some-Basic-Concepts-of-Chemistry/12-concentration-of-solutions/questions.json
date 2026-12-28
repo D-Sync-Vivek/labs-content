@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the molarity of 0.5 mol of solute in 250 mL of solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 mol/L"
+        },
+        {
+          "label": "B",
+          "text": "0.5 mol/L"
+        },
+        {
+          "label": "C",
+          "text": "0.125 mol/L"
+        },
+        {
+          "label": "D",
+          "text": "125 mol/L"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "0.5 ÷ 0.25 = 2 mol/L."
+    },
+    {
+      "type": "single_choice",
+      "question": "50 mL of 1 mol/L solution is diluted to 500 mL. The new concentration is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5 mol/L"
+        },
+        {
+          "label": "B",
+          "text": "10 mol/L"
+        },
+        {
+          "label": "C",
+          "text": "1 mol/L"
+        },
+        {
+          "label": "D",
+          "text": "0.1 mol/L"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "1 × 50 ÷ 500 = 0.1 mol/L."
+    },
+    {
+      "type": "single_choice",
+      "question": "10 g of sugar is dissolved in 90 g of water. The mass percent of sugar is",
+      "options": [
+        {
+          "label": "A",
+          "text": "9%"
+        },
+        {
+          "label": "B",
+          "text": "11.1%"
+        },
+        {
+          "label": "C",
+          "text": "90%"
+        },
+        {
+          "label": "D",
+          "text": "10%"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The solution is 100 g, so 10 ÷ 100 × 100 = 10%."
+    },
+    {
+      "type": "single_choice",
+      "question": "Molality is moles of solute per",
+      "options": [
+        {
+          "label": "A",
+          "text": "litre of solvent"
+        },
+        {
+          "label": "B",
+          "text": "litre of solution"
+        },
+        {
+          "label": "C",
+          "text": "kilogram of solution"
+        },
+        {
+          "label": "D",
+          "text": "kilogram of solvent"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It uses the mass of the solvent only."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which do not change when a solution is warmed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Molarity"
+        },
+        {
+          "label": "B",
+          "text": "Mole fraction"
+        },
+        {
+          "label": "C",
+          "text": "Molality"
+        },
+        {
+          "label": "D",
+          "text": "Volume"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They depend on masses, not on volume."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are good practice when making a standard solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Filling the flask before the solid has dissolved"
+        },
+        {
+          "label": "B",
+          "text": "Filling exactly to the mark"
+        },
+        {
+          "label": "C",
+          "text": "Pipetting by mouth"
+        },
+        {
+          "label": "D",
+          "text": "Adding the rinsings from the beaker to the flask"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "All the solute must get in, and the final volume must be exact."
+    },
+    {
+      "type": "true_false",
+      "question": "Dilution changes the number of moles of solute.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only the volume changes."
+    },
+    {
+      "type": "true_false",
+      "question": "When diluting a strong acid, you should add the acid to the water.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Adding water to acid can make it boil and spit."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A solution whose concentration is known exactly is called a ______ solution.",
+      "correct_answer": [
+        "standard"
+      ],
+      "marks": 1,
+      "explanation": "It is usually made in a volumetric flask."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many grams of NaOH (40 g/mol) are needed for 1 L of 0.5 mol/L solution? (number)",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "0.5 mol × 40 g/mol = 20 g."
+    }
+  ]
+}

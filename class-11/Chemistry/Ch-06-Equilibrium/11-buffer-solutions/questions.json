@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which mixture is a buffer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NaOH + NaCl"
+        },
+        {
+          "label": "B",
+          "text": "CH₃COOH + CH₃COONa"
+        },
+        {
+          "label": "C",
+          "text": "HCl + NaCl"
+        },
+        {
+          "label": "D",
+          "text": "HCl + H₂SO₄"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A weak acid and its salt."
+    },
+    {
+      "type": "single_choice",
+      "question": "Who catches H⁺ in an acetate buffer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water only"
+        },
+        {
+          "label": "B",
+          "text": "Na⁺"
+        },
+        {
+          "label": "C",
+          "text": "Acetate"
+        },
+        {
+          "label": "D",
+          "text": "Acetic acid"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It becomes acetic acid."
+    },
+    {
+      "type": "single_choice",
+      "question": "You need a buffer of pH 9. Which pair do you choose?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NH₄⁺ / NH₃, pKa 9.25"
+        },
+        {
+          "label": "B",
+          "text": "H₂PO₄⁻, pKa 7.20"
+        },
+        {
+          "label": "C",
+          "text": "Acetic acid, pKa 4.74"
+        },
+        {
+          "label": "D",
+          "text": "HCl"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The pKa must be near the pH."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes a buffer stronger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Similar amounts of both"
+        },
+        {
+          "label": "B",
+          "text": "Taking only the salt"
+        },
+        {
+          "label": "C",
+          "text": "Diluting it a lot"
+        },
+        {
+          "label": "D",
+          "text": "More of the acid part and the base part"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both partners must be there."
+    },
+    {
+      "type": "true_false",
+      "question": "A buffer keeps its pH, however much acid you add.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It breaks when one partner is used up."
+    },
+    {
+      "type": "true_false",
+      "question": "If you dilute a buffer with water, its pH hardly changes.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The ratio stays the same."
+    },
+    {
+      "type": "fill_blank",
+      "question": "With equal amounts of acid and base part, the pH is equal to the ______ of the acid.",
+      "correct_answer": [
+        "pKa"
+      ],
+      "marks": 1,
+      "explanation": "log 1 = 0."
+    },
+    {
+      "type": "short_answer",
+      "question": "pKa = 6.0 and base ÷ acid = 10. What is the pH?",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "6 + log 10 = 7."
+    },
+    {
+      "type": "short_answer",
+      "question": "A buffer has 30 mmol of acetate. How many mmol of HCl use it all up?",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "One acetate catches one H⁺."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens in your blood during hard sport?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The blood stops being a buffer"
+        },
+        {
+          "label": "B",
+          "text": "The pH rises to 9"
+        },
+        {
+          "label": "C",
+          "text": "You breathe out more CO₂"
+        },
+        {
+          "label": "D",
+          "text": "HCO₃⁻ catches H⁺"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Breathing faster keeps the pH safe."
+    }
+  ]
+}

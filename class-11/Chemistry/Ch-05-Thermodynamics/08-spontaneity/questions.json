@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does \"spontaneous\" mean in chemistry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It explodes"
+        },
+        {
+          "label": "B",
+          "text": "It is very fast"
+        },
+        {
+          "label": "C",
+          "text": "It gives heat"
+        },
+        {
+          "label": "D",
+          "text": "It runs without help from outside"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It says nothing about speed or heat."
+    },
+    {
+      "type": "single_choice",
+      "question": "At which temperature does water freeze by itself?",
+      "options": [
+        {
+          "label": "A",
+          "text": "25 °C"
+        },
+        {
+          "label": "B",
+          "text": "−5 °C"
+        },
+        {
+          "label": "C",
+          "text": "5 °C"
+        },
+        {
+          "label": "D",
+          "text": "10 °C"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Freezing is spontaneous only below 0 °C."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a mixture of H₂ and O₂ not react without a spark?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The gases do not mix"
+        },
+        {
+          "label": "B",
+          "text": "The activation energy is too high"
+        },
+        {
+          "label": "C",
+          "text": "ΔH is positive"
+        },
+        {
+          "label": "D",
+          "text": "It is not spontaneous"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The direction is right, but the hill stops the molecules."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which processes are spontaneous at 25 °C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ice melts"
+        },
+        {
+          "label": "B",
+          "text": "Sugar dissolves in water"
+        },
+        {
+          "label": "C",
+          "text": "Heat goes from a cold to a hot body"
+        },
+        {
+          "label": "D",
+          "text": "Water splits into H₂ and O₂"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The other two need energy from outside."
+    },
+    {
+      "type": "true_false",
+      "question": "Every spontaneous process gives heat.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Melting ice takes heat."
+    },
+    {
+      "type": "true_false",
+      "question": "A catalyst cannot make a non-spontaneous reaction spontaneous.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It only lowers the hill. Start and end stay the same."
+    },
+    {
+      "type": "fill_blank",
+      "question": "If neither direction wins, the system is in ______.",
+      "correct_answer": [
+        "equilibrium"
+      ],
+      "marks": 1,
+      "explanation": "For example ice and water at 0 °C."
+    },
+    {
+      "type": "short_answer",
+      "question": "What does a refrigerator need to move heat from cold to hot?",
+      "correct_answer": [
+        "Work"
+      ],
+      "marks": 1,
+      "explanation": "The electric motor does the work."
+    },
+    {
+      "type": "short_answer",
+      "question": "Is the melting of ice endothermic or exothermic?",
+      "correct_answer": [
+        "Endothermic"
+      ],
+      "marks": 1,
+      "explanation": "Ice takes 6.0 kJ per mole to melt."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can wake up a slow spontaneous reaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More waiting only"
+        },
+        {
+          "label": "B",
+          "text": "Lower temperature"
+        },
+        {
+          "label": "C",
+          "text": "A catalyst"
+        },
+        {
+          "label": "D",
+          "text": "A spark"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They help the molecules over the hill."
+    }
+  ]
+}

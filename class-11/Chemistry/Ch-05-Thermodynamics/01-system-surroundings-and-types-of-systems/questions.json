@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What can cross the border of a closed system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only matter"
+        },
+        {
+          "label": "B",
+          "text": "Only energy"
+        },
+        {
+          "label": "C",
+          "text": "Matter and energy"
+        },
+        {
+          "label": "D",
+          "text": "Nothing"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A closed vessel keeps its matter, but heat can pass."
+    },
+    {
+      "type": "single_choice",
+      "question": "Tea in a good thermos flask is nearly which kind of system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diathermic"
+        },
+        {
+          "label": "B",
+          "text": "Isolated"
+        },
+        {
+          "label": "C",
+          "text": "Closed"
+        },
+        {
+          "label": "D",
+          "text": "Open"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Almost no matter and almost no heat leave."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which wall lets heat pass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adiabatic"
+        },
+        {
+          "label": "B",
+          "text": "Isolated"
+        },
+        {
+          "label": "C",
+          "text": "Diathermic"
+        },
+        {
+          "label": "D",
+          "text": "Imagined"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "An adiabatic wall blocks heat."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are open systems?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Boiling water in an open pot"
+        },
+        {
+          "label": "B",
+          "text": "A sealed gas cylinder"
+        },
+        {
+          "label": "C",
+          "text": "A living plant"
+        },
+        {
+          "label": "D",
+          "text": "A closed bottle of cola"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both exchange matter and energy with the surroundings."
+    },
+    {
+      "type": "true_false",
+      "question": "The boundary of a system must always be a real wall.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It can also be an imagined line."
+    },
+    {
+      "type": "true_false",
+      "question": "If a system loses 10 kJ, its surroundings gain 10 kJ.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Energy is never lost."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The system and its surroundings together are called the ______.",
+      "correct_answer": [
+        "universe"
+      ],
+      "marks": 1,
+      "explanation": "Everything belongs to one of the two."
+    },
+    {
+      "type": "short_answer",
+      "question": "Equal amounts of the same gas at 100 °C and 40 °C touch through copper. What is the end temperature in °C?",
+      "correct_answer": [
+        "70"
+      ],
+      "marks": 1,
+      "explanation": "(100 + 40) ÷ 2 = 70 °C."
+    },
+    {
+      "type": "short_answer",
+      "question": "What type of system is the human body?",
+      "correct_answer": [
+        "Open"
+      ],
+      "marks": 1,
+      "explanation": "It takes in food and air, and gives off heat and matter."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A bottle of hot milk is closed with a lid. What stays the same while it cools?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The amount of milk"
+        },
+        {
+          "label": "B",
+          "text": "Its energy"
+        },
+        {
+          "label": "C",
+          "text": "Its temperature"
+        },
+        {
+          "label": "D",
+          "text": "Its mass"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Matter stays inside, heat leaves."
+    }
+  ]
+}

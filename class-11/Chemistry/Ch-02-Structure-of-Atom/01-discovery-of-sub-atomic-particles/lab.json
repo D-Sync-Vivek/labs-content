@@ -1,0 +1,32 @@
+{
+  "slug": "discovery-of-sub-atomic-particles-c11",
+  "title": "Discovery of sub-atomic particles",
+  "description": "Light up a cathode ray tube, bend the rays, hold an oil drop still and hunt for a hidden particle to discover the electron, the proton and the neutron.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 1,
+    "topic": "Discovery of sub-atomic particles"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Particle Hunter",
+    "description": "Can explain how the electron, the proton and the neutron were discovered.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pump air out of a discharge tube and see when cathode rays appear",
+    "Balance electric and magnetic pushes to measure the charge to mass ratio of the electron",
+    "Hold charged oil drops still and find the smallest unit of charge",
+    "Compare canal rays of different gases and find the proton",
+    "Test the ray from beryllium and show that it is made of neutrons",
+    "Steer beams and name mystery particles in five missions"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The last electron decides",
+    "content": "Build atoms one electron at a time. The **subshell being filled** decides the **block** of the element.\n\n| Block | Being filled | Groups | Outer configuration |\n|---|---|---|---|\n| s | ns | 1, 2 | ns¹⁻² |\n| p | np | 13 to 18 | ns² np¹⁻⁶ |\n| d | (n−1)d | 3 to 12 | (n−1)d¹⁻¹⁰ ns⁰⁻² |\n| f | (n−2)f | two rows below | (n−2)f¹⁻¹⁴ (n−1)d⁰⁻¹ ns² |\n\nThe widths of the blocks are 2, 6, 10 and 14: exactly the number of electrons that fit into s, p, d and f. 🎯"
+  },
+  {
+    "title": "Two special guests",
+    "content": "**Helium** has 1s², so by its electrons it belongs to the s block. But its shell is **full**, and it behaves like neon and argon. So it sits in **group 18**.\n\n**Hydrogen** has 1s¹. It can lose one electron like sodium, or gain one like chlorine. So it gets a place of its own at the top of the table.\n\nRules are good. Knowing the exceptions is better! 😉"
+  },
+  {
+    "title": "Find the seat from the electrons",
+    "content": "- **Period** = the highest shell number $n$\n- **s block:** group = number of s electrons\n- **d block:** group = d electrons + s electrons\n- **p block:** group = 12 + p electrons (for n ≥ 2)\n\n**Example 1:** [Ne] 3s² 3p⁴ → period 3, group $12 + 4 = 16$. Sulphur.\n\n**Example 2:** [Ar] 3d⁵ 4s² → period 4, group $5 + 2 = 7$. Manganese.\n\n**Example 3:** [Ar] 3d¹⁰ 4s² 4p⁵ → period 4, group $12 + 5 = 17$. Bromine."
+  },
+  {
+    "title": "Characters of the blocks",
+    "content": "**s block:** soft, very reactive metals. They form +1 or +2 ions and are never found free in nature.\n\n**p block:** the most mixed family, with metals, metalloids and non-metals. It ends with the calm noble gases. s and p elements together are the **representative elements**.\n\n**d block:** the **transition elements**. Hard metals, often with coloured ions and several oxidation states. Many are good **catalysts**, such as iron and nickel. Zn, Cd and Hg have a full d subshell and are different.\n\n**f block:** the **inner transition elements**: lanthanoids and actinoids. The actinoids are radioactive. ☢️"
+  },
+  {
+    "title": "Why are copper salts blue?",
+    "content": "Dissolve copper sulphate in water: a beautiful blue! Zinc sulphate stays clear, although zinc is a d-block element too. Why?\n\n- Cu²⁺ has **3d⁹**: there is a gap in the d subshell. Its electrons can take up a part of the visible light.\n- Zn²⁺ has **3d¹⁰**: full. No such jump is possible.\n\n**Rule:** a **partly filled** d (or f) subshell usually gives colour."
+  },
+  {
+    "title": "Metals, non-metals and the border",
+    "content": "More than **78 %** of all elements are metals. They stand on the left and in the middle. The non-metals are at the top right.\n\nBetween them runs a zigzag border with the **metalloids**: silicon, germanium, arsenic, antimony and tellurium.\n\nMetals conduct a little **worse** when hot. Silicon and germanium conduct much **better** when hot. They are **semiconductors**, and your phone is full of them. 📱\n\n**In the lab:** dissolve salts of copper and zinc. Both are d-block elements. Will both solutions be coloured?"
+  }
+]

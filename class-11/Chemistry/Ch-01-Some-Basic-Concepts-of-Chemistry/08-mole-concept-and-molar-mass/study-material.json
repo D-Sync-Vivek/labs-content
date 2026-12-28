@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The chemist’s dozen",
+    "content": "Eggs come in dozens. Paper comes in reams of 500. Atoms come in **moles**. 🥚\n\n$$1\\ \\text{mole} = 6.022 \\times 10^{23}\\ \\text{particles}$$\n\nThis is the **Avogadro number**. A mole of rice grains would cover the whole of India to a depth of several kilometres!"
+  },
+  {
+    "title": "Always say what you count",
+    "content": "A mole can be a mole of atoms, molecules or ions, so say which.\n\n**1 mole of O₂** has 6.022 × 10²³ molecules but **2 × 6.022 × 10²³ atoms**.\n\nIt's like a dozen pairs of socks: 12 pairs, but 24 socks. 🧦"
+  },
+  {
+    "title": "Molar mass",
+    "content": "**Molar mass** is the mass of one mole, in g/mol. The number is the same as the atomic or molecular mass in u.\n\n| Substance | Mass in u | One mole |\n|---|---|---|\n| Carbon | 12.01 | 12.01 g |\n| Water | 18.02 | 18.02 g |\n| Sugar | 342.3 | 342.3 g |\n\nSame number of particles, very different piles!"
+  },
+  {
+    "title": "The formula to know",
+    "content": "$$n = \\frac{m}{M}$$\n\nmoles = mass in grams ÷ molar mass\n\n**Example:** how many molecules are in 36 g of water?\n\n36 ÷ 18 = **2 moles**, and 2 × 6.022 × 10²³ = **1.2 × 10²⁴ molecules**.\n\nYou just counted molecules with a kitchen scale!"
+  },
+  {
+    "title": "Three doors, one key",
+    "content": "Mass, number and gas volume are three doors. The **mole** is the key that opens all of them. 🔑\n\n| You know | You want | Do this |\n|---|---|---|\n| mass $m$ | moles | $n = m \\div M$ |\n| moles | particles | $N = n \\times 6.022 \\times 10^{23}$ |\n| moles of gas | litres at 0 °C, 1 bar | $V = n \\times 22.7$ |\n\n**Example:** How many molecules are in 9 g of water?\n\n$$n = \\frac{9}{18} = 0.5\\ \\text{mol} \\qquad N = 0.5 \\times 6.022 \\times 10^{23} = 3.011 \\times 10^{23}$$\n\nNever jump from door to door. Always go through the mole."
+  },
+  {
+    "title": "Moles of gas",
+    "content": "Equal volumes of gases at the same temperature and pressure hold **equal numbers of molecules**. This is **Avogadro's law**. 🎈\n\nAt 0 °C and 1 bar, one mole of any gas (nearly) fills **22.7 L**. At the older standard of 1 atm it is **22.4 L**, so read the question carefully.\n\n**In the lab:** weigh out exactly one mole of all six substances, then find out why a mole of heavy gas needs no more space than helium."
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which solution makes the bulb bright?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pure water"
+        },
+        {
+          "label": "B",
+          "text": "Alcohol"
+        },
+        {
+          "label": "C",
+          "text": "Sugar"
+        },
+        {
+          "label": "D",
+          "text": "Table salt"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Salt gives many ions."
+    },
+    {
+      "type": "single_choice",
+      "question": "You dilute a weak acid. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It becomes a base"
+        },
+        {
+          "label": "B",
+          "text": "A larger share splits"
+        },
+        {
+          "label": "C",
+          "text": "A smaller share splits"
+        },
+        {
+          "label": "D",
+          "text": "Nothing splits"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "More space favours more particles."
+    },
+    {
+      "type": "single_choice",
+      "question": "Sodium acetate is added to acetic acid. What does [H⁺] do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It falls"
+        },
+        {
+          "label": "B",
+          "text": "It doubles"
+        },
+        {
+          "label": "C",
+          "text": "It grows"
+        },
+        {
+          "label": "D",
+          "text": "It stays"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The common ion pushes back."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are weak electrolytes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrochloric acid"
+        },
+        {
+          "label": "B",
+          "text": "Table salt"
+        },
+        {
+          "label": "C",
+          "text": "Acetic acid"
+        },
+        {
+          "label": "D",
+          "text": "Ammonia"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only a small part is split."
+    },
+    {
+      "type": "true_false",
+      "question": "A strong acid can be very diluted.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Strong means: everything splits."
+    },
+    {
+      "type": "true_false",
+      "question": "Sugar water conducts well, because sugar dissolves well.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Sugar dissolves without ions."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A substance that gives ions in water is called an ______.",
+      "correct_answer": [
+        "electrolyte"
+      ],
+      "marks": 1,
+      "explanation": "It makes the water conduct."
+    },
+    {
+      "type": "short_answer",
+      "question": "0.1 mol/L of a weak acid gives 0.003 mol/L H⁺. How many percent are split?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "0.003 ÷ 0.1 = 3 %."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many percent of dissolved HCl is split into ions?",
+      "correct_answer": [
+        "100"
+      ],
+      "marks": 1,
+      "explanation": "It is a strong acid."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens when you add NH₄Cl to ammonia water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Less ammonia is split"
+        },
+        {
+          "label": "B",
+          "text": "[OH⁻] gets larger"
+        },
+        {
+          "label": "C",
+          "text": "[OH⁻] gets smaller"
+        },
+        {
+          "label": "D",
+          "text": "Kb gets smaller"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "NH₄⁺ is the common ion. Kb is constant."
+    }
+  ]
+}

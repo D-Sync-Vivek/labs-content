@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the sign of the focal length of a concave mirror?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It depends on the object"
+        },
+        {
+          "label": "B",
+          "text": "Minus"
+        },
+        {
+          "label": "C",
+          "text": "It has no sign"
+        },
+        {
+          "label": "D",
+          "text": "Plus"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "F lies in front of the mirror, against the light."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which formula is the mirror formula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "v + u = f"
+        },
+        {
+          "label": "B",
+          "text": "1/v − 1/u = 1/f"
+        },
+        {
+          "label": "C",
+          "text": "v/u = f"
+        },
+        {
+          "label": "D",
+          "text": "1/v + 1/u = 1/f"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The minus sign belongs to the lens formula."
+    },
+    {
+      "type": "single_choice",
+      "question": "m = −2 means that the image is …",
+      "options": [
+        {
+          "label": "A",
+          "text": "inverted and half as tall"
+        },
+        {
+          "label": "B",
+          "text": "upright and half as tall"
+        },
+        {
+          "label": "C",
+          "text": "upright and twice as tall"
+        },
+        {
+          "label": "D",
+          "text": "inverted and twice as tall"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Minus: inverted. 2: twice the height."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which quantities are always positive for a convex mirror with a real object?",
+      "options": [
+        {
+          "label": "A",
+          "text": "u"
+        },
+        {
+          "label": "B",
+          "text": "u and v"
+        },
+        {
+          "label": "C",
+          "text": "f"
+        },
+        {
+          "label": "D",
+          "text": "v"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both lie behind the mirror. u is negative."
+    },
+    {
+      "type": "true_false",
+      "question": "The object distance u is always negative.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The object is on the left of the pole."
+    },
+    {
+      "type": "true_false",
+      "question": "A positive magnification means a real image.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It means upright and virtual."
+    },
+    {
+      "type": "fill_blank",
+      "question": "All distances are measured from the ______ of the mirror.",
+      "correct_answer": [
+        "pole"
+      ],
+      "marks": 1,
+      "explanation": "P is the zero of the scale."
+    },
+    {
+      "type": "short_answer",
+      "question": "Concave mirror: f = −10 cm, u = −30 cm. Find v in cm, with its sign.",
+      "correct_answer": [
+        "-15"
+      ],
+      "marks": 1,
+      "explanation": "1/v = −1/10 + 1/30 = −2/30."
+    },
+    {
+      "type": "short_answer",
+      "question": "A mirror gives u = −25 cm and v = −50 cm. Find m, with its sign.",
+      "correct_answer": [
+        "-2"
+      ],
+      "marks": 1,
+      "explanation": "m = −(−50)/(−25) = −2."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "v = +12 cm for a mirror. What do you know?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The image is on a screen"
+        },
+        {
+          "label": "B",
+          "text": "The image is behind the mirror"
+        },
+        {
+          "label": "C",
+          "text": "The image is virtual"
+        },
+        {
+          "label": "D",
+          "text": "The image is inverted"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Plus means to the right of the pole, behind the mirror."
+    }
+  ]
+}

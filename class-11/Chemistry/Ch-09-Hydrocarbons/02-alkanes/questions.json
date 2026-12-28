@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which shape of ethane has the lowest energy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Staggered"
+        },
+        {
+          "label": "B",
+          "text": "Skew"
+        },
+        {
+          "label": "C",
+          "text": "Eclipsed"
+        },
+        {
+          "label": "D",
+          "text": "Both are equal"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The H atoms are as far apart as possible."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which alkane boils at the lowest temperature?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2-methylbutane"
+        },
+        {
+          "label": "B",
+          "text": "Hexane"
+        },
+        {
+          "label": "C",
+          "text": "Pentane"
+        },
+        {
+          "label": "D",
+          "text": "2,2-dimethylpropane"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Ball-shaped molecules touch each other the least."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does the Wurtz reaction of bromoethane give?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Propane"
+        },
+        {
+          "label": "B",
+          "text": "Ethene"
+        },
+        {
+          "label": "C",
+          "text": "Butane"
+        },
+        {
+          "label": "D",
+          "text": "Ethane"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Two C₂ pieces join: 2 + 2 = 4 carbon atoms."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about conformations are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They have different formulas"
+        },
+        {
+          "label": "B",
+          "text": "They cannot be separated at room temperature"
+        },
+        {
+          "label": "C",
+          "text": "They change by turning a single bond"
+        },
+        {
+          "label": "D",
+          "text": "Bonds must be broken to change them"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Turning needs only a few kJ/mol."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can form when methane burns with too little air?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chlorine"
+        },
+        {
+          "label": "B",
+          "text": "Soot"
+        },
+        {
+          "label": "C",
+          "text": "Carbon monoxide"
+        },
+        {
+          "label": "D",
+          "text": "Ethanol"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Without enough O₂ the carbon does not reach CO₂."
+    },
+    {
+      "type": "true_false",
+      "question": "The chlorination of methane is a chain reaction with radicals.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Each step makes a new radical that goes on."
+    },
+    {
+      "type": "true_false",
+      "question": "Decarboxylation gives an alkane with one carbon more than the acid.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "One carbon leaves as carbonate, so it has one less."
+    },
+    {
+      "type": "fill_blank",
+      "question": "C₅H₁₂ has ______ chain isomers.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Pentane, 2-methylbutane and 2,2-dimethylpropane."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many litres of O₂ does 2 L of propane need to burn completely?",
+      "correct_answer": [
+        "10 L"
+      ],
+      "marks": 1,
+      "explanation": "C₃H₈ + 5 O₂: 2 × 5 = 10 L at the same temperature and pressure."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is the Wurtz reaction not good for making pure propane?",
+      "correct_answer": [
+        "CH₃X and C₂H₅X also give ethane and butane."
+      ],
+      "marks": 1,
+      "explanation": "Three products form: C₂H₆, C₃H₈ and C₄H₁₀, and they are hard to separate."
+    }
+  ]
+}

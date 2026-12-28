@@ -1,0 +1,30 @@
+{
+  "slug": "uses-of-spherical-mirrors-c10",
+  "title": "Uses of spherical mirrors",
+  "description": "Find the best place for the bulb of a torch and the pot of a solar cooker, choose the right mirror for a face and compare how much of the road a plane, convex and concave mirror show.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 4,
+    "topic": "Uses of spherical mirrors"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mirror Engineer",
+    "description": "Can choose the right mirror for a job.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Place the bulb of a torch and the pot of a solar cooker",
+    "Choose the best mirror for a face",
+    "Compare how much of the road three mirrors show",
+    "Choose the right mirror for five jobs"
+  ]
+}

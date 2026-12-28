@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What’s in it?",
+    "content": "Food packets say \"sugar 40%\". Chemists do the same for compounds. 🍫\n\n$$\\%\\ \\text{of element} = \\frac{\\text{mass of element in one mole}}{\\text{molar mass}} \\times 100$$\n\n**Water:** H = 2.016 ÷ 18.02 = **11.2%** and O = 16.00 ÷ 18.02 = **88.8%**.\n\nTogether they must make 100%."
+  },
+  {
+    "title": "Crystals that hide water",
+    "content": "Blue copper sulphate looks dry, but it hides water: CuSO₄·**5H₂O**. Heat it and it turns **white**. Add water and the blue comes back! 💧\n\nWater is 90.1 g out of every 249.7 g, which is **36.1%**.\n\nWe heat until the mass stops changing. This is **heating to constant mass**."
+  },
+  {
+    "title": "Simplest and real",
+    "content": "- **Empirical formula**: the simplest whole-number ratio of atoms.\n- **Molecular formula**: the actual number of atoms in a molecule.\n\n| Substance | Molecular | Empirical |\n|---|---|---|\n| Glucose | C₆H₁₂O₆ | CH₂O |\n| Acetic acid | C₂H₄O₂ | CH₂O |\n| Water | H₂O | H₂O |\n\nSugar and vinegar share the same simplest formula!"
+  },
+  {
+    "title": "Four steps to a formula",
+    "content": "**A compound has 40.0% C, 6.7% H and 53.3% O. Its molar mass is 180 g/mol.**\n\n1. **Take 100 g:** 40.0 g C, 6.7 g H, 53.3 g O\n2. **Moles:** 40.0/12 = 3.33, 6.7/1 = 6.7, 53.3/16 = 3.33\n3. **Divide by the smallest:** 1 : 2 : 1, so **CH₂O**\n4. **Use the molar mass:** 180 ÷ 30 = 6, so **C₆H₁₂O₆**"
+  },
+  {
+    "title": "A full case, step by step",
+    "content": "A compound has 4.07 % H, 24.27 % C and 71.65 % Cl. Its molar mass is 98.96 g/mol. Who is it? 🕵️\n\n| | H | C | Cl |\n|---|---|---|---|\n| In 100 g | 4.07 g | 24.27 g | 71.65 g |\n| ÷ atomic mass | 4.04 | 2.02 | 2.02 |\n| ÷ smallest | 2 | 1 | 1 |\n\nThe empirical formula is **CH₂Cl**, with a mass of 49.48.\n\n$$n = \\frac{98.96}{49.48} = 2$$\n\nSo the molecular formula is **C₂H₄Cl₂**. Case closed!"
+  },
+  {
+    "title": "Watch for halves",
+    "content": "If step 3 gives 1 : 1.5, don't round it. **Multiply by 2** to get 2 : 3.\n\nIf it gives 1 : 1.33, multiply by 3 to get 3 : 4.\n\nChemists find these percentages by burning a sample. All the carbon becomes CO₂ and all the hydrogen becomes H₂O. 🔥\n\n**In the lab:** heat blue crystals until the mass stops falling, then unmask samples A, B, C and D."
+  }
+]

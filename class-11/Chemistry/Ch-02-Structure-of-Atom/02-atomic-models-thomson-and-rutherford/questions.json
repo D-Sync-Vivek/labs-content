@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In the gold foil experiment most alpha particles went straight through. This shows that",
+      "options": [
+        {
+          "label": "A",
+          "text": "gold has no nucleus"
+        },
+        {
+          "label": "B",
+          "text": "alpha particles have no charge"
+        },
+        {
+          "label": "C",
+          "text": "electrons are heavy"
+        },
+        {
+          "label": "D",
+          "text": "most of the atom is empty space"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Nothing large was in their way, so most of the atom must be empty."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements belong to Thomson’s model?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nearly all the mass is in a tiny centre"
+        },
+        {
+          "label": "B",
+          "text": "Positive charge is spread through the whole atom"
+        },
+        {
+          "label": "C",
+          "text": "Electrons move in orbits round a nucleus"
+        },
+        {
+          "label": "D",
+          "text": "Electrons are set inside the positive charge"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Orbits and a tiny heavy centre are parts of Rutherford’s model."
+    },
+    {
+      "type": "true_false",
+      "question": "About half of the alpha particles bounced straight back from the gold foil.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only about 1 in 20,000 bounced back."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which path is turned the most?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One that passes 50 fm from the nucleus"
+        },
+        {
+          "label": "B",
+          "text": "One that passes near an electron only"
+        },
+        {
+          "label": "C",
+          "text": "One that passes 100 fm from the nucleus"
+        },
+        {
+          "label": "D",
+          "text": "An alpha particle aimed at the centre of the nucleus"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A head-on shot meets the strongest push and comes straight back."
+    },
+    {
+      "type": "single_choice",
+      "question": "An alpha particle with 2 MeV stops 114 fm from a gold nucleus. With 4 MeV it would stop at about",
+      "options": [
+        {
+          "label": "A",
+          "text": "228 fm"
+        },
+        {
+          "label": "B",
+          "text": "57 fm"
+        },
+        {
+          "label": "C",
+          "text": "28 fm"
+        },
+        {
+          "label": "D",
+          "text": "114 fm"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The closest distance is inversely proportional to energy: twice the energy, half the distance."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The tiny, positive centre of an atom is called the ______.",
+      "correct_answer": [
+        "nucleus"
+      ],
+      "marks": 1,
+      "explanation": "Rutherford gave this name to the heavy, positive centre."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why did a few alpha particles turn by large angles?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The nucleus is positive, like the alpha particle"
+        },
+        {
+          "label": "B",
+          "text": "The nucleus is much heavier than the alpha particle"
+        },
+        {
+          "label": "C",
+          "text": "The electrons pushed them back"
+        },
+        {
+          "label": "D",
+          "text": "The foil was very thick"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A light or negative object could not throw a fast positive particle backwards."
+    },
+    {
+      "type": "true_false",
+      "question": "By the old rules of physics, an electron in orbit should lose energy and fall into the nucleus.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "A charge that keeps changing direction gives out light and loses energy."
+    },
+    {
+      "type": "short_answer",
+      "question": "Name the positive particles, He²⁺, that were fired at the gold foil.",
+      "correct_answer": [
+        "alpha particles"
+      ],
+      "marks": 1,
+      "explanation": "Alpha particles are helium nuclei with a charge of +2."
+    },
+    {
+      "type": "short_answer",
+      "question": "An atom has a radius of 10⁻¹⁰ m and its nucleus 10⁻¹⁵ m. How many times larger is the atom?",
+      "correct_answer": [
+        "100000"
+      ],
+      "marks": 1,
+      "explanation": "10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵, which is 100,000."
+    }
+  ]
+}

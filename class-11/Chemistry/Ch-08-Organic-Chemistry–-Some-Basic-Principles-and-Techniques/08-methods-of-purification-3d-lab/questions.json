@@ -1,0 +1,187 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which method separates iodine from sand?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Steam distillation"
+        },
+        {
+          "label": "B",
+          "text": "Fractional distillation"
+        },
+        {
+          "label": "C",
+          "text": "Filtering"
+        },
+        {
+          "label": "D",
+          "text": "Sublimation"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Iodine turns to gas, sand does not."
+    },
+    {
+      "type": "single_choice",
+      "question": "How do you separate chloroform (61 °C) from aniline (184 °C)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Crystallisation"
+        },
+        {
+          "label": "B",
+          "text": "Sublimation"
+        },
+        {
+          "label": "C",
+          "text": "Chromatography only"
+        },
+        {
+          "label": "D",
+          "text": "Simple distillation"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The boiling points are far apart."
+    },
+    {
+      "type": "single_choice",
+      "question": "Glycerol breaks down at its boiling point. What do you do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Distil at low pressure"
+        },
+        {
+          "label": "B",
+          "text": "Add sand"
+        },
+        {
+          "label": "C",
+          "text": "Use sublimation"
+        },
+        {
+          "label": "D",
+          "text": "Heat it faster"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Low pressure means a lower boiling point."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What must be true for steam distillation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has some vapour pressure near 100 °C"
+        },
+        {
+          "label": "B",
+          "text": "It is a salt"
+        },
+        {
+          "label": "C",
+          "text": "It does not mix with water"
+        },
+        {
+          "label": "D",
+          "text": "It dissolves well in water"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both vapours push together."
+    },
+    {
+      "type": "true_false",
+      "question": "Rf can be larger than 1.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A spot cannot run further than the liquid."
+    },
+    {
+      "type": "true_false",
+      "question": "For crystallisation you should use as little hot solvent as possible.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Less solvent keeps less of your substance."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The liquid climbs 8.0 cm and the spot 2.0 cm. Rf = ______.",
+      "correct_answer": [
+        "0.25"
+      ],
+      "marks": 1,
+      "explanation": "2.0 ÷ 8.0 = 0.25."
+    },
+    {
+      "type": "short_answer",
+      "question": "Two liquids boil at 80 °C and 111 °C. What do you add to the flask to separate them?",
+      "correct_answer": [
+        "A fractionating column"
+      ],
+      "marks": 1,
+      "explanation": "In the column the vapour boils again and again."
+    },
+    {
+      "type": "short_answer",
+      "question": "Half of a substance moves into each portion of ether. How many percent stay in the water after 2 portions?",
+      "correct_answer": [
+        "25 %"
+      ],
+      "marks": 1,
+      "explanation": "100 → 50 → 25."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are kinds of chromatography?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Paper"
+        },
+        {
+          "label": "B",
+          "text": "Thin layer"
+        },
+        {
+          "label": "C",
+          "text": "Column"
+        },
+        {
+          "label": "D",
+          "text": "Steam"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "In all of them a liquid carries the substances past a solid."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "wave-nature-of-electromagnetic-radiation-c11",
+  "title": "Wave nature of electromagnetic radiation",
+  "description": "Compare radio waves, light and X-rays, measure the speed of light with chocolate, make light cancel light and find invisible radiation.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 2,
+    "chapter": "Structure of Atom",
+    "topicNo": 4,
+    "topic": "Wave nature of electromagnetic radiation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wave Master",
+    "description": "Can link frequency, wavelength and speed, and knows how light shows that it is a wave.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Change the frequency and compare wavelength and speed",
+    "Measure the speed of light with melted chocolate",
+    "Make bright and dark bands with two slits",
+    "Find infrared and ultraviolet radiation beyond the rainbow",
+    "Choose the right wave for five jobs"
+  ]
+}

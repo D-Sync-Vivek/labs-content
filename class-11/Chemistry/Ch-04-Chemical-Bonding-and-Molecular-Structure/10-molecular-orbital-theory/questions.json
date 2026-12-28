@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the bond order of He₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "½"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "½ (2 − 2) = 0, so the molecule does not exist."
+    },
+    {
+      "type": "single_choice",
+      "question": "What do you find in the middle of an antibonding orbital?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A third nucleus"
+        },
+        {
+          "label": "B",
+          "text": "The most dense cloud"
+        },
+        {
+          "label": "C",
+          "text": "A lone pair"
+        },
+        {
+          "label": "D",
+          "text": "A node with no electron cloud"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The two waves cancel there."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which pair of orbitals cannot combine?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1s + 1s"
+        },
+        {
+          "label": "B",
+          "text": "2pz + 2pz"
+        },
+        {
+          "label": "C",
+          "text": "2s + 2s"
+        },
+        {
+          "label": "D",
+          "text": "2pz + 2px"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They have different symmetry about the axis."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is needed so that atomic orbitals can combine?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No overlap"
+        },
+        {
+          "label": "B",
+          "text": "The same symmetry"
+        },
+        {
+          "label": "C",
+          "text": "Different energy"
+        },
+        {
+          "label": "D",
+          "text": "Nearly equal energy"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They also need a large overlap."
+    },
+    {
+      "type": "true_false",
+      "question": "A bonding molecular orbital has less energy than the atomic orbitals.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is why the electrons hold the atoms together."
+    },
+    {
+      "type": "true_false",
+      "question": "Two atomic orbitals combine to one molecular orbital.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They give two: one bonding, one antibonding."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A particle with 2 bonding and 1 antibonding electron has bond order ______.",
+      "correct_answer": [
+        "½"
+      ],
+      "marks": 1,
+      "explanation": "½ (2 − 1) = ½."
+    },
+    {
+      "type": "short_answer",
+      "question": "A molecule has 10 bonding and 4 antibonding electrons. What is its bond order?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "½ (10 − 4) = 3."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many molecular orbitals form from 8 atomic orbitals?",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "The number of orbitals stays the same."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which particles exist?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂⁺"
+        },
+        {
+          "label": "B",
+          "text": "H₂²⁺ with no electrons"
+        },
+        {
+          "label": "C",
+          "text": "He₂⁺"
+        },
+        {
+          "label": "D",
+          "text": "He₂"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both have bond order ½. He₂ has 0, and two bare protons only repel."
+    }
+  ]
+}

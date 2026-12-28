@@ -1,0 +1,30 @@
+{
+  "slug": "limiting-reagent-c11",
+  "title": "Limiting reagent",
+  "description": "Find out which reactant runs out first with sandwiches, with magnesium and acid in three balloons, and in an ammonia plant.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 11,
+    "topic": "Limiting reagent"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Limit Spotter",
+    "description": "Can find the limiting reagent and predict the amount of product.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Make sandwiches until one ingredient runs out",
+    "Compare the gas from three masses of magnesium",
+    "Mix nitrogen and hydrogen without waste",
+    "Find the limiting reagent in five mixtures"
+  ]
+}

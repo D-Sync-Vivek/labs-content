@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which shape does a molecule with four bond pairs and no lone pair have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "See-saw"
+        },
+        {
+          "label": "B",
+          "text": "Tetrahedral"
+        },
+        {
+          "label": "C",
+          "text": "Trigonal pyramid"
+        },
+        {
+          "label": "D",
+          "text": "Square planar"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Four pairs have the most space at 109.5°."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the shape of SF₄?",
+      "options": [
+        {
+          "label": "A",
+          "text": "See-saw"
+        },
+        {
+          "label": "B",
+          "text": "Square planar"
+        },
+        {
+          "label": "C",
+          "text": "T-shape"
+        },
+        {
+          "label": "D",
+          "text": "Tetrahedral"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Four bonds and one lone pair."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is the angle in H₂O smaller than in NH₃?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen is heavier"
+        },
+        {
+          "label": "B",
+          "text": "Hydrogen atoms attract each other"
+        },
+        {
+          "label": "C",
+          "text": "Water has two lone pairs, ammonia only one"
+        },
+        {
+          "label": "D",
+          "text": "Water is a liquid"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Two lone pairs squeeze the bonds more."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which molecules are linear?",
+      "options": [
+        {
+          "label": "A",
+          "text": "SO₂"
+        },
+        {
+          "label": "B",
+          "text": "H₂O"
+        },
+        {
+          "label": "C",
+          "text": "BeCl₂"
+        },
+        {
+          "label": "D",
+          "text": "XeF₂"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "XeF₂ has three lone pairs round the middle, so its atoms lie on a line."
+    },
+    {
+      "type": "true_false",
+      "question": "A lone pair needs more space than a bond pair.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is held by one nucleus only."
+    },
+    {
+      "type": "true_false",
+      "question": "Methane is a flat molecule with angles of 90°.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is a tetrahedron with 109.5°."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Two lone pairs repel each other ______ than two bond pairs.",
+      "correct_answer": [
+        "more"
+      ],
+      "marks": 1,
+      "explanation": "lone–lone > lone–bond > bond–bond."
+    },
+    {
+      "type": "short_answer",
+      "question": "Xenon has 8 outer electrons and makes 4 bonds in XeF₄. How many lone pairs are left?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "(8 − 4) ÷ 2 = 2."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the bond angle in BF₃, in degrees?",
+      "correct_answer": [
+        "120"
+      ],
+      "marks": 1,
+      "explanation": "Three bonds in a flat triangle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which molecules have exactly one lone pair on the middle atom?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NH₃"
+        },
+        {
+          "label": "B",
+          "text": "CH₄"
+        },
+        {
+          "label": "C",
+          "text": "H₂O"
+        },
+        {
+          "label": "D",
+          "text": "SF₄"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "CH₄ has none, and H₂O has two."
+    }
+  ]
+}

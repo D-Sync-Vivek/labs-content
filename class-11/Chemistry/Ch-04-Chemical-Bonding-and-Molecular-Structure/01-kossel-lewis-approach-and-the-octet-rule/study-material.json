@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why atoms join",
+    "content": "Noble gases such as neon hardly react with anything. In 1916, Walther **Kössel** and Gilbert **Lewis** asked: what do they have that others lack? 🤔\n\nThe answer: a **full outer shell**. Helium has 2 outer electrons, and all the others have **8**.\n\nOther atoms react until they have such a shell too. This is the **octet rule**: atoms gain, lose or share electrons until they have eight in the outer shell. Hydrogen is happy with two."
+  },
+  {
+    "title": "Dot symbols",
+    "content": "Lewis drew only the **valence electrons**, as dots around the symbol.\n\n| Group | 1 | 2 | 13 | 14 | 15 | 16 | 17 | 18 |\n|---|---|---|---|---|---|---|---|---|\n| Example | Li | Be | B | C | N | O | F | Ne |\n| Dots | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n\nThe dots tell you the common valence: it is the number of dots, or **8 − the number of dots**.\n\n**Example:** oxygen has 6 dots, so its valence is 8 − 6 = 2."
+  },
+  {
+    "title": "Kössel: give and take",
+    "content": "Metals are on the left of the table: they **lose** electrons. Non-metals on the right **gain** them.\n\n$$\\text{Na} \\rightarrow \\text{Na}^+ + e^- \\qquad \\text{Cl} + e^- \\rightarrow \\text{Cl}^-$$\n\nThe two ions attract each other. This is the **electrovalent** or ionic bond. 🧲\n\n**Example:** magnesium gives 2 electrons and chlorine takes 1. You need two chlorine atoms: **MgCl₂**.\n\nThe number of charges on the ion is its **electrovalence**: +2 for magnesium, −1 for chlorine."
+  },
+  {
+    "title": "Lewis: share",
+    "content": "Two chlorine atoms both want one more electron. Neither will give one away. So they **share a pair**, and the pair counts for both.\n\n- 1 shared pair: **single** bond, Cl–Cl\n- 2 shared pairs: **double** bond, O=O\n- 3 shared pairs: **triple** bond, N≡N\n\nIrving Langmuir named this the **covalent** bond.\n\n**How to draw a Lewis structure:** add all valence electrons, join the atoms by single bonds, give the outer atoms their octets, and if the middle atom has too few, make double or triple bonds."
+  },
+  {
+    "title": "Counting for ions",
+    "content": "For an ion, correct the total: **add** one electron for each negative charge, **take away** one for each positive charge.\n\n**Example:** carbonate, $\\text{CO}_3^{2-}$\n\n$$4 + 3 \\times 6 + 2 = 24 \\text{ electrons}$$\n\n**Example:** ammonium, $\\text{NH}_4^+$\n\n$$5 + 4 \\times 1 - 1 = 8 \\text{ electrons}$$\n\nForget the charge, and the whole drawing goes wrong! ⚠️"
+  },
+  {
+    "title": "When the rule fails",
+    "content": "The octet rule is a useful guide, not a law of nature.\n\n- **Too few:** in BeH₂ beryllium has 4 electrons, in BCl₃ boron has 6.\n- **Odd number:** NO has 11 valence electrons and NO₂ has 17. One electron must stay alone.\n- **Too many:** from the third period on, atoms can have more than 8. PF₅ has 10 round phosphorus, SF₆ has 12 round sulphur.\n\nEven noble gases can react: XeF₂ and XeF₄ exist. And the rule says nothing about the **shape** or the **energy** of a molecule.\n\n**In the lab:** find the formula of aluminium oxide by counting electrons, then hunt for the molecules that break the rule."
+  }
+]

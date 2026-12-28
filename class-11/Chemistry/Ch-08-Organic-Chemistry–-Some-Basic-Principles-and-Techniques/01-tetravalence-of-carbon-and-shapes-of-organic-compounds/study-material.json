@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The element with four hands",
+    "content": "Carbon is the star of life: you, your food, your clothes and your phone case are full of it. ⭐\n\nCarbon: 2, **4**. It has 4 outer electrons and wants 8. Giving away 4 or taking 4 costs too much energy. So it **shares**: 4 bonds.\n\nThis is called **tetravalence**. Kekulé wrote it down in 1858.\n\n- CH₄: 4 single bonds\n- CH₂O: 1 double + 2 single\n- HCN: 1 triple + 1 single"
+  },
+  {
+    "title": "Why so many compounds?",
+    "content": "More than 100 million carbon compounds are known! Two reasons:\n\n1. **Catenation:** carbon atoms join to long chains and rings\n2. **Multiple bonds** with C, O and N\n\nThe C–C bond is strong: 348 kJ/mol. Si–Si has only about 226 kJ/mol. That is why life is made of carbon and not of silicon. 🌱"
+  },
+  {
+    "title": "Three hybrids",
+    "content": "| Groups round C | Hybrid | Shape | Angle | Example |\n|---|---|---|---|---|\n| 4 | sp³ | tetrahedron | 109.5° | CH₄ |\n| 3 | sp² | flat triangle | 120° | C₂H₄ |\n| 2 | sp | straight line | 180° | C₂H₂ |\n\n**Trick:** count the groups, not the bonds. A double or triple bond is **one** group.\n\n**Example CO₂:** O=C=O has 2 groups → sp → straight. ✅"
+  },
+  {
+    "title": "Sigma and pi",
+    "content": "- **σ bond:** orbitals meet head to head. Strong. One in every bond.\n- **π bond:** p orbitals touch side by side. Weaker.\n\n**Count CH₂=CH–C≡CH:**\n\n- C–C: 3 σ\n- C–H: 4 σ\n- double: 1 π, triple: 2 π\n\nTotal: **7 σ and 3 π** 🎯\n\nYou cannot turn a double bond: the π bond would break."
+  },
+  {
+    "title": "s character",
+    "content": "An sp orbital is half s. An sp² orbital is one third s, an sp³ only one quarter.\n\ns electrons are closer to the nucleus. So:\n\n| | sp³ | sp² | sp |\n|---|---|---|---|\n| s part | 25 % | 33 % | 50 % |\n| C to C bond | 154 pm | 134 pm | 120 pm |\n| pulls electrons | least | more | most |\n\nMore s means shorter and stronger bonds, and a carbon that pulls more on electrons. 🧲"
+  },
+  {
+    "title": "Find the hybrid of every carbon",
+    "content": "**CH₃–CH=CH–C≡N**\n\n- C in CH₃: 4 groups → sp³\n- both C in CH=CH: 3 groups → sp²\n- C in C≡N: 2 groups → sp\n\n**Carbocation CH₃⁺:** 3 groups, no lone pair → sp², flat.\n\nYou can do this for every molecule, even for a medicine! 💊\n\n**In the lab:** fill the four hands of carbon, measure angles, and count σ and π bonds in six molecules."
+  }
+]

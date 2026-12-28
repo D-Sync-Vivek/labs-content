@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the wavelength of a wave of frequency 1.5 × 10⁸ Hz?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.0 m"
+        },
+        {
+          "label": "B",
+          "text": "0.5 m"
+        },
+        {
+          "label": "C",
+          "text": "4.5 m"
+        },
+        {
+          "label": "D",
+          "text": "20 m"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "λ = c/ν = 3.0 × 10⁸ ÷ 1.5 × 10⁸ = 2.0 m."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which radiation has the highest frequency?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Infrared"
+        },
+        {
+          "label": "B",
+          "text": "Microwaves"
+        },
+        {
+          "label": "C",
+          "text": "Ultraviolet"
+        },
+        {
+          "label": "D",
+          "text": "X-rays"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Frequency rises in the order microwave, infrared, visible, ultraviolet, X-ray."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which facts show that light behaves as a wave?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Light travels in straight lines"
+        },
+        {
+          "label": "B",
+          "text": "The photoelectric effect"
+        },
+        {
+          "label": "C",
+          "text": "Diffraction"
+        },
+        {
+          "label": "D",
+          "text": "Interference"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Interference and diffraction can be explained only with waves."
+    },
+    {
+      "type": "true_false",
+      "question": "In vacuum, red light and violet light travel at the same speed.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "All electromagnetic waves travel at 3.0 × 10⁸ m/s in vacuum."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The number of waves in one metre or one centimetre is called the ______.",
+      "correct_answer": [
+        "wavenumber"
+      ],
+      "marks": 1,
+      "explanation": "Wavenumber is 1/λ."
+    },
+    {
+      "type": "single_choice",
+      "question": "The frequency of light is doubled. In vacuum its wavelength becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "four times"
+        },
+        {
+          "label": "B",
+          "text": "double"
+        },
+        {
+          "label": "C",
+          "text": "half"
+        },
+        {
+          "label": "D",
+          "text": "the same as before"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "c = νλ is constant, so twice the frequency means half the wavelength."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for the electric and magnetic fields of light?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are at right angles to each other"
+        },
+        {
+          "label": "B",
+          "text": "They need air to travel"
+        },
+        {
+          "label": "C",
+          "text": "They are at right angles to the direction of travel"
+        },
+        {
+          "label": "D",
+          "text": "They move at different speeds"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The two fields travel together, at right angles, and need no material."
+    },
+    {
+      "type": "true_false",
+      "question": "Infrared radiation has a higher frequency than ultraviolet radiation.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Infrared lies beyond red, at lower frequency. Ultraviolet lies beyond violet, at higher frequency."
+    },
+    {
+      "type": "short_answer",
+      "question": "Hot spots in a microwave oven are 6.0 cm apart. What is the wavelength in cm?",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "Neighbouring hot spots are half a wavelength apart, so λ = 2 × 6.0 = 12 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "What radiation lies just beyond the red end of the rainbow?",
+      "correct_answer": [
+        "infrared"
+      ],
+      "marks": 1,
+      "explanation": "Infrared has waves slightly longer than red light."
+    }
+  ]
+}

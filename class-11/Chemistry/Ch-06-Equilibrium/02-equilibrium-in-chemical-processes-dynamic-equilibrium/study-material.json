@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A road in both directions",
+    "content": "Many reactions run **both ways**: products can turn back into reactants. We write ⇌.\n\nAt the start only the forward reaction runs. As products appear, the backward reaction gets faster. At some time both are **equally fast**. Now the amounts stay constant: **equilibrium**. 🚦\n\nIt looks like nothing happens. But both reactions still run."
+  },
+  {
+    "title": "Two students and two tanks",
+    "content": "Two students carry water between two tanks. The left cup takes 20 % of its tank, the right cup 10 %.\n\n| Trip | Left | Right | → | ← |\n|---|---|---|---|---|\n| start | 10.0 L | 0 | 2.0 | 0 |\n| later | 5.0 L | 5.0 L | 1.0 | 0.5 |\n| end | 3.3 L | 6.7 L | **0.67** | **0.67** |\n\nAt the end both carry **the same amount**. They still work hard, but the levels stay. 💦\n\nNotice: equal **rates**, not equal **amounts**!"
+  },
+  {
+    "title": "From both sides",
+    "content": "H₂ + I₂ ⇌ 2 HI at about 700 K. Iodine gas is **purple**.\n\n- Start with H₂ + I₂: the purple gets **paler**, then stays\n- Start with only HI: purple **appears**, then stays 💜\n\nBoth flasks end with the **same colour**: 79 % HI. You can walk to the equilibrium from both sides and you always meet at the same place."
+  },
+  {
+    "title": "The proof with marked atoms",
+    "content": "How do we know that the reactions do not stop? Chemists use **heavy hydrogen** D (deuterium).\n\nIn the mixture N₂ + 3 H₂ ⇌ 2 NH₃ at equilibrium, you swap H₂ for D₂. After some time you find D in the ammonia: NH₂D, NHD₂, ND₃! 🔍\n\nThe amount of ammonia did **not** change. But the atoms moved. So both reactions never stopped."
+  },
+  {
+    "title": "Rates over time",
+    "content": "| Time | Forward rate | Backward rate |\n|---|---|---|\n| Start | largest | zero |\n| Middle | falls | grows |\n| Equilibrium | constant | the same |\n\n**Example:** at the start H₂ and I₂ react at 100 units per second. At equilibrium the forward rate may be 5 units, and the backward rate also **5 units**.\n\nNeither is zero!"
+  },
+  {
+    "title": "How to recognise it",
+    "content": "An equilibrium\n\n1. needs a **closed** vessel\n2. can be reached from **both sides**\n3. has **constant** amounts\n4. is **dynamic**\n5. is reached faster with a **catalyst**, but is the same then\n\nNot an equilibrium: a candle that burns with constant flame. New wax and air come in all the time. 🕯️\n\n**In the lab:** carry water with two cups, heat a purple gas from both sides, and mark atoms to prove that the reaction runs."
+  }
+]

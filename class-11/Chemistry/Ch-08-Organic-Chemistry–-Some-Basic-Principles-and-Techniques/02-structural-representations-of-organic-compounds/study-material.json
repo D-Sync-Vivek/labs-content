@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Three drawings of ethanol",
+    "content": "| Drawing | Ethanol |\n|---|---|\n| Complete | all 9 atoms and all 8 bonds |\n| Condensed | CH₃CH₂OH |\n| Bond-line | a short zigzag with OH at the end |\n\nAll three mean the same molecule. Chemists choose the one that is clear **and** quick. ✏️\n\nA drawing of cholesterol with every atom needs 74 letters. As bond-line: only one, **OH**!"
+  },
+  {
+    "title": "Condensed formulas",
+    "content": "Write group after group. Equal groups go in brackets:\n\n- CH₃CH₂CH₂CH₂CH₃ = **CH₃(CH₂)₃CH₃**\n- a side chain in brackets stands **after** its carbon: CH₃CH(CH₃)CH₃\n\n**Read HOCH₂CH(CH₃)CH₂OH:**\n\nHO–CH₂–CH–CH₂–OH, and a CH₃ hangs on the middle carbon.\n\nA double or triple bond is written: CH₂=CH₂, HC≡CH."
+  },
+  {
+    "title": "The rules of the zigzag",
+    "content": "1. Every **corner** and every **end** is a carbon atom\n2. H on carbon is **not** drawn\n3. All other atoms are written: O, N, Cl\n4. H on O or N **is** written\n\n| You see | It means |\n|---|---|\n| end of a line | CH₃ |\n| corner, 2 lines | CH₂ |\n| corner, 3 lines | CH |\n| corner, 4 lines | C |"
+  },
+  {
+    "title": "Count the hidden hydrogen",
+    "content": "Use the four hands of carbon: **H = 4 − lines at this carbon.**\n\n**Example: 2-methylbut-2-ene**\n\n- three ends: 3 × 3 = 9 H\n- corner with 1 double and 2 single lines: 0 H\n- corner with 1 double and 1 single line: 1 H\n\nSum: 5 C and **10 H** → C₅H₁₀ ✅\n\nA double bond counts as two lines!"
+  },
+  {
+    "title": "From flat to 3D",
+    "content": "Paper is flat, but methane is a tetrahedron. So we use:\n\n| Sign | Meaning |\n|---|---|\n| plain line | in the paper |\n| solid wedge ◀ | comes out to you |\n| dashed wedge | goes behind the paper |\n\nFor a tetrahedron: **2 plain, 1 solid, 1 dashed**.\n\nClose one eye and look at your hand: your thumb comes to you, that is a wedge! 👍"
+  },
+  {
+    "title": "Models you can hold",
+    "content": "- **Framework model:** only the bonds, good for shapes\n- **Ball and stick:** balls and sticks, you see atoms and angles\n- **Space filling:** shows the real size, sticks are hidden\n\nWhich one for which question?\n\n- What is the angle? → ball and stick\n- Does it fit into a hole? → space filling\n\nThe computer in our lab shows ball and stick. In reality there are no sticks, only electrons! 😉\n\n**In the lab:** draw one molecule in three ways, read six zigzags, and turn a model until it fits the wedge drawing."
+  }
+]
