@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A log of 700 g floats, but a nail of 30 g sinks. What is the reason?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The nail has a smaller surface"
+        },
+        {
+          "label": "B",
+          "text": "1 cm³ of iron has more mass than 1 cm³ of water, 1 cm³ of wood has less"
+        },
+        {
+          "label": "C",
+          "text": "The log is heavier"
+        },
+        {
+          "label": "D",
+          "text": "Water cannot push on metal"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "What counts is the mass of 1 cm³. Wood has less than 1 g, iron has 7.9 g."
+    },
+    {
+      "type": "single_choice",
+      "question": "A stone hangs on a spring balance. It shows 5 N in the air and 3 N in water. How large is the upthrust?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8 N"
+        },
+        {
+          "label": "B",
+          "text": "5 N"
+        },
+        {
+          "label": "C",
+          "text": "3 N"
+        },
+        {
+          "label": "D",
+          "text": "2 N"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The balance shows 5 N − 3 N = 2 N less. This is the upward push of the water."
+    },
+    {
+      "type": "single_choice",
+      "question": "A ball floats still on a lake. Which sentence is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The upthrust is as large as its weight"
+        },
+        {
+          "label": "B",
+          "text": "The upthrust is larger than its weight"
+        },
+        {
+          "label": "C",
+          "text": "Only its weight acts on it"
+        },
+        {
+          "label": "D",
+          "text": "No force acts on it"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The ball does not move up or down, so the two forces are equally large."
+    },
+    {
+      "type": "single_choice",
+      "question": "1 cm³ of ice has 0.92 g. What happens when you put an ice cube into water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It sinks to the bottom"
+        },
+        {
+          "label": "B",
+          "text": "It floats with only a small part under water"
+        },
+        {
+          "label": "C",
+          "text": "It floats with most of it under water"
+        },
+        {
+          "label": "D",
+          "text": "It stays exactly where you let it go"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "0.92 g is less than 1 g, so ice floats, and 92% of it is under water."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The same lump of clay is made into a ball and then into a boat. Which statements are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both have the same mass"
+        },
+        {
+          "label": "B",
+          "text": "The boat has less mass than the ball"
+        },
+        {
+          "label": "C",
+          "text": "The boat can push more water aside"
+        },
+        {
+          "label": "D",
+          "text": "The boat can float, but the ball sinks"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The mass stays the same. The hollow boat pushes more water aside, so the water pushes up more."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "An egg lies on the bottom of a glass of water. What makes the upward push on it larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pouring in more plain water"
+        },
+        {
+          "label": "B",
+          "text": "Stirring in salt"
+        },
+        {
+          "label": "C",
+          "text": "Using a wider glass"
+        },
+        {
+          "label": "D",
+          "text": "Using sea water instead of plain water"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Salty water is denser, and a denser liquid pushes up more. The depth and the width of the glass do not matter."
+    },
+    {
+      "type": "true_false",
+      "question": "A stone that sinks in water feels no upward push from the water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It does feel upthrust, but its weight is larger. That is why it still sinks."
+    },
+    {
+      "type": "true_false",
+      "question": "A ship lies deeper in a river than in the sea with the same load.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "River water is less dense, so the ship must push more of it aside."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The upward push of a liquid on a thing in it is called ______.",
+      "correct_answer": [
+        "upthrust"
+      ],
+      "marks": 1,
+      "explanation": "It is as large as the weight of the liquid that is pushed aside."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does a ship made of steel float, although a steel nail sinks?",
+      "correct_answer": [
+        "The ship is hollow and pushes aside as much water as it weighs itself."
+      ],
+      "marks": 1,
+      "explanation": "The nail is solid. It can push only a little water aside, and this water weighs less than the nail."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "The bouncing light",
+    "content": "Hold a steel plate in the sun and turn it. A bright patch runs over the wall! ☀️\n\nLight travels in straight lines. When it meets a shiny surface, it bounces off. This bouncing is called **reflection**.\n\n- **Incident ray**: the ray that comes in\n- **Reflected ray**: the ray that goes out\n\nCan we say in advance where the patch will be? Yes. Light follows two simple laws."
+  },
+  {
+    "title": "Meet the normal",
+    "content": "To compare two rays, we need a line to measure from. Draw a line at **90°** to the mirror at the point where the ray hits it. This line is called the **normal**.\n\n| Angle | Between |\n|---|---|\n| Angle of incidence | incoming ray and normal |\n| Angle of reflection | normal and reflected ray |\n\n**Careful:** we do not measure from the mirror. A ray 30° from the mirror is 60° from the normal."
+  },
+  {
+    "title": "The first law: equal angles",
+    "content": "**The angle of incidence is equal to the angle of reflection.**\n\nA ray that comes in at 40° goes out at 40°. A ray at 75° goes out at 75°.\n\nWhat about a ray that travels along the normal? Its angle is 0°, so it goes out at 0°. It comes straight back.\n\nA carrom striker that bounces off the side of the board follows nearly the same rule."
+  },
+  {
+    "title": "The second law: one flat sheet",
+    "content": "**The incident ray, the normal and the reflected ray all lie in one plane.** A plane is a flat surface that goes on in all directions.\n\nIn the lab the flat paper shows all three. When half of the paper bends down, the ray is not on it any more. The ray did not change. The paper left the plane.\n\nThe law means that light never bounces off to one side."
+  },
+  {
+    "title": "Turn the mirror, turn the ray",
+    "content": "Turn a mirror by 10° and the reflected ray turns by **20°**. Why twice as much?\n\n1. The normal turns with the mirror, by 10°.\n2. So the angle of incidence changes by 10°.\n3. The angle of reflection must change by 10° too.\n\nTogether: 10° + 10° = 20°.\n\nThis is why a small shake of a hand mirror makes the bright patch jump across the wall."
+  },
+  {
+    "title": "Smooth and rough surfaces",
+    "content": "A new steel plate shows your face. An old plate with many scratches does not. Why? ✨\n\n| Surface | Parallel rays leave | You see |\n|---|---|---|\n| smooth | side by side | a clear picture |\n| rough | in many directions | no picture |\n\nEach tiny part of a rough surface faces another way, so each part has its own normal. **Every single ray still obeys the law.**\n\nPaper and walls are rough. They send light to all sides, so everybody in the room can see them."
+  },
+  {
+    "title": "Mirrors that show the way",
+    "content": "With two mirrors tilted by 45° you can look over a wall. This tool is called a **periscope**. At each mirror the light turns a corner of 90°: 45° in, 45° out. You can build one from a long box and two small mirrors.\n\n**Try it at home:** put a torch on the floor and ask a friend to hold a mirror. Say where the light will go *before* you switch the torch on.\n\nThen open the tab *Challenge* in the lab. Can you solve the five missions without guessing?\n\n**Stay safe:** never send sunlight or laser light into an eye."
+  }
+]

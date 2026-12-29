@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "When is the shadow of an upright stick shortest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At noon"
+        },
+        {
+          "label": "B",
+          "text": "At sunrise"
+        },
+        {
+          "label": "C",
+          "text": "At 3 pm"
+        },
+        {
+          "label": "D",
+          "text": "At sunset"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The Sun is highest at noon, so the shadow is shortest."
+    },
+    {
+      "type": "single_choice",
+      "question": "A calendar with 12 months from new Moon to new Moon has a year of about",
+      "options": [
+        {
+          "label": "A",
+          "text": "365 days"
+        },
+        {
+          "label": "B",
+          "text": "360 days"
+        },
+        {
+          "label": "C",
+          "text": "354 days"
+        },
+        {
+          "label": "D",
+          "text": "384 days"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "12 × 29.5 = 354 days."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do we add 29 February in a leap year?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Moon moves faster in that year"
+        },
+        {
+          "label": "B",
+          "text": "A solar year is about 365¼ days long"
+        },
+        {
+          "label": "C",
+          "text": "February is too cold"
+        },
+        {
+          "label": "D",
+          "text": "The day becomes longer"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Four quarter days add up to one whole day in four years."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does a lunisolar calendar do to stay in step with the seasons?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It leaves out some days of the week"
+        },
+        {
+          "label": "B",
+          "text": "It starts the day at noon"
+        },
+        {
+          "label": "C",
+          "text": "It follows only the stars"
+        },
+        {
+          "label": "D",
+          "text": "It adds an extra month when needed"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The extra month, Adhika Maasa, makes up for the 11 missing days a year."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are measured by the Sun?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The day"
+        },
+        {
+          "label": "B",
+          "text": "The time from new Moon to new Moon"
+        },
+        {
+          "label": "C",
+          "text": "The year of the seasons"
+        },
+        {
+          "label": "D",
+          "text": "The noon shadow"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The time from new Moon to new Moon belongs to the Moon."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about a purely lunar calendar are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its year is about 11 days shorter than the solar year"
+        },
+        {
+          "label": "B",
+          "text": "Its months always come in the same season"
+        },
+        {
+          "label": "C",
+          "text": "Its months move through all the seasons in about 33 years"
+        },
+        {
+          "label": "D",
+          "text": "It adds a leap day on 29 February"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Nothing is added for the Sun, so the months move earlier by about 11 days a year."
+    },
+    {
+      "type": "true_false",
+      "question": "In India the noon shadow of a stick has the same length all through the year.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The Sun stands lower at noon in winter, so the noon shadow is longer then."
+    },
+    {
+      "type": "true_false",
+      "question": "The Indian National Calendar is a solar calendar that begins with the month of Chaitra.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its year begins on 22 March, or on 21 March in a leap year."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The extra month in many Indian lunisolar calendars is called ______ Maasa.",
+      "correct_answer": [
+        "Adhika"
+      ],
+      "marks": 1,
+      "explanation": "Adhika means extra. The month comes about every 32 to 33 months."
+    },
+    {
+      "type": "short_answer",
+      "question": "A village keeps a calendar of 12 Moon months a year and adds nothing. What will happen to its harvest festival after 9 years?",
+      "correct_answer": [
+        "It will come about 98 days, or more than 3 months, earlier, so it will no longer be at harvest time."
+      ],
+      "marks": 1,
+      "explanation": "The lunar year is about 11 days shorter: 9 × 10.9 = 98 days."
+    }
+  ]
+}

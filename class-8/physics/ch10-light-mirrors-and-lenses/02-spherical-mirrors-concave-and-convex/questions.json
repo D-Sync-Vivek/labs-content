@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The shiny side of a mirror curves inwards, like the inside of a bowl. It is a",
+      "options": [
+        {
+          "label": "A",
+          "text": "plane mirror"
+        },
+        {
+          "label": "B",
+          "text": "convex mirror"
+        },
+        {
+          "label": "C",
+          "text": "glass plate"
+        },
+        {
+          "label": "D",
+          "text": "concave mirror"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Concave means curved inwards."
+    },
+    {
+      "type": "single_choice",
+      "question": "Parallel light rays fall on a concave mirror. After reflection they",
+      "options": [
+        {
+          "label": "A",
+          "text": "come together"
+        },
+        {
+          "label": "B",
+          "text": "stay parallel"
+        },
+        {
+          "label": "C",
+          "text": "spread out"
+        },
+        {
+          "label": "D",
+          "text": "disappear"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A concave mirror converges light."
+    },
+    {
+      "type": "single_choice",
+      "question": "Aman looks at the back of a steel spoon. He sees his face",
+      "options": [
+        {
+          "label": "A",
+          "text": "upside down and big"
+        },
+        {
+          "label": "B",
+          "text": "upright and small"
+        },
+        {
+          "label": "C",
+          "text": "upside down and small"
+        },
+        {
+          "label": "D",
+          "text": "not at all"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The back is a convex mirror. Its image is always upright and smaller."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two concave mirrors are cut from balls. One ball has a radius of 20 cm, the other of 60 cm. Which mirror brings parallel rays together closer to itself?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The one from the 60 cm ball"
+        },
+        {
+          "label": "B",
+          "text": "Both at the same distance"
+        },
+        {
+          "label": "C",
+          "text": "The one from the 20 cm ball"
+        },
+        {
+          "label": "D",
+          "text": "Neither, the rays spread out"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The rays meet at about half the radius: 10 cm and 30 cm."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these act as convex mirrors?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The outside of a shiny steel ball"
+        },
+        {
+          "label": "B",
+          "text": "The inside of a steel ladle"
+        },
+        {
+          "label": "C",
+          "text": "The back of a steel spoon"
+        },
+        {
+          "label": "D",
+          "text": "A flat bathroom mirror"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both shiny surfaces bulge outwards."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about a spherical mirror are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It must be made of glass"
+        },
+        {
+          "label": "B",
+          "text": "It is part of a ball"
+        },
+        {
+          "label": "C",
+          "text": "It is always flat in the middle"
+        },
+        {
+          "label": "D",
+          "text": "It can be concave or convex"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The inner side of the ball gives a concave mirror, the outer side a convex one."
+    },
+    {
+      "type": "true_false",
+      "question": "The inside of a spoon can show a finger upright when the finger is very close to it.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Very close to a concave mirror the image is upright and bigger."
+    },
+    {
+      "type": "true_false",
+      "question": "Light rays really meet at a point behind a convex mirror.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The light never gets behind the mirror. The rays only seem to come from there."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Rays that spread out after hitting a mirror are said to ______.",
+      "correct_answer": [
+        "diverge"
+      ],
+      "marks": 1,
+      "explanation": "The opposite is converge, which means come together."
+    },
+    {
+      "type": "short_answer",
+      "question": "How can you find out without touching it whether a shiny steel surface is concave or convex?",
+      "correct_answer": [
+        "Look at your image and move away. If the image is upside down from far away, the surface is concave. If it stays upright and small, it is convex."
+      ],
+      "marks": 1,
+      "explanation": "Only a concave mirror can turn the image upside down."
+    }
+  ]
+}

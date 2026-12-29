@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A convex lens makes a clear image of a candle on a screen. The image is",
+      "options": [
+        {
+          "label": "A",
+          "text": "upside down"
+        },
+        {
+          "label": "B",
+          "text": "upright"
+        },
+        {
+          "label": "C",
+          "text": "always bigger than the candle"
+        },
+        {
+          "label": "D",
+          "text": "always of the same size"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The light crosses on its way to the screen, so top and bottom change places."
+    },
+    {
+      "type": "single_choice",
+      "question": "You read small print with a magnifying glass. The lens should be held",
+      "options": [
+        {
+          "label": "A",
+          "text": "as far from the page as possible"
+        },
+        {
+          "label": "B",
+          "text": "against the light of the Sun"
+        },
+        {
+          "label": "C",
+          "text": "close to the page"
+        },
+        {
+          "label": "D",
+          "text": "upside down"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Close to the page, a convex lens shows an upright, bigger image."
+    },
+    {
+      "type": "single_choice",
+      "question": "Through a lens, a tree looks upright and small. You move the lens nearer and further, but the tree never gets big and never turns over. The lens is",
+      "options": [
+        {
+          "label": "A",
+          "text": "a convex lens"
+        },
+        {
+          "label": "B",
+          "text": "a concave lens"
+        },
+        {
+          "label": "C",
+          "text": "a flat glass"
+        },
+        {
+          "label": "D",
+          "text": "a magnifying glass"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Only a concave lens always gives an upright and smaller image."
+    },
+    {
+      "type": "single_choice",
+      "question": "You have a clear image of a candle on a screen. Now you cover the upper half of the lens. What do you see?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only the upper half of the candle"
+        },
+        {
+          "label": "B",
+          "text": "Only the lower half of the candle"
+        },
+        {
+          "label": "C",
+          "text": "Nothing at all"
+        },
+        {
+          "label": "D",
+          "text": "The whole candle, but darker"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The other half of the lens still gets light from every point of the candle, only less of it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The candle is moved closer to a convex lens, but not too close. What must happen to the screen and the image?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The screen must be moved further from the lens"
+        },
+        {
+          "label": "B",
+          "text": "The screen must be moved closer to the lens"
+        },
+        {
+          "label": "C",
+          "text": "The image becomes bigger"
+        },
+        {
+          "label": "D",
+          "text": "The image becomes upright"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The light now meets further behind the lens, and the image grows."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these make a real image, one that falls on a screen, a chip or the back of the eye?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A flat window"
+        },
+        {
+          "label": "B",
+          "text": "A cinema projector"
+        },
+        {
+          "label": "C",
+          "text": "A phone camera"
+        },
+        {
+          "label": "D",
+          "text": "The lens in your eye"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Projector, camera and eye have convex lenses. A flat window only lets light pass."
+    },
+    {
+      "type": "true_false",
+      "question": "A concave lens can throw a clear image of a candle on a screen.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The light spreads out behind a concave lens and never meets."
+    },
+    {
+      "type": "true_false",
+      "question": "A convex lens can make images that are bigger and images that are smaller than the object.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It depends on the distance between the object and the lens."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An image that can be caught on a screen is called a ______ image.",
+      "correct_answer": [
+        "real"
+      ],
+      "marks": 1,
+      "explanation": "The light really meets on the screen."
+    },
+    {
+      "type": "short_answer",
+      "question": "The image of a candle on the screen is blurred. What does this tell you, and what can you do?",
+      "correct_answer": [
+        "The light from each point of the candle does not meet on the screen. Move the screen (or the candle) until the image is clear."
+      ],
+      "marks": 1,
+      "explanation": "For every candle position there is one screen position where the light meets."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Mirror, mirror, who is that?",
+    "content": "At the village mela there is a tent with strange mirrors. In one you are a giant, in the next one tiny, in the third upside down! 🎪\n\nNo magic is needed, only mirrors of different shape. To describe an image, answer two questions:\n\n1. Is it **upright** or **upside down** (*inverted*)?\n2. Is it bigger (*enlarged*), smaller (*diminished*) or the same size?"
+  },
+  {
+    "title": "The plane mirror",
+    "content": "A plane (flat) mirror is the honest one. Its image is always\n\n- upright\n- the same size as the object\n- as far behind the mirror as the object is in front\n- swapped left to right\n\nIn the lab an unlit candle behind a glass pane seems to burn. That happens only when both candles are equally far from the glass.\n\nThe swap is why **AMBULANCE** is painted in mirror writing on the front of the vehicle. A driver ahead reads it correctly in the rear-view mirror."
+  },
+  {
+    "title": "The concave mirror: it depends",
+    "content": "The image in a concave mirror changes with the distance.\n\n| Object is | Image |\n|---|---|\n| very close | upright, enlarged |\n| further away | upside down, enlarged |\n| far away | upside down, diminished |\n\nBetween the first two cases there is a place where the image is one big blur. There it flips. A strongly curved mirror flips the image closer to itself than a less curved one."
+  },
+  {
+    "title": "The convex mirror: always the same",
+    "content": "Go close, go far, jump up and down. In a convex mirror you stay **upright** and **smaller**.\n\nSmall images have an advantage: many of them fit into the mirror. A convex mirror shows a much **wider area** than a flat mirror of the same size.\n\nOne warning comes with it. Things look small, so they seem further away than they are."
+  },
+  {
+    "title": "Can paper catch it?",
+    "content": "Hold thin paper in front of a concave mirror, with a candle a little farther away. At the right place a small flame appears on the paper, upside down! 🕯️\n\n- **Real image:** light really meets there. Paper can catch it.\n- **Virtual image:** the light only seems to come from there. It is behind the mirror, and paper stays empty.\n\n| Mirror | Image |\n|---|---|\n| plane, convex | always virtual |\n| concave, object near | virtual |\n| concave, object farther away | real |"
+  },
+  {
+    "title": "How to unmask a mirror",
+    "content": "You may not touch the mirror. How can you tell its type?\n\n**Step 1:** hold a finger very close. Is the image bigger, smaller or the same size?\n\n**Step 2:** move away. Does the image flip?\n\n- Bigger, then it flips: **concave**\n- Always smaller and upright: **convex**\n- Always the same size and upright: **plane**\n\nTwo looks at two distances are enough."
+  },
+  {
+    "title": "Images around you",
+    "content": "The next time you go out, look for images:\n\n- your face in the back of a shiny steel plate\n- the dentist's small mirror\n- the round mirror at a blind bend on a hill road\n- the side mirrors of an auto-rickshaw\n\nSay for each: upright or inverted? Enlarged or diminished?\n\nReady for a test? Solve a case in *Mirror detective* without one wrong answer."
+  }
+]

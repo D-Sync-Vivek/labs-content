@@ -1,0 +1,32 @@
+{
+  "slug": "05-lenses-convex-and-concave-c8",
+  "title": "Lenses: convex and concave",
+  "description": "Shape a piece of glass into a convex or concave lens, find where parallel beams meet, gather sunlight into a burning spot, build a lens from drops of water, and solve five lens cases.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Light: Mirrors and Lenses",
+    "topicNo": 5,
+    "topic": "Lenses: convex and concave"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Lens Master",
+    "description": "Can tell a convex from a concave lens by shape, by the print seen through it, and by what it does to light.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Thick and thin",
+    "Parallel rays",
+    "Burning spot",
+    "Water lens",
+    "Challenge"
+  ]
+}

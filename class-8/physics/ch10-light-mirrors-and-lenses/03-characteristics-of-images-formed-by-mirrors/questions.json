@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Meera holds a candle very close to a concave mirror. The image is",
+      "options": [
+        {
+          "label": "A",
+          "text": "upside down and smaller"
+        },
+        {
+          "label": "B",
+          "text": "upright and bigger"
+        },
+        {
+          "label": "C",
+          "text": "upright and smaller"
+        },
+        {
+          "label": "D",
+          "text": "upside down and the same size"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Close to a concave mirror the image is upright and enlarged."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which mirror always shows an upright and smaller image?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Convex mirror"
+        },
+        {
+          "label": "B",
+          "text": "Concave mirror"
+        },
+        {
+          "label": "C",
+          "text": "Plane mirror"
+        },
+        {
+          "label": "D",
+          "text": "None of them"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The distance does not matter for a convex mirror: the image never flips."
+    },
+    {
+      "type": "single_choice",
+      "question": "A toy is moved from very close to very far in front of a concave mirror. Its image",
+      "options": [
+        {
+          "label": "A",
+          "text": "stays upright all the time"
+        },
+        {
+          "label": "B",
+          "text": "keeps the same size"
+        },
+        {
+          "label": "C",
+          "text": "disappears for good"
+        },
+        {
+          "label": "D",
+          "text": "is upright first and then upside down"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "At a certain distance the image becomes a blur and flips."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a convex mirror show a wide area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is always bigger than a flat mirror"
+        },
+        {
+          "label": "B",
+          "text": "It makes everything look closer"
+        },
+        {
+          "label": "C",
+          "text": "It bulges out and catches light from the sides"
+        },
+        {
+          "label": "D",
+          "text": "It turns the image upside down"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Its edges face to the sides, and many small images fit into it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A mirror shows an image of the same size as the object. Which mirrors can it be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A plane mirror"
+        },
+        {
+          "label": "B",
+          "text": "A concave mirror at one certain distance"
+        },
+        {
+          "label": "C",
+          "text": "A convex mirror"
+        },
+        {
+          "label": "D",
+          "text": "No mirror can do this"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A concave mirror can also give an image of the same size, but this one is upside down."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences describe the image in a plane mirror?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is upside down"
+        },
+        {
+          "label": "B",
+          "text": "It is as big as the object"
+        },
+        {
+          "label": "C",
+          "text": "It is upright"
+        },
+        {
+          "label": "D",
+          "text": "Left and right seem swapped"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A plane mirror never turns an image upside down."
+    },
+    {
+      "type": "true_false",
+      "question": "A convex mirror can turn an image upside down if the object is far away.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Its image is upright at every distance."
+    },
+    {
+      "type": "true_false",
+      "question": "An inverted image is an image that is upside down.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Inverted means turned over."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An image that is smaller than the object is called ______.",
+      "correct_answer": [
+        "diminished"
+      ],
+      "marks": 1,
+      "explanation": "The opposite is enlarged."
+    },
+    {
+      "type": "short_answer",
+      "question": "You get three mirrors in closed frames. How do you find the concave one using only a pencil?",
+      "correct_answer": [
+        "Hold the pencil close to each mirror and then move it away. The mirror in which the pencil's image turns upside down is concave."
+      ],
+      "marks": 1,
+      "explanation": "Plane and convex mirrors always show an upright image."
+    }
+  ]
+}

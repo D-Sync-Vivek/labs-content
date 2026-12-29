@@ -1,0 +1,32 @@
+{
+  "slug": "03-characteristics-of-images-formed-by-mirrors-c8",
+  "title": "Characteristics of images formed by mirrors",
+  "description": "Make an unlit candle seem to burn behind a glass pane, flip a candle in a concave mirror, watch a whole shop in a convex one, unmask three hidden mirrors, and solve five missions.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Light: Mirrors and Lenses",
+    "topicNo": 3,
+    "topic": "Characteristics of images formed by mirrors"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Image Judge",
+    "description": "Can describe the images of plane, concave and convex mirrors as upright or upside down, bigger or smaller, and name a mirror from its image.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Flat mirror",
+    "Concave mirror",
+    "Convex mirror",
+    "Mirror detective",
+    "Challenge"
+  ]
+}

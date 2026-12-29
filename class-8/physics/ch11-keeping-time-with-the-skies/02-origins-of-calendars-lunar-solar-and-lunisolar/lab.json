@@ -1,0 +1,32 @@
+{
+  "slug": "02-origins-of-calendars-lunar-solar-and-lunisolar-c8",
+  "title": "Origins of calendars: lunar, solar and lunisolar",
+  "description": "Measure day and year with a shadow stick, compare Sun years and Moon years, keep a festival in its season, sort leap years, then solve 5 missions.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 11,
+    "chapter": "Keeping Time with the Skies",
+    "topicNo": 2,
+    "topic": "Origins of calendars: lunar, solar and lunisolar"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Calendar Keeper",
+    "description": "Can explain how the Sun and the Moon give us the day, the month and the year, and why some calendars need a leap day or an extra month.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Shadow stick",
+    "Two years compared",
+    "The extra month",
+    "Leap year gates",
+    "Challenge"
+  ]
+}

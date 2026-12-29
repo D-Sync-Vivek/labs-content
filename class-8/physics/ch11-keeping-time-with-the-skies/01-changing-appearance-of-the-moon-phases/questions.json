@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Why do we see phases of the Moon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Earth’s shadow covers part of the Moon"
+        },
+        {
+          "label": "B",
+          "text": "Clouds hide part of the Moon"
+        },
+        {
+          "label": "C",
+          "text": "The Moon makes more light on some days"
+        },
+        {
+          "label": "D",
+          "text": "We see different parts of its sunlit half"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The Sun always lights half of the Moon. As the Moon goes round the Earth, we see more or less of that half."
+    },
+    {
+      "type": "single_choice",
+      "question": "About how long is it from one full Moon to the next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7 days"
+        },
+        {
+          "label": "B",
+          "text": "29½ days"
+        },
+        {
+          "label": "C",
+          "text": "15 days"
+        },
+        {
+          "label": "D",
+          "text": "365 days"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The Moon goes through all its phases in about 29½ days."
+    },
+    {
+      "type": "single_choice",
+      "question": "From India, a thin crescent is seen in the west just after sunset. Its right side is lit. The Moon is",
+      "options": [
+        {
+          "label": "A",
+          "text": "growing (waxing)"
+        },
+        {
+          "label": "B",
+          "text": "full"
+        },
+        {
+          "label": "C",
+          "text": "shrinking (waning)"
+        },
+        {
+          "label": "D",
+          "text": "new"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Seen from India, the right side is lit while the Moon grows from new to full."
+    },
+    {
+      "type": "single_choice",
+      "question": "The Moon rose at 8:00 pm yesterday. About when will it rise today?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7:10 pm"
+        },
+        {
+          "label": "B",
+          "text": "8:00 pm"
+        },
+        {
+          "label": "C",
+          "text": "8:50 pm"
+        },
+        {
+          "label": "D",
+          "text": "8:00 am"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The Moon rises about 50 minutes later each day."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the full Moon are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It rises near sunset"
+        },
+        {
+          "label": "B",
+          "text": "It can be seen at midnight"
+        },
+        {
+          "label": "C",
+          "text": "Its lit half faces away from us"
+        },
+        {
+          "label": "D",
+          "text": "The Moon is on the other side of the Earth from the Sun"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "At full Moon the whole lit half faces the Earth, and the Moon is opposite the Sun in the sky."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which Moons show less than half of the face lit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Growing crescent"
+        },
+        {
+          "label": "B",
+          "text": "Growing gibbous"
+        },
+        {
+          "label": "C",
+          "text": "Shrinking crescent"
+        },
+        {
+          "label": "D",
+          "text": "Full Moon"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A crescent is less than half lit. A gibbous Moon is more than half lit."
+    },
+    {
+      "type": "true_false",
+      "question": "The Sun lights half of the Moon even on the day of new Moon.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Half of the Moon is always lit. At new Moon that half faces away from us."
+    },
+    {
+      "type": "true_false",
+      "question": "The Moon can never be seen during the day.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The Moon is above the horizon for about half of the day and night. Around a half Moon it is easy to see by day."
+    },
+    {
+      "type": "fill_blank",
+      "question": "When more than half of the Moon’s face is lit, but not all of it, the phase is called ______.",
+      "correct_answer": [
+        "gibbous"
+      ],
+      "marks": 1,
+      "explanation": "Crescent is less than half lit, and gibbous is more than half lit."
+    },
+    {
+      "type": "short_answer",
+      "question": "How can you show that the Earth’s shadow does not make the crescent Moon?",
+      "correct_answer": [
+        "The shadow always points away from the Sun, and the crescent Moon is on the Sun’s side of the sky. So the shadow cannot reach it."
+      ],
+      "marks": 1,
+      "explanation": "The Earth’s shadow can touch only a full Moon. Then we see a lunar eclipse."
+    }
+  ]
+}

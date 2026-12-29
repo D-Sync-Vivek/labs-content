@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A convex lens is",
+      "options": [
+        {
+          "label": "A",
+          "text": "thinner in the middle than at the edge"
+        },
+        {
+          "label": "B",
+          "text": "thicker in the middle than at the edge"
+        },
+        {
+          "label": "C",
+          "text": "equally thick everywhere"
+        },
+        {
+          "label": "D",
+          "text": "made of metal"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Convex means bulging: the middle is the thickest part."
+    },
+    {
+      "type": "single_choice",
+      "question": "You look at print through a glass held close to the page. The letters look smaller. The glass is",
+      "options": [
+        {
+          "label": "A",
+          "text": "a flat piece of glass"
+        },
+        {
+          "label": "B",
+          "text": "a convex lens"
+        },
+        {
+          "label": "C",
+          "text": "a mirror"
+        },
+        {
+          "label": "D",
+          "text": "a concave lens"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A concave lens makes things look smaller."
+    },
+    {
+      "type": "single_choice",
+      "question": "Rays of light run side by side into a convex lens. Behind the lens they",
+      "options": [
+        {
+          "label": "A",
+          "text": "come together at one point"
+        },
+        {
+          "label": "B",
+          "text": "stay side by side"
+        },
+        {
+          "label": "C",
+          "text": "spread out"
+        },
+        {
+          "label": "D",
+          "text": "stop"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The rays turn towards the thick middle and meet at the focus."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two convex lenses are equally wide, but one is fatter. Where does the fatter lens bring parallel rays together?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Further from the lens"
+        },
+        {
+          "label": "B",
+          "text": "Nowhere"
+        },
+        {
+          "label": "C",
+          "text": "Closer to the lens"
+        },
+        {
+          "label": "D",
+          "text": "At the same place"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A fatter lens bends light more, so the rays meet sooner."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a concave lens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is thinner in the middle"
+        },
+        {
+          "label": "B",
+          "text": "It brings sunlight together in a hot spot"
+        },
+        {
+          "label": "C",
+          "text": "Rays spread out behind it"
+        },
+        {
+          "label": "D",
+          "text": "It is also called a converging lens"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is thin in the middle and spreads the light."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A convex lens makes a small bright spot of sunlight on paper. Which changes make the paper burn sooner?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Covering half of the lens"
+        },
+        {
+          "label": "B",
+          "text": "Using a wider lens"
+        },
+        {
+          "label": "C",
+          "text": "Moving the lens so that the spot gets bigger"
+        },
+        {
+          "label": "D",
+          "text": "Using black paper instead of white"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A wider lens catches more light and black paper takes in more of it."
+    },
+    {
+      "type": "true_false",
+      "question": "A drop of water can work like a lens.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is clear and has a curved surface."
+    },
+    {
+      "type": "true_false",
+      "question": "It is safe to look at the Sun through a lens if you do it quickly.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The lens gathers the sunlight inside the eye and destroys it at once."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A lens that spreads light out is called a ______ lens.",
+      "correct_answer": [
+        "concave"
+      ],
+      "marks": 1,
+      "explanation": "It is thinner in the middle. It is also called a diverging lens."
+    },
+    {
+      "type": "short_answer",
+      "question": "You have two lenses and a newspaper. How can you find out which lens is convex without touching the glass?",
+      "correct_answer": [
+        "Hold each lens close above the print. The convex lens makes the letters look bigger, the concave lens makes them look smaller."
+      ],
+      "marks": 1,
+      "explanation": "You can also use sunlight: only the convex lens makes a small bright spot."
+    }
+  ]
+}

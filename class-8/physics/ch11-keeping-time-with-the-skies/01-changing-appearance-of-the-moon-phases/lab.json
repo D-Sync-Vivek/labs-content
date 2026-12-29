@@ -1,0 +1,32 @@
+{
+  "slug": "01-changing-appearance-of-the-moon-phases-c8",
+  "title": "Changing appearance of the Moon: phases",
+  "description": "Follow the Moon round the Earth, name its phases, watch it rise over a roof in India, model it with a lamp and a ball, then solve 5 missions.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 11,
+    "chapter": "Keeping Time with the Skies",
+    "topicNo": 1,
+    "topic": "Changing appearance of the Moon: phases"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Moon Watcher",
+    "description": "Can explain why the Moon seems to change its shape, name its phases, and tell when each phase can be seen in the sky.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Moon and Sun",
+    "Name the phase",
+    "When does it rise?",
+    "Lamp and ball",
+    "Challenge"
+  ]
+}
