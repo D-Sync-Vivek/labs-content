@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "y = x + 4 is put into 2x + 3y = 22. Which equation is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2x + 3x + 4 = 22"
+        },
+        {
+          "label": "B",
+          "text": "2x + x + 4 = 22"
+        },
+        {
+          "label": "C",
+          "text": "2x + 3(x + 4) = 22"
+        },
+        {
+          "label": "D",
+          "text": "2(x + 4) + 3y = 22"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All of y is replaced, so 3y becomes 3(x + 4)."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the solution of x + y = 10 and x − y = 6?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x = 8, y = 2"
+        },
+        {
+          "label": "B",
+          "text": "x = 2, y = 8"
+        },
+        {
+          "label": "C",
+          "text": "x = 6, y = 4"
+        },
+        {
+          "label": "D",
+          "text": "x = 16, y = −6"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Adding gives 2x = 16, so x = 8. Then y = 2."
+    },
+    {
+      "type": "single_choice",
+      "question": "You want to remove y from 3x + 2y = 11 and 5x − 4y = 3. What is a good first step?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Multiply equation 2 by 2, then add."
+        },
+        {
+          "label": "B",
+          "text": "Multiply equation 1 by 2, then subtract."
+        },
+        {
+          "label": "C",
+          "text": "Add the equations as they are."
+        },
+        {
+          "label": "D",
+          "text": "Multiply equation 1 by 2, then add."
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Equation 1 times 2 has 4y. 4y and −4y cancel when you add."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs lose the letter y when you add the two equations as they are?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x + y = 5 and 2x + y = 7"
+        },
+        {
+          "label": "B",
+          "text": "3x + 2y = 7 and x − y = 4"
+        },
+        {
+          "label": "C",
+          "text": "x + y = 5 and x − y = 1"
+        },
+        {
+          "label": "D",
+          "text": "2x − 3y = 4 and x + 3y = 5"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The numbers before y must be equal and have opposite signs."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You solve a pair and get 0 = 5. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The solution is x = 0, y = 5."
+        },
+        {
+          "label": "B",
+          "text": "The lines are parallel."
+        },
+        {
+          "label": "C",
+          "text": "The pair has no solution."
+        },
+        {
+          "label": "D",
+          "text": "The pair has infinitely many solutions."
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "0 = 5 is never true, so no pair (x, y) fits both equations."
+    },
+    {
+      "type": "true_false",
+      "question": "Substitution and elimination give the same solution for the same pair of equations.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They are two ways to the same answer."
+    },
+    {
+      "type": "true_false",
+      "question": "When you multiply an equation by 3, the number on the right stays the same.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Every part must be multiplied by 3, also the right side."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Making a letter cancel by adding or subtracting equations is called the ______ method.",
+      "correct_answer": [
+        "elimination"
+      ],
+      "marks": 1,
+      "explanation": "To eliminate means to remove."
+    },
+    {
+      "type": "short_answer",
+      "question": "Solve y = 2x and x + y = 12. What is x?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "x + 2x = 12, so 3x = 12 and x = 4."
+    },
+    {
+      "type": "short_answer",
+      "question": "A boat goes 9 km/h with the water and 5 km/h against it. What is the speed of the water in km/h?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "x + y = 9 and x − y = 5. Subtracting gives 2y = 4, so y = 2."
+    }
+  ]
+}

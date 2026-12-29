@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is x for 2x² − 5x + 2 = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−2 or −0.5"
+        },
+        {
+          "label": "B",
+          "text": "2 or 0.5"
+        },
+        {
+          "label": "C",
+          "text": "4 or 1"
+        },
+        {
+          "label": "D",
+          "text": "2 or −0.5"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "x = (5 ± 3) / 4, so 2 or 0.5."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which number must you add to x² + 10x to get a full square?",
+      "options": [
+        {
+          "label": "A",
+          "text": "100"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "25"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Half of 10 is 5, and 5² = 25: (x + 5)²."
+    },
+    {
+      "type": "single_choice",
+      "question": "What are a, b and c for 3x² = 2x + 5?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3, −2, −5"
+        },
+        {
+          "label": "B",
+          "text": "3, −2, 5"
+        },
+        {
+          "label": "C",
+          "text": "3, 2, −5"
+        },
+        {
+          "label": "D",
+          "text": "3, 2, 5"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Standard form: 3x² − 2x − 5 = 0."
+    },
+    {
+      "type": "single_choice",
+      "question": "What are the exact roots of x² − 6x + 7 = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 ± √2"
+        },
+        {
+          "label": "B",
+          "text": "3 ± √8"
+        },
+        {
+          "label": "C",
+          "text": "−3 ± √2"
+        },
+        {
+          "label": "D",
+          "text": "6 ± √2"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "(6 ± √8) / 2 = (6 ± 2√2) / 2 = 3 ± √2."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the quadratic formula are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It works only if factors are easy to find"
+        },
+        {
+          "label": "B",
+          "text": "Only the root is divided by 2a"
+        },
+        {
+          "label": "C",
+          "text": "The sign ± gives two roots if b² − 4ac is greater than 0"
+        },
+        {
+          "label": "D",
+          "text": "a, b and c are read from the standard form"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The whole line −b ± √(b² − 4ac) is divided by 2a, and the formula also works without nice factors."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which numbers are roots of x² + 2x − 8 = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−2"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "−4"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "x = (−2 ± 6) / 2, so 2 or −4."
+    },
+    {
+      "type": "true_false",
+      "question": "If b = −4, then −b in the formula is +4.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The minus sign in front of b changes the sign."
+    },
+    {
+      "type": "true_false",
+      "question": "For a = 1, b = 2, c = −3 the number b² − 4ac is −8.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "4 − 4 × (−3) = 4 + 12 = 16."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In the quadratic formula the whole line above is divided by 2 times the letter ______.",
+      "correct_answer": [
+        "a"
+      ],
+      "marks": 1,
+      "explanation": "x = (−b ± √(b² − 4ac)) / 2a."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the larger root of x² - 3x - 10 = 0?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "x = (3 ± √49) / 2 = (3 ± 7) / 2. The roots are 5 and −2."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Two triangles have sides of 3, 4, 6 cm and 9, 12, 18 cm. Which criterion shows that they are similar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are not similar"
+        },
+        {
+          "label": "B",
+          "text": "SSS"
+        },
+        {
+          "label": "C",
+          "text": "SAS"
+        },
+        {
+          "label": "D",
+          "text": "AA"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "9 ÷ 3 = 12 ÷ 4 = 18 ÷ 6 = 3. All three ratios are equal."
+    },
+    {
+      "type": "single_choice",
+      "question": "AB ÷ DE = AC ÷ DF. Which equal angles do you need for SAS?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Angle C = angle F"
+        },
+        {
+          "label": "B",
+          "text": "Angle A = angle D"
+        },
+        {
+          "label": "C",
+          "text": "Angle A = angle F"
+        },
+        {
+          "label": "D",
+          "text": "Angle B = angle E"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Angle A lies between AB and AC, and angle D lies between DE and DF."
+    },
+    {
+      "type": "single_choice",
+      "question": "Triangle ABC has A = 40° and B = 75°. Triangle PQR has P = 75° and Q = 65°. Which statement is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The triangles are not similar"
+        },
+        {
+          "label": "B",
+          "text": "ABC ~ QRP"
+        },
+        {
+          "label": "C",
+          "text": "ABC ~ RPQ"
+        },
+        {
+          "label": "D",
+          "text": "ABC ~ PQR"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "C = 65° and R = 40°. So the partners are A–R, B–P and C–Q."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which facts are enough to show that two triangles are similar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two equal ratios of sides and nothing else"
+        },
+        {
+          "label": "B",
+          "text": "Two pairs of equal angles"
+        },
+        {
+          "label": "C",
+          "text": "One pair of equal angles"
+        },
+        {
+          "label": "D",
+          "text": "Three equal ratios of sides"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "AA and SSS are criteria. One angle or two ratios alone are not enough."
+    },
+    {
+      "type": "true_false",
+      "question": "Two triangles with two equal ratios of sides and any one equal angle are always similar.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The equal angle must be between the two sides."
+    },
+    {
+      "type": "true_false",
+      "question": "If all three ratios of the sides are equal, the angles of the triangles are equal too.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is the SSS criterion."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In the SAS criterion, the equal angle must lie ______ the two sides.",
+      "correct_answer": [
+        "between"
+      ],
+      "marks": 1,
+      "explanation": "At another corner, the angle is no proof."
+    },
+    {
+      "type": "short_answer",
+      "question": "AB = 8 cm, AC = 10 cm, DE = 12 cm and angle A = angle D. How long must DF be, in cm, so that ABC ~ DEF?",
+      "correct_answer": [
+        "15"
+      ],
+      "marks": 1,
+      "explanation": "12 ÷ 8 = 1.5 and 1.5 × 10 = 15."
+    },
+    {
+      "type": "short_answer",
+      "question": "Two similar triangles have equal angles. One has angles of 35 and 105 degrees. What is the third angle of the other one, in degrees?",
+      "correct_answer": [
+        "40"
+      ],
+      "marks": 1,
+      "explanation": "180 − 35 − 105 = 40."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ropes from A and B cross at O. OC = OA ÷ 5, OD = OB ÷ 5 and CD = 11 m. How long is AB, in metres?",
+      "correct_answer": [
+        "55"
+      ],
+      "marks": 1,
+      "explanation": "The triangles are similar by SAS, so AB = 5 × 11 m = 55 m."
+    }
+  ]
+}

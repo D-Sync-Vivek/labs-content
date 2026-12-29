@@ -1,0 +1,30 @@
+{
+  "slug": "length-of-an-arc-c10",
+  "title": "Length of an arc",
+  "description": "Measure how long an arc is when it is laid out straight, use the angle and the radius to calculate it, and find out why the outer runner starts ahead.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 11,
+    "chapter": "Areas Related to Circles",
+    "topicNo": 1,
+    "topic": "Length of an arc"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Arc Ace",
+    "description": "Can find the length of an arc from its radius and its angle.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Roll an arc along a ruler and measure its length",
+    "Find the head start that makes a race in a bend fair",
+    "Turn a winch by the right angle to lift a bucket",
+    "Solve five missions about arcs"
+  ]
+}

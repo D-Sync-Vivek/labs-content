@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "P(E) = 0.05. What is P(not E)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.95"
+        },
+        {
+          "label": "B",
+          "text": "99.95"
+        },
+        {
+          "label": "C",
+          "text": "1.05"
+        },
+        {
+          "label": "D",
+          "text": "0.5"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "1 − 0.05 = 0.95."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the complement of “at least one student is absent”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All students are absent"
+        },
+        {
+          "label": "B",
+          "text": "At most one student is absent"
+        },
+        {
+          "label": "C",
+          "text": "Exactly one student is absent"
+        },
+        {
+          "label": "D",
+          "text": "No student is absent"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Not “at least one” means “none”."
+    },
+    {
+      "type": "single_choice",
+      "question": "E is “the bag weighs more than 10 kg”. What is not E?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The bag weighs exactly 10 kg"
+        },
+        {
+          "label": "B",
+          "text": "The bag weighs nothing"
+        },
+        {
+          "label": "C",
+          "text": "The bag weighs less than 10 kg"
+        },
+        {
+          "label": "D",
+          "text": "The bag weighs 10 kg or less"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A bag of exactly 10 kg is not in E, so it belongs to not E."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "One number from 1 to 8 is chosen. Which pairs of events are complementary?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More than 5 / 5 or less"
+        },
+        {
+          "label": "B",
+          "text": "More than 5 / less than 5"
+        },
+        {
+          "label": "C",
+          "text": "Even / odd"
+        },
+        {
+          "label": "D",
+          "text": "Even / more than 4"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Nothing may be left out, and nothing may be in both. The third pair forgets 5. In the last pair 6 and 8 are in both."
+    },
+    {
+      "type": "true_false",
+      "question": "If P(A) + P(B) = 1, then A and B are always complementary.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The events can still overlap and leave other outcomes out."
+    },
+    {
+      "type": "true_false",
+      "question": "The complement of a sure event is an impossible event.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "1 − 1 = 0."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An event with the probability 0 is called an ______ event.",
+      "correct_answer": [
+        "impossible"
+      ],
+      "marks": 1,
+      "explanation": "It has no favourable outcome."
+    },
+    {
+      "type": "short_answer",
+      "question": "A seed grows with probability 0.85. What is the probability that it does not grow? (decimal number)",
+      "correct_answer": [
+        "0.15"
+      ],
+      "marks": 1,
+      "explanation": "1 − 0.85 = 0.15."
+    },
+    {
+      "type": "short_answer",
+      "question": "A lamp fails with probability 0.02. How many of 500 lamps do you expect to work?",
+      "correct_answer": [
+        "490"
+      ],
+      "marks": 1,
+      "explanation": "P(works) = 1 − 0.02 = 0.98, and 0.98 × 500 = 490."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You guess 3 true or false questions. Which statements are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P(at least one right answer) = 7/8"
+        },
+        {
+          "label": "B",
+          "text": "P(at least one right answer) = 3/8"
+        },
+        {
+          "label": "C",
+          "text": "P(no right answer) = 1/2"
+        },
+        {
+          "label": "D",
+          "text": "P(no right answer) = 1/8"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "There are 2 × 2 × 2 = 8 results. Only one has no right answer."
+    }
+  ]
+}

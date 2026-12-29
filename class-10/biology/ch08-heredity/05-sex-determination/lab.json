@@ -1,0 +1,30 @@
+{
+  "slug": "sex-determination-c10",
+  "title": "Sex determination",
+  "description": "Sort the chromosomes of four cells into 22 pairs and read the last two, change the egg and the sperm one at a time to see which of them makes the difference, and count the next child in up to 2000 model families.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 8,
+    "chapter": "Heredity",
+    "topicNo": 5,
+    "topic": "Sex determination"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Chromosome Reader",
+    "description": "Reads the last pair of chromosomes and knows that chance decides.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sort 46 chromosomes into pairs and read the last two",
+    "Change the egg or the sperm and compare the results",
+    "Test whether earlier births change the next one",
+    "Solve five problems about sex determination"
+  ]
+}

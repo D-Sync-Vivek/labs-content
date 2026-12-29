@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What is an identity?",
+    "content": "Look at two equations: 🔍\n\n- **2 sin A = 1** is true for A = 30°, but not for A = 45°.\n- **sin²A + cos²A = 1** is true for **every** angle A.\n\nAn equation that is true for all values of the angle is called a **trigonometric identity**. We only ask for angles where all its ratios are defined.\n\n| Test | sin A + cos A | sin²A + cos²A |\n|---|---|---|\n| A = 0° | 1 | 1 |\n| A = 30° | 1.37 | 1 |\n| A = 45° | 1.41 | 1 |\n| A = 90° | 1 | 1 |\n\nSo sin A + cos A = 1 is **not** an identity. It is true only for 0° and 90° in this table.\n\n**Remember:** one wrong angle is enough to say no. To say yes you need a **proof**."
+  },
+  {
+    "title": "The first identity",
+    "content": "**sin²A + cos²A = 1** ⭐\n\nsin²A is a short way to write (sin A)².\n\n**Proof:** Take a right triangle ABC with its right angle at B. The Pythagoras theorem says\n\n- AB² + BC² = AC²\n\nDivide every part by AC²:\n\n- (AB/AC)² + (BC/AC)² = 1\n\nAB/AC is cos A and BC/AC is sin A. So **cos²A + sin²A = 1**.\n\n**Use it:** sin A = 0.6. How much is cos A?\n\n- cos²A = 1 − 0.36 = 0.64\n- cos A = **0.8**\n\nYou can also write sin²A = 1 − cos²A and cos²A = 1 − sin²A."
+  },
+  {
+    "title": "Two more identities",
+    "content": "Start again with AB² + BC² = AC², but divide by another side. ➗\n\n**Divide by AB²:**\n\n- 1 + (BC/AB)² = (AC/AB)²\n- **1 + tan²A = sec²A**, for 0° ≤ A < 90°\n\n**Divide by BC²:**\n\n- (AB/BC)² + 1 = (AC/BC)²\n- **1 + cot²A = cosec²A**, for 0° < A ≤ 90°\n\nWhy these limits? tan 90° and sec 90° are not defined. cot 0° and cosec 0° are not defined.\n\n**Use it:** tan A = 2. Then sec²A = 1 + 4 = **5**, so sec A = √5 and cos A = 1/√5."
+  },
+  {
+    "title": "Brackets that help",
+    "content": "Remember from algebra: x² − y² = (x + y)(x − y). 🧩\n\n- 1 − sin²A = **(1 + sin A)(1 − sin A) = cos²A**\n- sec²A − tan²A = **(sec A + tan A)(sec A − tan A) = 1**\n- cosec²A − cot²A = **(cosec A + cot A)(cosec A − cot A) = 1**\n\n**Example:** sec A + tan A = 4. How much is sec A − tan A?\n\n- The product of the two brackets is 1.\n- So sec A − tan A = 1/4 = **0.25**.\n\n**Example:** 9 sec²A − 9 tan²A = 9 (sec²A − tan²A) = 9 × 1 = **9**"
+  },
+  {
+    "title": "How to prove an identity",
+    "content": "1. Start with **one** side, usually the longer one. ✍️\n2. Write tan, cot, sec and cosec with **sin and cos**.\n3. Put fractions together and look for squares.\n4. Use an identity. Stop when you reach the other side.\n\n**Example:** prove sec A (1 − sin A)(sec A + tan A) = 1\n\n- sec A = 1/cos A and tan A = sin A/cos A\n- left side = (1/cos A) (1 − sin A) (1 + sin A)/cos A\n- = (1 − sin²A)/cos²A\n- = cos²A/cos²A = **1** ✅\n\n**Take care:** numbers for one angle are a test, not a proof."
+  },
+  {
+    "title": "Practise",
+    "content": "Try first, then check. 🤔\n\n1. **3 sin² 25° + 3 cos² 25°?** 3 × 1 = 3. You do not need sin 25°.\n2. **(1 + tan²A) ÷ (1 + cot²A)?** sec²A ÷ cosec²A = sin²A/cos²A = tan²A.\n3. **cot A = 3. cosec²A?** 1 + 9 = 10.\n4. **tan A + cot A in one fraction?** (sin²A + cos²A)/(sin A cos A) = 1/(sin A cos A) = sec A cosec A.\n5. **Is tan²A − sec²A = 1?** No, it is −1.\n\n| Identity | Another form |\n|---|---|\n| sin²A + cos²A = 1 | cos²A = 1 − sin²A |\n| 1 + tan²A = sec²A | sec²A − tan²A = 1 |\n| 1 + cot²A = cosec²A | cosec²A − cot²A = 1 |\n\n**In the lab:** pour the squares of sin A and cos A into one tank, divide a triangle to get the other identities and weigh both sides of an equation."
+  }
+]

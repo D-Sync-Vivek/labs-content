@@ -1,0 +1,30 @@
+{
+  "slug": "ratios-of-specific-angles-c10",
+  "title": "Ratios of specific angles",
+  "description": "Cut a square and an equilateral triangle to find exact values with roots, fill the table of values from 0° to 90° with a laser arm and compare sin A + sin B with sin (A + B).",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 8,
+    "chapter": "Introduction to Trigonometry",
+    "topicNo": 2,
+    "topic": "Trigonometric ratios of specific angles (0°, 30°, 45°, 60°, 90°)"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Keeper of Exact Values",
+    "description": "Can find the exact ratios of 0°, 30°, 45°, 60° and 90° and knows which ones are not defined.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Cut a square and a triangle and find exact ratios",
+    "Swing an arm from 0° to 90° and fill the table of values",
+    "Stack two set squares and compare the ratios",
+    "Solve five problems about specific angles"
+  ]
+}

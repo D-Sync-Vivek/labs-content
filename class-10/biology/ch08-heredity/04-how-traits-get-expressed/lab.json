@@ -1,0 +1,30 @@
+{
+  "slug": "how-traits-get-expressed-c10",
+  "title": "How traits get expressed",
+  "description": "Grow a pea plant from its gene pair and spray a dwarf with the hormone, watch the enzymes of TT, Tt and tt make the hormone, and follow the chromosomes from a body cell into the germ cells.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 8,
+    "chapter": "Heredity",
+    "topicNo": 4,
+    "topic": "How traits get expressed"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Gene Tracker",
+    "description": "Follows a gene through its enzyme and its hormone to the trait.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Grow a pea plant from its gene pair and spray the hormone",
+    "Measure how much hormone each gene pair makes",
+    "Count the chromosomes from a body cell to a germ cell",
+    "Solve five problems about genes, enzymes and traits"
+  ]
+}

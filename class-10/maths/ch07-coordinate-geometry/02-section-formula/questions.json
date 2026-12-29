@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "P divides AB in the ratio 1 : 2. A is (0, 0) and B is (9, 6). Where is P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(6, 4)"
+        },
+        {
+          "label": "B",
+          "text": "(3, 2)"
+        },
+        {
+          "label": "C",
+          "text": "(4.5, 3)"
+        },
+        {
+          "label": "D",
+          "text": "(1, 2)"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "x = (1 × 9 + 2 × 0)/3 = 3 and y = (1 × 6 + 2 × 0)/3 = 2."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the middle of the line from (−3, 5) to (7, −1)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(2, 2)"
+        },
+        {
+          "label": "B",
+          "text": "(4, 4)"
+        },
+        {
+          "label": "C",
+          "text": "(5, 3)"
+        },
+        {
+          "label": "D",
+          "text": "(−5, 3)"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "(−3 + 7)/2 = 2 and (5 − 1)/2 = 2."
+    },
+    {
+      "type": "single_choice",
+      "question": "In which ratio does the y-axis divide the line from A(−3, 2) to B(9, 8)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 : 8"
+        },
+        {
+          "label": "B",
+          "text": "1 : 3"
+        },
+        {
+          "label": "C",
+          "text": "3 : 1"
+        },
+        {
+          "label": "D",
+          "text": "1 : 4"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A is 3 away from the y-axis and B is 9 away: 3 : 9 = 1 : 3."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which points cut the line from (0, 0) to (6, 3) into three equal parts?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(4, 2)"
+        },
+        {
+          "label": "B",
+          "text": "(2, 1)"
+        },
+        {
+          "label": "C",
+          "text": "(3, 1.5)"
+        },
+        {
+          "label": "D",
+          "text": "(1, 2)"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The ratios are 1 : 2 and 2 : 1. (3, 1.5) is the middle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "P divides AB in the ratio 2 : 5. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P is the middle of AB"
+        },
+        {
+          "label": "B",
+          "text": "P divides BA, counted from B, in the ratio 2 : 5"
+        },
+        {
+          "label": "C",
+          "text": "P is nearer to A than to B"
+        },
+        {
+          "label": "D",
+          "text": "AB has 7 equal parts"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "AP has 2 parts and PB has 5 parts. Counted from B the ratio is 5 : 2."
+    },
+    {
+      "type": "true_false",
+      "question": "The two diagonals of a parallelogram have the same middle point.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The diagonals of a parallelogram halve each other."
+    },
+    {
+      "type": "true_false",
+      "question": "The ratios 2 : 3 and 3 : 2 give the same point on AB.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The first number belongs to the part next to A, so the order matters."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The point that divides a line in the ratio 1 : 1 is called the ______ of the line.",
+      "correct_answer": [
+        "midpoint"
+      ],
+      "marks": 1,
+      "explanation": "Its coordinates are the averages of the coordinates of A and B."
+    },
+    {
+      "type": "short_answer",
+      "question": "P divides the line from A(2, 0) to B(12, 0) in the ratio 3 : 2. What is the x-coordinate of P?",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "x = (3 × 12 + 2 × 2)/5 = 40/5 = 8."
+    },
+    {
+      "type": "short_answer",
+      "question": "ABCD is a parallelogram with A(2, 1), B(7, 1) and C(9, 4). What is the x-coordinate of D?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "The diagonals have the same middle: 2 + 9 = 7 + x, so x = 4."
+    }
+  ]
+}

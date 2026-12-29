@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many solutions has the pair 3x + 2y = 5 and 6x + 4y = 7?",
+      "options": [
+        {
+          "label": "A",
+          "text": "one"
+        },
+        {
+          "label": "B",
+          "text": "two"
+        },
+        {
+          "label": "C",
+          "text": "none"
+        },
+        {
+          "label": "D",
+          "text": "infinitely many"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "3/6 = 2/4 = 1/2, but 5/7 is different. The lines are parallel."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which equation makes a pair with infinitely many solutions together with x − 3y = 4?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2x − 6y = 8"
+        },
+        {
+          "label": "B",
+          "text": "2x + 6y = 8"
+        },
+        {
+          "label": "C",
+          "text": "2x − 6y = 4"
+        },
+        {
+          "label": "D",
+          "text": "x − 3y = 8"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "2x − 6y = 8 is the first equation times 2, so it is the same line."
+    },
+    {
+      "type": "single_choice",
+      "question": "The lines a₁x + b₁y = c₁ and a₂x + b₂y = c₂ cross at exactly one point if",
+      "options": [
+        {
+          "label": "A",
+          "text": "c₁/c₂ = 1"
+        },
+        {
+          "label": "B",
+          "text": "b₁/b₂ = c₁/c₂"
+        },
+        {
+          "label": "C",
+          "text": "a₁/a₂ = b₁/b₂"
+        },
+        {
+          "label": "D",
+          "text": "a₁/a₂ ≠ b₁/b₂"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "If the first two ratios are different, the lines have different directions."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs are consistent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x + y = 3 and x − y = 1"
+        },
+        {
+          "label": "B",
+          "text": "x + y = 3 and 2x + 2y = 6"
+        },
+        {
+          "label": "C",
+          "text": "x + y = 3 and x + y = 4"
+        },
+        {
+          "label": "D",
+          "text": "x + y = 3 and 2x + 2y = 5"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A consistent pair has one solution or infinitely many. The other two pairs are parallel lines."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Two different lines are parallel. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The pair has no solution."
+        },
+        {
+          "label": "B",
+          "text": "All points fit both equations."
+        },
+        {
+          "label": "C",
+          "text": "The pair is inconsistent."
+        },
+        {
+          "label": "D",
+          "text": "The pair has one solution."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Parallel lines have no common point."
+    },
+    {
+      "type": "true_false",
+      "question": "A pair of linear equations in two variables can have exactly two solutions.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Two common points already fix the whole line. Then there are infinitely many solutions."
+    },
+    {
+      "type": "true_false",
+      "question": "A pair with infinitely many solutions is consistent.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Consistent means that there is at least one solution."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A pair of linear equations without a solution is called ______.",
+      "correct_answer": [
+        "inconsistent"
+      ],
+      "marks": 1,
+      "explanation": "Consistent pairs have at least one solution."
+    },
+    {
+      "type": "short_answer",
+      "question": "For which k has the pair 2x + 5y = 1 and 4x + ky = 7 no solution?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "2/4 = 5/k gives k = 10. The third ratio 1/7 is different."
+    },
+    {
+      "type": "short_answer",
+      "question": "For which c has the pair 3x + y = 4 and 9x + 3y = c infinitely many solutions?",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "Equation 2 must be equation 1 times 3, so c = 3 × 4 = 12."
+    }
+  ]
+}

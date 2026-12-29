@@ -1,0 +1,30 @@
+{
+  "slug": "solution-by-factorisation-c10",
+  "title": "Solution by factorisation",
+  "description": "Split the middle term with tiles, see why one factor must be 0 when a product is 0, and use the factors to find the landing time of a ball.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 4,
+    "chapter": "Quadratic Equations",
+    "topicNo": 2,
+    "topic": "Solution by factorisation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Factor Finder",
+    "description": "Can split the middle term and read the roots from the factors.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Split 7x into two parts so that the tiles make a full rectangle",
+    "Find the numbers for which one factor becomes 0",
+    "Factorise the equation of a ball and test the landing time",
+    "Solve five missions about factorisation"
+  ]
+}

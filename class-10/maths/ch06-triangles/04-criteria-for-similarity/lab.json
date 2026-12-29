@@ -1,0 +1,30 @@
+{
+  "slug": "criteria-for-similarity-c10",
+  "title": "Criteria for similarity — AAA, SSS, SAS",
+  "description": "Test the criteria AAA, SSS and SAS for similar triangles and use them to measure a width that you cannot walk.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 6,
+    "chapter": "Triangles",
+    "topicNo": 4,
+    "topic": "Criteria for similarity — AAA, SSS, SAS"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Criteria Captain",
+    "description": "Can prove that triangles are similar with AAA, SSS and SAS.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build a triangle from two angles and lay it on another",
+    "Find out where the equal angle must be",
+    "Measure the width of a pond with ropes",
+    "Solve five problems about the criteria"
+  ]
+}

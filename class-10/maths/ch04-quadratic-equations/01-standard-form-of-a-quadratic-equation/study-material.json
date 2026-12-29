@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What is a quadratic equation?",
+    "content": "A **quadratic equation** in x can be written like this:\n\n**ax² + bx + c = 0**, where a is not 0\n\nThis is the **standard form**. a, b and c are real numbers. The highest power comes first, and the right side is 0. 📐\n\n| Equation | a | b | c |\n|---|---|---|---|\n| 2x² − 7x + 3 = 0 | 2 | −7 | 3 |\n| x² + 5x = 0 | 1 | 5 | 0 |\n| 4x² − 9 = 0 | 4 | 0 | −9 |\n| −x² + x + 6 = 0 | −1 | 1 | 6 |\n\n**Take the sign with the number.** And if a term is missing, its number is 0.\n\nWhy must a not be 0? Without x² only bx + c = 0 is left. That is a linear equation."
+  },
+  {
+    "title": "How to get the standard form",
+    "content": "You may add the same on both sides. Then the equation stays true, like a balance that stays level. ⚖️\n\n**Example:** x² = 4x + 5\n\n- add −4x on both sides: x² − 4x = 5\n- add −5 on both sides: **x² − 4x − 5 = 0**\n\nSo a = 1, b = −4, c = −5.\n\n**Short rule:** a term that goes to the other side changes its sign.\n\nYou can also multiply the whole equation: −x² + 4x + 3 = 0 and **x² − 4x − 3 = 0** say the same."
+  },
+  {
+    "title": "Quadratic or not? Simplify first!",
+    "content": "The first look can fool you. 🕵️ Open the brackets, bring everything to the left, then look at the highest power.\n\n**1.** (x + 1)² = x² + 3\n\nx² + 2x + 1 = x² + 3 → 2x − 2 = 0. **Not quadratic!** x² has cancelled.\n\n**2.** (x + 1)³ = x³ + 7\n\nx³ + 3x² + 3x + 1 = x³ + 7 → 3x² + 3x − 6 = 0. **Quadratic!** x³ has cancelled.\n\n**3.** x(x + 3) = 2x + 4\n\nx² + 3x = 2x + 4 → x² + x − 4 = 0. **Quadratic.**\n\nRemember: (x + 1)² = x² + **2x** + 1. Do not forget the middle term."
+  },
+  {
+    "title": "From a story to an equation",
+    "content": "Work in four steps. 📝\n\n1. Say what **x** means.\n2. Write the other numbers with x.\n3. Write the equation.\n4. Bring it into standard form.\n\n**Example 1:** A vegetable bed is 3 m longer than it is broad. Its area is 40 m². 🥕\n\n- breadth x, length x + 3 (in metres)\n- x(x + 3) = 40\n- **x² + 3x − 40 = 0**\n\n**Example 2:** The product of two consecutive natural numbers is 56.\n\n- the numbers are x and x + 1\n- x(x + 1) = 56\n- **x² + x − 56 = 0**"
+  },
+  {
+    "title": "What is a root?",
+    "content": "A **root** (or solution) is a number that makes the equation true. To test a number, put it in for x. 🔍\n\n**Is 5 a root of x² + 3x − 40 = 0?**\n\n25 + 15 − 40 = 0 ✅ Yes.\n\n**Is 4 a root?**\n\n16 + 12 − 40 = −12 ❌ No.\n\n**Is −8 a root?**\n\n64 − 24 − 40 = 0 ✅ Yes! Use brackets: (−8)² = +64.\n\nBut the bed cannot be −8 m broad. So in the story only x = 5 is possible.\n\nA quadratic equation has **at most two** real roots. In the next labs you will learn how to find them."
+  },
+  {
+    "title": "Common mistakes",
+    "content": "⚠️ **Wrong sign.** In 3x² = 5x − 2 the number b is not 5. First move the terms: 3x² − 5x + 2 = 0, so b = −5.\n\n⚠️ **Forgotten middle term.** (x + 2)² is x² + 4x + 4, not x² + 4.\n\n⚠️ **Judged too early.** x² on both sides may cancel. Simplify first.\n\n⚠️ **(−3)² is +9**, not −9.\n\n**Practise:** Write (x − 2)(x + 5) = 8 in standard form.\n\nx² + 5x − 2x − 10 = 8 → **x² + 3x − 18 = 0**\n\nTest x = 3: 9 + 9 − 18 = 0 ✅ So 3 is a root.\n\n**In the lab:** empty the right pan of a balance, let equal tiles cancel and write the equations of three vegetable beds."
+  }
+]

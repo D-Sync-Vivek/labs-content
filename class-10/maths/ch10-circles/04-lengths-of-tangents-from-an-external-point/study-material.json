@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two tangents from one point",
+    "content": "Take a point P **outside** a circle. Exactly two tangents start there. They touch the circle at A and at B. ⭕\n\nThe piece from P to the point of contact is called the **length of the tangent**. So there are two lengths: PA and PB.\n\nFold a thin sheet along the line PO, so that one half falls on the other. The circle falls on itself, and A lies exactly on B.\n\n**The lengths of the two tangents from an external point are equal: PA = PB.**\n\nFolding shows it. A proof tells us **why** it must always be true."
+  },
+  {
+    "title": "The proof",
+    "content": "Draw OA, OB and OP. Look at the triangles OAP and OBP. 📐\n\n- The angles at A and B are 90°, because a tangent is perpendicular to the radius.\n- OP is the longest side (hypotenuse) of both triangles.\n- OA = OB, because both are radii.\n\nSo the triangles are congruent by **RHS**. This gives:\n\n1. **PA = PB**\n2. Angle APO = angle BPO: the line OP cuts the angle between the tangents into two halves.\n\nYou can also use Pythagoras: PA² = OP² − r² and PB² = OP² − r². The right sides are the same!\n\n**Example:** OP = 10 cm and r = 6 cm. PA = PB = √(100 − 36) = **8 cm**."
+  },
+  {
+    "title": "A circle inside a triangle",
+    "content": "A round pond touches the three sides of a triangle ABC. From each corner two tangents start, and they are equally long. 🌊\n\n| From corner | Length of both tangents |\n|---|---|\n| A | x |\n| B | y |\n| C | z |\n\nSo AB = x + y, BC = y + z and CA = z + x.\n\n**Example:** AB = 13 m, BC = 14 m, CA = 15 m.\n\n- AB + CA = 2x + y + z = 28\n- take away BC = y + z = 14\n- 2x = 14, so **x = 7 m**\n- y = 13 − 7 = **6 m** and z = 15 − 7 = **8 m**\n\nCheck: y + z = 6 + 8 = 14. Correct! ✔️"
+  },
+  {
+    "title": "A circle inside four sides",
+    "content": "All four sides of ABCD touch a circle. Give each corner its own length: a, b, c and d. 🟦\n\n- AB + CD = (a + b) + (c + d)\n- BC + DA = (b + c) + (d + a)\n\nBoth sums have the same four parts. So:\n\n**AB + CD = BC + DA**\n\n**Example:** AB = 9 cm, BC = 7 cm, CD = 6 cm. Then 9 + 6 = 7 + DA, so DA = **8 cm**.\n\n**A nice result:** if ABCD is a parallelogram, then AB = CD and BC = DA. So 2 AB = 2 BC, and all sides are equal. A parallelogram around a circle is a **rhombus**."
+  },
+  {
+    "title": "Angles at P and at O",
+    "content": "Look at the four corners P, A, O and B. The angles of a four-sided figure add up to 360°. 🧭\n\nAt A and at B there are 90° each. So for the other two:\n\n**Angle APB + angle AOB = 180°**\n\n**Example:** angle APB = 50°. Then angle AOB = 180° − 50° = **130°**.\n\n**Special case:** angle APB = 60°. Since PA = PB, the other two angles of triangle PAB are equal: (180° − 60°) ÷ 2 = 60°. All angles are 60°, so **AB = PA = PB**.\n\n**Two wheels:** two wheels touch at T. P is on the common tangent at T. Then PA = PT for the first wheel and PB = PT for the second. So PA = PB, even if one wheel is much larger. 🚲"
+  },
+  {
+    "title": "Tips and practice",
+    "content": "**Your plan:** ✏️\n\n1. Find every point from which two tangents start.\n2. Mark equal lengths with the same letter.\n3. Write each side as a sum of two lengths.\n\n**Try first, then check:**\n\n- **OP = 13 cm, r = 5 cm. PA?** √(169 − 25) = 12 cm, and PB is 12 cm too.\n- **Angle AOB = 110°. Angle APB?** 180° − 110° = 70°.\n- **AB = 12 cm, BC = 10 cm, CD = 7 cm around a circle. DA?** 12 + 7 − 10 = 9 cm.\n\n⚠️ Do not mix up PA with PO. PO goes to the centre and is always longer than the tangent.\n\n**In the lab:** fold a sheet, place a pond in a field and lay a bar over two wheels."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One number tells it all",
+    "content": "Look at the quadratic formula: x = (−b ± √(b² − 4ac)) / 2a. The part under the root decides everything. 🔎\n\n**D = b² − 4ac** is called the **discriminant**.\n\n| D | Roots |\n|---|---|\n| D > 0 | two **distinct** real roots |\n| D = 0 | two **equal** real roots |\n| D < 0 | **no** real roots |\n\nSo you can tell the nature of the roots without solving the equation. \"Distinct\" means \"different\"."
+  },
+  {
+    "title": "Why does it work?",
+    "content": "- **D > 0:** √D is a positive number. −b + √D and −b − √D are different. Two roots.\n- **D = 0:** √0 = 0. Adding or taking away 0 changes nothing. Both roots are **−b / 2a**.\n- **D < 0:** no real number has a negative square. So √D is not a real number, and there is no real root.\n\n**In a graph:** 📈 the curve of y = ax² + bx + c crosses the x-axis at two points, touches it at one point, or does not meet it.\n\n**A seesaw** helps you to remember: b² on the left, 4ac on the right. If b² is heavier, there are two roots."
+  },
+  {
+    "title": "Three examples",
+    "content": "**1.** x² + 5x + 4 = 0\n\nD = 25 − 16 = **9 > 0**. Two distinct real roots: −1 and −4.\n\n**2.** 4x² − 12x + 9 = 0\n\nD = 144 − 144 = **0**. Two equal real roots: 12/8 = 1.5, twice.\n\n**3.** 2x² − 4x + 3 = 0\n\nD = 16 − 24 = **−8 < 0**. No real roots.\n\n**Quick look:** 👀 if a and c have **different signs**, then 4ac is negative. So D = b² − 4ac is greater than 0, and there are always two distinct real roots.\n\nExample: x² + 2x − 3 = 0 has D = 4 + 12 = 16."
+  },
+  {
+    "title": "Find k for equal roots",
+    "content": "A typical exam question: for which k does the equation have two equal real roots? 🗝️\n\n**The plan:** calculate D with k, put D = 0, solve for k.\n\n**Example 1:** x² + kx + 9 = 0\n\n- D = k² − 36 = 0\n- k² = 36, so **k = 6 or k = −6**. Do not forget the negative one!\n\n**Example 2:** kx² − 2kx + 6 = 0\n\n- D = (−2k)² − 4 × k × 6 = 4k² − 24k\n- 4k(k − 6) = 0, so k = 0 or k = 6\n- k = 0 is not possible: x² would be gone and 6 = 0 is false\n- **k = 6**"
+  },
+  {
+    "title": "Is it possible?",
+    "content": "The discriminant tells you if a plan can work. 🐑\n\n**Is there a rectangular pen with a rope of 40 m and an area of 75 m²?**\n\n- length + breadth = 20 m, so the sides are x and 20 − x\n- x(20 − x) = 75, so x² − 20x + 75 = 0\n- D = 400 − 300 = **100 > 0**. Yes! x = 5 or 15: a pen of 5 m by 15 m.\n\n**And 100 m²?** D = 400 − 400 = **0**. Yes, but only one shape: the square 10 m by 10 m.\n\n**And 110 m²?** D = 400 − 440 = **−40**. Impossible.\n\nSo 100 m² is the largest area for this rope. The square always wins. 🏆"
+  },
+  {
+    "title": "Common mistakes",
+    "content": "⚠️ **D is not √D.** D = b² − 4ac, without the root.\n\n⚠️ **Sign of b.** For b = −4, b² = +16.\n\n⚠️ **Sign of c.** For a = 1, b = 3, c = −5: D = 9 **+** 20 = 29.\n\n⚠️ **\"No real roots\" is an answer.** It is not a mistake in your calculation.\n\n⚠️ **Standard form first.** x² = 6x − 9 has c = +9, so D = 36 − 36 = 0.\n\n**Practise:** 3x² − 2x + 1 = 0. D = 4 − 12 = −8. No real roots. ✅\n\n**In the lab:** put b² and 4ac on a seesaw, trace a map of roots and test which sheep pens are possible."
+  }
+]

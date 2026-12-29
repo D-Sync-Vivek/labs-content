@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Write 2x² = 9 − 3x in standard form with a = 2. What are b and c?",
+      "options": [
+        {
+          "label": "A",
+          "text": "b = −3, c = −9"
+        },
+        {
+          "label": "B",
+          "text": "b = −3, c = 9"
+        },
+        {
+          "label": "C",
+          "text": "b = 9, c = −3"
+        },
+        {
+          "label": "D",
+          "text": "b = 3, c = −9"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "2x² + 3x − 9 = 0. Both terms change their sign."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which equation is quadratic?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(x + 1)(x + 2) = 5"
+        },
+        {
+          "label": "B",
+          "text": "2x + 7 = 0"
+        },
+        {
+          "label": "C",
+          "text": "x² + 2x = x² − 6"
+        },
+        {
+          "label": "D",
+          "text": "(x + 3)² = x² + 1"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Only here x² does not cancel: x² + 3x − 3 = 0."
+    },
+    {
+      "type": "single_choice",
+      "question": "A field is x m broad and 2 m longer than it is broad. Its area is 120 m². Which equation is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x² + 2x − 120 = 0"
+        },
+        {
+          "label": "B",
+          "text": "x² + 2 = 120"
+        },
+        {
+          "label": "C",
+          "text": "2x² − 120 = 0"
+        },
+        {
+          "label": "D",
+          "text": "x² + 2x + 120 = 0"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "x(x + 2) = 120, so x² + 2x − 120 = 0."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why must a not be 0 in ax² + bx + c = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Then b and c must be 0, too"
+        },
+        {
+          "label": "B",
+          "text": "Then there is no x² and the equation is not quadratic"
+        },
+        {
+          "label": "C",
+          "text": "Then x must be 0"
+        },
+        {
+          "label": "D",
+          "text": "Then the right side is not 0"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "With a = 0 only bx + c = 0 is left."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which numbers are roots of x² − 7x + 12 = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−3"
+        },
+        {
+          "label": "B",
+          "text": "12"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "9 − 21 + 12 = 0 and 16 − 28 + 12 = 0."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which equations are quadratic after simplifying?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x(x − 5) = 2x"
+        },
+        {
+          "label": "B",
+          "text": "(x − 1)² = x²"
+        },
+        {
+          "label": "C",
+          "text": "x(x + 4) = x² + 8"
+        },
+        {
+          "label": "D",
+          "text": "(x + 1)³ = x³ + 4"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In the first one x³ cancels, but 3x² stays. The second one gives x² − 7x = 0."
+    },
+    {
+      "type": "true_false",
+      "question": "In x² − 6x + 1 = 0 the number b is 6.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The sign belongs to the number: b = −6."
+    },
+    {
+      "type": "true_false",
+      "question": "x² − 25 = 0 is a quadratic equation, although it has no x term.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Here b = 0. Only a must not be 0."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A number that makes an equation true is called a ______ of the equation.",
+      "correct_answer": [
+        "root"
+      ],
+      "marks": 1,
+      "explanation": "It is also called a solution."
+    },
+    {
+      "type": "short_answer",
+      "question": "3 is a root of x² + kx - 15 = 0. What is k?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "9 + 3k − 15 = 0, so 3k = 6 and k = 2."
+    }
+  ]
+}

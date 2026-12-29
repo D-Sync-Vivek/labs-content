@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What are the roots of (x − 7)(x + 2) = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7 and 2"
+        },
+        {
+          "label": "B",
+          "text": "−7 and −2"
+        },
+        {
+          "label": "C",
+          "text": "−7 and 2"
+        },
+        {
+          "label": "D",
+          "text": "7 and −2"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "x − 7 = 0 gives 7 and x + 2 = 0 gives −2."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which two numbers split the middle term of x² + 8x + 15?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 and 6"
+        },
+        {
+          "label": "B",
+          "text": "4 and 4"
+        },
+        {
+          "label": "C",
+          "text": "3 and 5"
+        },
+        {
+          "label": "D",
+          "text": "1 and 15"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "3 + 5 = 8 and 3 × 5 = 15."
+    },
+    {
+      "type": "single_choice",
+      "question": "You want to factorise 2x² + 9x + 4 by splitting 9x. Which product must the two numbers have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "18"
+        },
+        {
+          "label": "B",
+          "text": "36"
+        },
+        {
+          "label": "C",
+          "text": "8"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The product is a × c = 2 × 4 = 8. The numbers are 1 and 8."
+    },
+    {
+      "type": "single_choice",
+      "question": "What are the roots of x² − 6x = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 and −6"
+        },
+        {
+          "label": "B",
+          "text": "only 6"
+        },
+        {
+          "label": "C",
+          "text": "0 and 6"
+        },
+        {
+          "label": "D",
+          "text": "6 and −6"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "x(x − 6) = 0. The first factor gives the root 0."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are factors of x² − x − 12?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x + 3"
+        },
+        {
+          "label": "B",
+          "text": "x − 4"
+        },
+        {
+          "label": "C",
+          "text": "x − 3"
+        },
+        {
+          "label": "D",
+          "text": "x + 4"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "(x − 4)(x + 3) = x² + 3x − 4x − 12 = x² − x − 12."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which equations have the root 3?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x² + 5x + 6 = 0"
+        },
+        {
+          "label": "B",
+          "text": "x² + 3x = 0"
+        },
+        {
+          "label": "C",
+          "text": "x² − 5x + 6 = 0"
+        },
+        {
+          "label": "D",
+          "text": "x² − 9 = 0"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "9 − 15 + 6 = 0 and 9 − 9 = 0. The other two have the root −3, not 3."
+    },
+    {
+      "type": "true_false",
+      "question": "If (x − 1)(x − 2) = 6, then x − 1 = 6 or x − 2 = 6.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "This rule works only if the product is 0. Here the roots are 4 and −1."
+    },
+    {
+      "type": "true_false",
+      "question": "If a × c is negative, one of the two split numbers is positive and the other is negative.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Only numbers with different signs have a negative product."
+    },
+    {
+      "type": "fill_blank",
+      "question": "If a product of two factors is 0, then at least one factor is ______.",
+      "correct_answer": [
+        "0"
+      ],
+      "marks": 1,
+      "explanation": "This is the reason why factorisation helps to solve equations."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the positive root of x² + 2x - 35 = 0?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "(x + 7)(x − 5) = 0. The roots are −7 and 5."
+    }
+  ]
+}

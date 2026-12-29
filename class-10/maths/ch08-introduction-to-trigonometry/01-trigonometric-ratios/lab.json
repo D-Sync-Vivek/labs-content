@@ -1,0 +1,30 @@
+{
+  "slug": "trigonometric-ratios-c10",
+  "title": "Trigonometric ratios",
+  "description": "Name the sides from the point of view of an angle, build sin, cos, tan, cosec, sec and cot, test that they depend only on the angle and find all ratios from one with the Pythagoras theorem.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 8,
+    "chapter": "Introduction to Trigonometry",
+    "topicNo": 1,
+    "topic": "Trigonometric ratios"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Ratio Architect",
+    "description": "Can name the sides of a right triangle from an angle and build all six trigonometric ratios.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Put one side over another and find the name of the ratio",
+    "Change the angle and the size and compare sin, cos and tan",
+    "Rebuild a triangle from one ratio and read the others",
+    "Solve five problems about trigonometric ratios"
+  ]
+}

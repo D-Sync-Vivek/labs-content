@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which equation is a trigonometric identity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sin A + cos A = 1"
+        },
+        {
+          "label": "B",
+          "text": "sec²A − tan²A = 1"
+        },
+        {
+          "label": "C",
+          "text": "sin²A − cos²A = 1"
+        },
+        {
+          "label": "D",
+          "text": "tan²A − sec²A = 1"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "From 1 + tan²A = sec²A we get sec²A − tan²A = 1."
+    },
+    {
+      "type": "single_choice",
+      "question": "9 sec²A − 9 tan²A is equal to",
+      "options": [
+        {
+          "label": "A",
+          "text": "9"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "9 (sec²A − tan²A) = 9 × 1 = 9."
+    },
+    {
+      "type": "single_choice",
+      "question": "What do you get from AB² + BC² = AC² if you divide by AB²? The right angle is at B.",
+      "options": [
+        {
+          "label": "A",
+          "text": "sin²A + cos²A = 1"
+        },
+        {
+          "label": "B",
+          "text": "1 + cot²A = cosec²A"
+        },
+        {
+          "label": "C",
+          "text": "1 + tan²A = sec²A"
+        },
+        {
+          "label": "D",
+          "text": "tan²A + cot²A = 1"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "BC/AB = tan A and AC/AB = sec A."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which expressions are equal to cos²A for every acute angle A?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 − sin²A"
+        },
+        {
+          "label": "B",
+          "text": "1 − sin A"
+        },
+        {
+          "label": "C",
+          "text": "1 + sin²A"
+        },
+        {
+          "label": "D",
+          "text": "(1 + sin A)(1 − sin A)"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "(1 + sin A)(1 − sin A) = 1 − sin²A = cos²A."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An equation that is true for 45° is always an identity"
+        },
+        {
+          "label": "B",
+          "text": "1 + tan²A = sec²A has no meaning for A = 90°"
+        },
+        {
+          "label": "C",
+          "text": "sin²A means sin (A²)"
+        },
+        {
+          "label": "D",
+          "text": "One wrong angle shows that an equation is not an identity"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "tan 90° and sec 90° are not defined. sin²A means (sin A)². One angle that fits is not a proof."
+    },
+    {
+      "type": "true_false",
+      "question": "sin² 37° + cos² 37° = 1",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The first identity is true for every angle."
+    },
+    {
+      "type": "true_false",
+      "question": "sin A + cos A = 1 is true for every angle A.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "For A = 45° the left side is about 1.41."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An equation with trigonometric ratios that is true for all allowed angles is called a trigonometric ______.",
+      "correct_answer": [
+        "identity"
+      ],
+      "marks": 1,
+      "explanation": "Example: sin²A + cos²A = 1."
+    },
+    {
+      "type": "short_answer",
+      "question": "A is acute and cos A = 0.6. How much is sin A? Write a decimal number.",
+      "correct_answer": [
+        "0.8"
+      ],
+      "marks": 1,
+      "explanation": "sin²A = 1 − 0.36 = 0.64 and the root of 0.64 is 0.8."
+    },
+    {
+      "type": "short_answer",
+      "question": "cosec A + cot A = 5. How much is cosec A − cot A? Write a decimal number.",
+      "correct_answer": [
+        "0.2"
+      ],
+      "marks": 1,
+      "explanation": "The product of the two brackets is cosec²A − cot²A = 1, so the answer is 1/5 = 0.2."
+    }
+  ]
+}

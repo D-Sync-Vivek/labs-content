@@ -1,0 +1,30 @@
+{
+  "slug": "substitution-and-elimination-c10",
+  "title": "Substitution and elimination",
+  "description": "Solve pairs of linear equations without a graph: replace y with an expression, cancel a letter with the right multipliers and use both ideas to find two unknown speeds.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 3,
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "topicNo": 4,
+    "topic": "Algebraic methods — substitution and elimination"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Elimination Expert",
+    "description": "Can solve a pair of linear equations by substitution and by elimination and check the answer.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Replace every y box with bags and balls and keep the balance level",
+    "Multiply two equations so that one letter cancels",
+    "Measure two trips of a boat and find two unknown speeds",
+    "Solve five missions with substitution and elimination"
+  ]
+}

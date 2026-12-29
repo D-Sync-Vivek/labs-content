@@ -1,0 +1,30 @@
+{
+  "slug": "area-of-a-segment-c10",
+  "title": "Area of a segment of a circle",
+  "description": "Find the area of a segment as sector minus triangle, use it to see how full a lying tank really is and calculate the red designs on a round table cover.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 11,
+    "chapter": "Areas Related to Circles",
+    "topicNo": 3,
+    "topic": "Area of a segment of a circle"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Segment Slicer",
+    "description": "Can find the area of a segment as sector minus triangle.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Cut the triangle off a sector and measure what is left",
+    "Say how many litres are in a lying tank and test it",
+    "Find the table cover that uses the red cloth best",
+    "Solve five missions about segments"
+  ]
+}

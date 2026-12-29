@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does a gene make first of all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A protein, often an enzyme"
+        },
+        {
+          "label": "B",
+          "text": "A hormone"
+        },
+        {
+          "label": "C",
+          "text": "A long stem"
+        },
+        {
+          "label": "D",
+          "text": "A chromosome"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Gene to protein is the first step. The enzyme then does the job in the cell."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is a tt pea plant short?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has only one chromosome"
+        },
+        {
+          "label": "B",
+          "text": "It has no gene for the stem"
+        },
+        {
+          "label": "C",
+          "text": "It gets no water"
+        },
+        {
+          "label": "D",
+          "text": "Both enzymes are weak, so there is too little hormone"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both copies build the weak enzyme, so only about 2 units of hormone are made a day."
+    },
+    {
+      "type": "single_choice",
+      "question": "A dwarf plant is sprayed with gibberellin and grows tall. What do its seeds give?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tall plants, because the parent was tall"
+        },
+        {
+          "label": "B",
+          "text": "Dwarf plants, because the gene pair is still tt"
+        },
+        {
+          "label": "C",
+          "text": "No plants at all"
+        },
+        {
+          "label": "D",
+          "text": "Half tall and half dwarf"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The spray reaches the stem, not the gene. The germ cells still carry t."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the pair Tt are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The t copy is lost"
+        },
+        {
+          "label": "B",
+          "text": "The plant makes no gibberellin"
+        },
+        {
+          "label": "C",
+          "text": "One copy makes enough hormone"
+        },
+        {
+          "label": "D",
+          "text": "The plant is tall"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Tt keeps both copies, and the good one alone is enough for a tall stem."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens when germ cells are made?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each germ cell gets both copies of a gene"
+        },
+        {
+          "label": "B",
+          "text": "The number of chromosomes is halved"
+        },
+        {
+          "label": "C",
+          "text": "Each germ cell gets one chromosome of every pair"
+        },
+        {
+          "label": "D",
+          "text": "The chromosomes are counted twice"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Halving in the germ cells and adding at fertilisation keep the number steady."
+    },
+    {
+      "type": "true_false",
+      "question": "A gene works on the trait through a protein, not on its own.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Gene to protein to the job in the cell, and only then the trait."
+    },
+    {
+      "type": "true_false",
+      "question": "The changed gene t builds no enzyme at all.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It builds an enzyme too, but one that works far more slowly."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The protein that does the work in the cell and makes the hormone is called an ______.",
+      "correct_answer": [
+        "enzyme"
+      ],
+      "marks": 1,
+      "explanation": "Enzymes are the workers; the gene only carries their recipe."
+    },
+    {
+      "type": "short_answer",
+      "question": "A body cell of a pea plant has 14 chromosomes. How many does one germ cell have?",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "One chromosome out of each of the 7 pairs, so 14 divided by 2."
+    },
+    {
+      "type": "short_answer",
+      "question": "A Tt plant makes 48 germ cells. How many of them carry t?",
+      "correct_answer": [
+        "24"
+      ],
+      "marks": 1,
+      "explanation": "Half carry T and half carry t, so 48 divided by 2 is 24."
+    }
+  ]
+}

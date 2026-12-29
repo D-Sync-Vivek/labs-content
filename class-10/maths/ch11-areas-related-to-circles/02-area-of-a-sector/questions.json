@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A sector has the radius 14 cm and the angle 45°. How large is its area? (π = 22/7)",
+      "options": [
+        {
+          "label": "A",
+          "text": "11 cm²"
+        },
+        {
+          "label": "B",
+          "text": "616 cm²"
+        },
+        {
+          "label": "C",
+          "text": "77 cm²"
+        },
+        {
+          "label": "D",
+          "text": "154 cm²"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The circle is 616 cm² and 45/360 = 1/8, so the sector is 77 cm²."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which formula gives the area of a sector with angle θ in degrees?",
+      "options": [
+        {
+          "label": "A",
+          "text": "θ/360 × 2πr"
+        },
+        {
+          "label": "B",
+          "text": "360/θ × πr²"
+        },
+        {
+          "label": "C",
+          "text": "θ/360 × πr²"
+        },
+        {
+          "label": "D",
+          "text": "θ/180 × πr²"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The sector is the part θ/360 of the area πr² of the circle."
+    },
+    {
+      "type": "single_choice",
+      "question": "The radius of a sector is doubled. The angle stays the same. What happens to the area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It stays the same"
+        },
+        {
+          "label": "B",
+          "text": "It is twice as large"
+        },
+        {
+          "label": "C",
+          "text": "It is 8 times as large"
+        },
+        {
+          "label": "D",
+          "text": "It is 4 times as large"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The radius counts twice: 2 × 2 = 4."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sectors have an area of 77 cm²? (π = 22/7)",
+      "options": [
+        {
+          "label": "A",
+          "text": "r = 7 cm, angle 180°"
+        },
+        {
+          "label": "B",
+          "text": "r = 14 cm, angle 45°"
+        },
+        {
+          "label": "C",
+          "text": "r = 7 cm, angle 90°"
+        },
+        {
+          "label": "D",
+          "text": "r = 14 cm, angle 90°"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "1/2 of 154 = 77 and 1/8 of 616 = 77. The other two are 38.5 cm² and 154 cm²."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A sector has the radius r, the angle θ and the arc l. Which formulas give its area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/2 × l × r"
+        },
+        {
+          "label": "B",
+          "text": "θ/360 × 2πr"
+        },
+        {
+          "label": "C",
+          "text": "l × r"
+        },
+        {
+          "label": "D",
+          "text": "θ/360 × πr²"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The slices of the sector make a block with the height r and the width l/2."
+    },
+    {
+      "type": "true_false",
+      "question": "A 40° slice of a small pizza and a 40° slice of a large pizza have the same area.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The angle is the same, but the slice with the larger radius has more area."
+    },
+    {
+      "type": "true_false",
+      "question": "The areas of the minor sector and the major sector add up to πr².",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Together they are the whole circle."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The part of a circle between two radii and an arc is called a ______.",
+      "correct_answer": [
+        "sector"
+      ],
+      "marks": 1,
+      "explanation": "A segment lies between a chord and an arc."
+    },
+    {
+      "type": "short_answer",
+      "question": "A sector has the radius 21 cm and the area 346.5 cm². How large is its angle, in degrees? (π = 22/7)",
+      "correct_answer": [
+        "90"
+      ],
+      "marks": 1,
+      "explanation": "346.5/1386 = 1/4, and 1/4 of 360° is 90°."
+    },
+    {
+      "type": "short_answer",
+      "question": "A sector has the radius 12 cm and an arc of 15 cm. How large is its area, in square centimetres?",
+      "correct_answer": [
+        "90"
+      ],
+      "marks": 1,
+      "explanation": "1/2 × 15 × 12 = 90 cm²."
+    }
+  ]
+}

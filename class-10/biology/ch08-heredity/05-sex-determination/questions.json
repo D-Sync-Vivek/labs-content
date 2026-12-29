@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many pairs of autosomes are in a human body cell?",
+      "options": [
+        {
+          "label": "A",
+          "text": "22"
+        },
+        {
+          "label": "B",
+          "text": "46"
+        },
+        {
+          "label": "C",
+          "text": "44"
+        },
+        {
+          "label": "D",
+          "text": "23"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "23 pairs in all, and one of them is the pair of sex chromosomes."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which sex chromosome can an egg carry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X or Y"
+        },
+        {
+          "label": "B",
+          "text": "Only Y"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        },
+        {
+          "label": "D",
+          "text": "Only X"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A woman has XX, so every egg gets an X."
+    },
+    {
+      "type": "single_choice",
+      "question": "A family has four sons. What is the chance that the next child is a girl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/5"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "1/2"
+        },
+        {
+          "label": "D",
+          "text": "4/5"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Every birth is a new chance. The children before change nothing."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about a boy are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "He got his Y from the father"
+        },
+        {
+          "label": "B",
+          "text": "He got his X from the mother"
+        },
+        {
+          "label": "C",
+          "text": "He has two Y chromosomes"
+        },
+        {
+          "label": "D",
+          "text": "He got his X from the father"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "XY: the X comes with the egg and the Y comes with the sperm."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "About half of the sperm carry X"
+        },
+        {
+          "label": "B",
+          "text": "All sperm carry Y"
+        },
+        {
+          "label": "C",
+          "text": "About half of the eggs carry Y"
+        },
+        {
+          "label": "D",
+          "text": "All eggs carry X"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The mother has XX and the father has XY."
+    },
+    {
+      "type": "true_false",
+      "question": "The mother is responsible if a couple has only daughters.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "All her eggs carry X. The sperm makes the difference, by chance, and nobody is to blame."
+    },
+    {
+      "type": "true_false",
+      "question": "In some reptiles the temperature of the eggs decides whether males or females hatch.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "There the surroundings decide. The temperatures differ from species to species."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The 22 pairs of chromosomes that are the same in women and men are called ______.",
+      "correct_answer": [
+        "autosomes"
+      ],
+      "marks": 1,
+      "explanation": "The other pair, XX or XY, are the sex chromosomes."
+    },
+    {
+      "type": "short_answer",
+      "question": "A sperm cell of a human has how many chromosomes in all?",
+      "correct_answer": [
+        "23"
+      ],
+      "marks": 1,
+      "explanation": "One chromosome of each of the 23 pairs."
+    },
+    {
+      "type": "short_answer",
+      "question": "Out of 600 sperm, about how many carry a Y chromosome?",
+      "correct_answer": [
+        "300"
+      ],
+      "marks": 1,
+      "explanation": "Half of the sperm carry Y: 600 divided by 2."
+    }
+  ]
+}

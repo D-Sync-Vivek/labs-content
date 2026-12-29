@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What is an arc?",
+    "content": "Cut a bangle into two pieces. Each piece is an **arc**: a part of a circle. ⭕\n\nTo describe an arc you need two numbers:\n\n- the **radius** r of the circle\n- the **angle** θ (theta) at the centre, between the two ends of the arc\n\nThe small piece is the **minor arc**, the large piece is the **major arc**. Together they make the full circle, so their angles add up to 360°.\n\nThe length of an arc is measured **along the curve**, like a thread that you lay on it. The straight line between the two ends is the **chord**. It is always shorter than the arc."
+  },
+  {
+    "title": "A part of the circle",
+    "content": "The whole circle is **2πr** long. This is its circumference. 🧵\n\nHow much of it does the arc take? Look at the angle: a full turn is 360°.\n\n| Angle | Part of the circle | Arc for r = 10.5 cm |\n|---|---|---|\n| 360° | 1 | 66 cm |\n| 180° | 1/2 | 33 cm |\n| 90° | 1/4 | 16.5 cm |\n| 60° | 1/6 | 11 cm |\n| 30° | 1/12 | 5.5 cm |\n\n**Length of an arc = θ/360 × 2πr**\n\nIf the angle is twice as large, the arc is twice as long. The same is true for the radius."
+  },
+  {
+    "title": "Worked examples",
+    "content": "**1. r = 21 cm, θ = 60°** ✏️\n\n- whole circle: 2 × 22/7 × 21 = 132 cm\n- part: 60/360 = 1/6\n- arc: 132 ÷ 6 = **22 cm**\n\n**2. The minute hand of a clock is 14 cm long. How far does its tip move in 20 minutes?**\n\n- In 60 minutes it turns 360°, so in 20 minutes 120°\n- whole circle: 2 × 22/7 × 14 = 88 cm\n- way: 120/360 × 88 = **29.33 cm**\n\n**Tip:** find the part of the circle first and make the fraction short. Then the numbers stay small."
+  },
+  {
+    "title": "Backwards: find the angle or the radius",
+    "content": "The formula also works in the other direction. 🔄\n\n**Angle:** θ = arc ÷ (2πr) × 360°\n\nA winch has the radius 14 cm. Its rope must be pulled up by 44 cm.\n\n- one full turn: 2 × 22/7 × 14 = 88 cm\n- 44 ÷ 88 = 1/2, so half a turn: **180°**\n\n**Radius:** an arc of 90° is 11 cm long.\n\n- 90° is 1/4, so the whole circle is 4 × 11 = 44 cm\n- r = 44 ÷ (2 × 22/7) = **7 cm**\n\nWith a larger wheel you need a smaller angle for the same length of rope."
+  },
+  {
+    "title": "Why do runners start one behind the other?",
+    "content": "In a race round a bend the runners do not start on one line. 🏃‍♀️ The outer lane is a longer arc. Without a head start this would not be fair.\n\nTwo lanes are 1.4 m apart. The bend is half a circle:\n\n- inner runner: π × r\n- outer runner: π × (r + 1.4) = π × r + π × 1.4\n- difference: 22/7 × 1.4 = **4.4 m**\n\nThe radius r is no longer in the answer! On a small track and on a large track the head start is the same. Only the distance between the lanes counts."
+  },
+  {
+    "title": "Common mistakes and practice",
+    "content": "**Take care:** ⚠️\n\n- The **edge of a sector** is arc + r + r, not only the arc.\n- Is the **diameter** given? Halve it first.\n- Do not use πr². That is an area.\n\n**Try first, then check:**\n\n1. **r = 7 cm, θ = 90°. Arc?** 1/4 of 44 cm = 11 cm.\n2. **Edge of this sector?** 11 + 7 + 7 = 25 cm.\n3. **Arc 22 cm, r = 21 cm. Angle?** 22/132 = 1/6, so 60°.\n4. **r is doubled and θ is halved. The arc?** It stays the same.\n\n**In the lab:** roll a disc along a ruler, make a race in a bend fair and lift a bucket with three wheels."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Three places for a point",
+    "content": "A point P can be at three places: **inside** a circle, **on** it or **outside**. 📍\n\nMeasure the distance OP from the centre O and compare it with the radius r.\n\n| Place of P | Distance | Tangents through P |\n|---|---|---|\n| inside | OP < r | 0 |\n| on the circle | OP = r | 1 |\n| outside | OP > r | 2 |\n\nSo the number of tangents is **0, 1 or 2**. It is never 3."
+  },
+  {
+    "title": "Inside: no tangent",
+    "content": "Draw any line through a point **inside** the circle. It must go in and come out again, so it cuts the circle at **two** points. It is a **secant**. ✂️\n\nYou can also see it with distances. Let r = 5 cm and OP = 3 cm:\n\n- a line through P is never further from O than P is: at most 3 cm\n- a tangent must be exactly 5 cm away from O\n- so no line through P can be a tangent"
+  },
+  {
+    "title": "On the circle: one",
+    "content": "Let P be **on** the circle. Turn a line about P. It cuts the circle at P and at a second point. Only in **one** position does the second point disappear.\n\nThis line is the **tangent at P**. It is at right angles to the radius OP. There is only one line at right angles to OP through P, so there is exactly **one** tangent. ☝️"
+  },
+  {
+    "title": "Outside: two",
+    "content": "Let P be **outside**. Turn a line about P through a half turn: ✌️\n\n1. First it cuts the circle: secant\n2. Then it just touches: **first tangent**\n3. Then it misses the circle\n4. It touches on the other side: **second tangent**\n5. It cuts the circle again\n\nThe two points where the lines touch are the **points of contact**."
+  },
+  {
+    "title": "Walk to the circle",
+    "content": "What happens when P comes nearer? Look at a round stupa with a radius of 18 m: 🛕\n\n| From P to the centre | Angle between the tangents |\n|---|---|\n| 60 m | 34.9° |\n| 36 m | 60° |\n| 20 m | 128.3° |\n| 18 m (at the wall) | 180°: one line |\n\nThe two tangents **open up**. At the circle they become **one** straight line. One step inside, there is none.\n\n⚠️ Far away the angle gets small, but there are still **two** tangents."
+  },
+  {
+    "title": "Your plan",
+    "content": "1. Find the **radius**. Is the diameter given? Take half of it.\n2. Find OP. With coordinates and the centre (0, 0): OP = √(x² + y²)\n3. Compare OP with r\n\n**Example:** radius 5, P(4, 4). OP = √32 = 5.66. This is more than 5, so P is outside: **two** tangents.\n\n**Example:** radius 5, P(3, 4). OP = √25 = 5. P is on the circle: **one** tangent. 🎯\n\n**In the lab:** turn a line about P, take a photo of a stupa and test points on a grid."
+  }
+]

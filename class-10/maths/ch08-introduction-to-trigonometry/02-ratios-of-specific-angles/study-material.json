@@ -1,0 +1,26 @@
+[
+  {
+    "title": "45° from a square",
+    "content": "Some angles have ratios that you can find with paper and scissors. No calculator needed! ✂️\n\nCut a square with the side **a** from corner to corner. Each half is a right triangle with the angles **45°, 45° and 90°**.\n\n- both short sides: a\n- the cut (hypotenuse): cut² = a² + a² = 2a², so cut = a√2\n\nNow read the ratios:\n\n- **sin 45°** = a / (a√2) = **1/√2**\n- **cos 45°** = a / (a√2) = **1/√2**\n- **tan 45°** = a / a = **1**\n\nThe a cancels out. So the size of the paper does not matter."
+  },
+  {
+    "title": "30° and 60° from a triangle",
+    "content": "Take an equilateral triangle with the side **2a**. All its angles are 60°. Cut it from the top to the middle of the base. 📐\n\nOne half has the angles **30°, 60° and 90°** and these sides:\n\n- half of the base: a\n- the old side (hypotenuse): 2a\n- the cut: cut² = (2a)² − a² = 3a², so cut = a√3\n\n| | opposite | adjacent | sin | cos | tan |\n|---|---|---|---|---|---|\n| 60° | a√3 | a | √3/2 | 1/2 | √3 |\n| 30° | a | a√3 | 1/2 | √3/2 | 1/√3 |\n\nIt is one triangle, seen from two corners. So **sin 30° = cos 60°** and **sin 60° = cos 30°**."
+  },
+  {
+    "title": "0° and 90°",
+    "content": "What if the angle gets very small? Think of an arm that is 1 m long. 🏗️\n\n- **At 0°** the arm lies flat. Its tip has the height 0 and its shadow is 1 m long: **sin 0° = 0** and **cos 0° = 1**.\n- **At 90°** the arm stands upright. Its tip is 1 m high and the shadow is 0: **sin 90° = 1** and **cos 90° = 0**.\n\nNow tan A = sin A / cos A:\n\n- tan 0° = 0/1 = 0\n- tan 90° = 1/0. **You cannot divide by 0!** So tan 90° is **not defined**.\n\nAlso not defined: **sec 90°**, **cosec 0°** and **cot 0°**.\n\nNear 90° the value of tan A becomes very large: tan 87° is about 19, tan 89° is about 57."
+  },
+  {
+    "title": "The table of values",
+    "content": "These are the values you need again and again: 📋\n\n| A | 0° | 30° | 45° | 60° | 90° |\n|---|---|---|---|---|---|\n| sin A | 0 | 1/2 | 1/√2 | √3/2 | 1 |\n| cos A | 1 | √3/2 | 1/√2 | 1/2 | 0 |\n| tan A | 0 | 1/√3 | 1 | √3 | not defined |\n| cosec A | not defined | 2 | √2 | 2/√3 | 1 |\n| sec A | 1 | 2/√3 | √2 | 2 | not defined |\n| cot A | not defined | √3 | 1 | 1/√3 | 0 |\n\n**How to remember it**\n\n- Write 0, 1, 2, 3, 4. Divide by 4 and take the root: this is the row of sin.\n- Read the row of sin backwards: this is the row of cos.\n- tan = sin ÷ cos.\n\nFrom 0° to 90° sin A **grows** and cos A **falls**."
+  },
+  {
+    "title": "Use the values",
+    "content": "**Put in the values:** 2 tan² 45° + cos² 30° − sin² 60° 🧮\n\n- tan² 45° = 1, cos² 30° = 3/4, sin² 60° = 3/4\n- 2 × 1 + 3/4 − 3/4 = **2**\n\n**Find a side:** right angle at B, AB = 5 cm, angle C = 30°.\n\n- sin 30° = AB/AC, so 1/2 = 5/AC and **AC = 10 cm**\n- tan 30° = AB/BC, so 1/√3 = 5/BC and **BC = 5√3 cm**\n\n**Find angles:** sin (A − B) = 1/2 and cos (A + B) = 1/2, with acute angles.\n\n- A − B = 30° and A + B = 60°\n- add both: 2A = 90°, so **A = 45°** and **B = 15°**"
+  },
+  {
+    "title": "A common mistake",
+    "content": "Is sin (A + B) equal to sin A + sin B? Test it with one example. 🚫\n\n- sin 30° + sin 30° = 1/2 + 1/2 = **1**\n- sin (30° + 30°) = sin 60° = √3/2 = **0.87**\n\nThey are different! So first add the angles, then take the sine.\n\n**Practise:**\n\n1. **sin 60° cos 30° + sin 30° cos 60°?** 3/4 + 1/4 = 1.\n2. **tan θ = √3, θ acute?** θ = 60°.\n3. **2 sin A = 1, A acute?** sin A = 1/2, so A = 30°.\n4. **cot 90°?** 0/1 = 0. This one is defined.\n\n**In the lab:** cut paper to find the exact values, swing the arm up to 90° and stack two set squares to compare the ratios."
+  }
+]

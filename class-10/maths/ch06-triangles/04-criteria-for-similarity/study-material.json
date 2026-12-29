@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Do we need all six facts?",
+    "content": "Two triangles are similar if all three pairs of angles are equal **and** all three pairs of sides have the same ratio. That is a lot to check! 📐\n\nA **criterion** is a short test. If it is true, everything else is true as well.\n\n| Criterion | What you check | Facts |\n|---|---|---|\n| **AAA** (or AA) | equal angles | 2 are enough |\n| **SSS** | equal ratios of sides | 3 |\n| **SAS** | equal ratios and the angle between | 2 + 1 |"
+  },
+  {
+    "title": "AAA and AA",
+    "content": "**If the angles of two triangles are equal, the triangles are similar.**\n\nYou only need **two** pairs of equal angles, because the angles of a triangle add up to 180°.\n\n**Example:** triangle ABC has 45° and 80°. Triangle DEF has 80° and 55°.\nThird angle of ABC: 180° − 45° − 80° = **55°**\nThird angle of DEF: 180° − 80° − 55° = **45°**\nBoth have 45°, 55° and 80°. They are similar ✅\n\n**One** equal angle is not enough. A narrow and a wide triangle can both have an angle of 50°."
+  },
+  {
+    "title": "SSS",
+    "content": "**If the three pairs of sides have the same ratio, the triangles are similar.** Then the angles are equal too.\n\n**Example:** ABC has 3, 5 and 6 cm. DEF has 12, 20 and 24 cm.\n12 ÷ 3 = 4, 20 ÷ 5 = 4, 24 ÷ 6 = 4 ✅\n\nTip: put the sides in order, from short to long. Then compare short with short and long with long.\n\nIf one ratio is different, the triangles are **not** similar: 3, 5, 6 and 12, 20, 25 do not match."
+  },
+  {
+    "title": "SAS and the trap",
+    "content": "**If two pairs of sides have the same ratio and the angles between these sides are equal, the triangles are similar.**\n\n**Example:** AB = 4, AC = 6 and DE = 6, DF = 9. Angle A = angle D.\n6 ÷ 4 = 1.5 and 9 ÷ 6 = 1.5. Angle A lies between AB and AC ✅\n\n⚠️ **The trap:** the equal angle must be **between** the two sides. If it is at another corner, two different triangles can be possible. One is similar, the other is not. So you have no proof."
+  },
+  {
+    "title": "Write the order",
+    "content": "△ABC ~ △DEF tells you the partners: A–D, B–E, C–F.\n\n**Example:** AB = 4, BC = 5, CA = 7 and DE = 14, EF = 8, FD = 10.\nRatio 2: AB–EF, BC–FD, CA–DE.\nA is on AB and CA. Its partner is on EF and DE: that is **E**.\nB is on AB and BC. Its partner is on EF and FD: that is **F**.\nC belongs to **D**.\nSo you write **△ABC ~ △EFD**."
+  },
+  {
+    "title": "Measure across a pond",
+    "content": "How wide is a pond? Nobody has to swim 🏞️\n\n1. Put pegs at A and B on the two sides, and a peg O on dry land.\n2. Make the line AO longer to C and the line BO longer to D. For example, OC = OA ÷ 4 and OD = OB ÷ 4.\n3. The angles at O are equal, because two straight lines cross there.\n4. Two equal ratios and the angle between: △OAB ~ △OCD by **SAS**.\n\nIf CD = 13 m, then AB = 4 × 13 m = **52 m**.\n\n**In the lab:** build a triangle from two angles, find the trap with the angle at the wrong corner and measure a pond with ropes."
+  }
+]
