@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A block with slanting sides",
+    "content": "A glass slab has **parallel** sides. So a ray leaves it parallel to the way it came in. A **prism** is different! 🔺\n\nA triangular prism has two triangular ends and three rectangular sides. Two of these sides are inclined to each other. The angle between them is the **angle of the prism, A**.\n\n| | Glass slab | Glass prism |\n|---|---|---|\n| Two surfaces for the ray | parallel | inclined |\n| Second bend | takes the first one back | adds to the first one |\n| Last ray | parallel to the first ray | turned by the angle D |"
+  },
+  {
+    "title": "Two bends in the same direction",
+    "content": "Follow one ray through a prism in air. 🔦\n\n1. **Air → glass:** the ray becomes slower. It bends **towards the normal**.\n2. **Glass → air:** the ray becomes faster. It bends **away from the normal**.\n\nThe two normals point in different directions. That is why both bends turn the ray the same way: **towards the base**, the thick side of the prism.\n\n- **i** = angle of incidence, outside at the first side\n- **r** = angle of refraction, inside at the first side\n- **e** = angle of emergence, outside at the second side\n\nAll of them are measured from the **normal**, never from the glass surface. ⚠️"
+  },
+  {
+    "title": "The angle of deviation",
+    "content": "Make the first ray longer, straight on. Make the last ray longer, backwards. The angle between the two lines is the **angle of deviation, D**.\n\nThere is a simple rule for it:\n\n**A + D = i + e**\n\n**Example:** A = 60°, i = 50°, e = 49°.\n\nD = i + e − A = 50° + 49° − 60° = **39°** ✅\n\nYou can check this rule with pins, a ruler and a protractor. The rule is true for every prism, as long as the ray gets through."
+  },
+  {
+    "title": "Four pins and one eye",
+    "content": "This is the textbook experiment. 📌\n\n1. Fix white paper on a drawing board and draw around the prism.\n2. Draw a slanting line to one side. Put pins **P** and **Q** on it.\n3. Look through the other side. You see P and Q through the glass.\n4. Put pins **R** and **S** so that all four seem to stand in **one straight line**.\n5. Take the prism away. Join the lines and measure i, r, e and D.\n\n**Tip:** look at the feet of the pins, not at their heads. A pin may lean a little!\n\n**Why does it work?** Light from P and Q travels along the emergent ray into your eye. If R and S hide them, R and S stand on the same ray."
+  },
+  {
+    "title": "What changes D?",
+    "content": "Glass has n = 1.52 here, and i = 50°.\n\n| Prism | e | D |\n|---|---|---|\n| Glass, A = 60° | 48.9° | 38.9° |\n| Glass, A = 45° | 22.7° | 27.7° |\n| Water, A = 60° | 34.0° | 24.0° |\n\n- **Larger A** → larger D\n- **Larger refractive index n** → larger D\n- **Angle i:** D first falls, then it rises again. There is a **smallest deviation**. 📉\n\nAt the smallest deviation the way is symmetrical: **i = e**. In a prism with two equal sides, the ray inside is then parallel to the base.\n\n**Example:** A = 60° and the smallest D is 40°. Then 2 × i = 60° + 40°, so i = **50°**."
+  },
+  {
+    "title": "When no light comes out",
+    "content": "Inside the glass the ray can hit the second side at a large angle. If this angle is larger than the **critical angle**, no light gets out there. All of it is reflected: **total internal reflection**. 🪞\n\n| Material | n | Critical angle |\n|---|---|---|\n| Water | 1.33 | 48.8° |\n| Glass | 1.52 | 41.1° |\n| Diamond | 2.42 | 24.4° |\n\nGlass prisms work as mirrors in this way in periscopes and binoculars. In a cut diamond the light is reflected many times, so the stone sparkles. 💎\n\nWhite light does one more thing in a prism: it splits into colours. That is the next topic. 🌈\n\n**In the lab:** line up four pins, trap a laser beam inside a prism, and hunt for the smallest deviation."
+  }
+]

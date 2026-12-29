@@ -1,0 +1,30 @@
+{
+  "slug": "biological-magnification-c10",
+  "title": "Biological magnification",
+  "description": "See why a poison that stays in the body gets stronger at each step of a food chain, find out how long a lake needs to recover after spraying and plan fish meals with little mercury.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 13,
+    "chapter": "Our Environment",
+    "topicNo": 4,
+    "topic": "Biological magnification"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Poison Detective",
+    "description": "Can explain why a poison gets stronger up the food chain.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Follow a poison through a food chain",
+    "Stop the spraying of a lake and wait until the herons are safe",
+    "Plan fish meals that keep the mercury in the body low",
+    "Solve five problems about biological magnification"
+  ]
+}

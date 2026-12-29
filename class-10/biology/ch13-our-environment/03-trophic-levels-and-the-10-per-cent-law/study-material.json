@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Floors of a food house",
+    "content": "Every step of a food chain is a **trophic level**. Think of a house with floors. 🏠\n\n| Level | Who | Example |\n|---|---|---|\n| 1 | producers | grass |\n| 2 | primary consumers | grasshopper |\n| 3 | secondary consumers | frog |\n| 4 | tertiary consumers | snake |\n\nThe Sun gives the energy for the whole house. It enters on floor 1 only."
+  },
+  {
+    "title": "Plants catch only 1 per cent",
+    "content": "Much sunlight falls on a leaf. ☀️ But green plants turn only about **1 %** of it into food energy.\n\n**Example:** 1 000 000 J of sunlight fall on grass.\n1 % of 1 000 000 J = **10 000 J** in the grass.\n\nThis small part feeds nearly all life on land!"
+  },
+  {
+    "title": "The 10 per cent law",
+    "content": "A goat eats grass. Where does the energy go? 🐐\n\n- It walks, breathes and keeps warm: energy becomes **heat**\n- Some food is not digested\n- Only about **10 %** is stored in its body\n\nOnly this 10 % is there for the next level. This is the **10 per cent law**.\n\n10 000 J in grass → 1 000 J in the grasshopper → 100 J in the frog → **10 J in the snake**"
+  },
+  {
+    "title": "Why chains are short",
+    "content": "After 4 or 5 levels almost no energy is left. So a sixth level cannot live.\n\nThis also explains the numbers in nature: **many** grass plants, fewer deer, very few tigers. 🐅 A tiger needs a large forest.\n\nIf we draw the energy of each level as a box, we get a **pyramid**. It always stands on its wide side, because each level has less energy than the one below."
+  },
+  {
+    "title": "Grain or meat?",
+    "content": "One hectare of wheat gives about 3 500 kg of grain. This is enough energy for about **13 people** for one year. 🌾\n\nIf goats eat all this grain and people eat only the goats, it is enough for about **1 person**.\n\n⚠️ This is only about energy. Goats, cows and sheep also eat grass on dry hills, where no grain grows. People cannot eat grass."
+  },
+  {
+    "title": "Practise",
+    "content": "**Problem 1:** Plants have 5 000 J. How much gets to the third level?\nLevel 2: 5 000 J ÷ 10 = 500 J\nLevel 3: 500 J ÷ 10 = **50 J** ✅\n\n**Problem 2:** A hawk on level 4 gets 3 J. How much did the plants have?\nGo down 3 levels: 3 J × 10 × 10 × 10 = **3 000 J** ✅\n\n**Tip:** count the **steps** between the levels, not the levels.\n\n**In the lab:** build a pyramid of energy, feed a village of 40 people and find out how many levels a piece of land can carry."
+  }
+]

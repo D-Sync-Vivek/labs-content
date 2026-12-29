@@ -1,0 +1,30 @@
+{
+  "slug": "similarity-of-triangles-c10",
+  "title": "Similarity of triangles",
+  "description": "Test when two triangles have equal ratios of sides, find matching corners of a turned triangle and calculate heights from shadows.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 6,
+    "chapter": "Triangles",
+    "topicNo": 2,
+    "topic": "Similarity of triangles"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Shadow Surveyor",
+    "description": "Can find matching parts of similar triangles and use them to measure heights.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare the angles and the ratios of two triangles",
+    "Find the matching corners of a turned triangle",
+    "Calculate a height from two shadows",
+    "Solve five problems about similar triangles"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "accumulation-of-variation-during-reproduction-c10",
+  "title": "Accumulation of variation during reproduction",
+  "description": "Watch small copying errors add up in a line of bacteria, count how much wider the children of two parents are, and find out which bacteria of a pond live through a heat wave.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 8,
+    "chapter": "Heredity",
+    "topicNo": 1,
+    "topic": "Accumulation of variation during reproduction"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Variation Tracker",
+    "description": "Knows where variation comes from and why a group needs it.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Divide a cell for six generations and count the variants",
+    "Compare the children of one parent and of two parents",
+    "Heat a pond and see which bacteria survive",
+    "Solve five problems about variation"
+  ]
+}

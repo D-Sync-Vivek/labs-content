@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is biological magnification?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Energy gets more at each trophic level"
+        },
+        {
+          "label": "B",
+          "text": "Plants grow faster with pesticides"
+        },
+        {
+          "label": "C",
+          "text": "Animals get larger at each trophic level"
+        },
+        {
+          "label": "D",
+          "text": "A poison gets stronger at each trophic level"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The amount of the poison in 1 kg of body grows from level to level."
+    },
+    {
+      "type": "single_choice",
+      "question": "Grass → goat → human. The grass was sprayed with DDT. Which one has the most DDT in 1 kg?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Grass"
+        },
+        {
+          "label": "B",
+          "text": "Goat"
+        },
+        {
+          "label": "C",
+          "text": "All have the same"
+        },
+        {
+          "label": "D",
+          "text": "Human"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The human is at the top of this food chain."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does DDT stay in the body of an animal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The body cannot break it down"
+        },
+        {
+          "label": "B",
+          "text": "It turns into bone"
+        },
+        {
+          "label": "C",
+          "text": "It gives energy"
+        },
+        {
+          "label": "D",
+          "text": "The body needs it as food"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "DDT is non-biodegradable and is stored in the body fat."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these can climb up a food chain and get stronger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mercury"
+        },
+        {
+          "label": "B",
+          "text": "Starch"
+        },
+        {
+          "label": "C",
+          "text": "DDT"
+        },
+        {
+          "label": "D",
+          "text": "Sugar"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Sugar and starch are used up. DDT and mercury stay in the body."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps to keep pesticides out of our food?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Letting frogs and birds eat the insects"
+        },
+        {
+          "label": "B",
+          "text": "Spraying less"
+        },
+        {
+          "label": "C",
+          "text": "Killing all the frogs"
+        },
+        {
+          "label": "D",
+          "text": "Spraying more often"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Natural enemies of insects make it possible to spray less."
+    },
+    {
+      "type": "true_false",
+      "question": "Washing removes all the pesticides from fruit and vegetables.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Some of the pesticide is inside the plant. Washing removes only a part."
+    },
+    {
+      "type": "true_false",
+      "question": "DDT made the egg shells of some birds thin.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Many of these eggs broke before the young birds hatched."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Substances that are not broken down in nature are called non-______.",
+      "correct_answer": [
+        "biodegradable"
+      ],
+      "marks": 1,
+      "explanation": "DDT and many plastics are examples."
+    },
+    {
+      "type": "short_answer",
+      "question": "A poison gets 10 times stronger at each step. Algae have 3 mg in 1 kg. Algae → water fleas → fish. How many mg are in 1 kg of fish?",
+      "correct_answer": [
+        "300"
+      ],
+      "marks": 1,
+      "explanation": "Two steps: 3 × 10 × 10 = 300 mg."
+    },
+    {
+      "type": "short_answer",
+      "question": "Large fish have 2 ppm of DDT. Birds have 25 ppm. How many times more is this?",
+      "correct_answer": [
+        "12.5"
+      ],
+      "marks": 1,
+      "explanation": "25 ÷ 2 = 12.5."
+    }
+  ]
+}

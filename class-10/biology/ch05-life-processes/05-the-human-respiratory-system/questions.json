@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does the diaphragm do when you breathe in?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It moves down and becomes flat"
+        },
+        {
+          "label": "B",
+          "text": "It blows air into the lungs"
+        },
+        {
+          "label": "C",
+          "text": "It moves up"
+        },
+        {
+          "label": "D",
+          "text": "It stays still"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The chest gets larger and air flows in."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where do oxygen and carbon dioxide change places?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the diaphragm"
+        },
+        {
+          "label": "B",
+          "text": "In the alveoli"
+        },
+        {
+          "label": "C",
+          "text": "In the nose"
+        },
+        {
+          "label": "D",
+          "text": "In the windpipe"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Alveoli have very thin walls and many blood vessels."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does the windpipe stay open?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rings of cartilage hold it"
+        },
+        {
+          "label": "B",
+          "text": "It is made of bone"
+        },
+        {
+          "label": "C",
+          "text": "The ribs hold it"
+        },
+        {
+          "label": "D",
+          "text": "It is always full of mucus"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The rings keep it open even with little air in it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens when the space in the chest gets larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air flows in"
+        },
+        {
+          "label": "B",
+          "text": "Air flows out"
+        },
+        {
+          "label": "C",
+          "text": "The pressure in the lungs falls"
+        },
+        {
+          "label": "D",
+          "text": "The pressure in the lungs rises"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Air flows from high to low pressure."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about alveoli are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Together they have a very large surface"
+        },
+        {
+          "label": "B",
+          "text": "There are only two of them"
+        },
+        {
+          "label": "C",
+          "text": "Many blood vessels lie around them"
+        },
+        {
+          "label": "D",
+          "text": "They have thick walls"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "About 300 million alveoli make about 80 square metres."
+    },
+    {
+      "type": "true_false",
+      "question": "The air we breathe out has more carbon dioxide than oxygen.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has about 16 % oxygen and 4 % carbon dioxide."
+    },
+    {
+      "type": "true_false",
+      "question": "Some air always stays in the lungs after we breathe out.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "So there is enough time to exchange the gases."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The red substance that carries oxygen in the blood is called ______.",
+      "correct_answer": [
+        "haemoglobin"
+      ],
+      "marks": 1,
+      "explanation": "It is inside the red blood cells."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ravi takes 20 breaths in one minute, 0.5 L each. How many litres of air is this?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "20 × 0.5 = 10."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which part of the body does the rubber sheet stand for in the bell-jar model?",
+      "correct_answer": [
+        "diaphragm"
+      ],
+      "marks": 1,
+      "explanation": "The balloons stand for the lungs and the glass bell for the chest."
+    }
+  ]
+}

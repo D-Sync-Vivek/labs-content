@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two questions about two numbers",
+    "content": "You have two ropes, 24 m and 36 m. ✂️ You want equal pieces, as long as possible, with no rest. This asks for the **HCF**, the highest common factor: **12 m**.\n\nTwo bells ring every 6 and every 8 minutes. 🔔 When do they ring together again? This asks for the **LCM**, the lowest common multiple: **24 minutes**.\n\n- **HCF:** the largest number that divides both\n- **LCM:** the smallest number that both divide"
+  },
+  {
+    "title": "HCF with prime factors",
+    "content": "Write both numbers as products of primes. Then take the **smallest power** of each **common** prime.\n\n**Example: 24 and 36**\n\n24 = 2³ × 3\n36 = 2² × 3²\n\n- Common primes: 2 and 3\n- Smallest powers: 2² and 3¹\n- HCF = 2² × 3 = **12**\n\nNo common prime? Then the HCF is **1**. Example: 28 = 2² × 7 and 45 = 3² × 5."
+  },
+  {
+    "title": "LCM with prime factors",
+    "content": "Take the **greatest power** of **every** prime that appears.\n\n**Example: 6 and 20**\n\n6 = 2 × 3\n20 = 2² × 5\n\n- All primes: 2, 3 and 5\n- Greatest powers: 2², 3 and 5\n- LCM = 2² × 3 × 5 = **60**\n\n| Numbers | Primes | HCF | LCM |\n|---|---|---|---|\n| 6, 20 | 2 × 3, 2² × 5 | 2 | 60 |\n| 6, 8 | 2 × 3, 2³ | 2 | 24 |\n| 5, 7 | 5, 7 | 1 | 35 |"
+  },
+  {
+    "title": "HCF × LCM",
+    "content": "For **two** numbers a and b: 🤝\n\n**HCF × LCM = a × b**\n\nWhy? The common primes are counted twice in a × b. The LCM takes them once, and the HCF takes them once more.\n\n**Example:** the HCF of 306 and 657 is 9. Then LCM = 306 × 657 ÷ 9 = 201042 ÷ 9 = **22338**.\n\n**Check with 12 and 30:** HCF 6, LCM 60. 6 × 60 = 360 and 12 × 30 = 360 ✅"
+  },
+  {
+    "title": "Careful with three numbers",
+    "content": "Take 6, 72 and 120. ⚠️\n\n6 = 2 × 3\n72 = 2³ × 3²\n120 = 2³ × 3 × 5\n\n- HCF = 2 × 3 = **6** (primes common to **all three**)\n- LCM = 2³ × 3² × 5 = **360**\n\nNow 6 × 360 = 2160, but 6 × 72 × 120 = 51840. **Not equal!** The rule HCF × LCM = product holds for two numbers, not for three in general."
+  },
+  {
+    "title": "Which one do I need?",
+    "content": "| Story | You need |\n|---|---|\n| cut into the longest equal pieces | HCF |\n| largest square tile for a floor | HCF |\n| equal rows, as many as possible in a row | HCF |\n| bells, buses or runners meet again | LCM |\n\n**Example:** Sonia needs 18 minutes for a round, Ravi 12 minutes. They meet at the start after LCM(18, 12) = **36 minutes**. 🏃\n\n**Tip:** the HCF is never larger than the smaller number. The LCM is never smaller than the larger number.\n\n**In the lab:** cut ropes without waste, let two temple bells ring and sort prime blocks into rings."
+  }
+]

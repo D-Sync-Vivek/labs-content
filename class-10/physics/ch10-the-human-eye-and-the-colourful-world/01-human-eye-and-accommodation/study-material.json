@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A living camera",
+    "content": "Your eye works like a small camera. 📷 A **convex lens** makes a **real, upside-down picture** on a screen at the back, the **retina**. Your brain turns the picture the right way up.\n\nThe eyeball is about **2.3 cm** wide.\n\n| Part | What it does |\n|---|---|\n| Cornea | clear front window, bends the light most |\n| Iris | coloured ring, changes the pupil |\n| Pupil | hole that lets the light in |\n| Eye lens | makes the fine focus |\n| Ciliary muscles | change the shape of the lens |\n| Retina | screen with cells that feel light |\n| Optic nerve | carries signals to the brain |"
+  },
+  {
+    "title": "The pupil: a door for light",
+    "content": "Look into a mirror. The black circle is your pupil. It is a **hole**, not a black spot. 👁️\n\n- Bright light → the **iris** makes the pupil **small**\n- Weak light → the iris makes the pupil **wide**\n\n**How much light gets in?** It depends on the **area** of the pupil, so on width × width.\n\n**Example:** the pupil opens from 2 mm to 6 mm. 6/2 = 3 and 3 × 3 = 9, so **9 times as much light** gets in.\n\n🎬 In a dark cinema you see almost nothing at first. The pupil opens within seconds, but the retina needs many minutes to get used to the dark."
+  },
+  {
+    "title": "Accommodation",
+    "content": "The retina cannot move forwards or backwards. So for near and far things the **lens** must change.\n\n| Looking at | Ciliary muscles | Eye lens | Focal length |\n|---|---|---|---|\n| far things | relaxed | thin | long |\n| near things | contracted | thick | short |\n\n**Power of accommodation** = the ability of the eye lens to adjust its focal length.\n\n📖 After long reading your eyes feel tired: the ciliary muscles have worked all the time. Look out of the window and they can rest."
+  },
+  {
+    "title": "Near point and far point",
+    "content": "Hold a page very near to your nose. The letters are blurred. The muscles cannot make the lens thick enough.\n\n- **Near point** (least distance of distinct vision): the nearest place where you see clearly without strain. For a young adult with normal sight: about **25 cm**.\n- **Far point**: the farthest place of clear sight. For a normal eye: **infinity**.\n\nSo a normal eye sees clearly from 25 cm to infinity. 🌌 With full effort many young people can focus even nearer than 25 cm.\n\nWith age the lens gets stiff and the near point moves away. That is why many grandparents need **reading glasses**. 👓"
+  },
+  {
+    "title": "A little calculation",
+    "content": "The eye bends light like a lens with f = 2.3 cm when it looks far away.\n\nP = 1 / 0.023 m = **43.5 D**\n\nFor a book at distance u, the eye needs an extra power of **1/u** (u in metres):\n\n- u = 1 m → 1 D extra\n- u = 25 cm = 0.25 m → **4 D extra**\n- u = 10 cm = 0.1 m → 10 D extra\n\n**Backwards:** an eye can add 5 D at most. Then u = 1/5 m = 0.2 m = **20 cm**. That is its near point."
+  },
+  {
+    "title": "Care and gift",
+    "content": "🌞 **Never look straight at the Sun.** Its light can burn the retina, and you do not even feel it.\n\n**Cataract:** in old age the eye lens can become milky. Then a person sees less and less. A small operation can bring the sight back.\n\n🤝 **Eye donation:** after death a clear cornea can help a blind person to see again.\n\n**Remember**\n\n1. Iris → amount of light\n2. Ciliary muscles → shape of the lens\n3. Retina → place of the picture\n\n**In the lab:** be the iris, be the ciliary muscles, and measure the near point of four people."
+  }
+]

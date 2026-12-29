@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What is electric power?",
+    "content": "A kettle boils water fast. A small lamp needs little. The difference is the **power**. ⚡\n\n**Power = energy ÷ time.** It tells how much electrical energy is used in **one second**.\n\n**P = V × I**\n\nThe unit is the **watt (W)**: 1 W = 1 V × 1 A = 1 joule in every second. 1000 W = 1 kilowatt (kW).\n\n**Example:** 12 V and 2 A give P = 12 × 2 = **24 W**."
+  },
+  {
+    "title": "Three formulas, one power",
+    "content": "With Ohm’s law V = I R we get two more forms:\n\n| You know | Use |\n|---|---|\n| V and I | P = V I |\n| I and R | P = I² R |\n| V and R | P = V² ÷ R |\n\n**Watch out!** 👀 With the same resistance, double voltage also gives double current. So the power is **4 times as much**.\n\n**Example:** A lamp for 220 V and 100 W is used at 110 V.\n\n1. R = V² ÷ P = 220² ÷ 100 = 484 Ω\n2. P = 110² ÷ 484 = **25 W**, only one quarter"
+  },
+  {
+    "title": "Read the label",
+    "content": "A label says **220 V, 1100 W**. What does it tell us? 🏷️\n\n- Use it at 220 V. Only then it takes 1100 W.\n- Current: I = P ÷ V = 1100 ÷ 220 = **5 A**\n- Resistance: R = V ÷ I = 220 ÷ 5 = **44 Ω**\n\nThe current helps you to choose the fuse and the wire.\n\n⚠️ Never open a device and never experiment with the 220 V supply. It can kill."
+  },
+  {
+    "title": "Energy and the bill",
+    "content": "You pay for **energy**: **E = P × t** 💰\n\nWith P in kilowatt and t in hours, the unit is the **kilowatt-hour (kWh)**, also called one **unit**.\n\n1 kWh = 1000 W × 3600 s = 3 600 000 J = **3.6 × 10⁶ J**\n\n| Device (typical) | Per day | Energy per day |\n|---|---|---|\n| Kettle 1500 W | half an hour | 0.75 kWh |\n| Fan 75 W | 12 h | 0.9 kWh |\n| Old bulb 60 W | 6 h | 0.36 kWh |\n| LED 9 W | 6 h | 0.054 kWh |\n\nThe fan uses more than the kettle! A 9 W LED gives about the same light as an old 60 W bulb.\n\n**Example:** 0.9 kWh × 30 days = 27 units. With an invented price of ₹6 per unit: 27 × 6 = **₹162**."
+  },
+  {
+    "title": "Two lamps together",
+    "content": "Two lamps for 12 V: A has 5 W, B has 21 W. First find R = V² ÷ P. 💡\n\nA: 144 ÷ 5 = **28.8 Ω**, B: 144 ÷ 21 = **6.9 Ω**\n\n- **Parallel:** same voltage, P = V² ÷ R. The smaller R takes more power: **B is brighter**.\n- **Series:** same current, P = I² R. The larger R takes more power: **A is brighter!**\n\nAt home all devices are in parallel. So each one gets the full 220 V and works as its label says."
+  },
+  {
+    "title": "Practise",
+    "content": "**1.** A fridge of 400 W runs 8 hours a day. How many units in 30 days?\n\n0.4 kW × 8 h × 30 = **96 units**\n\n**2.** A coil of 20 Ω carries 3 A. Power?\n\nP = I² R = 9 × 20 = **180 W**\n\n**3.** Two equal lamps are joined in series. Each gets half the voltage, so each takes only **one quarter** of the power on its label.\n\n**In the lab:** measure watts at different voltages, let a day pass at the energy meter, and find the brighter one of two lamps."
+  }
+]

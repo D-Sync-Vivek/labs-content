@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Numbers are built from primes",
+    "content": "A **prime number** has exactly two factors: 1 and itself. 2, 3, 5, 7, 11, 13 … 🧱\n\nA **composite number** has more factors. You can always split it, until only primes are left:\n\n60 = 4 × 15 = 2 × 2 × 3 × 5\n\nSo primes are the building blocks of all numbers greater than 1. The number **1** is neither prime nor composite."
+  },
+  {
+    "title": "The big theorem",
+    "content": "**Fundamental Theorem of Arithmetic:** every composite number can be written as a product of primes, and this product is **unique**, apart from the order of the primes. 🏆\n\n| First split of 60 | Go on | Prime blocks |\n|---|---|---|\n| 4 × 15 | 2 × 2 × 3 × 5 | 2, 2, 3, 5 |\n| 6 × 10 | 2 × 3 × 2 × 5 | 2, 2, 3, 5 |\n| 5 × 12 | 5 × 2 × 2 × 3 | 2, 2, 3, 5 |\n\nDifferent ways, the same blocks!"
+  },
+  {
+    "title": "How to find the primes",
+    "content": "Divide by the smallest prime as long as you can. Then take the next prime. ✂️\n\n**Example: 360**\n\n1. 360 ÷ 2 = 180\n2. 180 ÷ 2 = 90\n3. 90 ÷ 2 = 45\n4. 45 ÷ 3 = 15\n5. 15 ÷ 3 = 5, and 5 is prime\n\n360 = 2 × 2 × 2 × 3 × 3 × 5 = **2³ × 3² × 5**\n\nWe write the primes from small to large and use powers for equal primes."
+  },
+  {
+    "title": "Can 6ⁿ end in 0?",
+    "content": "A number ends in 0 when 10 is a factor. And 10 = **2 × 5**. So it needs a 2 **and** a 5. 🔍\n\n6ⁿ = (2 × 3)ⁿ = 2ⁿ × 3ⁿ\n\nThere is no 5. The prime factorisation is unique, so a 5 cannot hide anywhere. **6ⁿ never ends in 0**, for any natural number n.\n\n| Power | Primes | Ends in 0? |\n|---|---|---|\n| 4ⁿ | only 2 | never |\n| 15ⁿ | 3 and 5 | never |\n| 20ⁿ | 2 and 5 | always |"
+  },
+  {
+    "title": "Composite without a long calculation",
+    "content": "Is 7 × 11 × 13 + 13 prime? You do not have to multiply everything. 💡\n\nBoth parts have the factor 13:\n\n7 × 11 × 13 + 13 = 13 × (77 + 1) = **13 × 78**\n\nIt has factors other than 1 and itself, so it is **composite**.\n\nIn the same way: 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 = 5 × (1008 + 1) = 5 × 1009."
+  },
+  {
+    "title": "Practise",
+    "content": "Try these, then check. ✏️\n\n- **140** = 2² × 5 × 7\n- **156** = 2² × 3 × 13\n- **3825** = 3² × 5² × 17\n- **Which number is 2⁴ × 3?** 16 × 3 = 48\n\n**A trap:** 2 × 3 × 15 is not a prime factorisation of 90, because 15 is not prime. Go on: 90 = 2 × 3² × 5.\n\n**In the lab:** split numbers with a factor tree, build a wall of numbers from prime blocks and hunt for powers that end in 0."
+  }
+]

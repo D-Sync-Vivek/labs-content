@@ -1,0 +1,30 @@
+{
+  "slug": "scattering-of-light-c10",
+  "title": "Scattering of light",
+  "description": "Send light through salt water, soap and milk, change the size of tiny particles in a tank, and move the Sun from noon to the horizon to see why it turns red.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "The Human Eye and the Colourful World",
+    "topicNo": 6,
+    "topic": "Scattering of light — Tyndall effect, blue sky, reddish sun at sunrise"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sky Painter",
+    "description": "Knows why the sky is blue and the evening Sun is red.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the liquid that shows a beam of light",
+    "Change the particle size and watch the colour",
+    "Move the Sun and explain the colour of the sky",
+    "Solve five problems about scattered light"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Up or down?",
+    "content": "You look at a bird. 🐦 Then you look at a cat below your balcony. 🐈 Your head turns up, then down.\n\n- **Line of sight:** the line from your eye to the object\n- **Horizontal line:** straight ahead from your eye\n- **Angle of elevation:** the object is **above** the horizontal line\n- **Angle of depression:** the object is **below** the horizontal line\n\nBoth angles are measured from the **horizontal line**, never from the wall.\n\nThe same drone can be both: from floor 1 you look up, from floor 7 you look down."
+  },
+  {
+    "title": "Two people, one angle",
+    "content": "You look down from a lighthouse to a ship. The sailor looks up to you. 🚢\n\nBoth use the **same line of sight**. Their horizontal lines are **parallel**. So the two angles are **alternate angles**:\n\n**angle of depression = angle of elevation**\n\nThis is very useful. You can put the angle of depression from the top into the triangle at the bottom."
+  },
+  {
+    "title": "How far is the ship?",
+    "content": "The lamp is 75 m above the sea. You see a ship at a depression of 30°.\n\n1. The elevation at the ship is also 30°\n2. tan 30° = 75 / distance\n3. distance = 75 / 0.577 = **130 m**\n\n| Depression | Distance from 75 m |\n|---|---|\n| 60° | 43 m |\n| 45° | 75 m |\n| 30° | 130 m |\n| 15° | 280 m |\n\nSmall angle, far ship. Large angle, near ship. 🔭"
+  },
+  {
+    "title": "Sun and shadow",
+    "content": "The **elevation of the Sun** is the angle at the tip of a shadow. ☀️\n\ntan (elevation) = height / shadow\n\n- Low Sun, 30°: a 4 m pole has a shadow of 6.9 m\n- 45°: shadow and height are **equal**, 4 m\n- High Sun, 60°: the shadow is only 2.3 m\n\n**Measure a temple:** at the same moment the ratio is the same for everything. The shadow of the 4 m pole is 5 m, the shadow of the temple is 18.75 m. Ratio: 18.75 / 5 = 3.75. Height: 4 × 3.75 = **15 m**."
+  },
+  {
+    "title": "Two angles in one picture",
+    "content": "From a roof, 7 m high, you see a cable tower. 🗼 Its **foot** has a depression of 45°, its **top** an elevation of 60°.\n\n- Foot: tan 45° = 7 / d, so d = 7 m\n- Top: 7 × tan 60° = 12.1 m above your eye\n- Tower: 7 + 12.1 = **19.1 m**\n\nDraw the horizontal line through the eye first. It cuts the tower into two parts. Each part has its own triangle."
+  },
+  {
+    "title": "Practise",
+    "content": "A car drives to a tower. 🚗 From the top its depression is 30°, and 6 s later it is 60°. When does it reach the foot?\n\n- First distance: h / tan 30° = 1.73 h\n- Second distance: h / tan 60° = 0.58 h\n- Driven in 6 s: 1.15 h, that is **twice** the rest\n- So it needs **3 s** more\n\n⚠️ Typical mistake: people mark the depression between the line of sight and the **tower**. Always start at the horizontal line!\n\n**In the lab:** follow a drone from a balcony, find the distance of three ships and let the Sun measure a temple."
+  }
+]

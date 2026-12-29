@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two kinds of lenses",
+    "content": "A lens is a clear piece of glass or plastic with at least one curved side. 🔍\n\n| | Convex lens | Concave lens |\n|---|---|---|\n| Middle | thick | thin |\n| Edge | thin | thick |\n| Parallel light | comes together | spreads out |\n| Also called | converging lens | diverging lens |\n| Focal length f | plus | minus |\n\nYou find convex lenses in magnifying glasses, cameras and in your own eye. Many people who cannot see far things well wear concave lenses."
+  },
+  {
+    "title": "The words you need",
+    "content": "- **Optical centre O:** the middle of the lens.\n- **Principal axis:** the straight line through O and the centres of both curved sides.\n- **Principal focus F:** the point on the axis where parallel light meets, or seems to start.\n- **Focal length f:** the distance from O to F.\n\nA lens has two sides, so it has **two foci**: F₁ on the side where the light comes from, and F₂ on the other side. For a thin lens in air both are equally far from O.\n\n👀 A concave lens never brings parallel light together. Behind the lens the rays spread. Draw them back with dotted lines and they meet at **F₁**."
+  },
+  {
+    "title": "Why light turns",
+    "content": "Light bends **twice** in a lens: once when it enters the glass and once when it leaves.\n\nIn a convex lens both bends turn the light towards the thick middle. Near the edge the two sides are more tilted, so the light turns more. That is why all parallel rays meet at one point.\n\nIn the exact middle both sides are parallel, like a glass slab. So a ray through O goes **straight on**.\n\n**Stronger curve → light turns more → shorter f.**"
+  },
+  {
+    "title": "Three rays you can trust",
+    "content": "| Ray goes in | Convex: it leaves | Concave: it leaves |\n|---|---|---|\n| parallel to the axis | through F₂ | as if from F₁ |\n| through F₁ (convex), towards F₂ (concave) | parallel | parallel |\n| through O | straight on | straight on |\n\n✏️ With any **two** of these rays you can draw where the image is. The third one is a good check."
+  },
+  {
+    "title": "Catch the Sun",
+    "content": "The Sun is about 150 million km away. Its rays reach us almost parallel. ☀️ So a convex lens collects them at its focus.\n\nHold the lens over paper and move it until the spot is as small as possible. Then **lens to paper = focal length**, roughly.\n\n**Example:** a lens 8 cm wide makes a spot only 0.8 cm wide. It is 10 times narrower, so the light is 10 × 10 = **100 times stronger**. The paper gets brown and starts to smoke. 🔥\n\n⚠️ Do this only with an adult. **Never look at the Sun through a lens.** It can destroy your eye."
+  },
+  {
+    "title": "Practise",
+    "content": "**1.** A lens is thin in the middle. What does it do with parallel light? It is concave, so it **spreads** it.\n\n**2.** Sunlight makes the smallest spot 12 cm behind a lens. f = **+12 cm**\n\n**3.** Behind a concave lens the rays spread. The dotted lines meet 25 cm before it. f = **−25 cm** ✅\n\n**4.** Two convex lenses have f = 10 cm and f = 30 cm. Which one has the stronger curve (same glass)? The one with **10 cm**.\n\n**In the lab:** find the focus of six lenses, predict three rays and make paper smoke with sunlight."
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A student cannot read the board from the last row, but she reads her book easily. Which lens does she need?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a concave lens"
+        },
+        {
+          "label": "B",
+          "text": "a convex lens"
+        },
+        {
+          "label": "C",
+          "text": "flat glass"
+        },
+        {
+          "label": "D",
+          "text": "a bifocal lens"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Far is blurred, near is clear: myopia. A concave lens corrects it."
+    },
+    {
+      "type": "single_choice",
+      "question": "The far point of a myopic eye is 80 cm. What is the power of the right lens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+1.25 D"
+        },
+        {
+          "label": "B",
+          "text": "−0.8 D"
+        },
+        {
+          "label": "C",
+          "text": "−1.25 D"
+        },
+        {
+          "label": "D",
+          "text": "−8 D"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "P = −1 / 0.8 m = −1.25 D."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where would the light from a near book meet in a hypermetropic eye without glasses?",
+      "options": [
+        {
+          "label": "A",
+          "text": "before the retina"
+        },
+        {
+          "label": "B",
+          "text": "inside the lens"
+        },
+        {
+          "label": "C",
+          "text": "on the retina"
+        },
+        {
+          "label": "D",
+          "text": "behind the retina"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The eye does not bend the light enough for near things."
+    },
+    {
+      "type": "single_choice",
+      "question": "A hypermetropic eye has its near point at 1 m. Which lens is needed to read at 25 cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+0.75 D"
+        },
+        {
+          "label": "B",
+          "text": "−3 D"
+        },
+        {
+          "label": "C",
+          "text": "+3 D"
+        },
+        {
+          "label": "D",
+          "text": "+5 D"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "1/f = 1/(−1) − 1/(−0.25) = −1 + 4 = +3 D."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can cause myopia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The eyeball is too long"
+        },
+        {
+          "label": "B",
+          "text": "The focal length of the eye lens is too long"
+        },
+        {
+          "label": "C",
+          "text": "The eyeball is too short"
+        },
+        {
+          "label": "D",
+          "text": "The eye lens is curved too much"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In both right cases the light meets before the retina."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for presbyopia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The eye sees near things better than before"
+        },
+        {
+          "label": "B",
+          "text": "The near point moves away from the eye"
+        },
+        {
+          "label": "C",
+          "text": "The eye lens becomes stiff"
+        },
+        {
+          "label": "D",
+          "text": "It is most common in small children"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It comes with age, when the ciliary muscles get weaker and the lens gets stiff."
+    },
+    {
+      "type": "true_false",
+      "question": "In common bifocal glasses the lower part is for reading.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "We look down when we read. The lower part is convex."
+    },
+    {
+      "type": "true_false",
+      "question": "A convex lens moves the light in a myopic eye back to the retina.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A convex lens makes the light meet even earlier. A concave lens is needed."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Another name for short sight is ______.",
+      "correct_answer": [
+        "myopia"
+      ],
+      "marks": 1,
+      "explanation": "Near things are clear, far things are blurred."
+    },
+    {
+      "type": "short_answer",
+      "question": "Glasses for far things have a power of -2 D. Where is the far point of this eye, in cm?",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "1/2 m = 0.5 m = 50 cm."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "hcf-and-lcm-by-prime-factorisation-c10",
+  "title": "HCF and LCM by prime factorisation",
+  "description": "Find the longest piece that cuts two ropes without a rest, predict when two bells ring together again, and sort prime factors into rings to compare HCF × LCM with the product of the numbers.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 1,
+    "chapter": "Real Numbers",
+    "topicNo": 2,
+    "topic": "HCF and LCM by prime factorisation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Bell Ringer",
+    "description": "Can find the HCF and the LCM of numbers from their prime factors.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the longest piece that cuts two ropes without a rest",
+    "Predict when two temple bells ring together again",
+    "Sort prime factors into rings and compare HCF × LCM with the product",
+    "Solve five missions about HCF and LCM"
+  ]
+}

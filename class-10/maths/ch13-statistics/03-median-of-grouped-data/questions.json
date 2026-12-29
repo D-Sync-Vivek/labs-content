@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does the median do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It splits ordered data into two equal halves"
+        },
+        {
+          "label": "B",
+          "text": "It shows the largest value"
+        },
+        {
+          "label": "C",
+          "text": "It shows the most frequent value"
+        },
+        {
+          "label": "D",
+          "text": "It adds all values and divides by n"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Half of the data lie below the median and half above it."
+    },
+    {
+      "type": "single_choice",
+      "question": "The classes 0–5, 5–10, 10–15, 15–20 have the frequencies 5, 6, 12, 7. Which is the median class?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10–15"
+        },
+        {
+          "label": "B",
+          "text": "5–10"
+        },
+        {
+          "label": "C",
+          "text": "15–20"
+        },
+        {
+          "label": "D",
+          "text": "0–5"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "n = 30 and n/2 = 15. The cf are 5, 11, 23. So 15 is reached in 10–15."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which cf do you use in the median formula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "cf of the median class"
+        },
+        {
+          "label": "B",
+          "text": "cf of the class before the median class"
+        },
+        {
+          "label": "C",
+          "text": "cf of the last class"
+        },
+        {
+          "label": "D",
+          "text": "cf of the modal class"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It counts the values that come before the median class."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Ten people have different incomes. The highest income becomes 5 times as large. What stays the same?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The order of the people"
+        },
+        {
+          "label": "B",
+          "text": "The median"
+        },
+        {
+          "label": "C",
+          "text": "The sum of all incomes"
+        },
+        {
+          "label": "D",
+          "text": "The mean"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The middle values do not change. The sum grows, so the mean grows too."
+    },
+    {
+      "type": "true_false",
+      "question": "The less than ogive and the more than ogive of the same data cross at the median.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "At the crossing point half of the data lie below and half above."
+    },
+    {
+      "type": "true_false",
+      "question": "The median class is always the class with the highest frequency.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The class with the highest frequency is the modal class. The two can be different."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The sum of all frequencies up to a class is called the ______ frequency.",
+      "correct_answer": [
+        "cumulative"
+      ],
+      "marks": 1,
+      "explanation": "Its short form is cf."
+    },
+    {
+      "type": "short_answer",
+      "question": "l = 30, h = 10, n = 60, cf = 22, f = 16. Find the median.",
+      "correct_answer": [
+        "35"
+      ],
+      "marks": 1,
+      "explanation": "30 + (30 − 22)/16 × 10 = 30 + 5 = 35."
+    },
+    {
+      "type": "short_answer",
+      "question": "Find the median of 7, 3, 12, 9, 5.",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "In order: 3, 5, 7, 9, 12. The middle value is 7."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which numbers do you need for the median formula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The cumulative frequency before the median class"
+        },
+        {
+          "label": "B",
+          "text": "The class size h"
+        },
+        {
+          "label": "C",
+          "text": "The highest value of the data"
+        },
+        {
+          "label": "D",
+          "text": "The class mark of every class"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Median = l + (n/2 − cf) / f × h."
+    }
+  ]
+}

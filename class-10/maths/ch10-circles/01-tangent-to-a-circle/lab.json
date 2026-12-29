@@ -1,0 +1,30 @@
+{
+  "slug": "tangent-to-a-circle-c10",
+  "title": "Tangent to a circle",
+  "description": "Slide a line across a circle, turn a secant until it becomes a tangent and find the diameter of a ball with a gate of two parallel edges.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 10,
+    "chapter": "Circles",
+    "topicNo": 1,
+    "topic": "Tangent to a circle"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Tangent Tracker",
+    "description": "Can tell a secant from a tangent by comparing the distance with the radius.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare the distance of a line with the radius",
+    "Turn a secant until it becomes a tangent",
+    "Measure round things with two parallel tangents",
+    "Solve five problems about tangents"
+  ]
+}

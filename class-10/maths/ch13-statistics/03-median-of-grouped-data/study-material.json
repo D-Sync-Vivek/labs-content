@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The one in the middle 🧍",
+    "content": "Let all students stand in a line from the shortest to the tallest. The one in the middle shows the **median** height: half of the students are shorter, half are taller.\n\n- Odd number of values: 3, 5, **8**, 9, 20 → median 8\n- Even number: 3, 5, **8, 10**, 11, 20 → median (8 + 10) / 2 = 9\n\nThe values must stand **in order** first!\n\nWith grouped data we do not know the single values. So we look for the place where the histogram can be cut into two equal halves."
+  },
+  {
+    "title": "Cumulative frequency",
+    "content": "**Cumulative frequency (cf)** means: add all frequencies up to this class.\n\nWeights of 50 bags of rice in a shop:\n\n| Weight in kg | f | cf |\n|---|---|---|\n| 0–10 | 6 | 6 |\n| 10–20 | 14 | 20 |\n| 20–30 | 10 | 30 |\n| 30–40 | 12 | 42 |\n| 40–50 | 8 | 50 |\n\nn = 50, so **n/2 = 25**. The first cf that is larger than 25 is 30. So the **median class** is **20–30**.\n\n👀 Look: the tallest class is 10–20. The median class and the modal class can be different."
+  },
+  {
+    "title": "The formula",
+    "content": "**Median = l + (n/2 − cf) / f × h**\n\n| Letter | Meaning | Rice bags |\n|---|---|---|\n| l | lower limit of the median class | 20 |\n| n | number of all values | 50 |\n| cf | cumulative frequency of the class **before** | 20 |\n| f | frequency of the median class | 10 |\n| h | class size | 10 |\n\nMedian = 20 + (25 − 20) / 10 × 10 = 20 + 5 = **25 kg** ✅\n\n**Why does it work?** 20 bags are already counted before the median class. We need 5 more of its 10 bags. So we go 5/10 of the way into the class."
+  },
+  {
+    "title": "Ogives: curves that climb 📈",
+    "content": "An **ogive** is the curve of the cumulative frequency.\n\n- **Less than ogive:** use the **upper** limits. \"Less than 10: 6 bags, less than 20: 20 bags …\" It climbs.\n- **More than ogive:** use the **lower** limits. \"0 or more: 50 bags, 10 or more: 44 bags …\" It falls.\n\n**Find the median:** go from n/2 on the vertical axis to the curve, then straight down.\n\n**With both curves:** they cross exactly at the median. The crossing point is (median, n/2)."
+  },
+  {
+    "title": "Mean, median or mode?",
+    "content": "Five friends earn ₹10,000, ₹12,000, ₹12,000, ₹14,000 and ₹1,02,000 a month. 💰\n\n| Average | Result | What it tells |\n|---|---|---|\n| Mean | ₹30,000 | total shared equally |\n| Median | ₹12,000 | half earn this or less |\n| Mode | ₹12,000 | the most common value |\n\nFour of the five earn far less than ₹30,000! **One huge value pulls the mean, but not the median.**\n\nFor many data there is a rule of thumb:\n\n**3 × Median ≈ Mode + 2 × Mean**\n\nIf mean = 26 and median = 25, the mode is about 75 − 52 = 23."
+  },
+  {
+    "title": "Tips and practice",
+    "content": "**Common mistakes** ⚠️\n\n- cf of the median class is used. Take the class **before** it!\n- n/2 is given as the answer. n/2 is only a position\n- The class with the highest f is taken\n\n**Try it:** l = 40, h = 20, n = 80, cf = 34, f = 24.\n\nn/2 = 40. Median = 40 + 6/24 × 20 = 40 + 5 = **45** 🎉\n\n**Check:** the median must lie inside the median class.\n\n**In the lab:** cut a histogram in half, build the stairs of cumulative frequency and let one huge value pull the mean."
+  }
+]

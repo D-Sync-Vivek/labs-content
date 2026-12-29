@@ -1,0 +1,167 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the 10th term of the AP 2, 7, 12, …?",
+      "options": [
+        {
+          "label": "A",
+          "text": "50"
+        },
+        {
+          "label": "B",
+          "text": "47"
+        },
+        {
+          "label": "C",
+          "text": "52"
+        },
+        {
+          "label": "D",
+          "text": "45"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "a + 9d = 2 + 9 × 5 = 47."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which formula gives the nth term of an AP?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a + d) × n"
+        },
+        {
+          "label": "B",
+          "text": "a × d + n"
+        },
+        {
+          "label": "C",
+          "text": "a + (n − 1)d"
+        },
+        {
+          "label": "D",
+          "text": "a + nd"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Term n is n − 1 steps away from the first term."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which term of the AP 3, 8, 13, 18, … is 78?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the 16th"
+        },
+        {
+          "label": "B",
+          "text": "the 14th"
+        },
+        {
+          "label": "C",
+          "text": "the 15th"
+        },
+        {
+          "label": "D",
+          "text": "the 17th"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "(78 − 3) ÷ 5 = 15 steps, so n = 16."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which numbers are terms of the AP 5, 11, 17, 23, …?",
+      "options": [
+        {
+          "label": "A",
+          "text": "35"
+        },
+        {
+          "label": "B",
+          "text": "64"
+        },
+        {
+          "label": "C",
+          "text": "65"
+        },
+        {
+          "label": "D",
+          "text": "30"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The number minus 5 must be divisible by 6: 30 and 60 are, but 25 and 59 are not."
+    },
+    {
+      "type": "true_false",
+      "question": "301 is a term of the AP 5, 11, 17, 23, …",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "(301 − 5) ÷ 6 is not a whole number."
+    },
+    {
+      "type": "true_false",
+      "question": "If a term and its position are known, and also d, you can find the first term.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "a = aₙ − (n − 1)d."
+    },
+    {
+      "type": "fill_blank",
+      "question": "From the 1st term to the 20th term there are ______ steps of size d.",
+      "correct_answer": [
+        "19"
+      ],
+      "marks": 1,
+      "explanation": "Always one step less than the number of terms."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many two-digit numbers are divisible by 7?",
+      "correct_answer": [
+        "13"
+      ],
+      "marks": 1,
+      "explanation": "14, 21, … , 98: (98 − 14) ÷ 7 + 1 = 13."
+    },
+    {
+      "type": "short_answer",
+      "question": "The 3rd term of an AP is 5 and the 7th term is 9. What is the first term?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "4d = 4, so d = 1 and a = 5 − 2 = 3."
+    },
+    {
+      "type": "short_answer",
+      "question": "Row 1 of a theatre has 8 seats. Each next row has 3 seats more. How many seats has row 15?",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "8 + 14 × 3 = 50."
+    }
+  ]
+}

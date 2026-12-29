@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A lamp is switched off, but the holder still has 220 V. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The earth wire is broken"
+        },
+        {
+          "label": "B",
+          "text": "The lamp has too many watts"
+        },
+        {
+          "label": "C",
+          "text": "The switch is in the live wire"
+        },
+        {
+          "label": "D",
+          "text": "The switch is in the neutral wire"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The holder is still joined to the live wire."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does the earth wire carry when a device works without a fault?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The full current"
+        },
+        {
+          "label": "B",
+          "text": "No current"
+        },
+        {
+          "label": "C",
+          "text": "The same current as the neutral wire"
+        },
+        {
+          "label": "D",
+          "text": "Half of the current"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It is only a path for a fault."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why are devices at home joined in parallel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No fuse is needed"
+        },
+        {
+          "label": "B",
+          "text": "The total current gets smaller"
+        },
+        {
+          "label": "C",
+          "text": "Each one gets the same current"
+        },
+        {
+          "label": "D",
+          "text": "Each one gets 220 V and has its own switch"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In series they would share the voltage and all go off together."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these can make a current too large?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An LED in place of an old bulb"
+        },
+        {
+          "label": "B",
+          "text": "Many strong devices on one line"
+        },
+        {
+          "label": "C",
+          "text": "A switch that is off"
+        },
+        {
+          "label": "D",
+          "text": "The live wire touches the neutral wire"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "These are short circuit and overload."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which colours can a live wire have in India?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Red"
+        },
+        {
+          "label": "B",
+          "text": "Brown"
+        },
+        {
+          "label": "C",
+          "text": "Green"
+        },
+        {
+          "label": "D",
+          "text": "Black"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Red is the old colour and brown is the new one."
+    },
+    {
+      "type": "true_false",
+      "question": "A metal iron with a leak and a broken earth wire can still work normally.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is the danger: nothing warns you."
+    },
+    {
+      "type": "true_false",
+      "question": "When the MCB cuts again and again, a stronger MCB is a good answer.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The wires in the wall would get too hot. Use fewer devices and call an electrician."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The live wire touches the neutral wire. This fault is called a ______ circuit.",
+      "correct_answer": [
+        "short"
+      ],
+      "marks": 1,
+      "explanation": "The resistance is nearly zero."
+    },
+    {
+      "type": "short_answer",
+      "question": "A heater of 880 W and a pump of 660 W work together on one 220 V line. Find the total current in ampere.",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "4 A + 3 A = 7 A."
+    },
+    {
+      "type": "short_answer",
+      "question": "A line has an MCB of 10 A at 220 V. How much power in watt can it give at the most?",
+      "correct_answer": [
+        "2200"
+      ],
+      "marks": 1,
+      "explanation": "P = V × I = 220 × 10 = 2200 W."
+    }
+  ]
+}

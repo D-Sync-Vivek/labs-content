@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which way do the field lines run outside a bar magnet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In circles round the middle"
+        },
+        {
+          "label": "B",
+          "text": "From S to N"
+        },
+        {
+          "label": "C",
+          "text": "From N to S"
+        },
+        {
+          "label": "D",
+          "text": "From the middle to both poles"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Outside the magnet the lines leave the north pole and enter the south pole."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why can two field lines never cross?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A needle there would have to point in two directions"
+        },
+        {
+          "label": "B",
+          "text": "The field is zero everywhere"
+        },
+        {
+          "label": "C",
+          "text": "The Earth pulls them apart"
+        },
+        {
+          "label": "D",
+          "text": "The lines push the magnet away"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "At each point the field has only one direction."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where is the field of a bar magnet strongest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Near the poles"
+        },
+        {
+          "label": "B",
+          "text": "Far away from it"
+        },
+        {
+          "label": "C",
+          "text": "Beside the middle"
+        },
+        {
+          "label": "D",
+          "text": "It is the same everywhere"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The field lines are closest together near the poles."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about field lines are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They run from N to S inside the magnet"
+        },
+        {
+          "label": "B",
+          "text": "They are close together where the field is strong"
+        },
+        {
+          "label": "C",
+          "text": "They cross at the poles"
+        },
+        {
+          "label": "D",
+          "text": "They are closed curves"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Inside the magnet the lines run from S to N, so each line is closed. Lines never cross."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Two magnets face each other with N and N. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There is a neutral point between them"
+        },
+        {
+          "label": "B",
+          "text": "They push each other apart"
+        },
+        {
+          "label": "C",
+          "text": "The lines run straight from N to N"
+        },
+        {
+          "label": "D",
+          "text": "They pull each other together"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Equal poles repel. Between them the two fields cancel at one point."
+    },
+    {
+      "type": "true_false",
+      "question": "If you break a bar magnet in two, one piece has only an N pole.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Each piece has an N pole and an S pole."
+    },
+    {
+      "type": "true_false",
+      "question": "A compass needle is a small bar magnet.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "So it turns in the field of another magnet."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Inside a bar magnet the field lines run from the ______ pole to the north pole.",
+      "correct_answer": [
+        "south"
+      ],
+      "marks": 1,
+      "explanation": "Outside they run from north to south, so inside they must run back."
+    },
+    {
+      "type": "short_answer",
+      "question": "At a point one magnet gives 0.5 mT to the right and another gives 0.2 mT to the left. How strong is the total field, in mT?",
+      "correct_answer": [
+        "0.3"
+      ],
+      "marks": 1,
+      "explanation": "The directions are opposite: 0.5 − 0.2 = 0.3 mT, to the right."
+    },
+    {
+      "type": "short_answer",
+      "question": "A bar magnet is broken into 5 pieces. How many poles are there in total?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "Each piece has two poles: 5 × 2 = 10."
+    }
+  ]
+}

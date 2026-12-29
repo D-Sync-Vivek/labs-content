@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which waste do the kidneys remove from the blood?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glucose"
+        },
+        {
+          "label": "B",
+          "text": "Urea"
+        },
+        {
+          "label": "C",
+          "text": "Haemoglobin"
+        },
+        {
+          "label": "D",
+          "text": "Oxygen"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Urea is made when the body breaks down proteins."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the glomerulus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A muscle of the kidney"
+        },
+        {
+          "label": "B",
+          "text": "A tube to the bladder"
+        },
+        {
+          "label": "C",
+          "text": "A bag that stores urine"
+        },
+        {
+          "label": "D",
+          "text": "A knot of very thin blood vessels"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Here the liquid is pressed out of the blood."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does the fluid of an artificial kidney contain no urea?",
+      "options": [
+        {
+          "label": "A",
+          "text": "So urea moves out of the blood"
+        },
+        {
+          "label": "B",
+          "text": "So salts move out of the blood"
+        },
+        {
+          "label": "C",
+          "text": "So the blood gets warmer"
+        },
+        {
+          "label": "D",
+          "text": "So protein moves out of the blood"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Urea moves from where there is much of it to where there is little."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which substances are taken back completely by a healthy nephron?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glucose"
+        },
+        {
+          "label": "B",
+          "text": "Water"
+        },
+        {
+          "label": "C",
+          "text": "Urea"
+        },
+        {
+          "label": "D",
+          "text": "Amino acids"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Most of the water goes back too, but some leaves with the urea."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "On a hot day Meena sweats much and drinks little. What is true about her urine?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is as clear as water"
+        },
+        {
+          "label": "B",
+          "text": "It is dark yellow"
+        },
+        {
+          "label": "C",
+          "text": "There is very much of it"
+        },
+        {
+          "label": "D",
+          "text": "There is little of it"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The kidneys save water, so the wastes are in less water."
+    },
+    {
+      "type": "true_false",
+      "question": "Healthy urine contains glucose.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "All glucose is taken back in the tubule."
+    },
+    {
+      "type": "true_false",
+      "question": "In an artificial kidney there is no reabsorption.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It only lets wastes move out of the blood."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The tiny filter units of the kidney are called ______.",
+      "correct_answer": [
+        "nephrons"
+      ],
+      "marks": 1,
+      "explanation": "Each kidney has about 1 million of them."
+    },
+    {
+      "type": "short_answer",
+      "question": "The kidneys filter 180 L in a day and 2 L leave as urine. How many litres are taken back?",
+      "correct_answer": [
+        "178"
+      ],
+      "marks": 1,
+      "explanation": "180 − 2 = 178."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which tube carries urine from the kidney to the bladder?",
+      "correct_answer": [
+        "ureter"
+      ],
+      "marks": 1,
+      "explanation": "The urethra leads from the bladder out of the body."
+    }
+  ]
+}

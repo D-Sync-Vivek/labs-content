@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A ray goes parallel to the axis into a convex lens. How does it leave?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Parallel to the axis"
+        },
+        {
+          "label": "B",
+          "text": "Back to F₁"
+        },
+        {
+          "label": "C",
+          "text": "Through O"
+        },
+        {
+          "label": "D",
+          "text": "Through F₂"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A convex lens brings parallel light together at the focus behind it."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which ray passes a thin lens without bending?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ray through the optical centre"
+        },
+        {
+          "label": "B",
+          "text": "The ray through F₁"
+        },
+        {
+          "label": "C",
+          "text": "The ray parallel to the axis near the edge"
+        },
+        {
+          "label": "D",
+          "text": "No ray at all"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "At the optical centre both sides of the lens are parallel."
+    },
+    {
+      "type": "single_choice",
+      "question": "Sunlight makes its smallest spot 20 cm behind a lens. What is its focal length?",
+      "options": [
+        {
+          "label": "A",
+          "text": "about +10 cm"
+        },
+        {
+          "label": "B",
+          "text": "about −20 cm"
+        },
+        {
+          "label": "C",
+          "text": "about +40 cm"
+        },
+        {
+          "label": "D",
+          "text": "about +20 cm"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Sun rays are parallel and meet at the focus of a convex lens."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two lenses are made of the same glass. Lens P has a stronger curve than lens Q. What is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both have the same focal length"
+        },
+        {
+          "label": "B",
+          "text": "P has the longer focal length"
+        },
+        {
+          "label": "C",
+          "text": "P has no focus"
+        },
+        {
+          "label": "D",
+          "text": "P has the shorter focal length"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A stronger curve turns the light more, so it meets sooner."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a concave lens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is thick in the middle"
+        },
+        {
+          "label": "B",
+          "text": "It brings sunlight together on paper"
+        },
+        {
+          "label": "C",
+          "text": "Its focal length is minus"
+        },
+        {
+          "label": "D",
+          "text": "It is thin in the middle"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A concave lens spreads parallel light."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which rays leave a convex lens parallel to the axis or through its focus F₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ray that comes in parallel to the axis"
+        },
+        {
+          "label": "B",
+          "text": "A slanting ray through O"
+        },
+        {
+          "label": "C",
+          "text": "The ray that comes through F₁"
+        },
+        {
+          "label": "D",
+          "text": "No ray at all"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Through F₁ gives parallel, parallel gives F₂. A slanting ray through O goes straight on."
+    },
+    {
+      "type": "true_false",
+      "question": "A lens has two principal foci, one on each side.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Light can come from both sides."
+    },
+    {
+      "type": "true_false",
+      "question": "Behind a concave lens, parallel light really meets in one point.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It spreads. Only the dotted lines meet, before the lens."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A convex lens is also called a ______ lens, because it brings light together.",
+      "correct_answer": [
+        "converging"
+      ],
+      "marks": 1,
+      "explanation": "To converge means to come together."
+    },
+    {
+      "type": "short_answer",
+      "question": "Dotted lines behind a concave lens lead back to a point 30 cm before the lens. What is f in cm, with its sign?",
+      "correct_answer": [
+        "-30"
+      ],
+      "marks": 1,
+      "explanation": "The focal length of a concave lens is minus."
+    }
+  ]
+}

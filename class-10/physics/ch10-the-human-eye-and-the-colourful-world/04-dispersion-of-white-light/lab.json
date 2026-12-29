@@ -1,0 +1,30 @@
+{
+  "slug": "dispersion-of-white-light-c10",
+  "title": "Dispersion of white light",
+  "description": "Send white, yellow and mixed light through a prism onto a screen, repeat Newton’s experiment with a second prism, and predict how high a rainbow stands in the sky.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "The Human Eye and the Colourful World",
+    "topicNo": 4,
+    "topic": "Dispersion of white light"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Rainbow Maker",
+    "description": "Splits white light, joins it again and predicts rainbows.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Make a spectrum with a prism and a screen",
+    "Turn colours back into white light",
+    "Predict where the rainbow stands",
+    "Solve five problems about colours"
+  ]
+}

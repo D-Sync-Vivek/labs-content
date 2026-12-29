@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A circle has a radius of 9 cm. A line is 6 cm from its centre. What is the line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A tangent"
+        },
+        {
+          "label": "B",
+          "text": "A line without common points"
+        },
+        {
+          "label": "C",
+          "text": "A secant"
+        },
+        {
+          "label": "D",
+          "text": "A diameter"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "6 cm is less than 9 cm and not 0, so the line cuts the circle at two points beside the centre."
+    },
+    {
+      "type": "single_choice",
+      "question": "A circle has a diameter of 20 cm. At which distance from its centre does a tangent run?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20 cm"
+        },
+        {
+          "label": "B",
+          "text": "10 cm"
+        },
+        {
+          "label": "C",
+          "text": "40 cm"
+        },
+        {
+          "label": "D",
+          "text": "5 cm"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The distance of a tangent equals the radius, half of 20 cm."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many tangents can you draw to a circle altogether?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Endlessly many"
+        },
+        {
+          "label": "B",
+          "text": "Exactly 1"
+        },
+        {
+          "label": "C",
+          "text": "Exactly 4"
+        },
+        {
+          "label": "D",
+          "text": "Exactly 2"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "There is one tangent at each point, and a circle has endlessly many points."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about a tangent are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has exactly one common point with the circle"
+        },
+        {
+          "label": "B",
+          "text": "It cuts the circle at two points"
+        },
+        {
+          "label": "C",
+          "text": "It passes through the centre"
+        },
+        {
+          "label": "D",
+          "text": "Its distance from the centre equals the radius"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A tangent only touches the circle, at the point of contact."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A line is slid slowly from the centre to the outside. What happens to the chord on it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It gets shorter"
+        },
+        {
+          "label": "B",
+          "text": "It keeps its length"
+        },
+        {
+          "label": "C",
+          "text": "It gets longer"
+        },
+        {
+          "label": "D",
+          "text": "It becomes a single point when d = r"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Half of the chord is √(r² − d²). It becomes 0 for d = r."
+    },
+    {
+      "type": "true_false",
+      "question": "At one point of a circle you can draw two different tangents.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Every other line through this point meets the circle again, so it is a secant."
+    },
+    {
+      "type": "true_false",
+      "question": "Two tangents at the ends of a diameter are parallel.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Both make 90° with the same diameter."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A line that cuts a circle at two points is called a ______.",
+      "correct_answer": [
+        "secant"
+      ],
+      "marks": 1,
+      "explanation": "A tangent has only one common point."
+    },
+    {
+      "type": "short_answer",
+      "question": "A circle has a radius of 10 cm. A secant is 6 cm from the centre. How long is the chord on it, in cm?",
+      "correct_answer": [
+        "16"
+      ],
+      "marks": 1,
+      "explanation": "Half chord = √(100 − 36) = 8 cm, so the chord is 16 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "Two parallel tangents of a circle are 18 cm apart. What is the radius, in cm?",
+      "correct_answer": [
+        "9"
+      ],
+      "marks": 1,
+      "explanation": "Their distance is the diameter: 18 / 2 = 9 cm."
+    }
+  ]
+}

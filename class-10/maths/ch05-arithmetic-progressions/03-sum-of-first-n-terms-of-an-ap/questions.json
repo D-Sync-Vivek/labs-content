@@ -1,0 +1,167 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is 1 + 2 + 3 + … + 100?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10100"
+        },
+        {
+          "label": "B",
+          "text": "5050"
+        },
+        {
+          "label": "C",
+          "text": "5000"
+        },
+        {
+          "label": "D",
+          "text": "5100"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "100/2 × (1 + 100) = 50 × 101."
+    },
+    {
+      "type": "single_choice",
+      "question": "An AP has first term a, last term l and n terms. What is its sum?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a + l)/2"
+        },
+        {
+          "label": "B",
+          "text": "n/2 × (l − a)"
+        },
+        {
+          "label": "C",
+          "text": "n/2 × (a + l)"
+        },
+        {
+          "label": "D",
+          "text": "n × (a + l)"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Two equal stairs make a rectangle of n columns with a + l blocks each."
+    },
+    {
+      "type": "single_choice",
+      "question": "Logs are stacked with 20 in the bottom row, then 19, then 18, and so on. How many rows do 200 logs make?",
+      "options": [
+        {
+          "label": "A",
+          "text": "16"
+        },
+        {
+          "label": "B",
+          "text": "25"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "20"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The equation gives 16 or 25, but row 25 would have a negative number of logs."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sums are equal to 100?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 terms from 10 to 30 in an AP"
+        },
+        {
+          "label": "B",
+          "text": "The numbers from 1 to 10"
+        },
+        {
+          "label": "C",
+          "text": "The first 10 even numbers"
+        },
+        {
+          "label": "D",
+          "text": "The first 10 odd numbers"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "10² = 100 and 5/2 × (10 + 30) = 100. The others are 110 and 55."
+    },
+    {
+      "type": "true_false",
+      "question": "The sum of the first n odd numbers is n².",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "n/2 × (1 + 2n − 1) = n²."
+    },
+    {
+      "type": "true_false",
+      "question": "If all terms from the 5th to the 13th add up to 0, then the first 4 terms and the first 13 terms have the same sum.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The extra terms change nothing. This happens in 24, 21, 18, …"
+    },
+    {
+      "type": "fill_blank",
+      "question": "In S = n/2 × (a + l), the letter l stands for the ______ term.",
+      "correct_answer": [
+        "last"
+      ],
+      "marks": 1,
+      "explanation": "l = a + (n − 1)d."
+    },
+    {
+      "type": "short_answer",
+      "question": "Find the sum of the first 10 terms of the AP 2, 4, 6, …",
+      "correct_answer": [
+        "110"
+      ],
+      "marks": 1,
+      "explanation": "10/2 × (2 + 20) = 110."
+    },
+    {
+      "type": "short_answer",
+      "question": "An AP starts with 5 and ends with 45. Its sum is 400. How many terms does it have?",
+      "correct_answer": [
+        "16"
+      ],
+      "marks": 1,
+      "explanation": "n/2 × 50 = 400."
+    },
+    {
+      "type": "short_answer",
+      "question": "Find the sum of the first 22 terms of the AP 8, 3, -2, …",
+      "correct_answer": [
+        "-979"
+      ],
+      "marks": 1,
+      "explanation": "22/2 × [16 + 21 × (−5)] = 11 × (−89) = −979."
+    }
+  ]
+}

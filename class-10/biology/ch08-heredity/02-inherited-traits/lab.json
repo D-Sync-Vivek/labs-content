@@ -1,0 +1,30 @@
+{
+  "slug": "inherited-traits-c10",
+  "title": "Inherited traits",
+  "description": "Do the NCERT earlobe survey in two invented classes and in one family, decide for four traits whether a child can get them, and read the four boxes that show which gene pairs the children can have.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 8,
+    "chapter": "Heredity",
+    "topicNo": 2,
+    "topic": "Inherited traits"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Trait Reader",
+    "description": "Tells inherited traits from acquired ones and reads the four boxes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count free and attached earlobes and work out the share",
+    "Decide whether a child can get a trait",
+    "Combine the gene pairs of two parents",
+    "Solve five problems about inherited traits"
+  ]
+}

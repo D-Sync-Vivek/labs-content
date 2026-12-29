@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Why do stars twinkle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They move very fast"
+        },
+        {
+          "label": "B",
+          "text": "Moving air bends their light in a changing way"
+        },
+        {
+          "label": "C",
+          "text": "The Moon covers them again and again"
+        },
+        {
+          "label": "D",
+          "text": "They switch their light on and off"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The amount of starlight that enters the eye changes all the time."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do planets not twinkle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are hotter than stars"
+        },
+        {
+          "label": "B",
+          "text": "They act as many points of light, and the changes cancel"
+        },
+        {
+          "label": "C",
+          "text": "Their light does not pass through the air"
+        },
+        {
+          "label": "D",
+          "text": "They have no light at all"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A planet is near enough to look like a tiny disc."
+    },
+    {
+      "type": "single_choice",
+      "question": "About how much earlier do we see the Sun because of atmospheric refraction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20 minutes"
+        },
+        {
+          "label": "B",
+          "text": "2 minutes"
+        },
+        {
+          "label": "C",
+          "text": "2 hours"
+        },
+        {
+          "label": "D",
+          "text": "2 seconds"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The Sun is seen about 2 minutes before the actual sunrise."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these come from atmospheric refraction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The delayed sunset"
+        },
+        {
+          "label": "B",
+          "text": "The image in a plane mirror"
+        },
+        {
+          "label": "C",
+          "text": "The change of day and night"
+        },
+        {
+          "label": "D",
+          "text": "The twinkling of stars"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both happen because air bends light."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for the air near the ground, compared with the air high above?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Light travels faster in it"
+        },
+        {
+          "label": "B",
+          "text": "It is thinner"
+        },
+        {
+          "label": "C",
+          "text": "It is denser"
+        },
+        {
+          "label": "D",
+          "text": "Its refractive index is larger"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Denser air has a slightly larger refractive index, so light is slightly slower."
+    },
+    {
+      "type": "true_false",
+      "question": "An astronaut above the air sees the stars twinkle more strongly than we do.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Without air there is no twinkling."
+    },
+    {
+      "type": "true_false",
+      "question": "Just before sunrise you can see the Sun although it is still below the horizon.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The air bends its light down to your eye."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The bending of light by the air around the Earth is called atmospheric ______.",
+      "correct_answer": [
+        "refraction"
+      ],
+      "marks": 1,
+      "explanation": "The refractive index of the air changes with height and temperature."
+    },
+    {
+      "type": "short_answer",
+      "question": "The Sun is seen 2 minutes early in the morning and 2 minutes late in the evening. By how many minutes is the day longer?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "2 + 2 = 4 minutes."
+    },
+    {
+      "type": "short_answer",
+      "question": "The Sun climbs 1 degree in 4 minutes. How many minutes does it need for half a degree?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "4 × 0.5 = 2 minutes."
+    }
+  ]
+}

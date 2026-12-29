@@ -1,0 +1,30 @@
+{
+  "slug": "domestic-electric-circuits-c10",
+  "title": "Domestic electric circuits",
+  "description": "Put the switch into the right wire, share kettle, iron and mixer between a 5 A and a 15 A line, and test an iron with a leak or a short circuit, with and without an earth wire.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Magnetic Effects of Electric Current",
+    "topicNo": 6,
+    "topic": "Domestic electric circuits"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Home Guardian",
+    "description": "Knows live, neutral and earth, and why MCB and earth wire save lives.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find out why the switch must be in the live wire",
+    "Share the devices between two lines so that no line is overloaded",
+    "Find which fault is dangerous and what the earth wire does",
+    "Solve five problems about circuits at home"
+  ]
+}

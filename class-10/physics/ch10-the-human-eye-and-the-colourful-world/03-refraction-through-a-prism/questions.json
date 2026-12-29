@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A ray passes through a glass prism in air. In which direction is it bent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Towards the base"
+        },
+        {
+          "label": "B",
+          "text": "Towards the apex"
+        },
+        {
+          "label": "C",
+          "text": "It is not bent"
+        },
+        {
+          "label": "D",
+          "text": "Back to the lamp"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Both surfaces turn the ray towards the thick side, the base."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the angle of deviation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The angle between two sides of the prism"
+        },
+        {
+          "label": "B",
+          "text": "The angle between the incident ray and the emergent ray"
+        },
+        {
+          "label": "C",
+          "text": "The angle between the two normals"
+        },
+        {
+          "label": "D",
+          "text": "The angle between the ray and the glass surface"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Extend both rays until they meet and measure the angle between their directions."
+    },
+    {
+      "type": "single_choice",
+      "question": "A = 60°, i = 45° and e = 55°. How large is D?",
+      "options": [
+        {
+          "label": "A",
+          "text": "160°"
+        },
+        {
+          "label": "B",
+          "text": "40°"
+        },
+        {
+          "label": "C",
+          "text": "100°"
+        },
+        {
+          "label": "D",
+          "text": "50°"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "D = i + e − A = 45° + 55° − 60° = 40°."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the deviation larger, if everything else stays the same?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A thinner sheet of paper"
+        },
+        {
+          "label": "B",
+          "text": "A material with a larger refractive index"
+        },
+        {
+          "label": "C",
+          "text": "A larger angle of the prism"
+        },
+        {
+          "label": "D",
+          "text": "Water in place of glass"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "D grows with A and with n. Water has a smaller n than glass."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true at the smallest deviation of a prism with two equal sides?",
+      "options": [
+        {
+          "label": "A",
+          "text": "i and e are equal"
+        },
+        {
+          "label": "B",
+          "text": "D is zero"
+        },
+        {
+          "label": "C",
+          "text": "The ray inside is parallel to the base"
+        },
+        {
+          "label": "D",
+          "text": "No light comes out"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The way of the ray is symmetrical there."
+    },
+    {
+      "type": "true_false",
+      "question": "The ray that leaves a prism is parallel to the ray that enters it, as in a glass slab.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The sides of a prism are inclined, so the ray is turned by the angle D."
+    },
+    {
+      "type": "true_false",
+      "question": "When i grows from small to large values, D first falls and then rises.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The curve of D against i has a lowest point."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The angle between the two refracting sides is called the angle of the ______.",
+      "correct_answer": [
+        "prism"
+      ],
+      "marks": 1,
+      "explanation": "Its symbol is A."
+    },
+    {
+      "type": "short_answer",
+      "question": "A = 60°, i = 50° and D = 40°. How large is e in degrees?",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "e = A + D − i = 60° + 40° − 50° = 50°."
+    },
+    {
+      "type": "short_answer",
+      "question": "A = 60° and the smallest deviation is 30°. How large is i there, in degrees?",
+      "correct_answer": [
+        "45"
+      ],
+      "marks": 1,
+      "explanation": "i = e, so 2 × i = A + D = 90° and i = 45°."
+    }
+  ]
+}

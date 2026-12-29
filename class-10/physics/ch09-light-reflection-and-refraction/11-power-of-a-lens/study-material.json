@@ -1,0 +1,26 @@
+[
+  {
+    "title": "How strong is a lens?",
+    "content": "One lens bends light a little, another one bends it a lot. How do we say this with a number? 💪\n\nA **strong** lens brings light together after a short distance. So its focal length is **small**.\n\n**Power P = 1 / f** (f in metres)\n\nThe unit is the **dioptre, D**. 1 D is the power of a lens with f = 1 m.\n\n- f = 1 m → P = 1 D (weak)\n- f = 0.5 m → P = 2 D\n- f = 0.1 m → P = 10 D (strong)\n\n**Half the focal length → twice the power.**"
+  },
+  {
+    "title": "Always use metres",
+    "content": "⚠️ The most common mistake: putting f into the formula in centimetres.\n\n**Wrong:** f = 25 cm, P = 1/25 = 0.04 ❌\n\n**Right:** f = 25 cm = 0.25 m, P = 1/0.25 = **4 D** ✅\n\nA short way: **P = 100 / f** when f is in centimetres.\n\n| f | f in metres | P |\n|---|---|---|\n| +50 cm | +0.50 m | +2 D |\n| +20 cm | +0.20 m | +5 D |\n| −25 cm | −0.25 m | −4 D |\n| −200 cm | −2.00 m | −0.5 D |"
+  },
+  {
+    "title": "Plus or minus?",
+    "content": "The sign of P is the same as the sign of f.\n\n- **Convex** lens: f is plus → **P is plus**\n- **Concave** lens: f is minus → **P is minus**\n\n👓 So you can read a prescription. \"+2.0 D\" means convex lenses. \"−2.5 D\" means concave lenses.\n\n**Example:** a doctor writes −2.5 D. What is f?\n\nf = 1 / (−2.5) m = −0.4 m = **−40 cm**. A concave lens."
+  },
+  {
+    "title": "Two lenses in contact",
+    "content": "Put two thin lenses together so that they touch. They act like **one** lens:\n\n**P = P₁ + P₂**\n\n**Example 1:** +2 D and +4 D → **+6 D**\n\n**Example 2:** +4 D and −2 D → **+2 D**\n\n**Example 3:** +4 D and −4 D → **0 D**. The light goes on as if there were no lens. 🪄\n\nNever add the focal lengths! In example 1 they are 50 cm and 25 cm, but the pair has f = 1/6 m = 16.7 cm. That is **shorter** than both."
+  },
+  {
+    "title": "At the optician",
+    "content": "The optician has a box full of test lenses and a special frame. She puts in one lens, then a second one, and asks: \"Better or worse?\"\n\nBecause powers **add up**, a few lenses are enough for many values:\n\n- −2 D and −0.5 D → −2.5 D\n- +2 D and −0.5 D → +1.5 D\n\n🔬 Cameras, microscopes and telescopes also use several lenses together. In this way the makers get a sharper picture than with one single lens."
+  },
+  {
+    "title": "Practise",
+    "content": "**1.** A convex lens has f = 40 cm. P = 1/0.4 = **+2.5 D**\n\n**2.** A lens has P = −2 D. f = 1/(−2) m = **−50 cm**, a concave lens\n\n**3.** +3.5 D and −1.5 D in contact: P = **+2 D**, so f = **+50 cm** ✅\n\n**4.** f₁ = +20 cm and f₂ = −10 cm in contact: P = 5 − 10 = **−5 D**, so f = −20 cm\n\n**In the lab:** dial the power of a lens, push two lenses together and test the eyes of three patients."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "ozone-layer-depletion-c10",
+  "title": "How our activities affect the environment — ozone layer depletion",
+  "description": "Build ozone from oxygen and watch chlorine break it, find out how thin ozone changes the UV light in Delhi and choose a rule for CFCs to close the ozone hole.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 13,
+    "chapter": "Our Environment",
+    "topicNo": 5,
+    "topic": "How our activities affect the environment — ozone layer depletion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Ozone Guardian",
+    "description": "Can explain how the ozone layer is made, broken and saved.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Make ozone from oxygen and see what chlorine does",
+    "Find out how the ozone layer changes the UV light at noon",
+    "Choose a rule for CFCs and watch the ozone hole",
+    "Solve five problems about the ozone layer"
+  ]
+}

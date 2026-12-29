@@ -1,0 +1,30 @@
+{
+  "slug": "zeroes-and-coefficients-c10",
+  "title": "Relationship between zeroes and coefficients of a quadratic polynomial",
+  "description": "Compare the sum and the product of the zeroes with −b/a and c/a, choose b and c so that a flower arch stands on two given feet, and predict the signs of the zeroes from the coefficients.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 2,
+    "chapter": "Polynomials",
+    "topicNo": 2,
+    "topic": "Relationship between zeroes and coefficients of a quadratic polynomial"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sum and Product Ace",
+    "description": "Can find the sum and the product of the zeroes from the coefficients of a quadratic polynomial.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare the sum and product of the zeroes with −b/a and c/a",
+    "Choose b and c so that a flower arch stands on two feet",
+    "Predict the signs of the zeroes from b and c",
+    "Solve five missions about zeroes and coefficients"
+  ]
+}

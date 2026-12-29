@@ -1,0 +1,30 @@
+{
+  "slug": "magnetic-field-and-field-lines-c10",
+  "title": "Magnetic field and field lines",
+  "description": "Draw a field line dot by dot with a compass, tap iron filings into place around three magnets and search for the neutral point between two magnets that push each other apart.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Magnetic Effects of Electric Current",
+    "topicNo": 1,
+    "topic": "Magnetic field and field lines"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Field Mapper",
+    "description": "Can draw and read magnetic field lines.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Draw a field line dot by dot with a compass",
+    "Tap iron filings into the pattern of three magnets",
+    "Find the neutral point between two magnets",
+    "Solve five problems about field lines"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "From one loop to a long coil",
+    "content": "One current loop is a weak magnet. Now put many loops side by side. You get a **solenoid**: a long coil of insulated copper wire. 🌀\n\nAll turns carry the same current in the same direction. So their fields **add up** inside the coil.\n\n- **Inside:** the field lines are straight and parallel\n- **At the ends:** the lines spread out\n- **Outside:** the lines run back to the other end\n\nParallel lines with equal distances mean the same strength everywhere. We say: the field inside a long solenoid is **uniform**."
+  },
+  {
+    "title": "A twin of the bar magnet",
+    "content": "Look only at the outside. The field of a solenoid looks like the field of a **bar magnet**. 🧲\n\n| | Bar magnet | Solenoid |\n|---|---|---|\n| Two poles | yes | yes |\n| Lines outside | from N to S | from N to S |\n| Switch it off | not possible | possible |\n| Exchange N and S | turn it round | reverse the current |\n| Change the strength | hard | change the current |\n\n**Which end is N?** Look at one end. Current anticlockwise: N. Current clockwise: S.\n\nOr use your right hand: the fingers follow the current around the coil, the thumb points to the **N end**."
+  },
+  {
+    "title": "What makes it stronger?",
+    "content": "Three things help: 💪\n\n- **More current:** twice the current, twice the field\n- **Turns closer together:** more turns in each centimetre\n- **An iron core** inside the coil\n\n**A surprise:** 400 turns on 40 cm are not better than 200 turns on 20 cm. Both have 10 turns in each centimetre, so the field in the middle is nearly the same.\n\n**Another surprise:** in a long coil the width hardly matters.\n\nFor fast learners: B = μ₀ × n × I. Here n is the number of turns in one **metre** and μ₀ is 0.00000126 in SI units.\n\n**Example:** 10 turns in each centimetre are 1000 turns in each metre. With 2 A: B = 0.00000126 × 1000 × 2 = 0.0025 T = **2.5 mT**."
+  },
+  {
+    "title": "Electromagnet: a magnet with a switch",
+    "content": "Put a piece of **soft iron** into a solenoid and switch on the current. The iron becomes a magnet too, and its field adds to the field of the coil. This is an **electromagnet**. 🏗️\n\n| Core | Current on | Current off |\n|---|---|---|\n| Air | weak | no magnet |\n| Soft iron | strong | almost no magnet |\n| Steel | strong | stays a magnet |\n\n- A **crane** must drop its load, so it needs soft iron\n- A **permanent magnet** must stay a magnet, so it is made of steel or a special alloy such as alnico"
+  },
+  {
+    "title": "Electromagnets around you",
+    "content": "Where do they work? 🔔\n\n- **Scrap yard:** a crane lifts old cars and drops them again\n- **Electric bell:** an electromagnet pulls the hammer many times in each second\n- **Door lock:** current flows, a bolt moves\n- **Motor and fan:** coils with iron cores turn the blades\n- **Hospital:** the patient in an MRI scanner lies inside a large solenoid, because the picture needs a uniform field\n\nRemember: a nail can stick to an iron core only while the core is a magnet."
+  },
+  {
+    "title": "Practise",
+    "content": "Try first, then check. 🤔\n\n1. **Where is the field of a long solenoid uniform?** Inside, away from the ends.\n2. **3 mT with 2 A. What about 6 A?** Three times the current: 9 mT.\n3. **300 turns on 15 cm. How many turns in each centimetre?** 300 ÷ 15 = 20.\n4. **You pull a coil to twice its length. What happens?** Only half as many turns in each centimetre: about half the field.\n5. **Which core for an electric bell?** Soft iron, because the hammer must come free again.\n\n**In the lab:** walk a compass through a coil, make the coil longer and wider, and find the best core for a crane."
+  }
+]

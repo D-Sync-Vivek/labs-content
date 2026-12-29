@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does the refractive index of a material tell you?",
+      "options": [
+        {
+          "label": "A",
+          "text": "How heavy the material is"
+        },
+        {
+          "label": "B",
+          "text": "How bright the material is"
+        },
+        {
+          "label": "C",
+          "text": "How hot the material is"
+        },
+        {
+          "label": "D",
+          "text": "How many times slower light is in it than in empty space"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "n = c / v compares two speeds."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kerosene has n = 1.44, turpentine 1.47 and water 1.33. In which is light fastest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water"
+        },
+        {
+          "label": "B",
+          "text": "Turpentine"
+        },
+        {
+          "label": "C",
+          "text": "Kerosene"
+        },
+        {
+          "label": "D",
+          "text": "The same in all three"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The smallest n gives the largest speed."
+    },
+    {
+      "type": "single_choice",
+      "question": "Light goes from water (1.33) into kerosene (1.44) at an angle. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It bends away from the normal"
+        },
+        {
+          "label": "B",
+          "text": "It goes straight on"
+        },
+        {
+          "label": "C",
+          "text": "It gets faster"
+        },
+        {
+          "label": "D",
+          "text": "It bends towards the normal"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "n becomes larger, so light gets slower."
+    },
+    {
+      "type": "single_choice",
+      "question": "Light in empty space has 3 × 10⁸ m/s. How fast is it in glass with n = 1.5?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.5 × 10⁸ m/s"
+        },
+        {
+          "label": "B",
+          "text": "2 × 10⁸ m/s"
+        },
+        {
+          "label": "C",
+          "text": "3 × 10⁸ m/s"
+        },
+        {
+          "label": "D",
+          "text": "1.5 × 10⁸ m/s"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "v = c / n = 3 × 10⁸ / 1.5."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about kerosene and water are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A lighter liquid always has a smaller n"
+        },
+        {
+          "label": "B",
+          "text": "Kerosene is optically denser than water"
+        },
+        {
+          "label": "C",
+          "text": "Kerosene floats on water"
+        },
+        {
+          "label": "D",
+          "text": "Light is faster in kerosene than in water"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Weight and refractive index are two different things."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Light goes from glass into air at an angle. What is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It bends away from the normal"
+        },
+        {
+          "label": "B",
+          "text": "It bends towards the normal"
+        },
+        {
+          "label": "C",
+          "text": "It becomes faster"
+        },
+        {
+          "label": "D",
+          "text": "It becomes slower"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Air has the smaller refractive index."
+    },
+    {
+      "type": "true_false",
+      "question": "The refractive index has the unit m/s.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is a ratio of two speeds, so the units cancel."
+    },
+    {
+      "type": "true_false",
+      "question": "Light that enters glass along the normal does not bend.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The angle of incidence is 0°. Only the speed changes."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A material with a larger refractive index is called optically ______.",
+      "correct_answer": [
+        "denser"
+      ],
+      "marks": 1,
+      "explanation": "In the optically denser medium light is slower."
+    },
+    {
+      "type": "short_answer",
+      "question": "Light has a speed of 1.5 × 10⁸ m/s in a material. What is its refractive index?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "n = 3 × 10⁸ / 1.5 × 10⁸ = 2."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "plant-hormones-c10",
+  "title": "Plant hormones",
+  "description": "Cover or cut the tip of a shoot and see how auxin bends it, choose between four hormones for three jobs and find the best dose of auxin for the roots of a rose cutting.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "Control and Coordination",
+    "topicNo": 5,
+    "topic": "Plant hormones"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Hormone Gardener",
+    "description": "Knows which plant hormone does which job.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Cover or cut the tip and follow the auxin",
+    "Choose the right hormone for three jobs",
+    "Find the best dose for the roots of a cutting",
+    "Name the hormone in five cases"
+  ]
+}

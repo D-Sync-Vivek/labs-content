@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two simple rules",
+    "content": "A quadratic polynomial p(x) = ax² + bx + c (a ≠ 0) can have two zeroes. We call them **α** (alpha) and **β** (beta). 🔎\n\n- **Sum:** α + β = −b/a\n- **Product:** αβ = c/a\n\n**Example:** x² − 2x − 8 has a = 1, b = −2, c = −8.\n\n- Its zeroes are −2 and 4.\n- Sum: −2 + 4 = 2, and −b/a = 2/1 = 2 ✅\n- Product: −2 × 4 = −8, and c/a = −8/1 = −8 ✅"
+  },
+  {
+    "title": "Why do the rules work?",
+    "content": "If α and β are the zeroes, then (x − α) and (x − β) are factors: 🧩\n\np(x) = a(x − α)(x − β)\n\nMultiply the brackets:\n\np(x) = ax² − a(α + β)x + aαβ\n\nNow compare with ax² + bx + c:\n\n- b = −a(α + β), so **α + β = −b/a**\n- c = aαβ, so **αβ = c/a**\n\nThe minus sign comes from the two brackets."
+  },
+  {
+    "title": "Check with examples",
+    "content": "Find the zeroes by splitting the middle term. Then check with the rules. ✏️\n\n2x² − 8x + 6 = 2x² − 2x − 6x + 6 = 2(x − 1)(x − 3)\n\n| p(x) | Zeroes | Sum = −b/a | Product = c/a |\n|---|---|---|---|\n| 2x² − 8x + 6 | 1 and 3 | 4 = 8/2 | 3 = 6/2 |\n| x² + 7x + 10 | −2 and −5 | −7 = −7/1 | 10 = 10/1 |\n| 3x² + 5x − 2 | 1/3 and −2 | −5/3 | −2/3 |\n| x² − 3 | √3 and −√3 | 0 | −3 |\n\nIn x² − 3 there is no x-term, so b = 0 and the sum is 0."
+  },
+  {
+    "title": "Build a polynomial",
+    "content": "You know the sum S and the product P of the zeroes. Then\n\n**p(x) = k(x² − Sx + P)**, where k is any number except 0. 🏗️\n\n**Example:** sum −3, product 2\n\nx² − (−3)x + 2 = **x² + 3x + 2**\n\nIts zeroes are −1 and −2: the sum is −3 and the product is 2. ✅\n\n2x² + 6x + 4 has the same zeroes (k = 2). So there is more than one right answer."
+  },
+  {
+    "title": "The signs of the zeroes",
+    "content": "You can tell the signs without finding the zeroes. This works when the polynomial has zeroes, so when b² − 4ac is not negative. 🕵️\n\n| Product c/a | Sum −b/a | Zeroes |\n|---|---|---|\n| negative | any | one positive, one negative |\n| positive | positive | both positive |\n| positive | negative | both negative |\n| 0 | any | at least one zero is 0 |\n\n**Example:** x² + 5x + 6 has product 6 and sum −5. Both zeroes are negative: −2 and −3."
+  },
+  {
+    "title": "Avoid these mistakes",
+    "content": "- **Forgetting the minus:** the sum is **−b/a**, not b/a.\n- **Forgetting a:** for 2x² − 5x + 3 the product is 3/2, not 3.\n- **Wrong order:** first write the polynomial as ax² + bx + c. For 6 + x − x² we have a = −1, b = 1, c = 6.\n- **Checking only one rule:** −1 and 3 have the sum 2, but they are not the zeroes of x² − 2x − 8. Always check sum **and** product. ⚖️\n\n**In the lab:** put two flags on the zeroes, build a flower arch on two feet and tell the signs before the balls roll."
+  }
+]

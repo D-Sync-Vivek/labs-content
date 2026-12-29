@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why does a wire get hot?",
+    "content": "Electrons are pushed through a wire and bump into its atoms. The atoms shake faster: the wire gets **hot**. 🔥\n\nThis is the **heating effect of electric current**. Sometimes we want it (iron, toaster, heater). Sometimes it is only a loss: a phone charger gets warm and wastes energy."
+  },
+  {
+    "title": "Joule’s law",
+    "content": "**H = I² R t**\n\nH = heat in joule (J), I = current in ampere, R = resistance in ohm, t = time in **seconds**\n\n| You change | The heat |\n|---|---|\n| I × 2 | × 4 |\n| I × 3 | × 9 |\n| R × 2 (same I) | × 2 |\n| t × 2 | × 2 |\n\n**Worked example:** 2 A flow through 10 Ω for 5 minutes.\n\n1. t = 5 × 60 s = 300 s\n2. H = 2² × 10 × 300 = **12 000 J**\n\nThis warms 200 g of water by about 14 °C."
+  },
+  {
+    "title": "Same current or same voltage?",
+    "content": "Be careful! 🤔\n\n- **Same current** (in series): the **larger** R gets hotter, because H = I² R t.\n- **Same voltage** (in parallel): the **smaller** R gets hotter, because H = V² t ÷ R.\n\nThis explains the cord of a heater. Cord and coil are in **series**, so the current is the same. The copper cord has a very small R and stays cool. The nichrome coil has a large R and glows. ✨"
+  },
+  {
+    "title": "The fuse",
+    "content": "A **fuse** is a short thin wire in series with the circuit. It has a low melting point. If the current is too large, it melts and **stops the current**. 🛡️\n\n**Which fuse?** Calculate the normal current first.\n\nAn iron of 1000 W at 220 V: I = P ÷ V = 1000 ÷ 220 = **4.5 A**. So we need a **5 A** fuse.\n\n- 1 A: melts at once\n- 15 A: the iron works, but the protection is weak\n\n⚠️ Never use a thick wire instead of a fuse. In a fault it does not melt, and the wires in the wall can start a fire. Work on the mains is only for an electrician."
+  },
+  {
+    "title": "Bulb and iron",
+    "content": "**Filament bulb:** the wire must be white hot, about 2700 °C. 💡\n\n- **Tungsten** melts only at 3422 °C (textbooks also give 3380 °C)\n- the bulb is filled with **argon or nitrogen**, so the wire cannot burn\n- less than one tenth of the energy is light, the rest is heat. That is why LED lamps are better.\n\n**Iron, toaster, heater:** the wire glows red in air.\n\n- **Nichrome** has a large resistivity\n- it does not oxidise (burn) easily when it is hot"
+  },
+  {
+    "title": "Practise",
+    "content": "**1.** A heater of 20 Ω carries 5 A for 30 s. How much heat?\n\nH = 5² × 20 × 30 = **15 000 J**\n\n**2.** A resistor of 4 Ω gives 100 J of heat in every second. How large is the current?\n\nI² = 100 ÷ 4 = 25, so I = **5 A**. The voltage is V = I R = 5 × 4 = **20 V**.\n\n**3.** The current falls to half. What does the heat do? It falls to **one quarter**.\n\n**In the lab:** heat water with a coil, choose the fuse for three devices, and find a metal that can stand 2700 °C."
+  }
+]

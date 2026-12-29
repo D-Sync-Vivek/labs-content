@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the class mark of the class 40–60?",
+      "options": [
+        {
+          "label": "A",
+          "text": "40"
+        },
+        {
+          "label": "B",
+          "text": "50"
+        },
+        {
+          "label": "C",
+          "text": "20"
+        },
+        {
+          "label": "D",
+          "text": "100"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "(40 + 60) / 2 = 50."
+    },
+    {
+      "type": "single_choice",
+      "question": "Class marks 10, 20, 30 have the frequencies 2, 5, 3. What is the mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "210"
+        },
+        {
+          "label": "B",
+          "text": "22"
+        },
+        {
+          "label": "C",
+          "text": "20"
+        },
+        {
+          "label": "D",
+          "text": "21"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Σfx = 20 + 100 + 90 = 210 and Σf = 10. So 210 / 10 = 21."
+    },
+    {
+      "type": "single_choice",
+      "question": "a = 50, Σfd = −60 and Σf = 30. What is the mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "52"
+        },
+        {
+          "label": "B",
+          "text": "50"
+        },
+        {
+          "label": "C",
+          "text": "48"
+        },
+        {
+          "label": "D",
+          "text": "−10"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "50 + (−60)/30 = 50 − 2 = 48."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the assumed mean a are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a must be zero"
+        },
+        {
+          "label": "B",
+          "text": "Another a gives the same mean"
+        },
+        {
+          "label": "C",
+          "text": "An a near the middle keeps the numbers small"
+        },
+        {
+          "label": "D",
+          "text": "a must be the true mean"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The correction Σfd / Σf repairs every guess."
+    },
+    {
+      "type": "true_false",
+      "question": "The sum Σf(x − mean) is always zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The deviations below and above the mean balance each other."
+    },
+    {
+      "type": "true_false",
+      "question": "In every class test, most students have marks near the mean.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "With many low and many high marks, there can be almost nobody near the mean."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In u = (x − a) / h, the letter h stands for the class ______.",
+      "correct_answer": [
+        "size"
+      ],
+      "marks": 1,
+      "explanation": "h is the width of each class: upper limit − lower limit."
+    },
+    {
+      "type": "short_answer",
+      "question": "a = 200, h = 20, Σfu = 10 and Σf = 40. Find the mean.",
+      "correct_answer": [
+        "205"
+      ],
+      "marks": 1,
+      "explanation": "200 + 20 × 10/40 = 200 + 5 = 205."
+    },
+    {
+      "type": "short_answer",
+      "question": "The mean of 25 numbers is 12. What is their sum?",
+      "correct_answer": [
+        "300"
+      ],
+      "marks": 1,
+      "explanation": "Sum = mean × number = 12 × 25 = 300."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which formulas give the mean of grouped data?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a + Σf / Σfd"
+        },
+        {
+          "label": "B",
+          "text": "a + Σfd / Σf"
+        },
+        {
+          "label": "C",
+          "text": "Σf / Σfx"
+        },
+        {
+          "label": "D",
+          "text": "Σfx / Σf"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Always divide by the total frequency Σf."
+    }
+  ]
+}

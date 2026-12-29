@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A cone and a hemisphere with the same radius are glued together at their circles. What is the surface of the new solid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "πrl + πr²"
+        },
+        {
+          "label": "B",
+          "text": "πrl + 2πr²"
+        },
+        {
+          "label": "C",
+          "text": "πrl + 3πr²"
+        },
+        {
+          "label": "D",
+          "text": "πrl + 4πr²"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Only the two curved faces are outside. Both circles are hidden."
+    },
+    {
+      "type": "single_choice",
+      "question": "A cone stands on a cylinder with the same radius. Which circle still counts?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only the bottom of the cylinder"
+        },
+        {
+          "label": "B",
+          "text": "Only the base of the cone"
+        },
+        {
+          "label": "C",
+          "text": "Only the top of the cylinder"
+        },
+        {
+          "label": "D",
+          "text": "None of them"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The other two circles touch each other and are hidden."
+    },
+    {
+      "type": "single_choice",
+      "question": "A hemisphere is cut out of one face of a cube. How does the surface area change?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It grows by πr²"
+        },
+        {
+          "label": "B",
+          "text": "It grows by 2πr²"
+        },
+        {
+          "label": "C",
+          "text": "It stays the same"
+        },
+        {
+          "label": "D",
+          "text": "It gets smaller by πr²"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A circle πr² is lost, and the hollow has a curved face of 2πr²."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which faces must you add for the canvas of a tent without a floor (a cylinder with a cone on top)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The curved face of the cylinder"
+        },
+        {
+          "label": "B",
+          "text": "The curved face of the cone"
+        },
+        {
+          "label": "C",
+          "text": "The circle between wall and roof"
+        },
+        {
+          "label": "D",
+          "text": "The circle on the ground"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "There is no canvas on the two circles."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Two equal cubes are glued together at a whole face. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only one square is hidden"
+        },
+        {
+          "label": "B",
+          "text": "The new surface has 10 squares"
+        },
+        {
+          "label": "C",
+          "text": "Two squares are hidden"
+        },
+        {
+          "label": "D",
+          "text": "The new surface has 12 squares"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "12 − 2 = 10 squares."
+    },
+    {
+      "type": "true_false",
+      "question": "The surface area of a joined solid is always the sum of the total surface areas of its parts.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The faces that touch are hidden and do not count."
+    },
+    {
+      "type": "true_false",
+      "question": "If all lengths of a joined solid are doubled, its surface area is 4 times as large.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Every area has two lengths in it: 2 × 2 = 4."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In the formula πrl for a cone, the letter l stands for the ______ height.",
+      "correct_answer": [
+        "slant"
+      ],
+      "marks": 1,
+      "explanation": "It is the length from the tip down to the edge of the circle."
+    },
+    {
+      "type": "short_answer",
+      "question": "A capsule is 20 mm long and has a radius of 3.5 mm. What is its surface area in square millimetres? Use 22/7 for pi.",
+      "correct_answer": [
+        "440"
+      ],
+      "marks": 1,
+      "explanation": "2 × 22/7 × 3.5 × 20 = 22 × 20 = 440."
+    },
+    {
+      "type": "short_answer",
+      "question": "A toy is a cone with a hemisphere below it. The radius is 5 cm and the whole toy is 17 cm high. How long is the slant height, in cm?",
+      "correct_answer": [
+        "13"
+      ],
+      "marks": 1,
+      "explanation": "Height of the cone: 17 − 5 = 12 cm. l² = 25 + 144 = 169, so l = 13 cm."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "human-eye-and-accommodation-c10",
+  "title": "The human eye and power of accommodation",
+  "description": "Set the pupil for moonlight and sunshine, squeeze the ciliary muscles until near and far things are sharp, and measure the near point of four people of different age.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "The Human Eye and the Colourful World",
+    "topicNo": 1,
+    "topic": "The human eye and power of accommodation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Eye Explorer",
+    "description": "Knows the parts of the eye and how it focuses on near and far things.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Set the pupil for moonlight, lamp and sunshine",
+    "Squeeze the ciliary muscles to see near and far",
+    "Measure the near point of four people",
+    "Solve five problems about the eye"
+  ]
+}

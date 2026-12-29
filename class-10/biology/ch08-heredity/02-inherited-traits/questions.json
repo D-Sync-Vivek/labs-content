@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A girl has attached earlobes. Which gene pair does she have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "FF"
+        },
+        {
+          "label": "B",
+          "text": "FF or Ff"
+        },
+        {
+          "label": "C",
+          "text": "ff"
+        },
+        {
+          "label": "D",
+          "text": "Ff"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "One F would already give a free lobe, so both copies must be f."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these traits is acquired?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A scar on the knee"
+        },
+        {
+          "label": "B",
+          "text": "The blood group"
+        },
+        {
+          "label": "C",
+          "text": "Free earlobes"
+        },
+        {
+          "label": "D",
+          "text": "The colour of the hair"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A scar comes from an accident, not from the genes."
+    },
+    {
+      "type": "single_choice",
+      "question": "Mother ff and father FF. What do the children get?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Half FF and half ff"
+        },
+        {
+          "label": "B",
+          "text": "All Ff, all with free lobes"
+        },
+        {
+          "label": "C",
+          "text": "All FF, all free"
+        },
+        {
+          "label": "D",
+          "text": "All ff, all attached"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The mother can only give f, the father only F, so every child is Ff."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for acquired traits?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They stop with that one body"
+        },
+        {
+          "label": "B",
+          "text": "They change only body cells"
+        },
+        {
+          "label": "C",
+          "text": "They are written in the DNA"
+        },
+        {
+          "label": "D",
+          "text": "They reach the germ cells"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Only germ cells carry traits to the next generation."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do the four boxes of two parents tell you?",
+      "options": [
+        {
+          "label": "A",
+          "text": "How many children the family will have"
+        },
+        {
+          "label": "B",
+          "text": "Which child will be born first"
+        },
+        {
+          "label": "C",
+          "text": "Which gene pairs are possible"
+        },
+        {
+          "label": "D",
+          "text": "The chance for each single child"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The boxes give chances, not a count for one family."
+    },
+    {
+      "type": "true_false",
+      "question": "A man lifts heavy weights for twenty years, so his children are born with big muscles.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Training changes body cells only. The germ cells stay as they are."
+    },
+    {
+      "type": "true_false",
+      "question": "A person with the pair Ff has free earlobes and can still give f to a child.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "F is dominant, so Ff looks free. Such a person is a carrier."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A trait that is written in the genes and can go to the child is called an ______ trait.",
+      "correct_answer": [
+        "inherited"
+      ],
+      "marks": 1,
+      "explanation": "The other kind is acquired: picked up during life."
+    },
+    {
+      "type": "short_answer",
+      "question": "In a class of 20 students, 12 have free earlobes. What is the share of free earlobes in percent?",
+      "correct_answer": [
+        "60"
+      ],
+      "marks": 1,
+      "explanation": "12 of 20 is 12 divided by 20, times 100, that is 60 %."
+    },
+    {
+      "type": "short_answer",
+      "question": "Mother Ff and father Ff. In how many of the four boxes is the earlobe attached?",
+      "correct_answer": [
+        "1"
+      ],
+      "marks": 1,
+      "explanation": "The boxes are FF, Ff, Ff and ff. Only ff is attached, so one of four."
+    }
+  ]
+}

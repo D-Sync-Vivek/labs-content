@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A poison that does not go away",
+    "content": "Farmers spray **pesticides** against insects. Rain washes them into the soil and into rivers. 🌧️\n\nSome of them, such as **DDT**, are not broken down in nature. They are **non-biodegradable**. Plants take them in with water. Then they enter the food chain.\n\nAn animal cannot use DDT and cannot get rid of it. It stays in the body fat for years."
+  },
+  {
+    "title": "Why does it climb?",
+    "content": "A fish eats about 10 kg of food to grow 1 kg. 🐟\n\n- The **food** is used up for energy\n- The **poison** stays in the body\n\nSo the poison of 10 kg of food is now in 1 kg of fish: **10 times more**!\n\nThis happens again at each trophic level. It is called **biological magnification**."
+  },
+  {
+    "title": "A famous example",
+    "content": "Scientists measured DDT in a food chain. ppm means parts per million: 1 ppm = 1 mg in 1 kg.\n\n| Living thing | DDT |\n|---|---|\n| Water | 0.000003 ppm |\n| Water fleas | 0.04 ppm |\n| Small fish | 0.5 ppm |\n| Large fish | 2 ppm |\n| Fish-eating birds | 25 ppm |\n\nFrom the water fleas to the birds: 25 ÷ 0.04 = **625 times more**. 😮"
+  },
+  {
+    "title": "Trouble at the top",
+    "content": "DDT made the egg shells of eagles, herons and other birds very **thin**. Many eggs broke in the nest. 🥚\n\nWhen DDT was no longer sprayed on fields, many of these birds slowly came back. But it took years, because the poison stays in mud and in bodies for a long time."
+  },
+  {
+    "title": "And we?",
+    "content": "Humans are at the **top** of many food chains. So we can get the most poison. 🍚\n\nPesticides are in grain, vegetables, fruit and meat. Washing removes only a part of them, because some is **inside** the food.\n\nWhat helps:\n\n- fewer pesticides, more natural enemies of insects, such as frogs and birds\n- washing and peeling fruit and vegetables\n- small sea fish instead of large hunting fish"
+  },
+  {
+    "title": "Practise",
+    "content": "**Problem 1:** A poison gets 10 times stronger at each level. Grass has 0.3 mg in 1 kg. How much has a snake? (Grass → grasshopper → frog → snake)\n3 steps: 0.3 × 10 × 10 × 10 = **300 mg in 1 kg** ✅\n\n**Problem 2:** Small fish have 0.5 ppm, large fish 2 ppm.\n2 ÷ 0.5 = **4 times more** ✅\n\n**Compare:** energy gets **less** at each level, the poison in 1 kg gets **more**.\n\n**In the lab:** follow a poison up the chain, save the herons of a lake and plan fish meals with little mercury."
+  }
+]

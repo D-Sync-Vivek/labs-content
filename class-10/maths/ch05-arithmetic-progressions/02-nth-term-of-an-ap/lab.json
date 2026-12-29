@@ -1,0 +1,30 @@
+{
+  "slug": "nth-term-of-an-ap-c10",
+  "title": "nth term of an AP",
+  "description": "Count the hops to a term, find the theatre row with a given number of seats and count multiples with the formula for the nth term.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 5,
+    "chapter": "Arithmetic Progressions",
+    "topicNo": 2,
+    "topic": "nth term of an AP"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Term Hopper",
+    "description": "Can jump straight to any term of an arithmetic progression.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count the hops to the nth term",
+    "Find the row with a given number of seats",
+    "Count multiples in a range",
+    "Solve five problems about the nth term"
+  ]
+}

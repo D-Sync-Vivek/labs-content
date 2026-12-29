@@ -1,0 +1,30 @@
+{
+  "slug": "heights-and-distances-c10",
+  "title": "Heights and distances",
+  "description": "Aim a clinometer at the top of a tower, measure the Qutub Minar from two places and find the height of a tree that a storm has broken.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 9,
+    "chapter": "Some Applications of Trigonometry",
+    "topicNo": 1,
+    "topic": "Heights and distances"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Tower Tamer",
+    "description": "Can measure a tower from the ground with one angle and one distance.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Aim a clinometer and calculate a height",
+    "Find the height of the Qutub Minar from two places",
+    "Break a tree and find its old height",
+    "Solve five problems about heights and distances"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which gas is a waste product of photosynthesis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nitrogen"
+        },
+        {
+          "label": "B",
+          "text": "Hydrogen"
+        },
+        {
+          "label": "C",
+          "text": "Carbon dioxide"
+        },
+        {
+          "label": "D",
+          "text": "Oxygen"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Photosynthesis uses carbon dioxide and makes oxygen."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where does a tree mainly store gums and resins?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In old xylem"
+        },
+        {
+          "label": "B",
+          "text": "In root hairs"
+        },
+        {
+          "label": "C",
+          "text": "In young leaves"
+        },
+        {
+          "label": "D",
+          "text": "In flowers"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Old xylem does not carry water any more, so it can be a store."
+    },
+    {
+      "type": "single_choice",
+      "question": "How does a tree lose the wastes in the vacuoles of its leaves?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The stomata push them out"
+        },
+        {
+          "label": "B",
+          "text": "The leaves press them into the roots"
+        },
+        {
+          "label": "C",
+          "text": "The old leaves fall off"
+        },
+        {
+          "label": "D",
+          "text": "The leaves turn them into oxygen"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The waste goes away together with the leaf."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A healthy green plant stands in bright sunlight. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its cells respire"
+        },
+        {
+          "label": "B",
+          "text": "Its leaves give off no water vapour"
+        },
+        {
+          "label": "C",
+          "text": "Oxygen goes out of its leaves"
+        },
+        {
+          "label": "D",
+          "text": "Its roots give off oxygen"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Respiration never stops, but in bright light oxygen is left over."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are ways of excretion in plants?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Making urine"
+        },
+        {
+          "label": "B",
+          "text": "Taking up minerals"
+        },
+        {
+          "label": "C",
+          "text": "Falling of old leaves"
+        },
+        {
+          "label": "D",
+          "text": "Giving substances into the soil"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Plants have no kidneys, but several other ways."
+    },
+    {
+      "type": "true_false",
+      "question": "Plants respire only at night.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They respire day and night. By day photosynthesis hides it."
+    },
+    {
+      "type": "true_false",
+      "question": "Plants get rid of extra water by transpiration.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Most of it goes out as vapour through the stomata."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Leaf cells store many wastes in a large bag called the ______.",
+      "correct_answer": [
+        "vacuole"
+      ],
+      "marks": 1,
+      "explanation": "It keeps the wastes away from the rest of the cell."
+    },
+    {
+      "type": "short_answer",
+      "question": "Roots take up 300 mL of water and the plant keeps 2 % of it. How many mL does it give to the air?",
+      "correct_answer": [
+        "294"
+      ],
+      "marks": 1,
+      "explanation": "2 % of 300 mL = 6 mL. 300 − 6 = 294."
+    },
+    {
+      "type": "short_answer",
+      "question": "Through which tiny pores of a leaf do gases and water vapour leave?",
+      "correct_answer": [
+        "stomata"
+      ],
+      "marks": 1,
+      "explanation": "One pore is called a stoma. Guard cells open and close it."
+    }
+  ]
+}

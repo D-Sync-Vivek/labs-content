@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the dispersion of light?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The bending of light around a corner"
+        },
+        {
+          "label": "B",
+          "text": "The mixing of two paints"
+        },
+        {
+          "label": "C",
+          "text": "The splitting of white light into its colours"
+        },
+        {
+          "label": "D",
+          "text": "The reflection of light at a mirror"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A prism separates the colours that make up white light."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which colour is bent the least by a glass prism?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Violet"
+        },
+        {
+          "label": "B",
+          "text": "Red"
+        },
+        {
+          "label": "C",
+          "text": "Blue"
+        },
+        {
+          "label": "D",
+          "text": "Green"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Red is the fastest colour in glass, so it bends least."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a prism separate the colours?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The glass makes the light warmer"
+        },
+        {
+          "label": "B",
+          "text": "The base of the prism is coloured"
+        },
+        {
+          "label": "C",
+          "text": "Each colour has a different speed in glass"
+        },
+        {
+          "label": "D",
+          "text": "The glass adds colours to the light"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A different speed means a different refractive index and a different angle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these happen to the light inside or at a raindrop that makes a rainbow?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Refraction"
+        },
+        {
+          "label": "B",
+          "text": "A change of red light into violet light"
+        },
+        {
+          "label": "C",
+          "text": "Internal reflection"
+        },
+        {
+          "label": "D",
+          "text": "Burning of the water"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The light is refracted, reflected inside the drop and refracted again."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do you need to see a rainbow in the sky?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Sun behind you"
+        },
+        {
+          "label": "B",
+          "text": "Water drops in front of you"
+        },
+        {
+          "label": "C",
+          "text": "The Sun at noon above your head"
+        },
+        {
+          "label": "D",
+          "text": "A glass prism in your hand"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The drops send the light back to you, away from the Sun."
+    },
+    {
+      "type": "true_false",
+      "question": "A second equal prism, placed upside down close to the first one, can turn the colours into white light again.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It bends every colour back, so they overlap."
+    },
+    {
+      "type": "true_false",
+      "question": "If only red light falls on a prism, a full spectrum appears.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Red stays red. The prism does not make new colours."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The band of colours that a prism makes from white light is called a ______.",
+      "correct_answer": [
+        "spectrum"
+      ],
+      "marks": 1,
+      "explanation": "Its colours are remembered as VIBGYOR."
+    },
+    {
+      "type": "short_answer",
+      "question": "The Sun is 20° above the horizon. Red light comes at 42° from the shadow of your head. How many degrees above the horizon is the top of the rainbow?",
+      "correct_answer": [
+        "22"
+      ],
+      "marks": 1,
+      "explanation": "42° − 20° = 22°."
+    },
+    {
+      "type": "short_answer",
+      "question": "A prism bends red light by 39° and violet light by 41°. How large is the angle between them, in degrees?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "41° − 39° = 2°."
+    }
+  ]
+}

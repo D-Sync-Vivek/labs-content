@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Why is the ozone layer important for life?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It gives us oxygen to breathe"
+        },
+        {
+          "label": "B",
+          "text": "It keeps the wind away"
+        },
+        {
+          "label": "C",
+          "text": "It makes rain"
+        },
+        {
+          "label": "D",
+          "text": "It stops harmful UV light"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Ozone high in the air stops most of the harmful UV light of the Sun."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why can one chlorine atom break very many ozone molecules?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is free again after each reaction"
+        },
+        {
+          "label": "B",
+          "text": "It turns into ozone"
+        },
+        {
+          "label": "C",
+          "text": "It is much larger than ozone"
+        },
+        {
+          "label": "D",
+          "text": "It moves with the speed of light"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Cl becomes ClO and then Cl again. So it can go on."
+    },
+    {
+      "type": "single_choice",
+      "question": "All CFCs are stopped, but the ozone hole stays open for many years. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The old CFCs are still in the air"
+        },
+        {
+          "label": "B",
+          "text": "The Sun gets hotter"
+        },
+        {
+          "label": "C",
+          "text": "Oxygen is used up"
+        },
+        {
+          "label": "D",
+          "text": "Ozone cannot be made again"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "CFCs stay in the air for 50 to 100 years."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where were CFCs used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bicycles"
+        },
+        {
+          "label": "B",
+          "text": "Spray cans"
+        },
+        {
+          "label": "C",
+          "text": "Clay pots"
+        },
+        {
+          "label": "D",
+          "text": "Fridges"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "CFCs were cooling gases and pushed the liquid out of spray cans."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can happen when more UV light reaches the ground?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Damage to crops"
+        },
+        {
+          "label": "B",
+          "text": "More ozone near the poles"
+        },
+        {
+          "label": "C",
+          "text": "Colder summers"
+        },
+        {
+          "label": "D",
+          "text": "More skin cancer"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "UV light harms living cells."
+    },
+    {
+      "type": "true_false",
+      "question": "Ozone near the ground is good for our lungs.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Ozone is a poison. It protects us only high in the air."
+    },
+    {
+      "type": "true_false",
+      "question": "The ozone hole is a place where the ozone layer is very thin.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "There is still some ozone, but less than 220 DU."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A gas from old fridges that breaks the ozone layer is called a ______ (short form, 3 letters).",
+      "correct_answer": [
+        "CFC"
+      ],
+      "marks": 1,
+      "explanation": "CFC is short for chlorofluorocarbon."
+    },
+    {
+      "type": "short_answer",
+      "question": "30 oxygen molecules, O2, all turn into ozone, O3. How many ozone molecules do you get?",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "30 × 2 = 60 atoms. 60 ÷ 3 = 20 molecules."
+    },
+    {
+      "type": "short_answer",
+      "question": "All the ozone above a town, as pure gas on the ground, is 2.5 mm thick. 1 mm is 100 DU. How many DU is this?",
+      "correct_answer": [
+        "250"
+      ],
+      "marks": 1,
+      "explanation": "2.5 × 100 = 250 DU."
+    }
+  ]
+}

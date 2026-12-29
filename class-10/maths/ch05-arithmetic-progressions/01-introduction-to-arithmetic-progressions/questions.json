@@ -1,0 +1,167 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the common difference of the AP 7, 3, −1, −5, …?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−3"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "−4"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "3 − 7 = −4, and −1 − 3 = −4."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which list is an AP?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1, 2, 4, 8"
+        },
+        {
+          "label": "B",
+          "text": "10, 7, 4, 1"
+        },
+        {
+          "label": "C",
+          "text": "1, 3, 6, 10"
+        },
+        {
+          "label": "D",
+          "text": "1, 4, 9, 16"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Here every jump is −3. In the other lists the jumps change."
+    },
+    {
+      "type": "single_choice",
+      "question": "An AP has a = 6 and d = 5. What are its first four terms?",
+      "options": [
+        {
+          "label": "A",
+          "text": "11, 16, 21, 26"
+        },
+        {
+          "label": "B",
+          "text": "5, 11, 17, 23"
+        },
+        {
+          "label": "C",
+          "text": "6, 11, 16, 21"
+        },
+        {
+          "label": "D",
+          "text": "6, 30, 150, 750"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Start with 6 and add 5 each time."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which lists are APs with a negative common difference?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9, 5, 1, −3"
+        },
+        {
+          "label": "B",
+          "text": "2, 5, 8, 11"
+        },
+        {
+          "label": "C",
+          "text": "0, −2, −4, −6"
+        },
+        {
+          "label": "D",
+          "text": "16, 8, 4, 2"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "9, 5, 1, −3 has d = −4 and 0, −2, −4, −6 has d = −2."
+    },
+    {
+      "type": "true_false",
+      "question": "The list 5, 5, 5, 5, … is an AP.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The common difference is 0."
+    },
+    {
+      "type": "true_false",
+      "question": "The areas of squares with sides 1, 2, 3, 4 cm form an AP.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The areas are 1, 4, 9, 16. The jumps are 3, 5, 7."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In an AP, the number that is added each time is called the common ______.",
+      "correct_answer": [
+        "difference"
+      ],
+      "marks": 1,
+      "explanation": "It is written as d."
+    },
+    {
+      "type": "short_answer",
+      "question": "4, x, 14 are three terms of an AP in this order. What is x?",
+      "correct_answer": [
+        "9"
+      ],
+      "marks": 1,
+      "explanation": "Two equal steps make 10, so d = 5 and x = 4 + 5."
+    },
+    {
+      "type": "short_answer",
+      "question": "The rungs of a ladder are 45 cm, 43 cm, 41 cm, … long. How long is rung 6, in cm?",
+      "correct_answer": [
+        "35"
+      ],
+      "marks": 1,
+      "explanation": "Five steps of −2 cm: 45 − 10 = 35."
+    },
+    {
+      "type": "short_answer",
+      "question": "The first km costs ₹15 and each next km costs ₹8. What is the fare for 5 km, in ₹?",
+      "correct_answer": [
+        "47"
+      ],
+      "marks": 1,
+      "explanation": "15 + 4 × 8 = 47."
+    }
+  ]
+}

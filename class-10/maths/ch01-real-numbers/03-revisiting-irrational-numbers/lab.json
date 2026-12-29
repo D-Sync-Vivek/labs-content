@@ -1,0 +1,30 @@
+{
+  "slug": "revisiting-irrational-numbers-c10",
+  "title": "Irrational numbers and proofs of irrationality",
+  "description": "Find the digits of √2, √3 and √5 with a balance, count prime blocks to see why √2 is not a fraction, and follow the remainders of a division to see which decimals end and which repeat.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 1,
+    "chapter": "Real Numbers",
+    "topicNo": 3,
+    "topic": "Revisiting irrational numbers — proofs of irrationality"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Root Catcher",
+    "description": "Can show why √2 is not a fraction and tell rational from irrational numbers.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the digits of √2 one by one with a balance",
+    "Try to balance p² and 2q² and count the prime blocks",
+    "Divide 1 by a number and see whether the decimal ends or repeats",
+    "Solve five missions about irrational numbers"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Solids made of solids",
+    "content": "Look around you. Many things are two or three simple solids joined together. 🧩\n\n- A tent: **cylinder + cone** ⛺\n- An ice cream: **cone + hemisphere** 🍦\n- A medicine capsule: **hemisphere + cylinder + hemisphere** 💊\n- A knob on a box: **cube + hemisphere**\n\nYou already know the faces:\n\n| Solid | Curved face | Flat faces |\n|---|---|---|\n| Cylinder | 2πrh | two circles, 2πr² |\n| Cone | πrl | one circle, πr² |\n| Hemisphere | 2πr² | one circle, πr² |\n| Cube | none | six squares, 6a² |\n\nIn this lab we always take **π = 22/7**."
+  },
+  {
+    "title": "The glue rule",
+    "content": "Glue a cone on a hemisphere and dip the toy into paint. 🎨 The two circles in the middle stay dry. Nobody can see or touch them.\n\n**Rule:** the surface of a joined solid is **not** the sum of the total surfaces. Add only the faces that you can still touch.\n\nAt each joint of two equal circles, **two** circles disappear: one from each part.\n\n**Example:** a toy top has r = 3.5 cm and a cone with l = 12.5 cm.\n\n- Cone, curved: 22/7 × 3.5 × 12.5 = 137.5 cm²\n- Hemisphere, curved: 2 × 22/7 × 3.5² = 77 cm²\n- Surface: 137.5 + 77 = **214.5 cm²**\n\nAdding the two total surfaces gives 291.5 cm². That is 77 cm² too much."
+  },
+  {
+    "title": "Slant height first",
+    "content": "For the cone you need the **slant height l**, not the height h. The radius, the height and the slant height make a right triangle:\n\n**l² = r² + h²**\n\n**Example:** a toy top is 15.5 cm high in total. Its radius is 3.5 cm.\n\n1. Height of the cone: 15.5 − 3.5 = 12 cm\n2. l² = 3.5² + 12² = 12.25 + 144 = 156.25\n3. l = **12.5 cm**\n\n⚠️ **Common mistake:** the total height is not the height of the cone. First take away the radius of the hemisphere."
+  },
+  {
+    "title": "A bump or a hollow",
+    "content": "Put a hemisphere on a cube with the edge a. 🧊\n\n- The cube has 6a².\n- The hemisphere covers a circle: − πr².\n- Its curved face is new: + 2πr².\n\n**Surface = 6a² + πr²**\n\nNow cut the hemisphere **out** of the cube. You lose the same circle and get the same curved face, only turned inside. So the surface is the **same**!\n\n**Example:** a = 5 cm, diameter 4.2 cm, so r = 2.1 cm.\n6 × 25 + 22/7 × 2.1² = 150 + 13.86 = **163.86 cm²**\n\nThe widest hemisphere that fits has a diameter equal to the edge of the cube."
+  },
+  {
+    "title": "The capsule trick",
+    "content": "A capsule is a cylinder with a hemisphere at each end. All its faces are curved:\n\n2πrh + 2πr² + 2πr² = 2πr(h + 2r)\n\nBut h + 2r is the **whole length** of the capsule! So:\n\n**Surface = 2πr × whole length**\n\n**Example:** a steel tank has this shape. It is 9 m long and has a radius of 0.7 m.\n2 × 22/7 × 0.7 × 9 = 4.4 × 9 = **39.6 m²** 🛢️\n\nSo a painter needs only two numbers."
+  },
+  {
+    "title": "Canvas and money",
+    "content": "Read the text before you calculate. Which faces does the job really need?\n\n| Job | Faces |\n|---|---|\n| Canvas for a tent without a floor | wall + roof |\n| Painting a rocket on all sides | also the bottom circle |\n| Tin inside a bowl with a rim | only the inside faces |\n\n**Example:** Meera orders canvas for a tent: r = 7 m, wall 3 m high, slant height 9 m.\n\n- Wall: 2 × 22/7 × 7 × 3 = 132 m²\n- Roof: 22/7 × 7 × 9 = 198 m²\n- Together: **330 m²**\n- At ₹400 for 1 m²: 330 × 400 = **₹1,32,000** 💰\n\n**In the lab:** paint and pull apart three solids, compare a bump with a hollow and order canvas for three tents."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "similar-figures-c10",
+  "title": "Similar figures",
+  "description": "Compare a card with its shadow, find print sizes that keep the shape of a photo and test a hinged frame against a square.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 6,
+    "chapter": "Triangles",
+    "topicNo": 1,
+    "topic": "Similar figures"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Shape Keeper",
+    "description": "Can tell whether two figures are similar and find the scale factor.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare a card with its shadow",
+    "Find print sizes that keep the shape",
+    "Test sides and angles of a hinged frame",
+    "Solve five problems about similar figures"
+  ]
+}

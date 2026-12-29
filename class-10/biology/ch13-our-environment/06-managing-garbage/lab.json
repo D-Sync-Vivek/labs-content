@@ -1,0 +1,30 @@
+{
+  "slug": "managing-garbage-c10",
+  "title": "Managing garbage — biodegradable and non-biodegradable waste",
+  "description": "Find out which things rot and which stay for centuries, put household waste into four bins and compare clay, paper, plastic and steel cups at a railway station.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 13,
+    "chapter": "Our Environment",
+    "topicNo": 6,
+    "topic": "Managing garbage — biodegradable and non-biodegradable waste"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Waste Wizard",
+    "description": "Can tell what rots, sort waste and choose things that last.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Bury six things and dig them up after weeks, years or centuries",
+    "Sort the waste of a house into four bins",
+    "Choose the cup for a tea stall at a railway station",
+    "Solve five problems about garbage"
+  ]
+}

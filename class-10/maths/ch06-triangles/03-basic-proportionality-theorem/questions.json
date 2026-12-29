@@ -1,0 +1,167 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In triangle ABC, D is on AB, E is on AC and DE is parallel to BC. Which equation is always true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AD = AE"
+        },
+        {
+          "label": "B",
+          "text": "AD ÷ DB = AE ÷ EC"
+        },
+        {
+          "label": "C",
+          "text": "AD ÷ DB = DE ÷ BC"
+        },
+        {
+          "label": "D",
+          "text": "AD ÷ DB = EC ÷ AE"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A line parallel to one side divides the other two sides in the same ratio."
+    },
+    {
+      "type": "single_choice",
+      "question": "DE is parallel to BC. AD = 4 cm, DB = 6 cm and AE = 6 cm. How long is EC?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8 cm"
+        },
+        {
+          "label": "B",
+          "text": "12 cm"
+        },
+        {
+          "label": "C",
+          "text": "9 cm"
+        },
+        {
+          "label": "D",
+          "text": "4 cm"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "6 ÷ 4 = 1.5, so EC = 1.5 × 6 = 9 cm."
+    },
+    {
+      "type": "single_choice",
+      "question": "You lay a strip across parallel lines with equal spaces. One end is on line 0. Where must the other end be to get 8 equal parts?",
+      "options": [
+        {
+          "label": "A",
+          "text": "On line 7"
+        },
+        {
+          "label": "B",
+          "text": "Between lines 7 and 8"
+        },
+        {
+          "label": "C",
+          "text": "On line 9"
+        },
+        {
+          "label": "D",
+          "text": "On line 8"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "From line 0 to line 8 the strip crosses 8 equal spaces."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "D is on AB and E is on AC. In which cases is DE parallel to BC?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AD = 2, DB = 3, AE = 3, EC = 4"
+        },
+        {
+          "label": "B",
+          "text": "AD = 3, DB = 6, AE = 5, EC = 10"
+        },
+        {
+          "label": "C",
+          "text": "D and E are the midpoints"
+        },
+        {
+          "label": "D",
+          "text": "AD = 4, DB = 5, AE = 4, EC = 6"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "3 ÷ 6 = 5 ÷ 10, and at the midpoints both ratios are 1. In the other cases the ratios differ."
+    },
+    {
+      "type": "true_false",
+      "question": "If AD ÷ DB = AE ÷ EC, then DE is parallel to BC.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is the converse of the basic proportionality theorem."
+    },
+    {
+      "type": "true_false",
+      "question": "The theorem is true only for triangles with a right angle.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is true for every triangle."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A line that divides two sides of a triangle in the same ratio is ______ to the third side.",
+      "correct_answer": [
+        "parallel"
+      ],
+      "marks": 1,
+      "explanation": "This is the converse of the theorem."
+    },
+    {
+      "type": "short_answer",
+      "question": "DE is parallel to BC. AD = 5 cm, AB = 20 cm and AC = 28 cm. How long is AE, in cm?",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "AD ÷ AB = 5 ÷ 20 = 0.25 and 0.25 × 28 = 7."
+    },
+    {
+      "type": "short_answer",
+      "question": "D and E are the midpoints of AB and AC. BC is 17 cm long. How long is DE, in cm?",
+      "correct_answer": [
+        "8.5"
+      ],
+      "marks": 1,
+      "explanation": "DE ÷ BC = AD ÷ AB = 0.5, so DE = 8.5 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "DE is parallel to BC. AD = x, DB = x + 3, AE = 4 cm and EC = 6 cm. What is x?",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "6x = 4(x + 3), so 2x = 12 and x = 6. Check: 6 ÷ 9 = 4 ÷ 6."
+    }
+  ]
+}

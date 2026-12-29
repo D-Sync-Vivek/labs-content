@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Light has a speed limit",
+    "content": "Nothing is faster than light in empty space: **c = 3 × 10⁸ m/s**. That is 300 000 km in one second, more than seven times around the Earth! 🌍\n\nIn water, glass or diamond, light is **slower**. How much slower? One number tells you: the **refractive index n**.\n\n**n = c / v**\n\n- c = speed of light in empty space\n- v = speed of light in the material\n\nBoth are speeds, so the units cancel. **n has no unit.**"
+  },
+  {
+    "title": "A list to compare",
+    "content": "| Material | n | Speed of light, × 10⁸ m/s |\n|---|---|---|\n| Air | 1.0003 | 3.00 |\n| Ice | 1.31 | 2.29 |\n| Water | 1.33 | 2.26 |\n| Kerosene | 1.44 | 2.08 |\n| Crown glass | 1.52 | 1.97 |\n| Sapphire | 1.77 | 1.69 |\n| Diamond | 2.42 | 1.24 |\n\n💎 n = 2.42 for diamond means: light in empty space is **2.42 times faster** than light in diamond.\n\nLarge n → slow light. Small n → fast light."
+  },
+  {
+    "title": "Slower light bends",
+    "content": "When light enters a new material at an angle, its speed changes and so its **direction** changes too.\n\n- Into larger n: light gets slower and bends **towards** the normal.\n- Into smaller n: light gets faster and bends **away from** the normal.\n- Along the normal: no bending, but the speed still changes.\n\nFor light that comes from air: **n = sin i / sin r**\n\n**Example:** i = 60°, r = 36.4°. sin 60° = 0.866 and sin 36.4° = 0.593. So n = 0.866 / 0.593 = **1.46**. The list says: fused quartz! 🔍"
+  },
+  {
+    "title": "Two materials",
+    "content": "What if light goes from water into glass? Then we compare the two materials. This is the **relative refractive index**:\n\n**n₂₁ = v₁ / v₂ = n₂ / n₁**\n\nIt is read as \"the index of medium 2 with respect to medium 1\".\n\n**Example:** water (1.33) → crown glass (1.52)\n\nn₂₁ = 1.52 / 1.33 = **1.14**\n\nBackwards, from glass to water: 1.33 / 1.52 = **0.88**. A number below 1 means that light gets faster.\n\nThe index with respect to empty space is called the **absolute refractive index**."
+  },
+  {
+    "title": "Heavy is not the same as dense",
+    "content": "\"Optically denser\" means **larger n**. It does not mean heavier! ⚖️\n\n| Liquid | Mass of 1 cm³ | n |\n|---|---|---|\n| Water | 1.00 g | 1.33 |\n| Kerosene | 0.81 g | 1.44 |\n\nKerosene **floats** on water because it is lighter. But light is **slower** in kerosene. So kerosene is the optically denser medium.\n\n⚠️ To find the bending, always compare n, never the weight."
+  },
+  {
+    "title": "Practise",
+    "content": "**1.** Light runs with 2 × 10⁸ m/s in a glass. n = 3 / 2 = **1.5**\n\n**2.** Alcohol has n = 1.36. v = 3 × 10⁸ / 1.36 = **2.21 × 10⁸ m/s**\n\n**3.** Kerosene 1.44, turpentine 1.47, water 1.33. Where is light fastest? In **water**, because its n is the smallest. ✅\n\n**4.** How long does light need for 30 cm of air? 0.30 / (3 × 10⁸) = 1 × 10⁻⁹ s, one **nanosecond**. ⏱️\n\n**In the lab:** race two light pulses, find the name of an unknown block and send a laser from water into kerosene."
+  }
+]

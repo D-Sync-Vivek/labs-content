@@ -1,0 +1,30 @@
+{
+  "slug": "coordination-in-plants-c10",
+  "title": "Coordination in plants",
+  "description": "Touch a touch-me-not and measure how it folds and opens again, bend bean shoots with light from one side for several days and test how roots and pollen tubes find their way.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "Control and Coordination",
+    "topicNo": 4,
+    "topic": "Coordination in plants — immediate responses and tropic movements"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Shy Leaf Whisperer",
+    "description": "Knows how plants move without nerves and muscles.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Touch a touch-me-not and watch it open again",
+    "Bend bean shoots with light from one side",
+    "Test gravity, water and chemicals as signals",
+    "Name the movement in five cases"
+  ]
+}

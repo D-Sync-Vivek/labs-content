@@ -1,0 +1,30 @@
+{
+  "slug": "angles-of-elevation-and-depression-c10",
+  "title": "Angles of elevation and depression",
+  "description": "Follow a drone from a balcony, aim the telescope of a lighthouse at a ship to find its distance and use two shadows to measure a height.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 9,
+    "chapter": "Some Applications of Trigonometry",
+    "topicNo": 2,
+    "topic": "Angles of elevation and depression"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Lighthouse Keeper",
+    "description": "Knows when an angle is an elevation or a depression, and why both are equal.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find out when an angle is an elevation or a depression",
+    "Aim at a ship and calculate its distance",
+    "Measure a height with two shadows",
+    "Solve five problems about elevation and depression"
+  ]
+}

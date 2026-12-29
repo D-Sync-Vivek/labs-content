@@ -1,0 +1,30 @@
+{
+  "slug": "excretion-in-plants-c10",
+  "title": "Excretion in plants",
+  "description": "Change light and heat and find the gas that goes out of the leaves, follow the water through an arbi plant for 12 hours, and take samples of leaves, wood and soil to find the waste of a tree.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Life Processes",
+    "topicNo": 9,
+    "topic": "Excretion in plants"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Green Waste Detective",
+    "description": "Knows how plants get rid of gases, water and other wastes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the gas that goes out of the leaves in light and in the dark",
+    "Follow the water through a plant for 12 hours",
+    "Take samples of leaves, wood and soil and look for waste",
+    "Solve five problems about excretion in plants"
+  ]
+}

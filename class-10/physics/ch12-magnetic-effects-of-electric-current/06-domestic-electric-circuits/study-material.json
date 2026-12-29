@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Three wires enter the home",
+    "content": "Electricity comes to a home as **220 V, 50 Hz**. First it passes the main fuse and the energy meter. Three wires go to the rooms: 🏠\n\n| Wire | Old colour | New colour | Voltage to earth |\n|---|---|---|---|\n| **Live** | red | brown | 220 V |\n| **Neutral** | black | blue | about 0 V |\n| **Earth** | green | green-yellow | 0 V |\n\nThe current comes by the **live** wire and goes back by the **neutral** wire. The **earth** wire carries no current when all is well.\n\n⚠️ This lab is a model. **Never open a socket, a switch or a device. Never try anything with real mains.** It is the work of an electrician."
+  },
+  {
+    "title": "The switch sits in the live wire",
+    "content": "A lamp goes off when the circuit is cut anywhere. But the place matters! 💡\n\n- Switch in the **live** wire, off: the holder has 0 V.\n- Switch in the **neutral** wire, off: the lamp is dark, but the holder still has **220 V**.\n\nSo switches, fuses and MCBs are always in the **live** wire."
+  },
+  {
+    "title": "All devices in parallel",
+    "content": "At home all devices are joined in **parallel**. Why?\n\n- Each device gets the full **220 V**.\n- Each has its own switch. One off, the others stay on.\n\nThe currents of one line **add up**: I = I₁ + I₂ + I₃\n\nHomes have two kinds of lines:\n\n- **5 A line** for lamps, fans, TV\n- **15 A line** for strong devices such as geyser, iron, kettle\n\n(In shops the sizes are now 6 A and 16 A.)\n\n**Example:** kettle 2000 W and iron 1000 W on one line. I = 3000 ÷ 220 = **13.6 A**. This is fine for the 15 A line, but far too much for the 5 A line."
+  },
+  {
+    "title": "Overload and short circuit",
+    "content": "Two reasons for a current that is too large: 🔥\n\n- **Overload:** too many devices on one line, or many devices in one socket.\n- **Short circuit:** the live wire touches the neutral wire. The resistance is nearly zero, so the current gets very large.\n\nThe wires get hot and a fire can start. Two guards help:\n\n- a **fuse**: its wire melts, then an adult must replace it\n- an **MCB** (miniature circuit breaker): it switches off by itself. After the fault is repaired, it is switched on again."
+  },
+  {
+    "title": "The earth wire",
+    "content": "A loose live wire can touch the **metal body** of an iron, a fridge or a washing machine.\n\n- **Without earth wire:** the device still works. But the body is at **220 V**. Who touches it gets a shock that can kill. ⚡\n- **With earth wire:** a large current flows into the ground. The fuse melts or the MCB cuts. The body is safe.\n\nThe earth wire goes to the large **third pin** of the plug and to a metal plate deep in the ground.\n\nMany devices with a plastic body need only two pins, because plastic is an insulator.\n\n**Good to know:** an MCB does not feel the small current through a person. For this, homes have an **RCCB**. It cuts at a leak of about 30 mA (0.03 A)."
+  },
+  {
+    "title": "Practise",
+    "content": "**1.** TV 110 W, fan 66 W and lamp 44 W are on one line of 220 V. Total current?\n\n220 W ÷ 220 V = **1 A**\n\n**2.** How much power can a 15 A line give at 220 V?\n\nP = 220 × 15 = **3300 W**\n\n**3.** A geyser of 2000 W is switched on in a 5 A line. What happens?\n\nI = 2000 ÷ 220 = **9.1 A**. Overload: the MCB cuts the line.\n\n**Rules for home:** dry hands, no broken cords, not many plugs in one socket. If something smells burnt, tell an adult and stay away.\n\n**In the lab:** find the right place for the switch, plan the two lines of a kitchen, and see what the earth wire does."
+  }
+]

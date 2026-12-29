@@ -1,0 +1,30 @@
+{
+  "slug": "theoretical-probability-c10",
+  "title": "Theoretical (classical) probability",
+  "description": "Compare the results of many tosses with the theory, test if the outcomes of a die are equally likely and fill a bag of marbles to reach a given probability.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 14,
+    "chapter": "Probability",
+    "topicNo": 1,
+    "topic": "Theoretical (classical) probability"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Fair Chance Finder",
+    "description": "Finds probabilities by counting equally likely outcomes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Toss a coin again and again and watch the share of heads",
+    "Test three dice and find the loaded ones",
+    "Fill a bag so that red has the probability 1/4",
+    "Solve five problems about probability"
+  ]
+}

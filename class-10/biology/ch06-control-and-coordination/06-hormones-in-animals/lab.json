@@ -1,0 +1,30 @@
+{
+  "slug": "hormones-in-animals-c10",
+  "title": "Hormones in animals",
+  "description": "Open five endocrine glands and see what happens with too little or too much of their hormone, keep blood sugar in the safe band after a meal, and measure heart rate and blood flow in a moment of danger.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "Control and Coordination",
+    "topicNo": 6,
+    "topic": "Hormones in animals — endocrine glands"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Gland Tracker",
+    "description": "Knows the endocrine glands and what their hormones do.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Open five glands and change the amount of the hormone",
+    "Keep blood sugar safe after a meal, with and without insulin",
+    "Measure heart rate and blood flow in danger",
+    "Name the gland or the hormone in five cases"
+  ]
+}

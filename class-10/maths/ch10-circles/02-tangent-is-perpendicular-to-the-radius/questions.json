@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A tangent touches a circle with centre O at P. What is the angle between OP and the tangent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "45°"
+        },
+        {
+          "label": "B",
+          "text": "180°"
+        },
+        {
+          "label": "C",
+          "text": "90°"
+        },
+        {
+          "label": "D",
+          "text": "60°"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The tangent is perpendicular to the radius at the point of contact."
+    },
+    {
+      "type": "single_choice",
+      "question": "X lies on the tangent at P, but X is not P. What is true for a circle with radius 6 cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "OX is always 12 cm"
+        },
+        {
+          "label": "B",
+          "text": "OX is shorter than 6 cm"
+        },
+        {
+          "label": "C",
+          "text": "OX is longer than 6 cm"
+        },
+        {
+          "label": "D",
+          "text": "OX is exactly 6 cm"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "X lies outside the circle, so it is further from O than the radius."
+    },
+    {
+      "type": "single_choice",
+      "question": "AT is a tangent that touches the circle at T. Which side of the triangle OTA is the longest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All are equal"
+        },
+        {
+          "label": "B",
+          "text": "OT"
+        },
+        {
+          "label": "C",
+          "text": "OA"
+        },
+        {
+          "label": "D",
+          "text": "AT"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "OA is opposite the right angle at T: it is the hypotenuse."
+    },
+    {
+      "type": "single_choice",
+      "question": "A road rises by 15°. Where does a wheel touch it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At the spoke that is horizontal"
+        },
+        {
+          "label": "B",
+          "text": "Always straight below the hub"
+        },
+        {
+          "label": "C",
+          "text": "At two points"
+        },
+        {
+          "label": "D",
+          "text": "At the spoke that is perpendicular to the road"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The road is a tangent, so the radius to the point of contact is perpendicular to it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which steps belong to the proof that OP is perpendicular to the tangent at P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "OX is equal to OP for every X"
+        },
+        {
+          "label": "B",
+          "text": "OP is the shortest way from O to the tangent"
+        },
+        {
+          "label": "C",
+          "text": "Every other point X of the tangent is outside the circle"
+        },
+        {
+          "label": "D",
+          "text": "The tangent passes through O"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The shortest way from a point to a line is the perpendicular."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "AT touches a circle at T. The angle TOA is 50°. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The angle at A is 40°"
+        },
+        {
+          "label": "B",
+          "text": "The angle at T is 50°"
+        },
+        {
+          "label": "C",
+          "text": "The angle at A is 50°"
+        },
+        {
+          "label": "D",
+          "text": "The angle at T is 90°"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The angles at O and A make 90° together."
+    },
+    {
+      "type": "true_false",
+      "question": "A line through P that is perpendicular to the radius OP is the tangent at P.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "All its other points are further away from O than the radius."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In the right triangle OTA with the right angle at T, the side OA is called the ______.",
+      "correct_answer": [
+        "hypotenuse"
+      ],
+      "marks": 1,
+      "explanation": "It is the side opposite the right angle."
+    },
+    {
+      "type": "short_answer",
+      "question": "The radius is 8 cm and a point A is 10 cm from the centre. How long is the tangent from A to the circle, in cm?",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "√(10² − 8²) = √36 = 6 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "Two circles have the same centre, with radii 13 cm and 5 cm. A chord of the large circle touches the small one. How long is the chord, in cm?",
+      "correct_answer": [
+        "24"
+      ],
+      "marks": 1,
+      "explanation": "Half of it is √(169 − 25) = 12 cm, so the chord is 24 cm."
+    }
+  ]
+}

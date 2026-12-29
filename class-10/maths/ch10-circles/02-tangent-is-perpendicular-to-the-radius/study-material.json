@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The rule",
+    "content": "A tangent touches a circle at the point **P**. Draw the radius OP. Then:\n\n**The tangent is perpendicular to the radius at the point of contact.** 📐\n\nPerpendicular means: at an angle of **90°**. This is true for every circle and for every tangent.\n\nYou see it at a bicycle wheel on a road: 🚲 the spoke to the point of contact stands at a right angle to the road."
+  },
+  {
+    "title": "Why is it true?",
+    "content": "Take any **other** point X on the tangent.\n\n1. The tangent has only one common point with the circle: P\n2. So X is **outside** the circle\n3. So OX is **longer** than the radius: OX > OP\n4. This is true for every X, so OP is the **shortest** way from O to the line\n5. The shortest way from a point to a line is the **perpendicular**\n\nSo OP is at right angles to the tangent. ✅\n\n**Example:** r = 5 cm.\n\n| PX | OX |\n|---|---|\n| 0 cm | 5 cm |\n| 2 cm | 5.39 cm |\n| 5 cm | 7.07 cm |\n| 12 cm | 13 cm |"
+  },
+  {
+    "title": "On a hill",
+    "content": "On a flat road a wheel touches the ground straight below its hub. And on a hill? 🏔️\n\nThe road is still a tangent. The radius to the point of contact is perpendicular to the **road**, not to the horizon. If the road rises by 20°, the point of contact is turned by **20° uphill**.\n\nThe rule also works the other way round: a line through P that is perpendicular to OP **is** the tangent at P. So you can draw a tangent with a set square:\n\n- draw the radius OP\n- draw a line at 90° to it through P. Done! ✏️"
+  },
+  {
+    "title": "Pythagoras helps",
+    "content": "A is a point outside the circle, T the point of contact. Triangle OTA has its right angle at **T**. So OA is the hypotenuse:\n\n**OA² = r² + AT²**\n\n**Example:** r = 5 cm, OA = 13 cm.\n\n- AT² = 13² − 5² = 169 − 25 = 144\n- AT = **12 cm**\n\n⚠️ Typical mistake: 13 − 5 = 8 cm. That is the way from A to the edge of the circle, not to T."
+  },
+  {
+    "title": "Two circles, one centre",
+    "content": "Two circles have the same centre and the radii 5 cm and 3 cm. 🎯 A chord of the large circle **touches** the small one. How long is it?\n\n1. The small radius goes to the point of contact: 90°\n2. It cuts the chord into two equal halves\n3. Half of the chord: √(5² − 3²) = √16 = 4 cm\n4. The chord: 2 × 4 = **8 cm**"
+  },
+  {
+    "title": "Your plan",
+    "content": "- Draw the radius to the point of contact 🖊️\n- Mark 90° there\n- **Lengths:** use Pythagoras\n- **Angles:** the other two angles make 90° together\n\n**Example:** the angle at O is 55°. Then the angle at A is 90° − 55° = **35°**.\n\n**In the lab:** slide a point along a tangent, find the right spoke on a hill and cut a thread that just reaches T."
+  }
+]

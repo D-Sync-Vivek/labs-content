@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which one is the lens formula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "v − u = f"
+        },
+        {
+          "label": "B",
+          "text": "1/v + 1/u = 1/f"
+        },
+        {
+          "label": "C",
+          "text": "1/v − 1/u = 1/f"
+        },
+        {
+          "label": "D",
+          "text": "1/v − 1/u = f"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The formula with the plus sign belongs to mirrors."
+    },
+    {
+      "type": "single_choice",
+      "question": "A convex lens has f = +10 cm. The object is at u = −30 cm. Where is the image?",
+      "options": [
+        {
+          "label": "A",
+          "text": "v = +20 cm"
+        },
+        {
+          "label": "B",
+          "text": "v = −15 cm"
+        },
+        {
+          "label": "C",
+          "text": "v = +15 cm"
+        },
+        {
+          "label": "D",
+          "text": "v = +7.5 cm"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "1/v = 1/10 − 1/30 = 2/30, so v = +15 cm."
+    },
+    {
+      "type": "single_choice",
+      "question": "A lens gives v = +40 cm for u = −20 cm. What is the magnification?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+0.5"
+        },
+        {
+          "label": "B",
+          "text": "−2"
+        },
+        {
+          "label": "C",
+          "text": "−0.5"
+        },
+        {
+          "label": "D",
+          "text": "+2"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "m = v / u = 40 / (−20) = −2."
+    },
+    {
+      "type": "single_choice",
+      "question": "An object 4 cm high has the magnification m = −1.5. How high is its image?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 cm, upside down"
+        },
+        {
+          "label": "B",
+          "text": "2.7 cm, upside down"
+        },
+        {
+          "label": "C",
+          "text": "1.5 cm, upright"
+        },
+        {
+          "label": "D",
+          "text": "6 cm, upright"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "h′ = m × h = −1.5 × 4 cm = −6 cm. Minus means upside down."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For a lens, m = +0.4. What is true for the image?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is real"
+        },
+        {
+          "label": "B",
+          "text": "It is upside down"
+        },
+        {
+          "label": "C",
+          "text": "It is smaller than the object"
+        },
+        {
+          "label": "D",
+          "text": "It is upright"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Plus means upright and virtual. A number below 1 means smaller."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are plus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "v of a real image made by a lens"
+        },
+        {
+          "label": "B",
+          "text": "u of a candle on the left side of a lens"
+        },
+        {
+          "label": "C",
+          "text": "f of a convex lens"
+        },
+        {
+          "label": "D",
+          "text": "f of a concave lens"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "To the right of O is plus, to the left is minus."
+    },
+    {
+      "type": "true_false",
+      "question": "For a lens the magnification is m = v/u, without an extra minus sign.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The minus sign in m = −v/u belongs to mirrors."
+    },
+    {
+      "type": "true_false",
+      "question": "The focal length of a lens changes when you move the candle.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "f belongs to the lens. Only v changes."
+    },
+    {
+      "type": "fill_blank",
+      "question": "When v is minus, the image of a lens is ______ and no screen can catch it.",
+      "correct_answer": [
+        "virtual"
+      ],
+      "marks": 1,
+      "explanation": "The light only seems to come from this image."
+    },
+    {
+      "type": "short_answer",
+      "question": "A concave lens has f = −20 cm. The object is at u = −20 cm. What is v in cm, with its sign?",
+      "correct_answer": [
+        "-10"
+      ],
+      "marks": 1,
+      "explanation": "1/v = −1/20 − 1/20 = −2/20, so v = −10 cm."
+    }
+  ]
+}

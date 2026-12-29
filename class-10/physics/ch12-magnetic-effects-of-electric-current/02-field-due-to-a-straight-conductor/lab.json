@@ -1,0 +1,30 @@
+{
+  "slug": "field-due-to-a-straight-conductor-c10",
+  "title": "Magnetic field of a straight conductor",
+  "description": "Turn a compass needle with a current, predict the field round a wire with the right-hand thumb rule and measure how the field changes with current and distance.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Magnetic Effects of Electric Current",
+    "topicNo": 2,
+    "topic": "Field due to a current-carrying straight conductor — right-hand thumb rule"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Thumb Ruler",
+    "description": "Can find the magnetic field round a wire.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Turn a compass needle with an electric current",
+    "Predict the field round a wire with the right-hand thumb rule",
+    "Measure how the field depends on current and distance",
+    "Solve five problems about the field of a wire"
+  ]
+}

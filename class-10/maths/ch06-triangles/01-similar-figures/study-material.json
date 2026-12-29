@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Same shape, another size",
+    "content": "Look at a small photo and a big poster of the same picture 🖼️. The size is different, but the **shape** is the same. Such figures are called **similar**.\n\n**Congruent** figures have the same shape *and* the same size.\n\n- All congruent figures are similar ✅\n- Similar figures are not always congruent\n\nAll **circles** are similar. All **squares** are similar. All **equilateral triangles** are similar."
+  },
+  {
+    "title": "The two tests",
+    "content": "Two polygons with the same number of sides are similar if **both** are true:\n\n1. all matching **angles** are equal\n2. all matching **sides** are in the same ratio\n\n| Compared with a square | Angles | Sides | Similar? |\n|---|---|---|---|\n| longer rectangle | equal ✅ | not in ratio ❌ | no |\n| rhombus with 60° | not equal ❌ | in ratio ✅ | no |\n| larger square | equal ✅ | in ratio ✅ | **yes** |\n\nFor four or more sides, one test alone is **not enough**."
+  },
+  {
+    "title": "The scale factor",
+    "content": "The ratio of matching sides is the **scale factor**.\n\n**k = new length ÷ old length**\n\n- k > 1: larger 🔼\n- k = 1: congruent\n- k < 1: smaller 🔽\n\n**Example:** a card is 6 cm high, its shadow 21 cm. Then k = 21 ÷ 6 = **3.5**. A side of 4 cm becomes 4 × 3.5 = **14 cm**.\n\n**Angles do not change.** An angle of 70° stays 70°."
+  },
+  {
+    "title": "Multiply, do not add",
+    "content": "A photo is 6 cm wide and 4 cm high. You want a print 12 cm wide.\n\n❌ Adding 6 cm to both sides: 12 × 10. The people look too thin.\n✅ Multiplying both sides by 2: **12 × 8**. The shape stays.\n\nTo find a missing side, use the ratio:\n\n15 ÷ 6 = 2.5, so the height is 4 × 2.5 = **10 cm**"
+  },
+  {
+    "title": "Shadows and maps",
+    "content": "A small lamp makes a **similar** shadow if the card is **parallel** to the screen 💡. The scale factor is\n\n**distance lamp–screen ÷ distance lamp–card**\n\nExample: 100 cm ÷ 25 cm = 4. Turn the card, and one side grows more than the other. Then the shadow is not similar.\n\n**Maps** 🗺️ are similar to the land. On a map with scale 1 : 50 000, one cm means 50 000 cm = **500 m**."
+  },
+  {
+    "title": "Practise",
+    "content": "1. Are a 3 × 5 rectangle and a 9 × 15 rectangle similar? 9 ÷ 3 = 3 and 15 ÷ 5 = 3, all angles 90° → **yes**\n2. And 3 × 5 with 5 × 7? 5 ÷ 3 = 1.67, 7 ÷ 5 = 1.4 → **no**\n3. A model temple is 20 cm high and 15 cm wide. The real one is 40 m high. Its width is 40 × 15 ÷ 20 = **30 m** 🛕\n\n⚠️ Always compare **matching** sides, in the same order.\n\n**In the lab:** turn a card in the light of a lamp, print a photo in the right size and test a hinged frame."
+  }
+]

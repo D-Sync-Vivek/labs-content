@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A discovery in a classroom",
+    "content": "In 1820 **Hans Christian Oersted** saw something strange. A compass lay near a wire. He switched on the current, and the needle turned! 🧭⚡\n\nSo an electric current makes a **magnetic field**. Electricity and magnetism belong together.\n\n- No current: the needle points north, because of the Earth\n- Current on: the needle turns\n- Current reversed: the needle turns the **other way**\n\nWithout this discovery there would be no motors, no fans and no loudspeakers."
+  },
+  {
+    "title": "Circles round the wire",
+    "content": "Put a straight wire through a card and sprinkle iron filings. They form **circles** with the wire at the centre. ⭕\n\n- The field lines of a straight wire are **concentric circles**\n- Near the wire they are close together: strong field\n- Far away the circles are further apart: weak field\n\nA compass on such a circle always points **along** the circle, never towards the wire."
+  },
+  {
+    "title": "The right-hand thumb rule",
+    "content": "Imagine that you hold the wire in your **right hand**. 👍\n\n1. The **thumb** points along the current.\n2. The **fingers** curl round the wire in the direction of the field lines.\n\n| Current | You look | Field lines |\n|---|---|---|\n| up | from above | anticlockwise |\n| down | from above | clockwise |\n| towards you | at the wire | anticlockwise |\n| away from you | at the wire | clockwise |\n\nAlways use the right hand. The left hand gives the wrong direction!"
+  },
+  {
+    "title": "How strong is it?",
+    "content": "The field **B** of a long straight wire depends on two things: 📏\n\n- **More current:** B grows. Twice the current gives twice the field.\n- **More distance:** B falls. Twice the distance gives half of the field.\n\nB = μ₀ × I ÷ (2 × π × r)\n\nHere μ₀ = 4π × 10⁻⁷ T m/A. A short form for easy numbers: **B in µT = 20 × I ÷ r**, with I in ampere and r in centimetre.\n\n**Example:** I = 5 A, r = 2 cm. B = 20 × 5 ÷ 2 = **50 µT**. This is more than the field of the Earth along the ground in India (about 35 µT)."
+  },
+  {
+    "title": "The power line",
+    "content": "A current flows in a power line from **east to west**. Where does the field point? ⚡\n\n1. Right thumb to the west.\n2. **Below** the wire the fingers point from north to **south**.\n3. **Above** the wire they point from south to **north**.\n\nSo the field above and below a wire is always opposite. You see this with a compass too: hold it below the wire, then above it. It turns the other way."
+  },
+  {
+    "title": "Practise",
+    "content": "Cover the answers and try. 🤔\n\n1. **Current down, seen from above?** Clockwise.\n2. **I = 10 A, r = 4 cm. B?** 20 × 10 ÷ 4 = 50 µT.\n3. **From 2 cm to 8 cm?** 4 times the distance, so a quarter of the field.\n4. **Current doubled and distance doubled?** 2 × ½ = 1. The field stays the same.\n\n**In the lab:** turn a compass needle like Oersted, predict the field with your right hand and measure it with a sensor."
+  }
+]

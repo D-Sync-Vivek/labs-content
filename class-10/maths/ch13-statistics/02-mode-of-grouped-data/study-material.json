@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The most popular value 👟",
+    "content": "A shoe shop does not care about the **mean** foot length. It wants to know which size is sold **most often**. This is the **mode**.\n\nFoot lengths of 40 visitors:\n\n| Length in cm | 18–20 | 20–22 | 22–24 | 24–26 | 26–28 |\n|---|---|---|---|---|---|\n| Visitors f | 4 | 7 | 13 | 10 | 6 |\n\nThe class with the highest frequency is the **modal class**: here **22–24**.\n\n⚠️ The modal class is a class, not a frequency. The answer is 22–24, not 13."
+  },
+  {
+    "title": "The formula",
+    "content": "Where inside the modal class is the mode? Look at the neighbours:\n\n**Mode = l + (f₁ − f₀) / (2f₁ − f₀ − f₂) × h**\n\n| Letter | Meaning | Shoe shop |\n|---|---|---|\n| l | lower limit of the modal class | 22 |\n| h | class size | 2 |\n| f₁ | frequency of the modal class | 13 |\n| f₀ | frequency of the class **before** it | 7 |\n| f₂ | frequency of the class **after** it | 10 |\n\nMode = 22 + (13 − 7) / (26 − 7 − 10) × 2 = 22 + 6/9 × 2 = **23.3 cm** ✅"
+  },
+  {
+    "title": "Two lines that cross ✖️",
+    "content": "The formula is a picture! Draw the histogram and join corners:\n\n1. top left corner of the tallest block → top left corner of the **next** block\n2. top right corner of the tallest block → top right corner of the block **before** it\n\nGo straight down from the crossing point. There is the mode.\n\n- Equal neighbours: the mode is exactly in the middle\n- Right neighbour taller: the mode moves to the right\n- Left neighbour taller: the mode moves to the left\n\nThe taller neighbour **pulls**. 💪"
+  },
+  {
+    "title": "A worked example",
+    "content": "A batter's runs in 50 innings: 🏏\n\n| Runs | 0–20 | 20–40 | 40–60 | 60–80 | 80–100 |\n|---|---|---|---|---|---|\n| Innings | 9 | 8 | 20 | 12 | 1 |\n\n1. Highest frequency: 20. Modal class **40–60**\n2. l = 40, h = 20, f₁ = 20, f₀ = 8, f₂ = 12\n3. f₁ − f₀ = 12 and 2f₁ − f₀ − f₂ = 40 − 20 = 20\n4. Mode = 40 + 12/20 × 20 = **52 runs**\n\n**Check:** the mode must lie inside the modal class. 52 lies between 40 and 60 ✅\n\nIf the modal class is the first class, take f₀ = 0. If it is the last one, take f₂ = 0."
+  },
+  {
+    "title": "Mode or mean?",
+    "content": "Make other classes from the same data, and the mode can **jump**. The mean of the groups hardly moves.\n\n| | Mode | Mean |\n|---|---|---|\n| Uses | the tallest class and its neighbours | all values |\n| Good for | sizes, favourite things | fair sharing, totals |\n| Weak point | depends on the classes | one very large value pulls it |\n\nWith **two peaks** (many weak and many strong students) one number does not tell the whole story. Always look at the histogram too. 👀"
+  },
+  {
+    "title": "Tips and practice",
+    "content": "**Common mistakes**\n\n- f₀ and f₂ are mixed up: f₀ is always the class **before** the modal class\n- The factor h is forgotten\n- The class marks are used instead of the lower limit l\n\n**Try it:** l = 30, h = 10, f₁ = 16, f₀ = 10, f₂ = 12.\n\nMode = 30 + 6 / (32 − 22) × 10 = 30 + 6 = **36** 🎉\n\n**In the lab:** pile up shoe boxes, move the mode with two crossing lines and group the same marks in three ways."
+  }
+]

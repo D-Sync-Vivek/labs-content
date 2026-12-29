@@ -1,0 +1,30 @@
+{
+  "slug": "refraction-by-spherical-lenses-c10",
+  "title": "Refraction by spherical lenses",
+  "description": "Send parallel light through convex and concave lenses and find the focus, predict three special rays and measure a focal length with sunlight.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 8,
+    "topic": "Refraction by spherical lenses"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Focus Finder",
+    "description": "Can find the focus of convex and concave lenses and predict three special rays.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the focus of convex and concave lenses",
+    "Predict three special rays through a lens",
+    "Measure the focal length with sunlight",
+    "Solve five problems about lenses"
+  ]
+}

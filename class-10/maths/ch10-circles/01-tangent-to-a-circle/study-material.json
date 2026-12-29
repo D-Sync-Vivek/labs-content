@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Three ways to meet",
+    "content": "Put a stick on a plate. 🍽️ There are only three possibilities:\n\n| The line | Common points | Name |\n|---|---|---|\n| passes by | 0 | non-intersecting line |\n| only touches | 1 | **tangent** |\n| cuts through | 2 | **secant** |\n\nThe one common point of a tangent is the **point of contact**.\n\nThe word comes from the Latin *tangere*, \"to touch\". The word secant comes from *secare*, \"to cut\". ✂️"
+  },
+  {
+    "title": "Compare d with r",
+    "content": "You do not have to draw. Two numbers are enough:\n\n- **r** = radius of the circle\n- **d** = distance from the centre to the line, measured at a right angle\n\n1. d < r → secant\n2. d = r → tangent\n3. d > r → no common point\n\n**Example:** a circle has a diameter of 14 cm, a line is 7 cm away from the centre. The radius is 7 cm, so d = r. It is a **tangent**. 🎯\n\n⚠️ Read carefully: is the **diameter** or the **radius** given?"
+  },
+  {
+    "title": "How long is the part inside?",
+    "content": "The part of a secant inside the circle is a **chord**. Half of the chord, d and r make a right triangle:\n\nhalf chord = √(r² − d²)\n\n**Example:** r = 5 cm, d = 3 cm.\n\n- r² − d² = 25 − 9 = 16\n- half chord = 4 cm, chord = **8 cm**\n\nFor d = r you get √0 = 0. The chord has shrunk to one point. That is the tangent!"
+  },
+  {
+    "title": "The turning secant",
+    "content": "Hold a line at a point P on the circle and turn it. 🔄 The second point Q runs along the circle towards P. In one single position Q **meets** P.\n\nSo a tangent is a **special secant**: both end points of its chord are the same point.\n\n- At each point of a circle there is **one tangent, and only one**\n- At this position the line makes **90°** with the radius OP\n- One degree less, and there are two points again, very close together"
+  },
+  {
+    "title": "Parallel tangents",
+    "content": "Take any line and slide it, always in the same direction. It touches the circle twice: once on each side. So there are exactly **two tangents parallel to a given line**.\n\nTheir distance is the **diameter**. This is how a calliper measures a ball or a pipe. 📏\n\n**Example:** a pipe just fits between two parallel boards that are 26 cm apart. Its radius is 26 / 2 = **13 cm**.\n\nHow many tangents does a circle have altogether? Endlessly many: one at each of its points."
+  },
+  {
+    "title": "Tangents around you",
+    "content": "- A bicycle wheel and a flat road 🚲\n- A ball that rolls along a wall\n- A belt where it leaves a pulley\n- The edge of a table under a round pot\n\n**Check yourself:** r = 8 cm. Lines at d = 6 cm, 8 cm and 10 cm have 2, 1 and 0 common points.\n\n**In the lab:** slide a line off a circle, turn a secant until it touches, and measure balls with a gate."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "When the picture is blurred",
+    "content": "A normal eye sees clearly from 25 cm to infinity. It makes a sharp image exactly **on the retina**. 👁️\n\nMany eyes cannot do this. Then we speak of a **defect of vision**.\n\n| Defect | Clear | Blurred | Image without glasses |\n|---|---|---|---|\n| Myopia (short sight) | near | far | before the retina |\n| Hypermetropia (long sight) | far | near | behind the retina |\n| Presbyopia (old age) | often far | near | behind the retina |\n\nThe good news: the right lens can correct all three. 👓"
+  },
+  {
+    "title": "Myopia: far is blurred",
+    "content": "🚌 You see the bus, but you cannot read its number.\n\n**What happens?** The light from far things meets **before** the retina.\n\n**Causes:** the eye lens is curved too much, or the eyeball is too long.\n\nThe **far point** is not at infinity but near, for example at 2 m.\n\n**Correction: a concave lens.** It makes a virtual image of the far bus at the far point. There the eye can see it.\n\n**P = −1 / far point** (in metres)\n\n**Example:** far point 2 m → P = −1/2 = **−0.5 D**"
+  },
+  {
+    "title": "Hypermetropia: near is blurred",
+    "content": "📖 You must hold the book far away to read it.\n\n**What happens?** The light from near things would meet **behind** the retina.\n\n**Causes:** the focal length of the eye lens is too long, or the eyeball is too short.\n\nThe **near point** is farther than 25 cm.\n\n**Correction: a convex lens.** It makes a virtual image of the book at the near point.\n\n**Example:** near point 1 m, book at 25 cm.\n\nu = −0.25 m, v = −1 m\n\n1/f = 1/v − 1/u = −1 + 4 = +3, so P = **+3 D**"
+  },
+  {
+    "title": "Presbyopia: the eye gets older",
+    "content": "👵 With age the **ciliary muscles get weaker** and the **eye lens gets stiff**. The power of accommodation becomes smaller and the near point moves away. Older people need reading glasses.\n\nSome people have both problems: far **and** near things are blurred. They use **bifocal lenses**:\n\n- **upper part: concave**, for far things\n- **lower part: convex**, for reading\n\nWhy below? When you read, you look down. 📰\n\nToday many people also use contact lenses, or have an operation on the cornea."
+  },
+  {
+    "title": "Which way do I calculate?",
+    "content": "**Step 1.** Is far or near blurred?\n\n**Step 2.** Where must the image be? At the **far point** (myopia) or at the **near point** (hypermetropia). It is on the same side as the thing, so **v is negative**.\n\n**Step 3.** Use 1/f = 1/v − 1/u in metres.\n\n| Eye | u | v | P |\n|---|---|---|---|\n| far point 80 cm | infinity | −0.8 m | −1.25 D |\n| far point 50 cm | infinity | −0.5 m | −2 D |\n| near point 50 cm | −0.25 m | −0.5 m | +2 D |\n| near point 40 cm | −0.25 m | −0.4 m | +1.5 D |\n\n⚠️ Forget the minus sign and you get the wrong lens!"
+  },
+  {
+    "title": "Why two eyes? And a summary",
+    "content": "👀 Two eyes give a **wider view**. And because each eye sees a little different picture, the brain can feel **how far away** a thing is. Try to thread a needle with one eye closed!\n\n**Remember**\n\n1. Myopia → image before the retina → **concave**, minus\n2. Hypermetropia → image behind the retina → **convex**, plus\n3. Presbyopia → old age → reading glasses or **bifocal** lenses\n\nIf the board or your book is blurred, tell your parents and let an eye doctor test your eyes.\n\n**In the lab:** find far points, calculate reading glasses and build bifocal glasses for three people."
+  }
+]

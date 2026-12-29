@@ -1,0 +1,26 @@
+[
+  {
+    "title": "When are triangles similar?",
+    "content": "Two triangles are **similar** if\n\n1. their matching **angles** are equal, and\n2. their matching **sides** are in the same ratio.\n\nWe write **△ABC ~ △DEF** and say: triangle ABC is similar to triangle DEF. 🔺\n\nFor triangles there is good news: if test 1 is true, test 2 is *always* true, and the other way round. An old name for triangles with equal angles is **equiangular** triangles."
+  },
+  {
+    "title": "The ratios",
+    "content": "If △ABC ~ △DEF, then\n\n**DE ÷ AB = EF ÷ BC = FD ÷ CA**\n\n| Side of ABC | Partner | Ratio |\n|---|---|---|\n| AB = 4 cm | DE = 6 cm | 1.5 |\n| BC = 6 cm | EF = 9 cm | 1.5 |\n| CA = 5 cm | FD = 7.5 cm | 1.5 |\n\nOne ratio is enough to find every missing side. **Multiply** all sides by the same number. Never add."
+  },
+  {
+    "title": "The order of the letters",
+    "content": "△ABC ~ △DEF tells you the partners: **A–D, B–E, C–F**. First with first, second with second, third with third.\n\n**Example:** angle A = angle Q, angle B = angle R, angle C = angle P.\nThen you must write **△ABC ~ △QRP**, not △ABC ~ △PQR.\n\nSides follow the letters: AB belongs to QR, BC to RP, CA to PQ.\n\nA triangle may be **turned** 🔄 or **flipped over**. The shape stays the same, but the partners are harder to see. Look for equal angles."
+  },
+  {
+    "title": "Two angles decide",
+    "content": "The angles of a triangle add up to 180°. If two angles are equal in both triangles, the third is equal too.\n\n**Example:** one triangle has 50° and 60°, the other has 60° and 70°.\nFirst triangle: 180° − 110° = **70°**. Second: 180° − 130° = **50°**.\nBoth have 50°, 60° and 70°. They are similar ✅\n\nA larger copy has **larger sides**, but the **same angles**."
+  },
+  {
+    "title": "Measure a tower without climbing",
+    "content": "At one moment, the Sun shines at the same angle on everything ☀️. A stick and its shadow make a small triangle. A tower and its shadow make a large one. Both have a right angle at the ground. So the triangles are **similar**.\n\n**height of tower ÷ height of stick = shadow of tower ÷ shadow of stick**\n\n**Example:** a 6 m pole has a 4 m shadow, a tower has a 28 m shadow.\n28 ÷ 4 = 7, so the tower is 7 × 6 = **42 m** high.\n\n⚠️ Measure both shadows at the same time."
+  },
+  {
+    "title": "Under a street lamp",
+    "content": "A lamp is 3.6 m high 💡. A girl, 0.9 m tall, stands 4.8 m from the post. How long is her shadow s?\n\nThe large triangle: height 3.6, base 4.8 + s.\nThe small triangle: height 0.9, base s.\n\n3.6 ÷ 0.9 = 4, so 4.8 + s = 4 × s\n3s = 4.8, so **s = 1.6 m**\n\nIf she walks away from the lamp, her shadow gets longer.\n\n**In the lab:** compare angles and ratios, turn a triangle to find the partners and measure a palm tree with a stick."
+  }
+]

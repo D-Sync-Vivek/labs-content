@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The theorem",
+    "content": "In triangle ABC, a line cuts the side AB at **D** and the side AC at **E**. 📐\n\n**If DE is parallel to BC, then AD ÷ DB = AE ÷ EC.**\n\nIn words: a line parallel to one side of a triangle divides the other two sides in the **same ratio**.\n\nThis is the **basic proportionality theorem**. It is also called the **Thales theorem**, after the Greek mathematician Thales.\n\nIt is true for every triangle: narrow, wide, or with an obtuse angle."
+  },
+  {
+    "title": "Calculate with it",
+    "content": "DE is parallel to BC. AD = 6 cm, DB = 4 cm, AE = 9 cm. Find EC.\n\n6 ÷ 4 = 9 ÷ EC\n6 × EC = 4 × 9 = 36\n**EC = 6 cm**\n\nThese ratios are equal too:\n\n| Ratio on AB | Ratio on AC | In the example |\n|---|---|---|\n| AD ÷ DB | AE ÷ EC | 1.5 |\n| AD ÷ AB | AE ÷ AC | 0.6 |\n| DB ÷ AB | EC ÷ AC | 0.4 |\n\n⚠️ DE ÷ BC is equal to **AD ÷ AB** (here 0.6). It is *not* equal to AD ÷ DB."
+  },
+  {
+    "title": "Why is it true?",
+    "content": "Join B to E, and C to D. Now compare **areas**.\n\n1. Triangles ADE and DBE have the same height from E. So their areas have the ratio **AD ÷ DB**.\n2. Triangles ADE and DEC have the same height from D. So their areas have the ratio **AE ÷ EC**.\n3. Triangles DBE and DEC share the side DE and lie between the same parallel lines. So their **areas are equal**.\n\nThe ratios in 1 and 2 compare the same triangle ADE with two equal areas. So AD ÷ DB = AE ÷ EC ✅"
+  },
+  {
+    "title": "The converse",
+    "content": "The theorem also works backwards:\n\n**If AD ÷ DB = AE ÷ EC, then DE is parallel to BC.**\n\n**Example 1:** AD = 2, DB = 5, AE = 4, EC = 10.\n2 ÷ 5 = 0.4 and 4 ÷ 10 = 0.4. DE is **parallel** to BC.\n\n**Example 2:** AD = 3, DB = 4, AE = 5, EC = 6.\n3 ÷ 4 = 0.75, but 5 ÷ 6 = 0.83. DE is **not parallel** to BC.\n\nA special case: D and E are the **midpoints**. Both ratios are 1, so DE is parallel to BC. And DE is half as long as BC."
+  },
+  {
+    "title": "Equal parts without measuring",
+    "content": "How do you cut a 10 cm strip into 3 equal parts? 10 ÷ 3 = 3.333... cm is hard to measure. ✂️\n\nUse parallel lines with **equal spaces**:\n\n1. Put one end of the strip on line 0.\n2. Turn the strip until the other end lies on line 3.\n3. Mark the strip where lines 1 and 2 cross it.\n\nThe spaces between the lines are equal. The lines are parallel. So the parts of the strip are equal too.\n\nCount the **spaces**, not the lines: from line 0 to line 3 there are 4 lines, but 3 spaces."
+  },
+  {
+    "title": "Typical mistakes",
+    "content": "❌ **Adding.** AD = 2, DB = 3, AE = 4. EC is not 5. The ratio is 2 ÷ 3, so EC = 6.\n\n❌ **Mixing part and whole.** If AC is given, first calculate EC = AC − AE. Or use AD ÷ AB = AE ÷ AC.\n\n❌ **Using the theorem without a parallel line.** The ratios are equal only if DE is parallel to BC.\n\n**In the lab:** slide a parallel line through a triangle, find the point that makes a line parallel and share a chikki bar fairly."
+  }
+]

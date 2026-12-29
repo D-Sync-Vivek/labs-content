@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the same for all resistors in a series circuit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The power"
+        },
+        {
+          "label": "B",
+          "text": "The resistance"
+        },
+        {
+          "label": "C",
+          "text": "The voltage"
+        },
+        {
+          "label": "D",
+          "text": "The current"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "There is only one path for the current."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the same for all resistors in a parallel circuit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The resistance"
+        },
+        {
+          "label": "B",
+          "text": "The power"
+        },
+        {
+          "label": "C",
+          "text": "The voltage"
+        },
+        {
+          "label": "D",
+          "text": "The current"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All are connected to the same two points."
+    },
+    {
+      "type": "single_choice",
+      "question": "You add one more resistor in parallel. What happens to the total resistance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It gets smaller"
+        },
+        {
+          "label": "B",
+          "text": "It gets larger"
+        },
+        {
+          "label": "C",
+          "text": "It stays the same"
+        },
+        {
+          "label": "D",
+          "text": "It becomes zero"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "One more path lets more current pass."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why are the lamps in a house connected in parallel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The total current is smaller"
+        },
+        {
+          "label": "B",
+          "text": "Each lamp gets the full voltage"
+        },
+        {
+          "label": "C",
+          "text": "The total resistance is larger"
+        },
+        {
+          "label": "D",
+          "text": "One lamp can be switched off alone"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Each lamp has its own path and its own switch."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Two different resistors are in series. Which statements are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The total is smaller than each of them"
+        },
+        {
+          "label": "B",
+          "text": "Both have the same voltage"
+        },
+        {
+          "label": "C",
+          "text": "Both carry the same current"
+        },
+        {
+          "label": "D",
+          "text": "The larger one has the larger voltage"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "V = I R with the same I."
+    },
+    {
+      "type": "true_false",
+      "question": "In a series circuit a part of the current is used up in the first resistor.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The current is the same before and after it."
+    },
+    {
+      "type": "true_false",
+      "question": "The total resistance of a parallel circuit is smaller than its smallest resistor.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Every extra path helps the current."
+    },
+    {
+      "type": "fill_blank",
+      "question": "If one bulb of a chain fails and all bulbs go dark, the bulbs are connected in ______.",
+      "correct_answer": [
+        "series"
+      ],
+      "marks": 1,
+      "explanation": "There was only one path."
+    },
+    {
+      "type": "short_answer",
+      "question": "Resistors of 2 Ω, 3 Ω and 5 Ω are in series. Find the total resistance in Ω.",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "2 + 3 + 5 = 10 Ω."
+    },
+    {
+      "type": "short_answer",
+      "question": "Three resistors of 6 Ω are in parallel. Find the total resistance in Ω.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "6 ÷ 3 = 2 Ω."
+    }
+  ]
+}

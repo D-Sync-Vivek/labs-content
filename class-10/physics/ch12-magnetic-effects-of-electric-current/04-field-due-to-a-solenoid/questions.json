@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How do the field lines look inside a long solenoid with a current?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Straight and parallel"
+        },
+        {
+          "label": "B",
+          "text": "There are no lines inside"
+        },
+        {
+          "label": "C",
+          "text": "They cross in the middle"
+        },
+        {
+          "label": "D",
+          "text": "Circles around the axis"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Inside a long solenoid the field is uniform, so the lines are straight and parallel."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which core is best for the electromagnet of a crane?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Soft iron"
+        },
+        {
+          "label": "B",
+          "text": "Copper"
+        },
+        {
+          "label": "C",
+          "text": "Steel"
+        },
+        {
+          "label": "D",
+          "text": "Wood"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Soft iron is a strong magnet with the current and loses its magnetism without it."
+    },
+    {
+      "type": "single_choice",
+      "question": "A coil with 200 turns on 20 cm is replaced by a coil with 400 turns on 40 cm. The current is the same. The field in the middle is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "about half as strong"
+        },
+        {
+          "label": "C",
+          "text": "about twice as strong"
+        },
+        {
+          "label": "D",
+          "text": "nearly the same"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both coils have 10 turns in each centimetre."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the field inside a solenoid stronger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pulling the coil apart"
+        },
+        {
+          "label": "B",
+          "text": "A larger current"
+        },
+        {
+          "label": "C",
+          "text": "More turns in each centimetre"
+        },
+        {
+          "label": "D",
+          "text": "Reversing the current"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Current and closely wound turns help. Reversing the current only exchanges the poles."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a solenoid with a current?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both ends are N"
+        },
+        {
+          "label": "B",
+          "text": "Outside, its field looks like the field of a bar magnet"
+        },
+        {
+          "label": "C",
+          "text": "The field inside is zero"
+        },
+        {
+          "label": "D",
+          "text": "One end is N and the other end is S"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A solenoid acts like a bar magnet with a switch."
+    },
+    {
+      "type": "true_false",
+      "question": "If the current in a solenoid is reversed, its N and S ends change places.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The direction of the field follows the direction of the current."
+    },
+    {
+      "type": "true_false",
+      "question": "A soft iron core stays a strong magnet for years after the current is switched off.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Soft iron loses almost all its magnetism. Steel keeps it."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The field inside a long solenoid is the same at all points. Such a field is called ______.",
+      "correct_answer": [
+        "uniform"
+      ],
+      "marks": 1,
+      "explanation": "Uniform means the same strength and the same direction everywhere."
+    },
+    {
+      "type": "short_answer",
+      "question": "A solenoid gives 4 mT with a current of 2 A. What does it give, in mT, with 3 A?",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "4 ÷ 2 = 2 mT for each ampere, and 3 × 2 = 6 mT."
+    },
+    {
+      "type": "short_answer",
+      "question": "A solenoid has 450 turns on a length of 30 cm. How many turns are there in each centimetre?",
+      "correct_answer": [
+        "15"
+      ],
+      "marks": 1,
+      "explanation": "450 ÷ 30 = 15 turns in each centimetre."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The graph of p(x) crosses the x-axis at (−2, 0) and (5, 0) and nowhere else. What are its zeroes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−2 and 5"
+        },
+        {
+          "label": "B",
+          "text": "(0, −2) and (0, 5)"
+        },
+        {
+          "label": "C",
+          "text": "0 only"
+        },
+        {
+          "label": "D",
+          "text": "2 and −5"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The zeroes are the x-coordinates of these points."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the zero of p(x) = 3x + 6?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "−6"
+        },
+        {
+          "label": "D",
+          "text": "−2"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "3 × (−2) + 6 = 0."
+    },
+    {
+      "type": "single_choice",
+      "question": "A parabola only touches the x-axis. How many different zeroes does the polynomial have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "None"
+        },
+        {
+          "label": "B",
+          "text": "One"
+        },
+        {
+          "label": "C",
+          "text": "Three"
+        },
+        {
+          "label": "D",
+          "text": "Two"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The two zeroes are equal, so there is one value."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which numbers of zeroes are possible for a quadratic polynomial?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "0"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A quadratic polynomial has at most two zeroes: 0, 1 or 2."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which polynomials have the zero 1?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x² + 1"
+        },
+        {
+          "label": "B",
+          "text": "2x − 2"
+        },
+        {
+          "label": "C",
+          "text": "x + 1"
+        },
+        {
+          "label": "D",
+          "text": "x² − 1"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "1² − 1 = 0 and 2 × 1 − 2 = 0."
+    },
+    {
+      "type": "true_false",
+      "question": "If a < 0, the parabola of ax² + bx + c is open to the bottom.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "For large x the term ax² is very negative."
+    },
+    {
+      "type": "true_false",
+      "question": "The point where a graph crosses the y-axis always shows a zero of the polynomial.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It shows p(0). A zero lies on the x-axis."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A polynomial of degree n has at most ______ zeroes.",
+      "correct_answer": [
+        "n"
+      ],
+      "marks": 1,
+      "explanation": "The number of zeroes is never greater than the degree."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the greatest number of zeroes that a cubic polynomial can have?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Its degree is 3."
+    },
+    {
+      "type": "short_answer",
+      "question": "The polynomial x² − 9 has two zeroes. Write the positive one.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "3² − 9 = 0. The other zero is −3."
+    }
+  ]
+}

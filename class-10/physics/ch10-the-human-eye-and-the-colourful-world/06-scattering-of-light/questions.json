@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the Tyndall effect?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Light is split into seven colours by a prism"
+        },
+        {
+          "label": "B",
+          "text": "Light is reflected by a plane mirror"
+        },
+        {
+          "label": "C",
+          "text": "Light is bent when it enters water"
+        },
+        {
+          "label": "D",
+          "text": "A beam becomes visible because particles scatter its light"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The particles of a colloid send light to the side, into your eye."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is the clear sky blue?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Red light cannot pass through air"
+        },
+        {
+          "label": "B",
+          "text": "The Sun sends out only blue light"
+        },
+        {
+          "label": "C",
+          "text": "The air molecules scatter blue light more than red light"
+        },
+        {
+          "label": "D",
+          "text": "The air reflects the blue sea"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The molecules are much smaller than the waves of light."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does the Sun look reddish at sunset?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its light crosses more air and loses most of its blue part"
+        },
+        {
+          "label": "B",
+          "text": "The Sun is much farther away in the evening"
+        },
+        {
+          "label": "C",
+          "text": "The air makes new red light"
+        },
+        {
+          "label": "D",
+          "text": "The Sun gets colder in the evening"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Blue light is scattered away on the long way. Red is left."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which of these can you see the path of a beam?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Smoky air"
+        },
+        {
+          "label": "B",
+          "text": "Empty space"
+        },
+        {
+          "label": "C",
+          "text": "Water with a few drops of milk"
+        },
+        {
+          "label": "D",
+          "text": "Salt water"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Milk and smoke contain particles that are large enough to scatter light."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Salt ions scatter light more strongly than milk"
+        },
+        {
+          "label": "B",
+          "text": "Very small particles scatter mainly blue light"
+        },
+        {
+          "label": "C",
+          "text": "Large particles scatter all colours about equally"
+        },
+        {
+          "label": "D",
+          "text": "Red light is scattered most by air"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The size of the particles decides the colour of the scattered light."
+    },
+    {
+      "type": "true_false",
+      "question": "For an astronaut in space the sky looks dark, even when the Sun shines.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "There is no air that could scatter the light."
+    },
+    {
+      "type": "true_false",
+      "question": "Clouds are white because their water drops scatter only blue light.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The drops are large and scatter all colours about equally. Together this is white."
+    },
+    {
+      "type": "fill_blank",
+      "question": "When small particles send light to all sides, we call it ______ of light.",
+      "correct_answer": [
+        "scattering"
+      ],
+      "marks": 1,
+      "explanation": "Scattering makes a beam visible and the sky blue."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which colour of light is used for danger signals, because it is scattered least?",
+      "correct_answer": [
+        "red"
+      ],
+      "marks": 1,
+      "explanation": "Red light has long waves and gets far through air and fine smoke."
+    },
+    {
+      "type": "short_answer",
+      "question": "For tiny particles, half the wavelength means 2 × 2 × 2 × 2 times more scattering. How many times is this?",
+      "correct_answer": [
+        "16"
+      ],
+      "marks": 1,
+      "explanation": "2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16."
+    }
+  ]
+}
