@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keeping Magnets Safe | Class 6 Physics</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .btns-weaken {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-weaken button {
+      width: 100%;
+      padding: 10px 12px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-weaken button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-weaken button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+    .btns-weaken button.heating {
+      background: linear-gradient(180deg, #e11d48, #be123c);
+      border-color: #9f1239;
+      color: #fff;
+      box-shadow: 0 6px 14px -8px rgba(190, 18, 60, 0.85);
+    }
+    .btns-weaken button.heating:hover {
+      background: linear-gradient(180deg, #f43f5e, #e11d48);
+    }
+    @media (max-width: 640px), (max-height: 520px) {
+      .btns-weaken {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Slim inline magnetic strength capsule floating cleanly above the 3D magnet */
+    .mag-hud {
+      position: absolute;
+      left: 50%;
+      top: 32%;
+      transform: translate(-50%, -100%);
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 5px 10px 5px 8px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 6px 18px -6px rgba(0, 33, 71, 0.45);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      pointer-events: none;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .mag-hud-track {
+      width: 112px;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.2);
+      overflow: hidden;
+    }
+    .mag-hud-fill {
+      height: 100%;
+      width: 100%;
+      border-radius: 999px;
+      background: #f43f5e;
+    }
+    .mag-hud-pct {
+      min-width: 34px;
+      text-align: right;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M16 4 L26 8 v7 c0 6.5 -4.2 11 -10 13 C10.2 26 6 21.5 6 15 V8 Z" fill="none" stroke="#FFC20E" stroke-width="2.2" stroke-linejoin="round"/>
+        <rect x="10" y="13" width="6" height="5" fill="#DC143C"/>
+        <rect x="16" y="13" width="6" height="5" fill="#1f74d6"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 6 · Physics · Ch 4 Exploring Magnets</p>
+      <h1>Keeping Magnets Safe</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="safe" aria-selected="true"><span class="num">4.6</span>Care &amp; Safe Storage of Magnets</button>
+  </nav>
+
+  <main>
+    <section class="act" id="act-safe" role="tabpanel">
+      <div class="stage">
+        <canvas id="c-safe-3d" aria-label="Interactive 3D lab bench showing a bar magnet suspended above a wooden table, with a 3D Bunsen burner, 3D hammer, and drop test to see how magnets lose strength."></canvas>
+        <canvas id="c-safe-2d" hidden aria-label="2D reference diagram showing safe storage of a pair of bar magnets with unlike poles on the same side, a wooden separator, and soft iron keepers, alongside a U-shaped magnet with a soft iron keeper."></canvas>
+        <div class="mag-hud" id="k-mag-hud" aria-live="polite" aria-label="Remaining magnetic strength">
+          <div class="mag-hud-track"><div class="mag-hud-fill" id="k-hud-fill"></div></div>
+          <span class="mag-hud-pct" id="k-hud-pct">100%</span>
+        </div>
+        <div class="stage-tools" id="k-stage-tools">
+          <button type="button" id="k-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint" id="k-hint">Try Heat, Hammer, or Drop · Drag empty space to rotate 3D view</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Activity 4.6: Keeping magnets safe</h2>
+          <ol class="steps" id="k-steps">
+            <li><span>Test <b>Heat</b>, <b>Hammer</b>, or <b>Drop</b> on the magnet above the table</span></li>
+            <li><span>Observe how the <b>magnetic strength</b> decreases with rough handling</span></li>
+            <li><span>Switch to <b>2. Store safely</b> to see how bar and U-shaped magnets are stored properly</span></li>
+          </ol>
+          <div class="seg" id="k-mode" style="margin-top:12px">
+            <button data-v="damage" aria-pressed="true">1. Weaken magnet</button>
+            <button data-v="store">2. Store safely</button>
+          </div>
+
+          <div id="k-damage-box">
+            <div class="btns btns-weaken">
+              <button id="k-heat" class="primary">Heat</button>
+              <button id="k-hammer" class="primary">Hammer</button>
+              <button id="k-drop" class="primary">Drop</button>
+              <button id="k-fresh" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Magnet health</h2>
+          <div class="row total"><span>Magnetic strength</span><b id="k-str" class="pos">100%</b></div>
+          <div class="row"><span>Condition</span><b id="k-cond" class="pos">Strong</b></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="safe-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/safe.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

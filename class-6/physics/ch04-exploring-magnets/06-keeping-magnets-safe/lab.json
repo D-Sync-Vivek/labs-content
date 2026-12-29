@@ -1,0 +1,24 @@
+{
+  "slug": "keeping-magnets-safe-c6",
+  "title": "Keeping Magnets Safe",
+  "description": "Activity 4.6 (Care & Storage): explore in 3D how heating over a Bunsen burner, hammering, and dropping onto a table weaken a bar magnet, and study the 2D safe-storage guide for bar magnet pairs and U-shaped magnets.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Exploring Magnets",
+    "topicNo": 6,
+    "topic": "Keeping magnets safe"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Magnet Guardian",
+    "description": "Can explain how heating, hammering, and dropping weaken magnets, and how to store bar and U-shaped magnets safely using wooden separators and soft iron keepers.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 4.6: Care and storage — see what weakens a magnet in 3D and view safe storage diagrams"
+  ]
+}

@@ -169,10 +169,10 @@
       texMap[cfg.key].needsUpdate = true;
     });
 
-    // 2. Front/Back long side faces (+Z / -Z) with crisp stamped N & S
+    // 2. Front/Back long side faces (+Z / -Z) — clean split metal only (N & S stay on top main face)
     [
-      { key: 'barFrontNS', flipped: false, leftL: 'N', rightL: 'S' },
-      { key: 'barFrontSN', flipped: true,  leftL: 'S', rightL: 'N' }
+      { key: 'barFrontNS', flipped: false },
+      { key: 'barFrontSN', flipped: true  }
     ].forEach(function (cfg) {
       var c = texCanvases[cfg.key], ctx = c.getContext('2d'), w = c.width, h = c.height;
       drawSplitMetal(ctx, img, w, h, cfg.flipped);
@@ -182,16 +182,6 @@
       g.addColorStop(1, 'rgba(0,0,0,0.22)');
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, w, h);
-
-      ctx.font = '800 54px system-ui, -apple-system, Segoe UI, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillStyle = 'rgba(0,0,0,0.28)';
-      ctx.fillText(cfg.leftL, w * 0.22 + 2, h * 0.52 + 2);
-      ctx.fillText(cfg.rightL, w * 0.78 + 2, h * 0.52 + 2);
-      ctx.fillStyle = '#f8fafc';
-      ctx.fillText(cfg.leftL, w * 0.22, h * 0.52);
-      ctx.fillText(cfg.rightL, w * 0.78, h * 0.52);
       texMap[cfg.key].needsUpdate = true;
     });
 

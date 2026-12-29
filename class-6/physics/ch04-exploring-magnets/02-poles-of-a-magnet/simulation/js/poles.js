@@ -140,6 +140,17 @@
       texMap.barSide.needsUpdate = true;
     })();
 
+    // 2b. Bar Back Side (-Z): mirrored 50/50 split (u=0 is +X Blue/S, u=1 is -X Red/N)
+    (function () {
+      var c = texCanvases.barSideBack, ctx = c.getContext('2d'), w = c.width, h = c.height;
+      ctx.save();
+      ctx.translate(w, 0);
+      ctx.scale(-1, 1);
+      ctx.drawImage(texCanvases.barSide, 0, 0);
+      ctx.restore();
+      texMap.barSideBack.needsUpdate = true;
+    })();
+
     // 3. Pure Crimson Red brushed metal (left half of Nano Banana atlas)
     (function () {
       var c = texCanvases.redMetal, ctx = c.getContext('2d'), w = c.width, h = c.height;
@@ -257,8 +268,8 @@
       new THREE.MeshStandardMaterial(Object.assign({ map: texMap.redMetal }, commonMat)),  // -X (N end)
       new THREE.MeshStandardMaterial(Object.assign({ map: texMap.barTop }, commonMat)),    // +Y (top with N/S)
       new THREE.MeshStandardMaterial(Object.assign({ map: texMap.barSide }, commonMat)),   // -Y (bottom)
-      new THREE.MeshStandardMaterial(Object.assign({ map: texMap.barSide }, commonMat)),   // +Z (front)
-      new THREE.MeshStandardMaterial(Object.assign({ map: texMap.barSide }, commonMat)),   // -Z (back)
+      new THREE.MeshStandardMaterial(Object.assign({ map: texMap.barSide }, commonMat)),     // +Z (front)
+      new THREE.MeshStandardMaterial(Object.assign({ map: texMap.barSideBack }, commonMat)), // -Z (back, mirrored)
     ];
 
     var body = new THREE.Mesh(new THREE.BoxGeometry(BAR_W, BAR_H, BAR_D), mats);
@@ -1322,6 +1333,7 @@
     // Prepare Nano Banana stitched textures (paint immediate fallback, then upgrade seamlessly on load)
     makeCanvasTex('barTop', 512, 160);
     makeCanvasTex('barSide', 512, 128);
+    makeCanvasTex('barSideBack', 512, 128);
     makeCanvasTex('redMetal', 256, 256);
     makeCanvasTex('blueMetal', 256, 256);
     makeCanvasTex('uN', 256, 256);

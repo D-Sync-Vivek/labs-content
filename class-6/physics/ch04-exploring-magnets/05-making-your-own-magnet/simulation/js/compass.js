@@ -446,8 +446,8 @@
       new THREE.MeshStandardMaterial(Object.assign({ map: texMap.magSide }, commonMat)),
       new THREE.MeshStandardMaterial(Object.assign({ map: texMap.blueEnd }, commonMat)), // +Y (S end)
       new THREE.MeshStandardMaterial(Object.assign({ map: texMap.redEnd }, commonMat)),  // -Y (N end)
-      new THREE.MeshStandardMaterial(Object.assign({ map: texMap.magFace }, commonMat)), // +Z front
-      new THREE.MeshStandardMaterial(Object.assign({ map: texMap.magFace }, commonMat)), // -Z back
+      new THREE.MeshStandardMaterial(Object.assign({ map: texMap.magFace }, commonMat)), // +Z front main face (S & N)
+      new THREE.MeshStandardMaterial(Object.assign({ map: texMap.magSide }, commonMat)), // -Z back face (clean, no letters)
     ];
 
     var body = new THREE.Mesh(new THREE.BoxGeometry(BAR_W, BAR_L, BAR_D), mats);
