@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Why does a paper bag rise when a candle warms the air in it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The flame pushes the bag"
+        },
+        {
+          "label": "B",
+          "text": "The paper becomes lighter"
+        },
+        {
+          "label": "C",
+          "text": "The warm air in it is lighter than the cool air around it"
+        },
+        {
+          "label": "D",
+          "text": "The candle light lifts it"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Warm air spreads out. A litre of warm air is lighter than a litre of cool air, so the cool air pushes the bag up."
+    },
+    {
+      "type": "single_choice",
+      "question": "A candle burns under the right chimney of a smoke box. Smoke is held over the left chimney. Where does it go?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Down the left chimney, across the box and up the right chimney"
+        },
+        {
+          "label": "B",
+          "text": "Straight up from the left chimney"
+        },
+        {
+          "label": "C",
+          "text": "It stays where it is"
+        },
+        {
+          "label": "D",
+          "text": "Down both chimneys"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Warm air leaves through the right chimney. Cool air and the smoke go down the left one to replace it."
+    },
+    {
+      "type": "single_choice",
+      "question": "Wind blows from a place of",
+      "options": [
+        {
+          "label": "A",
+          "text": "low pressure to high pressure"
+        },
+        {
+          "label": "B",
+          "text": "high pressure to low pressure"
+        },
+        {
+          "label": "C",
+          "text": "warm air to cold air, always upwards"
+        },
+        {
+          "label": "D",
+          "text": "light to shade"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Air moves from higher pressure to lower pressure."
+    },
+    {
+      "type": "single_choice",
+      "question": "On a sunny afternoon at the beach the wind usually blows from the sea to the land. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The sea is warmer than the land"
+        },
+        {
+          "label": "B",
+          "text": "Waves push the air"
+        },
+        {
+          "label": "C",
+          "text": "The land cools faster in the sun"
+        },
+        {
+          "label": "D",
+          "text": "The land is warmer, so the air above it rises"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The warm air over the hot land rises, and cooler air from the sea moves in."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about warm air are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It spreads out"
+        },
+        {
+          "label": "B",
+          "text": "It is heavier than cool air"
+        },
+        {
+          "label": "C",
+          "text": "It sinks to the ground"
+        },
+        {
+          "label": "D",
+          "text": "It rises"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Warm air spreads out and becomes lighter, so it rises."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do we observe at the coast on a clear night?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The wind blows from the sea"
+        },
+        {
+          "label": "B",
+          "text": "The land is cooler than the sea"
+        },
+        {
+          "label": "C",
+          "text": "The wind blows from the land"
+        },
+        {
+          "label": "D",
+          "text": "The sea is much cooler than the land"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "At night the land is cooler than the sea, so the wind blows from the land."
+    },
+    {
+      "type": "true_false",
+      "question": "Land gets warm faster than water in the sun.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is why the land is hotter than the sea in the afternoon."
+    },
+    {
+      "type": "true_false",
+      "question": "If one chimney of the smoke box is closed with a cork, the wind in the box gets stronger.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The wind stops, because the air has no way in or no way out."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Moving air is called ______.",
+      "correct_answer": [
+        "wind"
+      ],
+      "marks": 1,
+      "explanation": "It moves from high pressure to low pressure."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is a land breeze and when does it blow?",
+      "correct_answer": [
+        "It is a wind that blows from the land to the sea at night. The land cools faster than the sea. The warmer air above the sea rises, and cooler air from the land moves in."
+      ],
+      "marks": 1,
+      "explanation": "During the day it is the other way round: the sea breeze."
+    }
+  ]
+}

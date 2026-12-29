@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Where does a cyclone get its energy from?",
+      "options": [
+        {
+          "label": "A",
+          "text": "From warm sea water"
+        },
+        {
+          "label": "B",
+          "text": "From cold mountain air"
+        },
+        {
+          "label": "C",
+          "text": "From the Moon"
+        },
+        {
+          "label": "D",
+          "text": "From lightning"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Water evaporates from the warm sea. When it turns into drops again, it gives off heat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where in a cyclone is the wind strongest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the eye"
+        },
+        {
+          "label": "B",
+          "text": "500 km from the centre"
+        },
+        {
+          "label": "C",
+          "text": "In the eye wall"
+        },
+        {
+          "label": "D",
+          "text": "High above the clouds"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The eye wall is the ring around the eye. There the pressure changes most quickly."
+    },
+    {
+      "type": "single_choice",
+      "question": "A cyclone over the Bay of Bengal is seen from a satellite. Which way does it turn?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clockwise"
+        },
+        {
+          "label": "B",
+          "text": "It does not turn"
+        },
+        {
+          "label": "C",
+          "text": "First one way, then the other"
+        },
+        {
+          "label": "D",
+          "text": "Anticlockwise"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "North of the Equator cyclones turn anticlockwise."
+    },
+    {
+      "type": "single_choice",
+      "question": "The storm has raged for hours. Suddenly the wind stops and the sky is clear. What should you do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Go out and repair the roof"
+        },
+        {
+          "label": "B",
+          "text": "Stay inside, because the wind will come back"
+        },
+        {
+          "label": "C",
+          "text": "Go to the beach"
+        },
+        {
+          "label": "D",
+          "text": "Drive home"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "This is probably the eye. The other side of the storm still has to pass."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things help a cyclone to form?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sea water of 27 °C or more"
+        },
+        {
+          "label": "B",
+          "text": "A cold sea"
+        },
+        {
+          "label": "C",
+          "text": "Moist air"
+        },
+        {
+          "label": "D",
+          "text": "Weak winds high up"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A cold sea gives too little moisture."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A cyclone warning is given for your village. Which steps are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Go and watch the high waves"
+        },
+        {
+          "label": "B",
+          "text": "Listen to the news on the radio"
+        },
+        {
+          "label": "C",
+          "text": "Tie down loose tin sheets"
+        },
+        {
+          "label": "D",
+          "text": "Pack dry food and drinking water"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "High waves can pull people into the sea. Keep away from the beach."
+    },
+    {
+      "type": "true_false",
+      "question": "A cyclone becomes weaker after it moves from the sea onto land.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Over land it gets no more warm, moist air from the sea."
+    },
+    {
+      "type": "true_false",
+      "question": "The air pressure is highest in the eye of a cyclone.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The pressure is lowest in the eye."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The calm part in the middle of a cyclone is called the ______.",
+      "correct_answer": [
+        "eye"
+      ],
+      "marks": 1,
+      "explanation": "It has the lowest pressure and almost no wind."
+    },
+    {
+      "type": "short_answer",
+      "question": "Fishing boats are far out at sea when a cyclone warning comes. Why must they be called back first and not last?",
+      "correct_answer": [
+        "The boats need many hours to come back, and the sea gets rough long before the cyclone lands."
+      ],
+      "marks": 1,
+      "explanation": "Jobs that take long or soon become impossible must be done first."
+    }
+  ]
+}

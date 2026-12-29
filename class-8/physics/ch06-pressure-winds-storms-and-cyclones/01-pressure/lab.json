@@ -1,0 +1,32 @@
+{
+  "slug": "01-pressure-c8",
+  "title": "Pressure",
+  "description": "Push a nail into foam, find bag straps that do not hurt, follow the footprints of a camel, a horse and an elephant, cut a tomato, and solve five pressure missions.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Pressure, Winds, Storms, and Cyclones",
+    "topicNo": 1,
+    "topic": "Pressure"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Pressure Pro",
+    "description": "Can explain why the same force makes a high pressure on a small area and a low pressure on a large area, and use it to choose shoes, straps and tools.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Nail and foam",
+    "Bag straps",
+    "Walk on sand",
+    "Sharp or blunt",
+    "Challenge"
+  ]
+}

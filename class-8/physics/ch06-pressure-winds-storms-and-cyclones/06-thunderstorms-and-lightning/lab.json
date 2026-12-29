@@ -1,0 +1,32 @@
+{
+  "slug": "06-thunderstorms-and-lightning-c8",
+  "title": "Thunderstorms and lightning",
+  "description": "Make a small spark with a rubbed balloon, look inside a thundercloud, time the thunder to find how far a flash is, and choose safe places in a storm.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Pressure, Winds, Storms, and Cyclones",
+    "topicNo": 6,
+    "topic": "Thunderstorms and lightning"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Storm Spotter",
+    "description": "Can explain how a cloud makes lightning, find the distance of a flash from the thunder, and choose a safe place in a storm.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Rub and charge",
+    "Inside the cloud",
+    "Flash and thunder",
+    "Stay safe",
+    "Challenge"
+  ]
+}

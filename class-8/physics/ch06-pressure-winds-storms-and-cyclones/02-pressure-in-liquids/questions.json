@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A bottle full of water has three holes, one above the other. From which hole does the water leave fastest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The top hole"
+        },
+        {
+          "label": "B",
+          "text": "The middle hole"
+        },
+        {
+          "label": "C",
+          "text": "The bottom hole"
+        },
+        {
+          "label": "D",
+          "text": "All jets are equally fast"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The lowest hole is the deepest below the surface, so the pressure there is the highest."
+    },
+    {
+      "type": "single_choice",
+      "question": "A probe is 10 cm deep in water. It is turned from “down” to “up” at the same depth. The pressure",
+      "options": [
+        {
+          "label": "A",
+          "text": "stays the same"
+        },
+        {
+          "label": "B",
+          "text": "becomes zero"
+        },
+        {
+          "label": "C",
+          "text": "doubles"
+        },
+        {
+          "label": "D",
+          "text": "becomes half"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "At one depth a liquid presses equally in all directions."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two tanks stand at the same height and the water in both is 2 m deep. One tank is three times as wide. The pressure at the bottom is",
+      "options": [
+        {
+          "label": "A",
+          "text": "three times as high in the wide tank"
+        },
+        {
+          "label": "B",
+          "text": "three times as high in the narrow tank"
+        },
+        {
+          "label": "C",
+          "text": "zero in both tanks"
+        },
+        {
+          "label": "D",
+          "text": "the same in both tanks"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The pressure depends on the depth of the water, not on the width of the tank."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why are the walls of a dam thicker at the bottom?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The water is colder there"
+        },
+        {
+          "label": "B",
+          "text": "The water pressure is higher there"
+        },
+        {
+          "label": "C",
+          "text": "The water is lighter there"
+        },
+        {
+          "label": "D",
+          "text": "To make the dam look good"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The pressure of water grows with depth, so the lower part of the wall is pushed the hardest."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does the pressure at a point in a liquid depend on?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The depth of the point"
+        },
+        {
+          "label": "B",
+          "text": "The width of the vessel"
+        },
+        {
+          "label": "C",
+          "text": "The kind of liquid"
+        },
+        {
+          "label": "D",
+          "text": "The direction the probe looks"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Depth and kind of liquid decide. The width of the vessel and the direction do not matter."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The shower on the top floor is too weak. Which changes will help?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Use a wider tank at the same height"
+        },
+        {
+          "label": "B",
+          "text": "Put the tank on a higher tower"
+        },
+        {
+          "label": "C",
+          "text": "Paint the tank"
+        },
+        {
+          "label": "D",
+          "text": "Use the shower on a lower floor"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The water surface must be higher above the shower. This happens if the tank stands higher or if the shower is on a lower floor."
+    },
+    {
+      "type": "true_false",
+      "question": "A liquid presses only on the bottom of its vessel.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It also presses on the walls. That is why water shoots out of a hole in the side."
+    },
+    {
+      "type": "true_false",
+      "question": "At the same depth, very salty water presses harder than fresh water.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Salty water is heavier than the same amount of fresh water."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The pressure in a liquid increases when the ______ increases.",
+      "correct_answer": [
+        "depth"
+      ],
+      "marks": 1,
+      "explanation": "More liquid lies above a deeper point."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is the water tank of a house usually placed on the roof?",
+      "correct_answer": [
+        "The pressure at a tap grows with the height of the water above it. A tank on the roof is high above all taps, so the water flows out with enough pressure."
+      ],
+      "marks": 1,
+      "explanation": "It is the height that matters, not the size of the tank."
+    }
+  ]
+}

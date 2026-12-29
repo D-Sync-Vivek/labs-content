@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A surprise with two balloons",
+    "content": "Hang two balloons side by side and blow between them. Most people expect them to move apart. But they move **together**! 🎈🎈\n\nAir presses on every side of a balloon. When the air in the gap moves fast, its pressure there is lower. The still air on the outer sides now pushes harder, so the balloons are pushed towards each other."
+  },
+  {
+    "title": "Fast air, low pressure",
+    "content": "When air has to speed up, for example to squeeze through a narrow gap or over a roof, its pressure becomes **lower** than in the still air around it.\n\n| Air | Pressure |\n|---|---|\n| Still air | normal |\n| Fast air | lower |\n| Very fast air | much lower |\n\nThings are then pushed **from high pressure to low pressure**, so they move towards the fast air."
+  },
+  {
+    "title": "Why the paper rises",
+    "content": "Hold a strip of paper at your lips and blow over the top. The strip goes **up**, although no air blows under it.\n\nThe stream follows the bent paper. Its pressure on the paper is lower than in the still air below. So the air below pushes the strip up.\n\nPaper is so light that a tiny difference is enough. A notebook strip needs less than 1 pascal. The air around us presses with about 100,000 pascals!"
+  },
+  {
+    "title": "When wind lifts a roof",
+    "content": "Storm wind races over a roof. The pressure above becomes low. Inside the house the air is still, and it pushes the roof up.\n\n**Example:** at 180 km/h the difference can be 1500 Pa. For a roof of 20 m²:\n\n$$1500\\ \\text{Pa} \\times 20\\ \\text{m}^2 = 30{,}000\\ \\text{N}$$\n\nThat is like the weight of about three small cars, pushing **upwards**. A sheet of tin weighs far less, so it needs strong bolts."
+  },
+  {
+    "title": "Doors and windows in a storm",
+    "content": "An opening on the side of the **wind** lets air rush in. The pressure inside goes up and the lift grows.\n\nAn opening on the **far side** lets some air out. The pressure inside goes down and the lift gets smaller.\n\nSome books say that open doors and windows make the pressure equal on both sides of the roof. That works only if the air can really flow out. In a real storm, disaster officers advise: keep the side towards the wind shut. If you must open something, open it only on the far side."
+  },
+  {
+    "title": "See it around you",
+    "content": "You can see this effect in daily life:\n\n- a table tennis ball stays in the cool stream of a hair dryer, even when the dryer leans\n- a curtain is drawn towards an open window when wind blows past outside\n- an umbrella is lifted up on a windy day\n- people stand behind the line on a platform, because a fast train pushes and pulls the air around it\n\n**Try it in the lab:** save the roof at 220 km/h with only 15 bolts. Which side will you open? Then look at the roofs in your street. Can you spot sandbags, ropes or bolts that hold them down?"
+  }
+]

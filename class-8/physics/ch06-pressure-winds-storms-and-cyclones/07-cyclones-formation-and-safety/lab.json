@@ -1,0 +1,32 @@
+{
+  "slug": "07-cyclones-formation-and-safety-c8",
+  "title": "Cyclones: formation and safety",
+  "description": "Grow a cyclone over a warm sea, cross its calm eye with a weather buoy, follow it to the coast of Odisha from space, and get a village ready in time.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Pressure, Winds, Storms, and Cyclones",
+    "topicNo": 7,
+    "topic": "Cyclones: formation and safety"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Cyclone Tracker",
+    "description": "Can explain how a cyclone forms and why its eye is calm, and plan the right steps before a cyclone reaches the coast.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build a cyclone",
+    "Through the eye",
+    "Track the storm",
+    "Before it lands",
+    "Challenge"
+  ]
+}
