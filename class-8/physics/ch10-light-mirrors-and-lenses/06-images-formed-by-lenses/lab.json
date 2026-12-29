@@ -1,0 +1,32 @@
+{
+  "slug": "06-images-formed-by-lenses-c8",
+  "title": "Images formed by lenses",
+  "description": "Catch a candle on a screen with a convex lens, find the best height for a magnifying glass, look through a concave door viewer, take a clear photo with an old camera, and solve five lens tasks.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Light: Mirrors and Lenses",
+    "topicNo": 6,
+    "topic": "Images formed by lenses"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Picture Maker",
+    "description": "Can make a clear picture on a screen, use a magnifying glass well, and tell a convex from a concave lens by the image alone.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Candle and screen",
+    "Magnifying glass",
+    "Concave lens",
+    "Camera",
+    "Challenge"
+  ]
+}

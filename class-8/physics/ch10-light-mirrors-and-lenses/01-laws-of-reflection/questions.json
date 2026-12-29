@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A ray makes an angle of 35° with the normal of a plane mirror. What is the angle of reflection?",
+      "options": [
+        {
+          "label": "A",
+          "text": "55°"
+        },
+        {
+          "label": "B",
+          "text": "70°"
+        },
+        {
+          "label": "C",
+          "text": "35°"
+        },
+        {
+          "label": "D",
+          "text": "145°"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The angle of reflection is equal to the angle of incidence."
+    },
+    {
+      "type": "single_choice",
+      "question": "A ray makes an angle of 30° with the surface of a mirror. What is the angle of incidence?",
+      "options": [
+        {
+          "label": "A",
+          "text": "60°"
+        },
+        {
+          "label": "B",
+          "text": "30°"
+        },
+        {
+          "label": "C",
+          "text": "90°"
+        },
+        {
+          "label": "D",
+          "text": "120°"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "We measure from the normal: 90° − 30° = 60°."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the normal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The surface of the mirror"
+        },
+        {
+          "label": "B",
+          "text": "The ray that goes out"
+        },
+        {
+          "label": "C",
+          "text": "The back of the mirror"
+        },
+        {
+          "label": "D",
+          "text": "A line at 90° to the mirror where the ray hits it"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both angles are measured from this line."
+    },
+    {
+      "type": "single_choice",
+      "question": "The ray box stays still and the mirror is turned by 15°. The reflected ray turns by",
+      "options": [
+        {
+          "label": "A",
+          "text": "15°"
+        },
+        {
+          "label": "B",
+          "text": "30°"
+        },
+        {
+          "label": "C",
+          "text": "7.5°"
+        },
+        {
+          "label": "D",
+          "text": "0°"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The angle in and the angle out both change by 15°, so the ray turns by 30°."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which three things lie in the same plane?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The incident ray"
+        },
+        {
+          "label": "B",
+          "text": "The normal"
+        },
+        {
+          "label": "C",
+          "text": "The table under the mirror, always"
+        },
+        {
+          "label": "D",
+          "text": "The reflected ray"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "This is the second law of reflection. The table is in this plane only if the rays run along it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about a ray that travels along the normal are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its angle of incidence is 90°"
+        },
+        {
+          "label": "B",
+          "text": "Its angle of incidence is 0°"
+        },
+        {
+          "label": "C",
+          "text": "It comes back along its own path"
+        },
+        {
+          "label": "D",
+          "text": "It goes through the mirror"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The ray has no angle with the normal, so it goes out at 0° and returns the way it came."
+    },
+    {
+      "type": "true_false",
+      "question": "When the angle of incidence becomes bigger, the angle of reflection becomes bigger too.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The two angles are always equal."
+    },
+    {
+      "type": "true_false",
+      "question": "A periscope works with only one mirror.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It needs two mirrors, one after the other, to lead the light down and then to the eye."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The bouncing of light from a shiny surface is called ______.",
+      "correct_answer": [
+        "reflection"
+      ],
+      "marks": 1,
+      "explanation": "Mirrors, steel plates and still water all reflect light."
+    },
+    {
+      "type": "short_answer",
+      "question": "Riya wants to light up a dark corner that the sunlight from the window does not reach. How can she do it, and which law helps her?",
+      "correct_answer": [
+        "She holds a plane mirror in the sunlight and turns it until the light falls on the corner. The angle of incidence equals the angle of reflection."
+      ],
+      "marks": 1,
+      "explanation": "The normal of the mirror must lie halfway between the sunlight and the direction to the corner."
+    }
+  ]
+}

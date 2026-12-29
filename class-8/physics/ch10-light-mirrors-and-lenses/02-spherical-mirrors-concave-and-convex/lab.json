@@ -1,0 +1,32 @@
+{
+  "slug": "02-spherical-mirrors-concave-and-convex-c8",
+  "title": "Spherical mirrors: concave and convex",
+  "description": "Pump a flat mirror into a concave or convex one, find the spot where parallel rays meet, turn a steel spoon, build a curved mirror from six flat ones, and solve five missions.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Light: Mirrors and Lenses",
+    "topicNo": 2,
+    "topic": "Spherical mirrors: concave and convex"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Mirror Bender",
+    "description": "Can tell concave and convex mirrors apart by their shape, by what they do to parallel light rays, and by the image they show.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Bend a mirror",
+    "Parallel rays",
+    "Two-sided spoon",
+    "Small mirrors",
+    "Challenge"
+  ]
+}

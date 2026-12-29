@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which mirror is used as the side mirror of a scooter, so that the rider sees a wide part of the road?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Flat mirror"
+        },
+        {
+          "label": "B",
+          "text": "Concave mirror"
+        },
+        {
+          "label": "C",
+          "text": "Convex mirror"
+        },
+        {
+          "label": "D",
+          "text": "No mirror, only glass"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A convex mirror shows more of the road, upright and smaller."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a torch, the bulb is placed at the focus of a concave mirror. The light leaves the torch as",
+      "options": [
+        {
+          "label": "A",
+          "text": "a straight beam that reaches far"
+        },
+        {
+          "label": "B",
+          "text": "a beam that spreads to all sides"
+        },
+        {
+          "label": "C",
+          "text": "light that returns to the bulb"
+        },
+        {
+          "label": "D",
+          "text": "light of another colour"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Light that starts at the focus leaves a concave mirror side by side."
+    },
+    {
+      "type": "single_choice",
+      "question": "A dentist wants to see a tooth larger. Which mirror should be held close to the tooth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Convex mirror"
+        },
+        {
+          "label": "B",
+          "text": "Concave mirror"
+        },
+        {
+          "label": "C",
+          "text": "Flat mirror"
+        },
+        {
+          "label": "D",
+          "text": "Any mirror"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Close to a concave mirror, the image is upright and larger."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where must the pot of a solar cooker with a concave dish be placed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "On the ground under the dish"
+        },
+        {
+          "label": "B",
+          "text": "Behind the dish"
+        },
+        {
+          "label": "C",
+          "text": "As far from the dish as possible"
+        },
+        {
+          "label": "D",
+          "text": "At the point where the reflected light meets"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The reflected sunlight meets at the focus, so this is the hottest place."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a car seen in a convex side mirror?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It looks smaller"
+        },
+        {
+          "label": "B",
+          "text": "It looks further away than it is"
+        },
+        {
+          "label": "C",
+          "text": "It is upside down"
+        },
+        {
+          "label": "D",
+          "text": "It is upright"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The image is upright and small, so the car seems to be further away than it is."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these use a concave mirror?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mirror at a sharp bend of a hill road"
+        },
+        {
+          "label": "B",
+          "text": "Reflector of a torch"
+        },
+        {
+          "label": "C",
+          "text": "Dish of a solar cooker"
+        },
+        {
+          "label": "D",
+          "text": "Mirror that watches a whole shop"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A torch and a solar cooker need a mirror that directs or gathers light. Shops and road bends use convex mirrors."
+    },
+    {
+      "type": "true_false",
+      "question": "A bigger dish gathers more sunlight, so it heats the same water faster.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "More area catches more light, and all of it goes to the pot."
+    },
+    {
+      "type": "true_false",
+      "question": "It is safe to look at the reflection of the Sun in a mirror for a few seconds.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The reflected light can damage the eyes for ever, just like direct sunlight."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The mirror behind the bulb of a torch is a ______ mirror.",
+      "correct_answer": [
+        "concave"
+      ],
+      "marks": 1,
+      "explanation": "It curves inwards and turns the light of the bulb into a beam."
+    },
+    {
+      "type": "short_answer",
+      "question": "A driver sees a truck in the convex side mirror and thinks it is far away. Why should the driver be careful?",
+      "correct_answer": [
+        "A convex mirror makes things look smaller, so the truck seems further away than it is. It is really closer."
+      ],
+      "marks": 1,
+      "explanation": "We judge distance by size, and the convex mirror shows everything smaller."
+    }
+  ]
+}

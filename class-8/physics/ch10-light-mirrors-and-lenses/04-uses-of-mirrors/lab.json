@@ -1,0 +1,32 @@
+{
+  "slug": "04-uses-of-mirrors-c8",
+  "title": "Uses of mirrors",
+  "description": "Watch traffic in a rear-view mirror, set the lamp of a torch, boil water with sunlight, look at the back of a tooth, and solve five mirror missions.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Light: Mirrors and Lenses",
+    "topicNo": 4,
+    "topic": "Uses of mirrors"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Mirror Chooser",
+    "description": "Can choose the right mirror for a job: convex to see more road, concave to make a beam or to gather sunlight.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Rear-view mirror",
+    "Torch",
+    "Solar cooker",
+    "Dentist's mirror",
+    "Challenge"
+  ]
+}

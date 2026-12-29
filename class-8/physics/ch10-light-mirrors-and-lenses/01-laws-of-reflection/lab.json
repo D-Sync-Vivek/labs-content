@@ -1,0 +1,32 @@
+{
+  "slug": "01-laws-of-reflection-c8",
+  "title": "Laws of reflection",
+  "description": "Measure the angles of a light ray at a mirror, bend the paper under it, scratch a shiny steel plate, look over a wall with a periscope, and solve five missions with mirrors.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Light: Mirrors and Lenses",
+    "topicNo": 1,
+    "topic": "Laws of reflection"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Ray Aimer",
+    "description": "Can measure angles from the normal, use the two laws of reflection, and aim a light beam with mirrors.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure angles",
+    "Bend the paper",
+    "Smooth, rough",
+    "Periscope",
+    "Challenge"
+  ]
+}
