@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How do the particles of a solid move?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They do not move at all"
+        },
+        {
+          "label": "B",
+          "text": "They slide past each other"
+        },
+        {
+          "label": "C",
+          "text": "They shake in place"
+        },
+        {
+          "label": "D",
+          "text": "They fly freely"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They keep their places, but they never stop shaking."
+    },
+    {
+      "type": "single_choice",
+      "question": "The same crystal of colour is dropped into four beakers. Nobody stirs. In which water does the colour spread fastest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water of 80 °C"
+        },
+        {
+          "label": "B",
+          "text": "Water of 50 °C"
+        },
+        {
+          "label": "C",
+          "text": "Water of 25 °C"
+        },
+        {
+          "label": "D",
+          "text": "Water of 5 °C"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The particles of the hottest water move fastest."
+    },
+    {
+      "type": "single_choice",
+      "question": "Smoke grains under a microscope move in a zigzag. What pushes them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The light of the lamp"
+        },
+        {
+          "label": "B",
+          "text": "The glass of the microscope"
+        },
+        {
+          "label": "C",
+          "text": "The grains are alive"
+        },
+        {
+          "label": "D",
+          "text": "The particles of the air"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The unseen particles of the air hit each grain from all sides, and the hits are never quite equal."
+    },
+    {
+      "type": "single_choice",
+      "question": "200 mL of juice are poured from a tall glass into a wide bowl. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Shape and volume change"
+        },
+        {
+          "label": "B",
+          "text": "The shape changes, the volume stays"
+        },
+        {
+          "label": "C",
+          "text": "The volume changes, the shape stays"
+        },
+        {
+          "label": "D",
+          "text": "Nothing changes"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The particles slide into a new shape, but they stay just as close together."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are signs that particles move by themselves?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A smell spreads through a closed room"
+        },
+        {
+          "label": "B",
+          "text": "Colour spreads in still water"
+        },
+        {
+          "label": "C",
+          "text": "A ball flies after a throw"
+        },
+        {
+          "label": "D",
+          "text": "Tiny grains dance in still water"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In A, B and D particles move and mix without help. A thrown ball moves as a whole because somebody threw it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a gas in a closed jar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It lies at the bottom"
+        },
+        {
+          "label": "B",
+          "text": "It fills the whole jar"
+        },
+        {
+          "label": "C",
+          "text": "Its particles fly freely"
+        },
+        {
+          "label": "D",
+          "text": "It keeps the shape it had before"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Gas particles fly freely until they hit something. So the gas is in every part of the jar."
+    },
+    {
+      "type": "true_false",
+      "question": "On a hot day the smell particles of incense move faster than on a cold day.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Warmer particles move faster."
+    },
+    {
+      "type": "true_false",
+      "question": "Sand is a liquid, because you can pour it.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Sand makes a heap. Each grain is a small solid that keeps its own shape."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In a liquid the particles stay close together, but they can ______ past each other.",
+      "correct_answer": [
+        "slide"
+      ],
+      "marks": 1,
+      "explanation": "That is why a liquid flows and takes the shape of its container."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does a drop of ink colour a glass of still water after some time, although nobody stirs?",
+      "correct_answer": [
+        "The particles of the water move all the time and slide past each other. They hit the ink particles and push them in all directions until they are everywhere."
+      ],
+      "marks": 1,
+      "explanation": "Think about what the particles of a liquid do, even when the water looks still."
+    }
+  ]
+}

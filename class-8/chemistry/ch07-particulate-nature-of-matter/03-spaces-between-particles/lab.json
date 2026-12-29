@@ -1,0 +1,32 @@
+{
+  "slug": "03-spaces-between-particles-c8",
+  "title": "Spaces between particles",
+  "description": "Press on a solid, water and air with the same mass, see where dissolved sugar hides, fill the gaps between beans and between particles, and let air spread through empty jars.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Particulate Nature of Matter",
+    "topicNo": 3,
+    "topic": "Spaces between particles"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Gap Finder",
+    "description": "Can show with syringes, flasks and jars that there is empty space between particles, and that it is largest in gases.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Squeeze it",
+    "Sugar in water",
+    "Grains and gaps",
+    "Fill any space",
+    "Challenge"
+  ]
+}

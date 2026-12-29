@@ -1,0 +1,32 @@
+{
+  "slug": "01-what-matter-is-made-of-c8",
+  "title": "What matter is made of",
+  "description": "Grind chalk down to its last particle, watch sugar particles spread in water, thin out one coloured drop again and again, and zoom from a cricket ball to a single water particle.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Particulate Nature of Matter",
+    "topicNo": 1,
+    "topic": "What matter is made of"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Particle Spotter",
+    "description": "Can show that matter is made of very many, very small particles.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Break it smaller",
+    "Dissolve it",
+    "One drop, many",
+    "How small is it?",
+    "Challenge"
+  ]
+}

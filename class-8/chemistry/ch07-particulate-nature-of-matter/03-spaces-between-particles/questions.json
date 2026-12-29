@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "You close the tip of a syringe and press the plunger. In which case does it go in easily?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The syringe is full of water"
+        },
+        {
+          "label": "B",
+          "text": "The syringe is full of air"
+        },
+        {
+          "label": "C",
+          "text": "The syringe holds a wooden rod"
+        },
+        {
+          "label": "D",
+          "text": "The syringe is full of oil"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Air particles are far apart, so they can come closer. In liquids and solids they are already close together."
+    },
+    {
+      "type": "single_choice",
+      "question": "Sugar dissolves in a flask of water. The level goes down a little. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Some water has dried up"
+        },
+        {
+          "label": "B",
+          "text": "The sugar has vanished"
+        },
+        {
+          "label": "C",
+          "text": "The water particles have become smaller"
+        },
+        {
+          "label": "D",
+          "text": "Sugar particles went into the spaces between water particles"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Nothing is lost. The sugar particles take up spaces between the water particles."
+    },
+    {
+      "type": "single_choice",
+      "question": "50 mL of water are mixed with 50 mL of alcohol. How much liquid do you get?",
+      "options": [
+        {
+          "label": "A",
+          "text": "about 96 mL"
+        },
+        {
+          "label": "B",
+          "text": "exactly 100 mL"
+        },
+        {
+          "label": "C",
+          "text": "about 110 mL"
+        },
+        {
+          "label": "D",
+          "text": "about 50 mL"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The particles of the two liquids pack together more closely, so a little volume is missing."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is in the space between the particles of a gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air"
+        },
+        {
+          "label": "B",
+          "text": "Water vapour"
+        },
+        {
+          "label": "C",
+          "text": "Nothing"
+        },
+        {
+          "label": "D",
+          "text": "Dust"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The space between particles is empty. Air is itself made of particles."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The air in a closed syringe is squeezed from 50 mL to 30 mL. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The particles are closer together"
+        },
+        {
+          "label": "B",
+          "text": "The particles have become smaller"
+        },
+        {
+          "label": "C",
+          "text": "The number of particles is the same"
+        },
+        {
+          "label": "D",
+          "text": "The space between the particles is smaller"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only the empty space gets smaller. The particles keep their size and their number."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these fill any closed container completely?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen"
+        },
+        {
+          "label": "B",
+          "text": "Milk"
+        },
+        {
+          "label": "C",
+          "text": "Air"
+        },
+        {
+          "label": "D",
+          "text": "Sand"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Gases spread until they fill the whole container. Milk is a liquid and sand is made of solid grains."
+    },
+    {
+      "type": "true_false",
+      "question": "When 1 L of air spreads into an empty 9 L jar as well, new air particles are formed.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The number of particles stays the same. They are only further apart."
+    },
+    {
+      "type": "true_false",
+      "question": "Sand and beans together can take less space than the two volumes added up.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The sand grains go into the gaps between the beans."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A cooking gas cylinder can hold a lot of gas because the particles are pressed ______ together.",
+      "correct_answer": [
+        "close"
+      ],
+      "marks": 1,
+      "explanation": "Gas particles are normally far apart. In the cylinder they are pressed close together."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why do we fill the tyres of a cycle with air and not with water?",
+      "correct_answer": [
+        "Air can be squeezed because its particles are far apart. So the tyre gives way at a bump and springs back. Water can hardly be squeezed, so the ride would be hard."
+      ],
+      "marks": 1,
+      "explanation": "Think about the space between the particles in a gas and in a liquid."
+    }
+  ]
+}

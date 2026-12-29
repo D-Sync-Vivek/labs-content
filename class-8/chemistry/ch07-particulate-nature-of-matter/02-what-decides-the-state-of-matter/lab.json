@@ -1,0 +1,32 @@
+{
+  "slug": "02-what-decides-the-state-of-matter-c8",
+  "title": "What decides the state of matter",
+  "description": "Press a rod into iron, honey and water, melt ice and boil water, set the pull and the heat yourself, and take water, metals and oxygen from the cold lab to the furnace.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Particulate Nature of Matter",
+    "topicNo": 2,
+    "topic": "What decides the state of matter"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "State Changer",
+    "description": "Can explain solids, liquids and gases by the pull between particles and by their motion.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Hold together",
+    "Melt and boil",
+    "Pull or motion",
+    "Three materials",
+    "Challenge"
+  ]
+}
