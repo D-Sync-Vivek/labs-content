@@ -1,0 +1,32 @@
+{
+  "slug": "05-floating-and-sinking-c8",
+  "title": "Floating and sinking",
+  "description": "Drop everyday things into water, measure the upward push with a spring balance, turn a lump of clay into a cargo boat, make an egg rise with salt, and solve five missions with a ship, a submarine, a raft, an iceberg and a well.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Exploring Forces",
+    "topicNo": 5,
+    "topic": "Floating and sinking"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Float Finder",
+    "description": "Can explain why things float or sink with the upward push of the water, the water pushed aside and the mass of 1 cubic centimetre.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Float or sink",
+    "Upward push",
+    "Clay boat",
+    "Egg and salt",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A log floats, a nail sinks",
+    "content": "A log of 700 g floats on the pond. An iron nail of 30 g goes straight to the bottom. So **heavy or light** cannot be the reason!\n\nTry it with things from the kitchen:\n\n| Thing | Mass | In water |\n|---|---|---|\n| apple | 150 g | floats |\n| steel spoon | 40 g | sinks |\n| candle | 45 g | floats |\n| stone | 270 g | sinks |\n\nWhat is different, then? Not the whole thing, but how much mass is **packed into each cubic centimetre**."
+  },
+  {
+    "title": "One cubic centimetre decides",
+    "content": "Cut a small cube out of each material, 1 cm long, wide and high. Put it on a balance.\n\n| 1 cm³ of | has a mass of |\n|---|---|\n| wood | about 0.65 g |\n| ice | 0.92 g |\n| **water** | **1 g** |\n| stone | about 2.7 g |\n| iron | 7.9 g |\n\nThis mass is called **density**. Less than 1 g: it floats on water. More than 1 g: it sinks.\n\nIt also tells how deep a thing floats. Ice has 0.92 g, so **92%** of it is under water."
+  },
+  {
+    "title": "The water pushes back",
+    "content": "Push an empty closed bottle under water. You feel it push up against your hand. This upward push is called **upthrust**.\n\nTwo forces act on everything in water:\n\n- **weight**: the Earth pulls it down\n- **upthrust**: the water pushes it up\n\nIf the upthrust is smaller than the weight, the thing sinks. When it floats and lies still, both are **equal**.\n\nA stone that sinks also feels upthrust. That is why it is easier to lift in the water than in the air."
+  },
+  {
+    "title": "The secret of Archimedes",
+    "content": "More than 2200 years ago, Archimedes found out how large the upthrust is. It is as large as the **weight of the water that is pushed aside**.\n\n**Example:** a stone of 100 cm³ pushes 100 g of water aside. This water weighs 0.98 N. So the spring balance shows 0.98 N less.\n\n| Block, 100 cm³ | In the air | In water |\n|---|---|---|\n| stone | 2.65 N | 1.67 N |\n| iron | 7.74 N | 6.76 N |\n\nBoth lose the same, because both push the same amount of water aside."
+  },
+  {
+    "title": "Why a steel ship floats",
+    "content": "Steel sinks. Yet ships of steel carry thousands of tonnes. How?\n\nA ship is **hollow**. Its wide hull pushes away much more water than the steel alone could. The hull goes down until the water pushed aside weighs as much as the ship with its load.\n\nYou saw it with the clay: as a ball it sinks, as a boat it floats and even carries stones.\n\nBut every hull has a limit. That is why ships have a **load line** painted on the side. ⚓"
+  },
+  {
+    "title": "Salt helps you float",
+    "content": "Salt makes water denser. 1 cm³ of sea water has about 1.03 g, a little more than plain water. So the sea pushes up a little more than a river.\n\n- A fresh egg sinks in plain water and floats in very salty water.\n- A ship that comes from the sea into a river sinks in **deeper**.\n- In the Dead Sea there is so much salt that people lie on the water and read a newspaper.\n\nIcebergs float in the sea with about **nine tenths** of their ice hidden under water."
+  },
+  {
+    "title": "Look around you",
+    "content": "Floating and sinking is everywhere:\n\n- A **life jacket** is light for its size and pushes much water aside.\n- A **fish** changes the gas in its swim bladder to stay at one depth.\n- A **submarine** takes in water to go down and presses it out to come up.\n\n**Stay safe:** never swim alone, keep away from deep water and wells, and never enter an overfull boat.\n\n**Back to the lab:** how many stones can your clay boat carry? Can you find a better shape at home?"
+  }
+]
