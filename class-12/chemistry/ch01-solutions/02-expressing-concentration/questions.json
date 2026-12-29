@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which measure of concentration changes when a solution is heated?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Molality"
+        },
+        {
+          "label": "B",
+          "text": "Mole fraction"
+        },
+        {
+          "label": "C",
+          "text": "Molarity"
+        },
+        {
+          "label": "D",
+          "text": "Mass per cent"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Molarity uses volume, and liquids expand when heated."
+    },
+    {
+      "type": "single_choice",
+      "question": "10 g of glucose is dissolved in 90 g of water. The mass per cent of glucose is",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 %"
+        },
+        {
+          "label": "B",
+          "text": "11.1 %"
+        },
+        {
+          "label": "C",
+          "text": "9 %"
+        },
+        {
+          "label": "D",
+          "text": "90 %"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "10 ÷ (10 + 90) × 100 = 10 %. Divide by the mass of the whole solution."
+    },
+    {
+      "type": "single_choice",
+      "question": "How do you make exactly 250 mL of a 0.5 M solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Add 250 mL of water to the solute"
+        },
+        {
+          "label": "B",
+          "text": "Dissolve the solute in a little water, then fill up to the 250 mL mark"
+        },
+        {
+          "label": "C",
+          "text": "Fill to the mark, then add the solute"
+        },
+        {
+          "label": "D",
+          "text": "Add 250 g of water to the solute"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The volume in molarity is that of the finished solution."
+    },
+    {
+      "type": "single_choice",
+      "question": "0.25 mol of salt in 250 g of water has a molality of",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.25 mol/kg"
+        },
+        {
+          "label": "B",
+          "text": "0.5 mol/kg"
+        },
+        {
+          "label": "C",
+          "text": "2.0 mol/kg"
+        },
+        {
+          "label": "D",
+          "text": "1.0 mol/kg"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "0.25 mol ÷ 0.250 kg = 1.0 mol/kg."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these do not depend on temperature?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Molality"
+        },
+        {
+          "label": "B",
+          "text": "Molarity"
+        },
+        {
+          "label": "C",
+          "text": "Mole fraction"
+        },
+        {
+          "label": "D",
+          "text": "Mass per cent"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They use only masses and moles, which do not change on heating."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about a solution of 40 g glucose in 60 g water are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is 40 % glucose by mass"
+        },
+        {
+          "label": "B",
+          "text": "40 of every 100 molecules are glucose"
+        },
+        {
+          "label": "C",
+          "text": "About 6 of every 100 molecules are glucose"
+        },
+        {
+          "label": "D",
+          "text": "The mole fractions of glucose and water add up to 1"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A glucose molecule is ten times as heavy as a water molecule, so there are far fewer of them."
+    },
+    {
+      "type": "true_false",
+      "question": "The mole fractions of all the parts of a solution add up to 1.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Each one is a share of the total number of moles."
+    },
+    {
+      "type": "true_false",
+      "question": "Adding 250 mL of water to 10 g of salt gives exactly 250 mL of solution.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The solute takes up room too, so the volume is a little more."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A solution with 1 mg of solute in 1 kg of solution has a concentration of 1 ______.",
+      "correct_answer": [
+        "ppm"
+      ],
+      "marks": 1,
+      "explanation": "Parts per million is used for very small amounts."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the molarity if 0.171 mol of salt is made up to 250 mL?",
+      "correct_answer": [
+        "0.684 mol/L"
+      ],
+      "marks": 1,
+      "explanation": "0.171 ÷ 0.250 = 0.684 mol/L."
+    }
+  ]
+}

@@ -6,6 +6,7 @@
  *     title: 'COULOMB\'S LAW',            // arc text on the front, top
  *     topic: 4,                           // "CHAPTER 1  TOPIC 4" on the back
  *     chapter: 2,                         // optional, default 1
+ *     class: 12,                           // optional, default 12
  *     backLines: ['Coulomb\'s Law'],      // 1–2 lines under "MASTERED" on the back
  *     formula: 'F = kq₁q₂/r²',            // written in the enamel under the emblem
  *     emblem: function (ctx, p, H) {...}, // draws the picture in the enamel centre (see H below)
@@ -49,7 +50,7 @@
     scene.add(new THREE.AmbientLight(0x6080b0, 0.3));
 
     var S = 1024, C = S / 2;
-    var GOLD = { color: true, gold: '#e6b44c', goldHi: '#ffe0a3', goldLo: '#8f6a23', enamel: '#17324d', enamelHi: '#245b70', text: '#17324d', pos: '#d65b47', neg: '#287f8c', line: '#e6b44c', ring: '#d65b47', white: '#ffffff' };
+    var GOLD = { color: true, gold: '#f0b520', goldHi: '#ffe58c', goldLo: '#a37406', enamel: '#002147', enamelHi: '#0a3a73', text: '#002147', pos: '#DC143C', neg: '#3d9bff', line: '#FFC20E', ring: '#DC143C', white: '#ffffff' };
     var MR = { color: false, gold: 'rgb(0,80,255)', enamel: 'rgb(0,115,0)', text: 'rgb(0,150,40)', pos: 'rgb(0,40,0)', neg: 'rgb(0,40,0)', line: 'rgb(0,80,255)', ring: 'rgb(0,60,0)', white: 'rgb(0,40,0)' };
 
     function arcText(ctx, text, radius, center, top, weight, size, color) {
@@ -106,7 +107,7 @@
           var base = sign > 0 ? p.pos : sign < 0 ? p.neg : p.line;
           if (p.color) {
             var g = ctx.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);
-            g.addColorStop(0, '#ffffff'); g.addColorStop(0.25, base); g.addColorStop(1, sign > 0 ? '#6e0a1e' : sign < 0 ? '#0b3a7a' : '#8f6a23');
+            g.addColorStop(0, '#ffffff'); g.addColorStop(0.25, base); g.addColorStop(1, sign > 0 ? '#6e0a1e' : sign < 0 ? '#0b3a7a' : '#a37406');
             ctx.fillStyle = g;
           } else ctx.fillStyle = base;
           ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
@@ -147,7 +148,7 @@
       ctx.strokeStyle = p.color ? 'rgba(120,80,10,.35)' : p.text; ctx.lineWidth = 3;
       [C * 0.97, C * 0.93, C * 0.7].forEach(function (r) { ctx.beginPath(); ctx.arc(C, C, r, 0, Math.PI * 2); ctx.stroke(); });
       arcText(ctx, cfg.title, C * 0.815, -Math.PI / 2, true, 800, 66, p.text);
-      arcText(ctx, 'CLASS 12  PHYSICS', C * 0.815, Math.PI / 2, false, 800, 54, p.text);
+      arcText(ctx, 'CLASS ' + (cfg.class || 12) + '  ' + (cfg.subject || 'PHYSICS').toUpperCase(), C * 0.815, Math.PI / 2, false, 800, 54, p.text);
       stars(ctx, p, C * 0.815);
       var R = C * 0.66;
       enamel(ctx, p, R);

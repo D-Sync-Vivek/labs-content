@@ -1,0 +1,30 @@
+{
+  "slug": "05-how-batteries-generate-electricity-c8",
+  "title": "How batteries generate electricity",
+  "description": "Make a cell from two plates and a liquid, light an LED with lemons, and look inside a dry cell and a rechargeable cell.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Electricity: Magnetic and Heating Effects",
+    "topicNo": 5,
+    "topic": "How batteries generate electricity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Cell Maker",
+    "description": "Can make a simple cell, join cells into a battery, name the parts of a dry cell, and explain what charging does.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Make a cell",
+    "Lemon battery",
+    "Inside a dry cell"
+  ]
+}

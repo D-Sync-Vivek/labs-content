@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A wire gets warm when a current flows in it. What is this called?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magnetic effect of current"
+        },
+        {
+          "label": "B",
+          "text": "Heating effect of current"
+        },
+        {
+          "label": "C",
+          "text": "Friction"
+        },
+        {
+          "label": "D",
+          "text": "Chemical effect of current"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Energy of the current turns into heat in the wire."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which wire gets hottest when the same current flows in all of them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Thick copper wire"
+        },
+        {
+          "label": "B",
+          "text": "Thin copper wire"
+        },
+        {
+          "label": "C",
+          "text": "Thick nichrome wire"
+        },
+        {
+          "label": "D",
+          "text": "Thin nichrome wire"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Nichrome has a high resistance, and a thin wire has more resistance than a thick one."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why are the wires in the walls of a house made of copper and not of nichrome?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper has a small resistance and hardly gets warm"
+        },
+        {
+          "label": "B",
+          "text": "Copper has a very high resistance"
+        },
+        {
+          "label": "C",
+          "text": "Nichrome cannot carry a current"
+        },
+        {
+          "label": "D",
+          "text": "Copper is a magnet"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A small resistance means that little energy is wasted as heat."
+    },
+    {
+      "type": "single_choice",
+      "question": "A current heats a wire. After some minutes the temperature stays the same. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The current has stopped"
+        },
+        {
+          "label": "B",
+          "text": "The wire has no resistance any more"
+        },
+        {
+          "label": "C",
+          "text": "The wire loses heat to the air as fast as it is made"
+        },
+        {
+          "label": "D",
+          "text": "The wire is full of heat"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The current still makes heat, but the same amount goes to the air."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make more heat in a wire?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A larger current"
+        },
+        {
+          "label": "B",
+          "text": "A longer time"
+        },
+        {
+          "label": "C",
+          "text": "Switching off"
+        },
+        {
+          "label": "D",
+          "text": "A smaller current"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Heat grows with the current and with the time it flows."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where is the heating effect of current useful?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electric iron"
+        },
+        {
+          "label": "B",
+          "text": "Ceiling fan"
+        },
+        {
+          "label": "C",
+          "text": "Room heater"
+        },
+        {
+          "label": "D",
+          "text": "Compass"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "An iron and a heater are made to get hot. A fan gets a little warm, but this heat is wasted."
+    },
+    {
+      "type": "true_false",
+      "question": "You can always see whether a wire is hot.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A wire at 200 °C looks the same as a cold one. It glows only above about 500 °C."
+    },
+    {
+      "type": "true_false",
+      "question": "If two different wires are joined one after the other, the same current flows in both.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "There is only one path, so all the current passes through both wires."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A wire holds the current back. This property is called its ______.",
+      "correct_answer": [
+        "resistance"
+      ],
+      "marks": 1,
+      "explanation": "More resistance means more heat from the same current."
+    },
+    {
+      "type": "short_answer",
+      "question": "A hot wire cuts foam cleanly when the foam moves slowly. The foam is now pushed faster and the wire does not cut. What should you change, and why?",
+      "correct_answer": [
+        "Use more current. The wire touches each place for a shorter time, so it must be hotter to melt the foam."
+      ],
+      "marks": 1,
+      "explanation": "The heat depends on both the current and the time."
+    }
+  ]
+}

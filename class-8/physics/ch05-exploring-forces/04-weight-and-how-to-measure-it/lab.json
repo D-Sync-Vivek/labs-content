@@ -1,0 +1,32 @@
+{
+  "slug": "04-weight-and-how-to-measure-it-c8",
+  "title": "Weight and how to measure it",
+  "description": "Weigh kitchen things in newton, mark your own scale, compare mass and weight on the Earth and the Moon, and carry one school bag to four worlds.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Exploring Forces",
+    "topicNo": 4,
+    "topic": "Weight and how to measure it"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Weight Watcher",
+    "description": "Can measure weight with a spring balance, mark a scale and explain why weight changes from place to place but mass does not.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Spring balance",
+    "Make your own",
+    "Mass or weight",
+    "Four worlds",
+    "Challenge"
+  ]
+}

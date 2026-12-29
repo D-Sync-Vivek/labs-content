@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Uses of the heating effect · Class 8 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 8 Physics · Chapter 4 · Topic 4</p><h1>Uses of the heating effect</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Electric kettle</h3>
+    <ol><li>Choose the power and the amount of water, then switch on and wait until it boils.</li><li>Change one thing, boil again and compare the times under “Data”.</li></ol>
+    <h3>2 · Smart iron</h3>
+    <ol><li>Choose a cloth. Start ironing and switch the heater off and on to stay in the right range.</li><li>Now let the thermostat do it and watch the strip of two metals.</li></ol>
+    <h3>3 · Fuse guard</h3>
+    <ol><li>Choose a circuit and a fuse. Switch on one appliance after the other.</li><li>The right fuse lets three appliances run and melts when the fourth is too much.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>The kettle runs 50 times faster than real time and the iron 10 times. The kettle gives heat to the room evenly, and the steam that escapes is left out. The coil is drawn glowing to show that it is on. Under water a real one stays dark.</li><li>The iron always loses heat in the same way. Real cloth takes more heat when it is damp.</li><li>A real fuse can carry a little more than its rating for minutes. Here it melts within seconds.</li><li>The wires are drawn without the wall around them, and the fuse is drawn much bigger than it is.</li></ul>
+    <p><b>Stay safe:</b> the current from a wall socket can kill. Never open a kettle, an iron, a socket or a fuse box. An adult should call an electrician. Boiling water, steam and a hot iron burn the skin at once.</p>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

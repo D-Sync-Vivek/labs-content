@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Corrosion · Class 12 Chemistry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><small>Class 12 · Ch 2 Electrochemistry</small><h1>Corrosion</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button><button class="btn" id="manual" type="button">Manual</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+      <div class="stage" id="stage">
+        <div class="air" aria-hidden="true"><b></b><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="caption" id="hint" aria-live="polite"></p>
+        <div class="view-tools" role="group" aria-label="3D view"><button type="button" id="labels" aria-pressed="true">Labels</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="home">Reset view</button></div>
+        <div class="msg" id="msg" hidden></div>
+      </div>
+      <div class="actions" role="group" aria-label="Lab actions"></div>
+      <section class="readout panel" id="read" aria-label="Readings"><div class="cards"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div><div class="card banner"></div></section>
+    </div>
+    <aside class="side">
+      <nav class="secs" aria-label="Lab panel"><button type="button" data-sec="setup">Set up</button><button type="button" data-sec="read">Readings</button><button type="button" data-sec="data">Results</button><button type="button" data-sec="quests">Quests</button></nav>
+      <section class="card panel" id="setup"><p id="aim"></p><div id="controls"></div></section>
+      <section class="card panel" id="data"></section>
+      <section class="card panel" id="quests"><h2>Quests · <span id="count"></span></h2><ul class="quests"></ul></section>
+    </aside>
+  </main>
+  <p class="sr" id="say" aria-live="polite"></p>
+  <dialog aria-label="Lab manual"><h2>Lab manual</h2>
+    <h3>1 · Rust race</h3><ol><li>Guess which nail will rust most.</li><li>Wait some days and compare the four tubes.</li></ol>
+    <h3>2 · Scratch it</h3><ol><li>Choose a cover, and scratch it if you like.</li><li>Leave the sheet in the rain and look for rust.</li></ol>
+    <h3>3 · Save the ship</h3><ol><li>Bolt a block of metal to the hull.</li><li>Sail for some years and check the hull and the block.</li></ol>
+    <h3>What is simplified</h3><ul><li>Amounts of rust are typical values, chosen to show the pattern. Real ones depend on weather and steel.</li><li>The ship is a small boat with a steady corrosion current of 0.1 A.</li><li>Every electron from the block is taken to protect the hull. Real magnesium blocks last only about half as long.</li><li>Zinc loss is drawn as a white crust of zinc compounds.</li></ul>
+    <p class="note">Safety: rusty nails can cause infection. Handle them with gloves.</p>
+    <button class="btn main" type="button">Start working</button></dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/kit3d.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/cell.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

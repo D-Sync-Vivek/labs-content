@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Ideal and non-ideal solutions · Class 12 Chemistry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><small>Class 12 · Chemistry · Ch 1 Solutions</small><h1>Ideal and non-ideal solutions</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button><button class="btn" id="manual" type="button">Manual</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+      <div class="stage" id="stage">
+        <div class="air" aria-hidden="true"><b></b><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="caption" id="hint" aria-live="polite"></p>
+        <div class="view-tools" role="group" aria-label="3D view"><button type="button" id="labels" aria-pressed="true">Labels</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="home">Reset view</button></div>
+        <div class="msg" id="msg" hidden></div>
+      </div>
+      <div class="actions" role="group" aria-label="Lab actions"></div>
+      <section class="readout panel" id="read" aria-label="Readings"><div class="cards"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div><div class="card banner"></div></section>
+    </div>
+    <aside class="side">
+      <nav class="secs" aria-label="Lab panel"><button type="button" data-sec="setup">Set up</button><button type="button" data-sec="read">Readings</button><button type="button" data-sec="data">Results</button><button type="button" data-sec="quests">Quests</button></nav>
+      <section class="card panel" id="setup"><p id="aim"></p><div id="controls"></div></section>
+      <section class="card panel" id="data"></section>
+      <section class="card panel" id="quests"><h2>Quests · <span id="count"></span></h2><ul class="quests"></ul></section>
+    </aside>
+  </main>
+  <p class="sr" id="say" aria-live="polite"></p>
+  <dialog aria-label="Lab manual"><h2>Lab manual</h2>
+    <h3>1 · Warm or cold?</h3><ol><li>Choose a pair, make a guess and pour.</li><li>Stir and read the thermometer.</li></ol>
+    <h3>2 · The bent line</h3><ol><li>Seal a mixture and read the gauge.</li><li>Measure four or more to see the curve beside Raoult’s line.</li></ol>
+    <h3>3 · Distil to the limit</h3><ol><li>Distil the mixture, then distil what you collected.</li><li>When it gets stuck, try quicklime.</li></ol>
+    <h3>What is simplified</h3><ul><li>Heats of mixing are approximate and follow a smooth curve that peaks at half and half.</li><li>Pressure curves use a one-constant model fitted to measured values, so they are close but not exact.</li><li>Each round of distilling is taken as three perfect steps, and only the first part is collected.</li></ul>
+    <p class="note">Safety: these liquids are flammable or harmful. Never mix or distil them at home.</p>
+    <button class="btn main" type="button">Start working</button></dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/kit3d.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

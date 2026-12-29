@@ -1,0 +1,26 @@
+[
+  {
+    "title": "When the answer comes out wrong",
+    "content": "You find a molar mass from the freezing point. Your sums are right, but the answer is half, or double, the real one!\n\nYou have found an **abnormal molar mass**. Something happened to the particles after they dissolved."
+  },
+  {
+    "title": "Splitting up: dissociation",
+    "content": "One mole of NaCl does not give one mole of particles in water. It gives nearly **two**: Na⁺ and Cl⁻.\n\nMore particles → bigger effect → the molar mass you calculate is **too small**.\n\n| Salt | Ions per formula | Highest possible i |\n|---|---|---|\n| NaCl | 2 | 2 |\n| MgSO₄ | 2 | 2 |\n| K₂SO₄ | 3 | 3 |"
+  },
+  {
+    "title": "Joining up: association",
+    "content": "In benzene, two molecules of benzoic acid join by hydrogen bonds. This pair is a **dimer**.\n\nFewer particles → smaller effect → the molar mass you calculate is **too big**.\n\n**Example.** 2.0 g in 25 g of benzene (Kf = 4.9) lowers the freezing point by 1.62 °C:\n\n$$M = \\frac{4.9 \\times 2.0 \\times 1000}{1.62 \\times 25} = 242 \\text{ g/mol}$$\n\nThe real value is 122 g/mol. Nearly every molecule has found a partner!"
+  },
+  {
+    "title": "The van 't Hoff factor",
+    "content": "In 1880 van 't Hoff brought in a factor **i** to put things right.\n\n$$i = \\frac{\\text{measured effect}}{\\text{expected effect}} = \\frac{\\text{normal molar mass}}{\\text{abnormal molar mass}}$$\n\n- i > 1: the solute splits.\n- i = 1: nothing changes, as with glucose.\n- i < 1: the solute joins up.\n\nNow every formula gets an i:\n\n$$\\Delta T_b = i K_b m \\qquad \\Delta T_f = i K_f m \\qquad \\pi = i C R T$$"
+  },
+  {
+    "title": "How many have split?",
+    "content": "If a share α splits into *n* ions:\n\n$$i = 1 + \\alpha (n - 1)$$\n\nIf a share α joins in pairs:\n\n$$i = 1 - \\frac{\\alpha}{2}$$\n\n**Example.** For benzoic acid above, i = 122 ÷ 242 = 0.504, so\n\n$$\\alpha = 2 (1 - 0.504) = 0.992$$\n\nThat is **99.2 %** paired."
+  },
+  {
+    "title": "Why not a perfect 2?",
+    "content": "At 0.1 mol/kg, NaCl has i = 1.87, not 2. In a crowd, some ions still travel in pairs. Add more water and they drift apart: at 0.001 mol/kg, i is 1.97.\n\n**In the lab:** freeze a salt, catch benzoic acid pairing up, then make i exactly 1.50."
+  }
+]

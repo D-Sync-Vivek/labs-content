@@ -1,0 +1,60 @@
+/* cell.js — pieces the electrochemistry labs share: metals, two-beaker cell, hydrogen electrode, electron flow, gas bubbles, lamps, probes, zoom boxes. */
+(function () {
+  'use strict';
+  const { M, L, clamp, lerp, smooth, V3, span, cyl, block, at, flat, mixHex, SLATE, tick, box } = window.Parts;
+  /* name, symbol, ion, electrons, standard electrode potential (V, NCERT Table 2.1), metal colour, solution colour, salt */
+  const MET = {
+    mg: ['Magnesium', 'Mg', 'Mg²⁺', 2, -2.36, 0xc4ccd4, 0xe3eef7, 'magnesium sulfate'], al: ['Aluminium', 'Al', 'Al³⁺', 3, -1.66, 0xd3d9e0, 0xe3eef7, 'aluminium sulfate'], zn: ['Zinc', 'Zn', 'Zn²⁺', 2, -.76, 0x9fabb8, 0xbfe0f2, 'zinc sulfate'], fe: ['Iron', 'Fe', 'Fe²⁺', 2, -.44, 0x5d646d, 0xa8d8a0, 'iron(II) sulfate'], ni: ['Nickel', 'Ni', 'Ni²⁺', 2, -.25, 0xb3a888, 0x3fae6a, 'nickel sulfate'],
+    h: ['Hydrogen', 'H₂', 'H⁺', 1, 0, 0x3b4048, 0xe6f0fa, 'acid'], cu: ['Copper', 'Cu', 'Cu²⁺', 2, .34, 0xc8713a, 0x1f7fe6, 'copper sulfate'], ag: ['Silver', 'Ag', 'Ag⁺', 1, .80, 0xe6ebf0, 0xcfe3f2, 'silver nitrate']
+  }, F = 96485;
+  const sg = (v, d) => { const t = Math.abs(v).toFixed(d); return +t === 0 ? t : (v > 0 ? '+' : '−') + t; }, half = (k, out) => { if (k === 'h') return out ? 'H₂ → 2H⁺ + 2e⁻' : '2H⁺ + 2e⁻ → H₂'; const m = MET[k], e = (m[3] > 1 ? m[3] : '') + 'e⁻'; return out ? m[1] + ' → ' + m[2] + ' + ' + e : m[2] + ' + ' + e + ' → ' + m[1]; };
+
+  /* an experiment with one main action; s.go runs from 0 to 1 */
+  const one = (label, secs, sound, done) => ({ actions: [{ id: 'go', label, kind: 'main', sound, off: s => s.go > 0 || !!s.doing, run(s) { s.doing = 'go'; } }], next: s => s.go ? '' : 'go', step: (s, dt) => tick(s, dt, { go: secs }, () => done(s)) });
+  const redo = s => { s.go = 0; }, pick = (id, label, options, o) => Object.assign({ id, type: 'pick', label, options, off: s => !!s.doing, change: redo }, o), slide = (id, label, min, max, step, fmt, o) => Object.assign({ id, label, min, max, step, fmt, off: s => !!s.doing, change: redo }, o);
+  const rows = (log, n, f) => log.length ? log.slice(-5).map(f) : [Array(n).fill('–')];
+
+  function lcd(st, x, y, z, w, o) { const p = M.textPlate('', Object.assign({ w, W: 384, H: 128, size: 68, bg: '#0c1b2a', color: '#5df08f', border: '#33475f' }, o)); if (!(o && o.bare)) st.add(at(block(w + .1, w / 3 + .1, .12, SLATE()), x, y, z - .07)); st.add(at(p, x, y, z), false); let last = ''; return t => { if (t !== last) { last = t; p.setText(t); } }; }
+  const slab = (st, x, w, d) => st.add(at(block(w, .04, d || 1.05, SLATE()), x, .02, 0));
+  const wire = (st, pts, c) => st.add(M.tube(pts, .018, L.MAT.plastic(c, .5)));
+
+  /* dots that travel along a line of points: set(phase, direction) */
+  function flow(st, pts, n, color, r) {
+    const g = M.swarm({ types: [{ color: color == null ? 0xffd21f : color, r: r || .034, emissive: color == null ? 0x7a5a00 : 0 }], max: n }), P = pts.map(q => V3(...q)), D = [0]; for (let i = 1; i < P.length; i++) D.push(D[i - 1] + P[i].distanceTo(P[i - 1])); st.add(g, false); for (let i = 0; i < n; i++) g.addP(0, [0, 0, 0]);
+    return (ph, dir, hide) => { const T = D[D.length - 1]; g.parts.forEach((p, i) => { let u = (((i / n + ph) % 1) + 1) % 1; if (dir < 0) u = 1 - u; p.visible = !!dir; const d = u * T; let k = 1; while (k < D.length - 1 && d > D[k]) k++; p.p.lerpVectors(P[k - 1], P[k], (d - D[k - 1]) / (D[k] - D[k - 1])); if (hide && hide(p.p)) p.visible = false; }); g.sync(); };
+  }
+  /* rising gas: set(share 0-1, phase, x, y0, y1, width) */
+  function fizz(st, n, color, r) { const g = M.swarm({ types: [{ color, r: r || .03, opacity: .85 }], max: n }), rn = L.rng(17 + n), K = Array.from({ length: n }, () => { g.addP(0, [0, 0, 0]); return [rn(), rn(), rn(), rn()]; }); st.add(g, false); const f = (on, ph, x, y0, y1, w) => { g.parts.forEach((p, i) => { const k = K[i], u = (k[0] + ph * (.7 + k[1])) % 1; p.visible = i < n * on; p.s = .55 + .6 * u * k[3] + .2; p.p.set(x + (k[2] - .5) * w, lerp(y0, y1, u), (k[3] - .5) * w); }); g.sync(); }; f.color = c => g.meshes[0].material.color.set(c); return f; }
+
+  /* two beakers with metal strips (or a hydrogen electrode, metal 'h'), a salt bridge and a meter on a post */
+  const BL = -1.72, BR = -.42, XL = -1.93, XR = -.21, WY = 2.12;
+  function rig(st) {
+    const g = {}, up = c => { const w = cyl(.018, 1, L.MAT.plastic(c, .5)); st.add(w); return w; }, bar = (c, x0, x1) => { const w = cyl(.018, x1 - x0, L.MAT.plastic(c, .5)); w.rotation.z = Math.PI / 2; st.add(at(w, (x0 + x1) / 2, WY, 0)); };
+    slab(st, -1.07, 2.35); g.bk = [BL, BR].map(x => st.add(at(M.beaker({ r: .47, h: .9, grad: false, liquidOpacity: .62 }), x, .04, 0), false)); g.bk.forEach(b => b.setLevel(.66));
+    g.strip = [XL, XR].map(x => { const s = new THREE.Group(), metal = new THREE.Group(), gas = new THREE.Group(), m = L.MAT.metal(0xffffff, .38); m.metalness = .55; const low = at(block(.18, .6, .05, m), 0, .3, 0), see = at(block(.18, .6, .05, new THREE.MeshStandardMaterial({ metalness: .2, roughness: .45, transparent: true, opacity: .6, depthTest: false })), 0, .3, 0); see.renderOrder = 4; metal.add(at(block(.18, .5, .05, m), 0, .85, 0), low, see); /* through blue liquid metal looks grey, so a faint copy is drawn over it */
+      const tube = new THREE.Mesh(new THREE.CylinderGeometry(.13, .13, .85, 32, 1, true), L.MAT.glass({ opacity: .4 })), foil = at(block(.15, .2, .03, new THREE.MeshStandardMaterial({ color: 0x3b4048, roughness: .8, transparent: true, opacity: .95, depthTest: false })), 0, .16, 0); tube.position.y = .6; tube.renderOrder = 5; foil.renderOrder = 4; const arm = cyl(.035, .3, L.MAT.glass({ opacity: .5 })); arm.rotation.z = Math.PI / 2; at(arm, x === XL ? -.22 : .22, .88, 0); gas.add(tube, foil, at(cyl(.012, .85, L.MAT.metal(0x8a95a3, .3)), 0, .68, 0), arm, at(cyl(.135, .06, L.MAT.rubber(0x33415c)), 0, 1.04, 0));
+      s.add(metal, gas, at(block(.1, .13, .1, L.MAT.plastic(x === XL ? 0x24303f : 0xdc143c, .5)), 0, 1.13, 0)); Object.assign(s, { metal, gas, mat: m, low, see }); return st.add(at(s, x, .12, 0)); });
+    g.wire = [up(0x24303f), up(0xdc143c)]; bar(0x24303f, XL, -1.5); bar(0xdc143c, -.64, XR); st.add(at(block(.09, WY, .09, SLATE()), -1.07, WY / 2, -.42)); g.lcd = lcd(st, -1.07, WY, .05, .84);
+    const pts = [[BL + .24, .3, 0], [BL + .24, .85, 0], [BL + .3, 1.08, 0], [BL + .48, 1.17, 0], [BR - .48, 1.17, 0], [BR - .3, 1.08, 0], [BR - .24, .85, 0], [BR - .24, .3, 0]], curve = new THREE.CatmullRomCurve3(pts.map(q => V3(...q))); g.br = new THREE.Group(); g.br.add(M.tube(pts, .075, L.MAT.glass({ opacity: .42 })), M.tube(pts, .055, flat(0xffe39a, .55))); g.br.children[0].renderOrder = 5; g.br.children[1].renderOrder = 4; st.add(g.br, false);
+    g.ion = M.swarm({ types: [{ color: 0x8a4fd0, r: .034 }, { color: 0xf07a1c, r: .034 }], max: 16 }); g.br.add(g.ion); for (let i = 0; i < 16; i++) g.ion.addP(i % 2, [0, 0, 0]);
+    g.el = flow(st, [[XL, 1.3, .03], [XL, WY, .03], [XR, WY, .03], [XR, 1.3, .03]], 24); g.gasL = fizz(st, 16, 0xffffff, .026); g.gasR = fizz(st, 16, 0xffffff, .026); g.arr = new THREE.Group(); const hd = new THREE.Mesh(new THREE.ConeGeometry(.075, .16, 20), flat(0xdc143c)), sh = cyl(.025, .5, flat(0xdc143c)); sh.rotation.z = Math.PI / 2; hd.rotation.z = -Math.PI / 2; hd.position.x = .32; g.arr.add(sh, hd); st.add(at(g.arr, -1.07, 2.5, 0), false);
+    /* q: l, r metals; dip, bz 0-1; text; dir +1 electrons left to right; ph phase; dl, dr strip growth; cl, cr depth of solution colour 0-1 */
+    g.set = q => {
+      const dip = q.dip == null ? 1 : q.dip, bz = q.bz == null ? 1 : q.bz, lift = .82 * (1 - smooth(dip)), ph = q.ph || 0; g.strip.forEach((s, i) => { const k = i ? q.r : q.l, h = k === 'h', c = i ? q.cr : q.cl; s.position.y = .12 + lift; s.metal.visible = !h; s.gas.visible = h; s.mat.color.set(MET[k][5]); s.see.material.color.set(MET[k][5]); s.see.visible = dip > .5; const t = 1 + clamp((i ? q.dr : q.dl) || 0, -.75, 1.6); s.low.scale.set(.6 + .4 * t, 1, t); s.see.scale.copy(s.low.scale); const y0 = 1.3 + lift, H = Math.max(.01, WY - y0); g.wire[i].scale.y = H; at(g.wire[i], i ? XR : XL, y0 + H / 2, 0); g.bk[i].setLiquid(c == null ? MET[k][6] : mixHex(0xeaf3fa, MET[k][6], c), .62); (i ? g.gasR : g.gasL)(h && dip > .9 ? (i ? q.pr : q.pl) || .5 : 0, ph, i ? XR : XL, .3, .68, .2); });
+      g.br.position.y = 1.15 * (1 - smooth(bz)); g.br.visible = bz > .001; g.lcd(q.text); g.ion.parts.forEach((p, i) => { const u = (i / 16 + (q.dir ? ph * .35 : 0)) % 1, w = i % 2 ? 1 - u : u; p.p.copy(curve.getPoint(q.dir < 0 ? 1 - w : w)); p.p.z += i % 4 < 2 ? .02 : -.02; }); g.ion.sync(); /* K+ (violet) drifts to the cathode, NO3- (orange) to the anode */
+      g.el(ph * .35, dip > .9 ? q.dir : 0, p => p.y > WY - .01 && p.x > -1.55 && p.x < -.59); g.arr.visible = !!q.dir; g.arr.rotation.z = q.dir < 0 ? Math.PI : 0;
+    }; return g;
+  }
+
+  /* a small lamp on a stand: set(brightness 0-1, burnt) */
+  function lamp(st, x, y, z, k) { const g = new THREE.Group(), ball = new THREE.Mesh(new THREE.SphereGeometry(.17, 32, 20), new THREE.MeshBasicMaterial({ color: 0xb9bfd0, transparent: true, opacity: .8, toneMapped: false })), halo = [.62, .4, .27].map(r => { const h = new THREE.Mesh(new THREE.CircleGeometry(r, 40), new THREE.MeshBasicMaterial({ color: 0xffdf5a, transparent: true, opacity: 0, depthWrite: false, toneMapped: false })); h.position.z = -.02; h.renderOrder = 2; return h; }), base = at(cyl(.09, .16, L.MAT.metal(0xb08a3a, .35)), 0, -.22, 0); ball.renderOrder = 3; g.add(ball, base, ...halo); g.scale.setScalar(k || 1); st.add(at(g, x, y, z), false); return (b, burnt) => { ball.material.color.copy(burnt ? new THREE.Color(0x2b2b33) : mixHex(0xb9bfd0, 0xfff3a0, Math.sqrt(b))); ball.material.opacity = .75 + .25 * b; halo.forEach((h, i) => { h.material.opacity = burnt ? 0 : b * (.22 + .1 * i); }); }; }
+
+  /* beaker with a two-plate conductivity probe and a meter */
+  function probe(st, x) { const b = M.beaker({ r: .62, h: 1.15, grad: false, liquidOpacity: .6 }); slab(st, x, 1.7, 1.4); st.add(at(b, x, .04, 0), false); st.add(at(cyl(.05, 1.35, L.MAT.plastic(0x33415c, .5)), x, 1.25, 0)); for (const s of [-1, 1]) { const p = at(block(.03, .26, .2, new THREE.MeshStandardMaterial({ color: 0x2b2f38, transparent: true, depthTest: false, roughness: .6 })), x + s * .1, .45, 0); p.renderOrder = 4; st.add(p, false); } st.add(at(block(.09, 2.1, .09, SLATE()), x + .75, 1.05, -.42)); const t = lcd(st, x + .1, 2.1, 0, 1.05), sw = M.swarm({ types: [{ color: 0xe0483e, r: .036 }, { color: 0x2f7fe6, r: .036 }, { color: 0xf0a53a, r: .05 }], max: 60 }), r = L.rng(8), K = Array.from({ length: 60 }, () => { sw.addP(0, [0, 0, 0]); return [r(), r() * 6.283, Math.sqrt(r()), r()]; }); st.add(sw, false);
+    /* q: text, level 0-1, color, ions (pairs), whole (molecules), ph */
+    return q => { const lv = lerp(.25, 1.0, q.level); b.setLevel(lv); b.setLiquid(q.color, .55); t(q.text); sw.parts.forEach((p, i) => { const k = K[i], n = 2 * q.ions; p.visible = i < n + (q.whole || 0); p.type = i < n ? i % 2 : 2; p.p.set(x + Math.cos(k[1] + q.ph * (k[3] - .5) * 6) * k[2] * .52, .1 + k[0] * (lv - .12), Math.sin(k[1] + q.ph * (k[3] - .5) * 6) * k[2] * .52); }); sw.sync(); }; }
+
+  /* zoom box on a metal surface: atoms on the left wall, particles in the liquid */
+  function surface(st, x, colors, max) { const b = box(st, x, .14, 0, 1.95, 1.7, .95, colors, max || 110), r = L.rng(31), lat = []; for (let i = 0; i < 2; i++) for (let j = 0; j < 7; j++) for (let k = 0; k < 4; k++) lat.push([-.86 + i * .15, .1 + j * .19, -.3 + k * .2]); lat.sort((a, c) => c[0] - a[0] || r() - .5); const K = Array.from({ length: 60 }, () => [r(), r(), r(), r()]); return { b, lat, mix: (A, B, u) => A.map((v, i) => lerp(v, B[i], u)), free: (i, ph, a, c) => { const q = K[i % 60]; return [lerp(a == null ? -.45 : a, c == null ? .85 : c, q[0]) + Math.sin((ph || 0) * 6 + q[3] * 6) * .05, .12 + q[1] * 1.35, (q[2] - .5) * .75]; }, show: (l, c) => b.show(l, c) }; }
+  window.Cell = { MET, F, sg, half, one, pick, slide, rows, redo, lcd, slab, wire, flow, fizz, rig, lamp, probe, surface, XL, XR, BL, BR, WY };
+})();

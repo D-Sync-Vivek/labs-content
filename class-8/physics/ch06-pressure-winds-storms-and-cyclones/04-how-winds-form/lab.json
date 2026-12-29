@@ -1,0 +1,32 @@
+{
+  "slug": "04-how-winds-form-c8",
+  "title": "How winds form",
+  "description": "Lift a paper bag with warm air, make the wind in a smoke box visible, forecast the breeze at the beach by day and by night, and open a door between high and low pressure.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Pressure, Winds, Storms, and Cyclones",
+    "topicNo": 4,
+    "topic": "How winds form"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Wind Maker",
+    "description": "Can explain that warm air rises, that cooler air moves in to take its place as wind, and why the wind at the coast turns round between day and night.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Warm air rises",
+    "Smoke box",
+    "Sea breeze",
+    "High to low",
+    "Challenge"
+  ]
+}

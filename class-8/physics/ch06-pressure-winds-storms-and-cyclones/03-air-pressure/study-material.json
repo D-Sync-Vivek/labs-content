@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The sea of air above you 🌍",
+    "content": "You live at the bottom of a deep sea of air. Air is light, but there are many kilometres of it above your head.\n\nThe weight of this air presses on everything. We call the push on each unit of area **atmospheric pressure** or air pressure."
+  },
+  {
+    "title": "How strong is it?",
+    "content": "At sea level the air presses with about **101 kPa**. That is about 10 N on every square centimetre, like a 1 kg weight on your thumbnail.\n\n| Surface | Push of the air |\n|---|---|\n| Thumbnail, 1 cm² | 10 N |\n| Palm, 80 cm² | 800 N |\n| Notebook page, 500 cm² | 5000 N |\n\nThe pressure is measured with a **barometer**."
+  },
+  {
+    "title": "Why are we not crushed?",
+    "content": "The air presses on your hand from above **and** from below. Your body presses outwards just as hard as the air presses inwards. So you feel nothing.\n\nYou notice air pressure only when the push on one side becomes **smaller** than the push on the other side."
+  },
+  {
+    "title": "The crushed tin",
+    "content": "1. Water boils in an open tin. Steam pushes the air out.\n2. The cap is closed and the tin is cooled.\n3. The steam turns back into a few drops of water.\n4. Almost nothing is left inside to press back.\n\nThe air outside now wins, and the tin caves in. **The outside air does the work, not a pull from inside.**"
+  },
+  {
+    "title": "Suction cups, straws and syringes",
+    "content": "A suction cup is not glued on. You press the air out from under it, and the air outside holds it.\n\nA straw works in a similar way. You lower the pressure in the straw, and the air outside presses the juice up. For every **1 kPa** less in the straw, a watery drink rises by about **10 cm**.\n\nIf the straw has a hole, air flows in. The pressure stays equal, and the juice stays down.\n\nOn the Moon there is no air. A suction cup would simply fall off!"
+  },
+  {
+    "title": "Up in the mountains",
+    "content": "| Place | Height | Air pressure |\n|---|---|---|\n| Mumbai | 0 m | 101 kPa |\n| Shimla | 2276 m | 77 kPa |\n| Leh | 3500 m | 66 kPa |\n| Everest | 8849 m | 31 kPa |\n\nHigh up there is less air above you. Ears may pop on a hill road, and climbers carry oxygen.\n\n**Back in the lab:** find the height where the pressure is half."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "title": "The perfect mixture",
+    "content": "Some liquids mix as if nothing had happened. No heat, no change in volume. They are **ideal solutions**, and they obey Raoult's law at every composition.\n\nWhy? The pull between A and B is the same as A–A and B–B.\n\nNearly ideal pairs: benzene and toluene, hexane and heptane, bromoethane and chloroethane."
+  },
+  {
+    "title": "Most mixtures have opinions",
+    "content": "| | Positive deviation | Ideal | Negative deviation |\n|---|---|---|---|\n| **A–B pull** | weaker | the same | stronger |\n| **Vapour pressure** | higher than Raoult | equal | lower than Raoult |\n| **Heat of mixing** | taken in (cools) | zero | given out (warms) |\n| **Volume** | grows | adds up | shrinks |\n| **Example** | acetone + carbon disulfide | benzene + toluene | acetone + chloroform |"
+  },
+  {
+    "title": "Why does it bend?",
+    "content": "**Ethanol and acetone.** Ethanol molecules hold hands by hydrogen bonds. Acetone gets in between and breaks some of them. Molecules escape more easily, so the pressure is **higher**: a **positive deviation**.\n\n**Chloroform and acetone.** Alone, neither makes hydrogen bonds. Together they do! Molecules are held back, so the pressure is **lower**: a **negative deviation**."
+  },
+  {
+    "title": "Worked example",
+    "content": "Mix 0.5 mol of acetone and 0.5 mol of chloroform. About 1900 J is given out, and the mixture needs about 120 J to warm by 1 °C.\n\n$$\\Delta T = \\frac{1900}{120} \\approx 16 \\, ^{\\circ}\\text{C}$$\n\nTwo liquids at room temperature turn into a warm cup, with no flame."
+  },
+  {
+    "title": "The wall you cannot distil past",
+    "content": "An **azeotrope** boils like a pure liquid: its vapour has the same make-up as the liquid, so distilling cannot separate it.\n\n- **Minimum boiling azeotrope:** from a large positive deviation. Ethanol and water. NCERT gives about **95 %** ethanol by volume. Careful measurements give 95.6 % by mass, which is what this lab uses.\n- **Maximum boiling azeotrope:** from a large negative deviation. Nitric acid and water, about **68 %** nitric acid by mass.\n\n**In the lab:** distil weak alcohol again and again until you hit the wall. Then find a way through."
+  }
+]

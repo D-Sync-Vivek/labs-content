@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Solubility and Henry’s law · Class 12 Chemistry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><small>Class 12 · Chemistry · Ch 1 Solutions</small><h1>Solubility and Henry’s law</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button><button class="btn" id="manual" type="button">Manual</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+      <div class="stage" id="stage">
+        <div class="air" aria-hidden="true"><b></b><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="caption" id="hint" aria-live="polite"></p>
+        <div class="view-tools" role="group" aria-label="3D view"><button type="button" id="labels" aria-pressed="true">Labels</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="home">Reset view</button></div>
+        <div class="msg" id="msg" hidden></div>
+      </div>
+      <div class="actions" role="group" aria-label="Lab actions"></div>
+      <section class="readout panel" id="read" aria-label="Readings"><div class="cards"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div><div class="card banner"></div></section>
+    </div>
+    <aside class="side">
+      <nav class="secs" aria-label="Lab panel"><button type="button" data-sec="setup">Set up</button><button type="button" data-sec="read">Readings</button><button type="button" data-sec="data">Results</button><button type="button" data-sec="quests">Quests</button></nav>
+      <section class="card panel" id="setup"><p id="aim"></p><div id="controls"></div></section>
+      <section class="card panel" id="data"></section>
+      <section class="card panel" id="quests"><h2>Quests · <span id="count"></span></h2><ul class="quests"></ul></section>
+    </aside>
+  </main>
+  <p class="sr" id="say" aria-live="polite"></p>
+  <dialog aria-label="Lab manual"><h2>Lab manual</h2>
+    <h3>1 · Hot and cold</h3><ol><li>Add a salt, 10 g at a time, until some is left over.</li><li>Heat or cool it and watch the crystals and the graph.</li></ol>
+    <h3>2 · Squeeze the gas</h3><ol><li>Choose a gas and a pressure and load the piston.</li><li>Record double the pressure, then open the valve.</li></ol>
+    <h3>3 · The diver</h3><ol><li>Dive, work for an hour, then choose how to come up.</li><li>Watch the nitrogen and the bubbles in the blood.</li></ol>
+    <h3>What is simplified</h3><ul><li>Values between the tabulated temperatures are read along straight lines.</li><li>Henry’s law is used up to 10 bar as if it were exact. Dots of gas are not to scale.</li><li>Blood is treated as water at 303 K, and the diver is assumed to fill up with gas fully in one hour.</li><li>Bubbles form when the gas pressure in the blood passes 1.58 times the outside pressure, from an old divers’ rule. The depth of the tank is not to scale.</li></ul>
+    <p class="note">Safety: real divers follow tables and dive computers, never a classroom model.</p>
+    <button class="btn main" type="button">Start working</button></dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/kit3d.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "slug": "03-heating-effect-of-current-in-wires-c8",
+  "title": "Heating effect of current in wires",
+  "description": "Warm a wire with an electric current, race nichrome against copper and thin against thick, and tune a hot wire that cuts foam.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Electricity: Magnetic and Heating Effects",
+    "topicNo": 3,
+    "topic": "Heating effect of current in wires"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Heat Tracker",
+    "description": "Can explain how a current heats a wire, and how current, time, metal and thickness change the heat.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Warm wire",
+    "Wire race",
+    "Hot wire cutter"
+  ]
+}

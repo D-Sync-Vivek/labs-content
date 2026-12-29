@@ -1,0 +1,26 @@
+[
+  {
+    "title": "From wire to magnet",
+    "content": "One straight wire with a current is a weak magnet. Now wind the wire into a **coil**. Every turn adds its own magnetic field, and the coil becomes a much stronger magnet. 🧲\n\nA coil that works as a magnet **only while current flows** is called an **electromagnet**. Switch off, and it lets go."
+  },
+  {
+    "title": "Three ways to make it stronger",
+    "content": "| Change | Why it helps |\n|---|---|\n| More turns | More magnetic fields add up |\n| More current (more cells) | Each turn makes a stronger field |\n| An iron core inside | The iron becomes a magnet too |\n\nIn the lab, an empty coil lifts nothing. Push in an iron nail and the same coil lifts clips. The piece of iron inside the coil is called the **core**."
+  },
+  {
+    "title": "An electromagnet has two poles",
+    "content": "Like a bar magnet, the coil has a **north pole** at one end and a **south pole** at the other.\n\nA compass finds them. The red tip of its needle is a north pole:\n\n- it points **at** a south pole (unlike poles attract)\n- it points **away** from a north pole (like poles push)"
+  },
+  {
+    "title": "A trick no bar magnet can do",
+    "content": "Flip the battery. The current now goes round the coil the other way, and the two poles **change places**.\n\n**Example:** the left end is a north pole and pulls the S side of a toy magnet. Flip the battery and the same end pushes it away.\n\nMotors in fans and mixers use this again and again to keep turning."
+  },
+  {
+    "title": "Electromagnet or bar magnet?",
+    "content": "| | Electromagnet | Bar magnet |\n|---|---|---|\n| Can be switched off | yes | no |\n| Strength can change | yes | no |\n| Poles can change places | yes | no |\n| Works without a battery | no | yes |\n\nBoth pull iron and steel. Neither pulls copper, aluminium or plastic."
+  },
+  {
+    "title": "Look for them around you",
+    "content": "Electromagnets work in electric bells, fans, loudspeakers, door locks and in cranes that sort scrap iron. Doctors’ MRI scanners use very strong ones.\n\n**Think:** the scrap crane could use a huge bar magnet. It would pick up the iron, but how would it let go?\n\nGo back to the crane and sort one yard with the smallest current for each piece."
+  }
+]

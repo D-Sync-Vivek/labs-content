@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Henry's law says that the partial pressure of a gas is proportional to its",
+      "options": [
+        {
+          "label": "A",
+          "text": "temperature"
+        },
+        {
+          "label": "B",
+          "text": "mole fraction in the solution"
+        },
+        {
+          "label": "C",
+          "text": "molar mass"
+        },
+        {
+          "label": "D",
+          "text": "volume"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "p = K × x."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which gas is the least soluble in water at the same pressure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbon dioxide, K = 1.67 kbar"
+        },
+        {
+          "label": "B",
+          "text": "Oxygen, K = 34.86 kbar"
+        },
+        {
+          "label": "C",
+          "text": "Nitrogen, K = 76.48 kbar"
+        },
+        {
+          "label": "D",
+          "text": "Helium, K = 144.97 kbar"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The bigger the Henry constant, the less gas dissolves."
+    },
+    {
+      "type": "single_choice",
+      "question": "A salt gives out heat when it dissolves. If the solution is heated, its solubility",
+      "options": [
+        {
+          "label": "A",
+          "text": "decreases"
+        },
+        {
+          "label": "B",
+          "text": "increases"
+        },
+        {
+          "label": "C",
+          "text": "stays the same"
+        },
+        {
+          "label": "D",
+          "text": "becomes zero"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Le Chatelier: heating favours the direction that takes in heat, which here is crystallising."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do divers get the bends when they rise too fast?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen runs out"
+        },
+        {
+          "label": "B",
+          "text": "Water enters the lungs"
+        },
+        {
+          "label": "C",
+          "text": "Dissolved nitrogen forms bubbles in the blood"
+        },
+        {
+          "label": "D",
+          "text": "Helium becomes poisonous"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The pressure falls quickly, so the dissolved gas comes out as bubbles."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make more carbon dioxide dissolve in water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Raising the pressure"
+        },
+        {
+          "label": "B",
+          "text": "Heating the water"
+        },
+        {
+          "label": "C",
+          "text": "Cooling the water"
+        },
+        {
+          "label": "D",
+          "text": "Opening the bottle"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Gases dissolve best at high pressure and low temperature."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for a saturated solution with solid at the bottom?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dissolving has stopped completely"
+        },
+        {
+          "label": "B",
+          "text": "Dissolving and crystallising go at the same rate"
+        },
+        {
+          "label": "C",
+          "text": "It can hold no more solute at that temperature"
+        },
+        {
+          "label": "D",
+          "text": "It must be hot"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is a dynamic equilibrium."
+    },
+    {
+      "type": "true_false",
+      "question": "Changing the pressure has almost no effect on the solubility of a solid in a liquid.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Solids and liquids can hardly be compressed."
+    },
+    {
+      "type": "true_false",
+      "question": "Warm water holds more dissolved oxygen than cold water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Gases become less soluble as temperature rises."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Low oxygen in the blood of climbers at high altitude causes a condition called ______.",
+      "correct_answer": [
+        "anoxia"
+      ],
+      "marks": 1,
+      "explanation": "The partial pressure of oxygen is low, so less of it dissolves."
+    },
+    {
+      "type": "short_answer",
+      "question": "Carbon dioxide has K = 1.67 kbar. What is its mole fraction in water at 3.34 bar?",
+      "correct_answer": [
+        "0.002"
+      ],
+      "marks": 1,
+      "explanation": "x = 3.34 ÷ 1670 = 0.002."
+    }
+  ]
+}

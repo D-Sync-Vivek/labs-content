@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does a spring balance measure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The volume of an object"
+        },
+        {
+          "label": "B",
+          "text": "The colour of an object"
+        },
+        {
+          "label": "C",
+          "text": "The weight of an object"
+        },
+        {
+          "label": "D",
+          "text": "The age of an object"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The spring stretches with the pull of the Earth on the object. That pull is the weight."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the weight of a 2 kg bag on the Earth? (The Earth pulls 1 kg with 9.8 N.)",
+      "options": [
+        {
+          "label": "A",
+          "text": "19.6 N"
+        },
+        {
+          "label": "B",
+          "text": "4.9 N"
+        },
+        {
+          "label": "C",
+          "text": "2 N"
+        },
+        {
+          "label": "D",
+          "text": "9.8 N"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "2 × 9.8 N = 19.6 N."
+    },
+    {
+      "type": "single_choice",
+      "question": "You take a school bag from the Earth to the Moon. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mass and weight stay the same"
+        },
+        {
+          "label": "B",
+          "text": "The mass gets smaller, the weight stays"
+        },
+        {
+          "label": "C",
+          "text": "Both become zero"
+        },
+        {
+          "label": "D",
+          "text": "The mass stays, the weight gets smaller"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The matter in the bag does not change, but the Moon pulls it less."
+    },
+    {
+      "type": "single_choice",
+      "question": "A spring gets 2 cm longer when 1 N hangs on it. How much longer does it get with 3 N?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 cm"
+        },
+        {
+          "label": "B",
+          "text": "6 cm"
+        },
+        {
+          "label": "C",
+          "text": "5 cm"
+        },
+        {
+          "label": "D",
+          "text": "2 cm"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Each newton adds 2 cm, so 3 N add 3 × 2 cm = 6 cm."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about mass are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "We measure it in kilogram"
+        },
+        {
+          "label": "B",
+          "text": "It is a force"
+        },
+        {
+          "label": "C",
+          "text": "It is the same on the Earth and on Mars"
+        },
+        {
+          "label": "D",
+          "text": "It tells how much matter is in an object"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Weight is the force. Mass tells the amount of matter and does not change with the place."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You make your own spring scale. What must you do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mark the zero with an empty hook"
+        },
+        {
+          "label": "B",
+          "text": "Hang known weights and mark them"
+        },
+        {
+          "label": "C",
+          "text": "Read while the pointer is still jumping"
+        },
+        {
+          "label": "D",
+          "text": "Wait until the pointer is still"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A moving pointer cannot be read correctly."
+    },
+    {
+      "type": "true_false",
+      "question": "Weight is measured in newton.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Weight is a force, and forces are measured in newton."
+    },
+    {
+      "type": "true_false",
+      "question": "A beam balance that is level on the Earth will tip over to one side on the Moon.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Both pans get lighter in the same way, so the beam stays level."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The force with which the Earth pulls an object is called its ______.",
+      "correct_answer": [
+        "weight"
+      ],
+      "marks": 1,
+      "explanation": "It is measured in newton with a spring balance."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does the same bag weigh less on the Moon than on the Earth?",
+      "correct_answer": [
+        "The Moon pulls the bag with a smaller force than the Earth does."
+      ],
+      "marks": 1,
+      "explanation": "The pull on 1 kg is 1.62 N on the Moon and 9.8 N on the Earth. The mass of the bag stays the same."
+    }
+  ]
+}

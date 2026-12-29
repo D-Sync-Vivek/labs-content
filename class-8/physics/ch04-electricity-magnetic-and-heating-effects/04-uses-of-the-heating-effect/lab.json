@@ -1,0 +1,30 @@
+{
+  "slug": "04-uses-of-the-heating-effect-c8",
+  "title": "Uses of the heating effect",
+  "description": "Boil water in an electric kettle, hold an iron at the right temperature with a thermostat, and choose fuses that save the wires of a house.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Electricity: Magnetic and Heating Effects",
+    "topicNo": 4,
+    "topic": "Uses of the heating effect"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Heat Handler",
+    "description": "Can explain how kettles, irons and fuses use the heating effect of current, and choose the right fuse for a circuit.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Electric kettle",
+    "Smart iron",
+    "Fuse guard"
+  ]
+}

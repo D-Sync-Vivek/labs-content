@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Riya blows air between two hanging balloons. What do the balloons do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They move apart"
+        },
+        {
+          "label": "B",
+          "text": "They burst"
+        },
+        {
+          "label": "C",
+          "text": "They go straight up"
+        },
+        {
+          "label": "D",
+          "text": "They move towards each other"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The fast air between them has a lower pressure, so the still air outside pushes them together."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a stream of air that speeds up through a narrow gap, the pressure is",
+      "options": [
+        {
+          "label": "A",
+          "text": "lower than in the still air around it"
+        },
+        {
+          "label": "B",
+          "text": "higher than in the still air around it"
+        },
+        {
+          "label": "C",
+          "text": "always zero"
+        },
+        {
+          "label": "D",
+          "text": "the same as in the still air around it"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "When air speeds up, its pressure drops."
+    },
+    {
+      "type": "single_choice",
+      "question": "A tin roof is lifted by a storm mainly because",
+      "options": [
+        {
+          "label": "A",
+          "text": "the tin becomes lighter"
+        },
+        {
+          "label": "B",
+          "text": "the rain pushes it from the side"
+        },
+        {
+          "label": "C",
+          "text": "the pressure inside the house is higher than above the roof"
+        },
+        {
+          "label": "D",
+          "text": "the Earth pulls less on the roof"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The still air inside pushes up harder than the fast air above pushes down."
+    },
+    {
+      "type": "single_choice",
+      "question": "The pressure under a roof is 1000 Pa higher than above it. The roof has an area of 15 m². How big is the lift?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1015 N"
+        },
+        {
+          "label": "B",
+          "text": "15,000 N"
+        },
+        {
+          "label": "C",
+          "text": "67 N"
+        },
+        {
+          "label": "D",
+          "text": "985 N"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Force = pressure difference × area = 1000 Pa × 15 m² = 15,000 N."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes help a tin roof to stay on in a storm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More bolts"
+        },
+        {
+          "label": "B",
+          "text": "Opening the door on the side of the wind"
+        },
+        {
+          "label": "C",
+          "text": "Keeping the side towards the wind shut"
+        },
+        {
+          "label": "D",
+          "text": "Sandbags on the roof"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "An open door towards the wind raises the pressure inside and makes the lift bigger."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You blow over the top of a paper strip. Which changes make it easier to lift?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hanging a paper clip on it"
+        },
+        {
+          "label": "B",
+          "text": "Blowing faster"
+        },
+        {
+          "label": "C",
+          "text": "Using thinner, lighter paper"
+        },
+        {
+          "label": "D",
+          "text": "Using thick card"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Faster air gives a bigger pressure difference, and light paper needs only a small one."
+    },
+    {
+      "type": "true_false",
+      "question": "When you blow over a strip of paper, the still air below pushes it up.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The pressure below is higher than in the stream above."
+    },
+    {
+      "type": "true_false",
+      "question": "When you blow past one side of a hanging balloon, the balloon moves away from the fast air.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is pushed towards the fast air, because the pressure is lower there."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Air pushes things from the place with high pressure towards the place with ______ pressure.",
+      "correct_answer": [
+        "low"
+      ],
+      "marks": 1,
+      "explanation": "That is why the balloons and the paper move towards the fast air."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why do people put sandbags or heavy stones on tin roofs before a storm?",
+      "correct_answer": [
+        "Fast wind above the roof lowers the pressure there, so the air inside pushes the roof up. The extra weight helps to hold the roof down."
+      ],
+      "marks": 1,
+      "explanation": "The lift must stay smaller than the weight and the fixings together."
+    }
+  ]
+}

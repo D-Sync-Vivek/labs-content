@@ -1,0 +1,29 @@
+{
+  "slug": "01-types-of-solutions-c12",
+  "title": "Types of solutions",
+  "description": "Test samples with a laser to find true solutions, discover why 50 mL + 50 mL is not 100 mL, and make all nine kinds of solution.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 1,
+    "chapter": "Solutions",
+    "topicNo": 1,
+    "topic": "Types of solutions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Solution Spotter",
+    "description": "Can tell a true solution from a colloid or suspension, name the solute and solvent, and sort solutions by physical state.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Laser test",
+    "The missing millilitres",
+    "Nine kinds of solution"
+  ]
+}

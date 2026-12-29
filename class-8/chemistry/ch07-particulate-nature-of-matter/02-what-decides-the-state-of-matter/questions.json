@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A thin rod with a weight on top does not go into a block of iron. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The particles of iron are larger than the rod"
+        },
+        {
+          "label": "B",
+          "text": "The particles of iron pull on each other very strongly"
+        },
+        {
+          "label": "C",
+          "text": "Iron has no particles"
+        },
+        {
+          "label": "D",
+          "text": "The particles of iron do not move at all"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The strong pull holds the particles of iron in their places. They still shake a little, but they do not make room for the rod."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ice melts in a pan on a burner. What does the thermometer show while there is still ice in the water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It rises quickly"
+        },
+        {
+          "label": "B",
+          "text": "It falls below 0 °C"
+        },
+        {
+          "label": "C",
+          "text": "It rises to 100 °C"
+        },
+        {
+          "label": "D",
+          "text": "It stays at 0 °C"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "During melting the heat loosens the particles from their places. So the temperature stays at 0 °C until all the ice has melted."
+    },
+    {
+      "type": "single_choice",
+      "question": "Tin melts at 232 °C and boils at 2602 °C. What is tin at 250 °C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A liquid"
+        },
+        {
+          "label": "B",
+          "text": "A solid"
+        },
+        {
+          "label": "C",
+          "text": "A gas"
+        },
+        {
+          "label": "D",
+          "text": "Not matter any more"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "250 °C is above the melting point and far below the boiling point. Between the two points a material is a liquid."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which melting point belongs to the material with the strongest pull between its particles?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−219 °C"
+        },
+        {
+          "label": "B",
+          "text": "0 °C"
+        },
+        {
+          "label": "C",
+          "text": "1538 °C"
+        },
+        {
+          "label": "D",
+          "text": "232 °C"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The stronger the pull, the more heat is needed to loosen the particles. So the highest melting point shows the strongest pull. It is the one of iron."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You heat a solid until it becomes a liquid. Which sentences are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The particles move faster"
+        },
+        {
+          "label": "B",
+          "text": "The particles get softer"
+        },
+        {
+          "label": "C",
+          "text": "The particles leave their places and slide past each other"
+        },
+        {
+          "label": "D",
+          "text": "New particles are made"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Heat makes the particles faster, and they leave their fixed places. Their number stays the same, and each particle stays as it was."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are gases in a room at 25 °C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mercury: melts at −39 °C, boils at 357 °C"
+        },
+        {
+          "label": "B",
+          "text": "Oxygen: melts at −219 °C, boils at −183 °C"
+        },
+        {
+          "label": "C",
+          "text": "Iron: melts at 1538 °C, boils at 2862 °C"
+        },
+        {
+          "label": "D",
+          "text": "Nitrogen: melts at −210 °C, boils at −196 °C"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A material is a gas when the room is hotter than its boiling point. That is true for oxygen and nitrogen."
+    },
+    {
+      "type": "true_false",
+      "question": "Water in an open pot at sea level gets much hotter than 100 °C if you use a larger flame.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Boiling water stays at 100 °C. A larger flame only turns the water into steam faster."
+    },
+    {
+      "type": "true_false",
+      "question": "In a gas the particles hardly pull on each other, because they are far apart.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The pull works only when particles are close. In a gas they are far apart and move away freely."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The temperature at which a solid becomes a liquid is called its melting ______.",
+      "correct_answer": [
+        "point"
+      ],
+      "marks": 1,
+      "explanation": "Each pure material has its own melting point. For ice it is 0 °C, for iron 1538 °C."
+    },
+    {
+      "type": "short_answer",
+      "question": "Coconut oil is solid in winter and liquid in summer. Explain this with its particles.",
+      "correct_answer": [
+        "In winter the particles move slowly, and the pull holds them in their places. In summer they move faster, leave their places and slide past each other."
+      ],
+      "marks": 1,
+      "explanation": "Coconut oil melts at about 24 °C. A cold room is below this point, a warm room is above it."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "You are breathing a solution",
+    "content": "Name a solution. Salt water? Sure. But the **air** in your lungs is one too, and so is a **brass** door handle.\n\nA **solution** is a **homogeneous mixture** of two or more substances. Homogeneous means the same all the way through: a drop from the top matches a drop from the bottom.\n\n- **Solvent:** the part present in the largest amount. It decides the state of the solution.\n- **Solute:** every other part.\n\nOne solute and one solvent make a **binary solution**."
+  },
+  {
+    "title": "Nine ways to mix",
+    "content": "Solids, liquids and gases can each dissolve in the others. The **solvent** gives the solution its type.\n\n| Type | Solute | Solvent | Example |\n|---|---|---|---|\n| **Gaseous** | Gas | Gas | Oxygen in nitrogen |\n| | Liquid | Gas | Chloroform in nitrogen |\n| | Solid | Gas | Camphor in nitrogen |\n| **Liquid** | Gas | Liquid | Oxygen in water |\n| | Liquid | Liquid | Ethanol in water |\n| | Solid | Liquid | Glucose in water |\n| **Solid** | Gas | Solid | Hydrogen in palladium |\n| | Liquid | Solid | Mercury in sodium (amalgam) |\n| | Solid | Solid | Copper in gold |\n\nA gas hiding inside a metal? Yes! Palladium soaks up hydrogen like a sponge."
+  },
+  {
+    "title": "Who is the solvent?",
+    "content": "Compare the amounts. The larger part is the solvent.\n\n**Example 1.** Brass has 70 g of copper and 30 g of zinc. Copper is the solvent and zinc is the solute. The solvent is a solid, so brass is a **solid solution**.\n\n**Example 2.** You mix 20 mL of water with 40 mL of ethanol. Now **ethanol** is the solvent. Water is not always the boss!"
+  },
+  {
+    "title": "Looks can fool you",
+    "content": "Milk looks the same all through. Is it a solution? Shine a light through it from the side.\n\n| | True solution | Colloid | Suspension |\n|---|---|---|---|\n| **Particle size** | under 1 nm | 1 to 1000 nm | over 1000 nm |\n| **Light beam seen?** | No | Yes | Yes |\n| **Settles?** | No | No | Yes |\n| **Example** | Salt water | Milk | Chalk in water |\n\nSeeing the beam is called the **Tyndall effect**. Milk is a colloid. Blue copper sulfate solution is coloured, but it is still a true solution."
+  },
+  {
+    "title": "When a solution is full",
+    "content": "At 20 °C, 100 g of water dissolves only about 35.9 g of salt. Add 50 g and the rest stays solid:\n\n$$50.0 - 35.9 = 14.1 \\text{ g left over}$$\n\nThe clear liquid is now **saturated**. Its strength by mass is\n\n$$\\frac{35.9}{35.9 + 100.0} \\times 100 = 26.4\\,\\%$$\n\nThe liquid above the solid is still a true solution."
+  },
+  {
+    "title": "The case of the missing millilitres",
+    "content": "Mix 50 mL of water with 50 mL of ethanol. You get about **96.5 mL**, not 100 mL!\n\nNothing escaped. The mass is the same before and after:\n\n$$49.9 + 39.5 = 89.4 \\text{ g}$$\n\nWater and ethanol attract each other and pack closer together. **Mass always adds up. Volume may not.**\n\nCooking oil and water do not mix at all, so there is no solution and nothing goes missing. Rule of thumb: **like dissolves like**.\n\n**In the lab:** find the impostor that never settles but still shows the laser beam."
+  }
+]
