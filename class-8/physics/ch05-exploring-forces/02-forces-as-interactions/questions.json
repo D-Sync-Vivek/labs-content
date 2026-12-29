@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Two children stand on skates. Only Ravi pushes Meena. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both of them move"
+        },
+        {
+          "label": "B",
+          "text": "Only Meena moves"
+        },
+        {
+          "label": "C",
+          "text": "Only Ravi moves"
+        },
+        {
+          "label": "D",
+          "text": "Nobody moves"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "When Ravi pushes Meena, she pushes back on Ravi with the same force."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two spring balances are hooked together and pulled. One shows 6 N. The other one shows",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 N"
+        },
+        {
+          "label": "B",
+          "text": "3 N"
+        },
+        {
+          "label": "C",
+          "text": "12 N"
+        },
+        {
+          "label": "D",
+          "text": "6 N"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The two balances pull each other with equal forces."
+    },
+    {
+      "type": "single_choice",
+      "question": "Air rushes out of a balloon to the left. The balloon moves",
+      "options": [
+        {
+          "label": "A",
+          "text": "to the left"
+        },
+        {
+          "label": "B",
+          "text": "to the right"
+        },
+        {
+          "label": "C",
+          "text": "straight down"
+        },
+        {
+          "label": "D",
+          "text": "not at all"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The balloon pushes the air left, and the air pushes the balloon right."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 30 kg child and a 60 kg child on skates push each other. Which statement is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The heavy child feels a bigger force"
+        },
+        {
+          "label": "B",
+          "text": "The light child feels a bigger force"
+        },
+        {
+          "label": "C",
+          "text": "Both feel the same force, and the light child gets faster"
+        },
+        {
+          "label": "D",
+          "text": "Both get the same speed"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The forces are equal. The same force changes the speed of a light body more."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true about the two forces of a pair?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are equal"
+        },
+        {
+          "label": "B",
+          "text": "They point in opposite directions"
+        },
+        {
+          "label": "C",
+          "text": "They act on two different objects"
+        },
+        {
+          "label": "D",
+          "text": "One of them comes a little later"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both forces act at the same time, equally hard, in opposite directions, on two different objects."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which examples does something move forward because it pushes something else back?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A rocket"
+        },
+        {
+          "label": "B",
+          "text": "A stone lying on the road"
+        },
+        {
+          "label": "C",
+          "text": "A person rowing a boat"
+        },
+        {
+          "label": "D",
+          "text": "A balloon that loses its air"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The rocket pushes gas, the rower pushes water and the balloon pushes air. The stone does not move."
+    },
+    {
+      "type": "true_false",
+      "question": "One object alone, with nothing around it, can have a force on it.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A force is an interaction, so it always needs two objects."
+    },
+    {
+      "type": "true_false",
+      "question": "A balloon rocket with more air is pushed for a longer time and flies further.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "More air takes longer to rush out, so the push lasts longer."
+    },
+    {
+      "type": "fill_blank",
+      "question": "We measure a force with a spring ______.",
+      "correct_answer": [
+        "balance"
+      ],
+      "marks": 1,
+      "explanation": "The spring gets longer when the force is larger, and a pointer shows the newtons."
+    },
+    {
+      "type": "short_answer",
+      "question": "You sit in a boat and push the bank of the river with your hand. Why does the boat move away from the bank?",
+      "correct_answer": [
+        "The bank pushes you and the boat back with an equal and opposite force."
+      ],
+      "marks": 1,
+      "explanation": "Your push on the bank and the push of the bank on you are a pair of forces."
+    }
+  ]
+}
