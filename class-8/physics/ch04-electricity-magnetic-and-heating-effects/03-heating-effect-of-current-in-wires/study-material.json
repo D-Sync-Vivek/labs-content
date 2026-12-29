@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A wire that warms your tea",
+    "content": "Look into an old electric heater and you see a coil of wire. When it is switched on, the wire gets so hot that it glows red. 🔥\n\nNobody lights a fire. The **current itself** heats the wire. This is the **heating effect of electric current**."
+  },
+  {
+    "title": "Where does the heat come from?",
+    "content": "Every wire holds the current back a little. This is called its **resistance**.\n\nTo push the current through, the cell gives energy. In the wire this energy turns into heat. More resistance means more heat from the same current.\n\nResistance is measured in **ohms (Ω)**."
+  },
+  {
+    "title": "Four things that change the heat",
+    "content": "| Change | Heat made in the wire |\n|---|---|\n| More current | much more |\n| Longer time | more |\n| Nichrome instead of copper | much more |\n| Thin wire instead of thick | more |\n\n**Example:** in the lab, 1 A warms the wire by 46 °C, but 2 A by 183 °C. Twice the current gives **four times** the heat."
+  },
+  {
+    "title": "Why does it stop getting hotter?",
+    "content": "A warm wire also gives heat away to the air. The hotter it is, the faster it loses heat.\n\nAfter some time the wire loses heat **as fast as the current makes it**. Then the temperature stays the same. Switch off, and the wire cools back to room temperature."
+  },
+  {
+    "title": "Copper or nichrome?",
+    "content": "**Nichrome** is a mix of nickel and chromium. Its resistance is about 65 times that of a copper wire of the same size, and it does not burn away when it is red hot. So we use it in heaters.\n\n**Copper** has a very small resistance. It carries the current and hardly gets warm. So we use it for the wires in the walls."
+  },
+  {
+    "title": "Good heat, bad heat",
+    "content": "Sometimes we want the heat: in an iron, a kettle or a room heater. Sometimes we do not: a phone charger, a fan or a laptop gets warm, and this energy is wasted.\n\n**Try it in the lab:** find the current that cuts the foam cleanly when you push slowly. Then push fast. Why does the wire need more current now?"
+  }
+]

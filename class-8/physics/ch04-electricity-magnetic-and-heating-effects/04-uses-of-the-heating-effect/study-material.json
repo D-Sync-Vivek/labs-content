@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Heat at the press of a switch",
+    "content": "Kettle, iron, geyser, toaster, room heater: they all have a **heating coil** inside, often called the **element**. A current flows through it, and the coil gets hot. ☕\n\nThe element is made of a metal with a high resistance, such as nichrome. The cable to the wall is copper and stays cool."
+  },
+  {
+    "title": "What does 1500 W mean?",
+    "content": "The **power** of an appliance is written on its label in **watts (W)**. It tells how much energy it uses each second.\n\n1500 W means 1500 joules (J) in each second.\n\n| 1 litre of water | Time to boil |\n|---|---|\n| 1000 W | about 6 minutes |\n| 2000 W | about 3 minutes |\n\nTwice the power needs half the time, but nearly the same energy."
+  },
+  {
+    "title": "Boil only what you need",
+    "content": "Not all the heat goes into the water. Some warms the kettle itself, and some goes into the room.\n\n**Example:** 1 litre needs about 357 kJ in the lab, and 314 kJ of it end up in the water.\n\nHalf a litre needs only about half the energy. So fill in just the water you need. That saves energy every day."
+  },
+  {
+    "title": "The iron that thinks",
+    "content": "Silk burns at a temperature that cotton needs. So an iron must hold its temperature.\n\nInside is a **thermostat**: a strip made of two metals. When it gets hot, one metal grows more than the other and the strip **bends**. The circuit opens and the heater stops. When it cools, the strip straightens and the heater starts again.\n\nThat is why the small lamp on an iron goes on and off."
+  },
+  {
+    "title": "The wire that must melt",
+    "content": "A **fuse** is a thin wire that melts easily. The whole current of a circuit flows through it.\n\nToo many appliances on one socket make the current too large. This is an **overload**. The fuse gets hot, melts and breaks the circuit before the wires in the wall can start a fire.\n\nMany homes now have an **MCB**, a switch that jumps off by itself. You can switch it on again."
+  },
+  {
+    "title": "Choose the right fuse",
+    "content": "A fuse must allow the current you need, but not more than the wires can carry.\n\n- too weak: it melts in normal use\n- too strong: the wires burn first\n\nNever put a thick wire in place of a fuse!\n\n**In the lab:** guard the lights and the kitchen. **At home:** read the labels of the iron and the kettle. Which one has more power?"
+  }
+]

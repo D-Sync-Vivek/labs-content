@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is an electromagnet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A piece of iron found in the ground"
+        },
+        {
+          "label": "B",
+          "text": "A battery with two poles"
+        },
+        {
+          "label": "C",
+          "text": "A compass with a large needle"
+        },
+        {
+          "label": "D",
+          "text": "A coil that acts as a magnet while current flows in it"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Its magnetism comes from the current and goes away when the current stops."
+    },
+    {
+      "type": "single_choice",
+      "question": "A coil with a nail lifts 6 clips. Which change makes it lift more?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Take out the iron nail"
+        },
+        {
+          "label": "B",
+          "text": "Wind more turns on the nail"
+        },
+        {
+          "label": "C",
+          "text": "Use one cell less"
+        },
+        {
+          "label": "D",
+          "text": "Open the switch"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Each extra turn adds its own magnetic field."
+    },
+    {
+      "type": "single_choice",
+      "question": "A crane holds an iron beam with an electromagnet. How does the crane drop the beam?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The current is switched off"
+        },
+        {
+          "label": "B",
+          "text": "The current is made stronger"
+        },
+        {
+          "label": "C",
+          "text": "More turns are added"
+        },
+        {
+          "label": "D",
+          "text": "The beam is made hot"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Without current the coil is no longer a magnet."
+    },
+    {
+      "type": "single_choice",
+      "question": "The red tip (north pole) of a compass points straight at one end of a coil. This end is",
+      "options": [
+        {
+          "label": "A",
+          "text": "a north pole"
+        },
+        {
+          "label": "B",
+          "text": "not magnetic"
+        },
+        {
+          "label": "C",
+          "text": "a south pole"
+        },
+        {
+          "label": "D",
+          "text": "made of copper only"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Unlike poles attract, so the north pole of the needle points at a south pole."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these can an electromagnet pick up?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Steel screws"
+        },
+        {
+          "label": "B",
+          "text": "Copper wire"
+        },
+        {
+          "label": "C",
+          "text": "Iron nails"
+        },
+        {
+          "label": "D",
+          "text": "Aluminium foil"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Magnets pull iron and steel. They do not pull copper or aluminium."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can an electromagnet do that a bar magnet cannot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pull iron"
+        },
+        {
+          "label": "B",
+          "text": "Lose its magnetism at the press of a switch"
+        },
+        {
+          "label": "C",
+          "text": "Point north when it hangs freely"
+        },
+        {
+          "label": "D",
+          "text": "Change its poles when the battery is flipped"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Its magnetism depends on the current, so it can be switched off and reversed."
+    },
+    {
+      "type": "true_false",
+      "question": "Flipping the battery makes the north and south pole of an electromagnet change places.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The current goes round the coil the other way, so the magnetic field is reversed."
+    },
+    {
+      "type": "true_false",
+      "question": "A stronger current helps an electromagnet to lift copper.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Copper is not pulled by a magnet, whatever the current is."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The piece of iron inside the coil of an electromagnet is called the ______.",
+      "correct_answer": [
+        "core"
+      ],
+      "marks": 1,
+      "explanation": "The iron core becomes a magnet too and makes the coil much stronger."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why do scrap yards use an electromagnet and not a permanent magnet on the crane?",
+      "correct_answer": [
+        "An electromagnet can be switched off, so it lets go of the iron over the right place."
+      ],
+      "marks": 1,
+      "explanation": "A permanent magnet would also lift the iron, but it would hold on to it."
+    }
+  ]
+}

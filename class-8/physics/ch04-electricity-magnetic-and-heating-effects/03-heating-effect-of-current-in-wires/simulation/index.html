@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Heating effect of current in wires · Class 8 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 8 Physics · Chapter 4 · Topic 3</p><h1>Heating effect of current in wires</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Warm wire</h3>
+    <ol><li>Set the current and switch on. Watch the thermometer until the temperature stays the same.</li><li>Try half or twice the current. Compare the lines under “Data”.</li></ol>
+    <h3>2 · Wire race</h3>
+    <ol><li>Choose a race and look at the two wires. Say which one will lose its wax beads first.</li><li>Start the race. If no bead falls, use more current.</li></ol>
+    <h3>3 · Hot wire cutter</h3>
+    <ol><li>Set the current, choose how fast to push, and push the foam against the wire.</li><li>Find a clean cut for each speed.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>Experiments 1 and 2 run 6 to 8 times faster than real time.</li><li>The resistance of the wire stays the same while it gets hot. The room has 25 °C and the air is still.</li><li>The wires are drawn thicker than they are, so that you can see the difference.</li><li>The rule for a clean cut is a simple one: only the temperature and the speed count. The gap is drawn wider than it is.</li></ul>
+    <p><b>Stay safe:</b> a hot wire looks just like a cold one, so never touch it. Use only cells, for a few seconds. Do not cut foam with a hot wire at home: hot foam gives off harmful smoke and can catch fire.</p>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

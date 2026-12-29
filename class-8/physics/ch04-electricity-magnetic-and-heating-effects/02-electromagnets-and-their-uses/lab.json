@@ -1,0 +1,30 @@
+{
+  "slug": "02-electromagnets-and-their-uses-c8",
+  "title": "Electromagnets and their uses",
+  "description": "Build an electromagnet that lifts paper clips, find its north and south pole with a compass, and sort scrap iron with a magnet crane.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Electricity: Magnetic and Heating Effects",
+    "topicNo": 2,
+    "topic": "Electromagnets and their uses"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Coil Commander",
+    "description": "Can build an electromagnet, make it stronger, name its poles, and explain why it is useful that it can be switched off.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build it",
+    "Find the poles",
+    "Scrap crane"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Volta and his pile",
+    "content": "Italy, 1800. Alessandro Volta piles up discs of zinc and another metal, with wet cardboard between them. He touches both ends and feels a small shock! ⚡\n\nIt was the first battery. The unit **volt** is named after him."
+  },
+  {
+    "title": "What a cell needs",
+    "content": "A cell needs only three things:\n\n- **two different plates**, called electrodes\n- **a liquid that conducts**, called the electrolyte\n- **a path outside**, for example a wire with a lamp\n\nThe metals react with the liquid. This chemical reaction pushes the current. Two plates of the same metal push equally hard, so nothing flows."
+  },
+  {
+    "title": "Which pair is strong?",
+    "content": "| Plates in lemon juice | Voltage in the lab |\n|---|---|\n| zinc and zinc | 0 V |\n| zinc and iron | 0.27 V |\n| zinc and copper | 0.94 V |\n| zinc and carbon | 1.07 V |\n\nThe more the two materials differ in how easily they react, the higher the voltage. Here zinc is the **− end** and is slowly used up."
+  },
+  {
+    "title": "Lemons in a row",
+    "content": "One lemon gives about 0.9 V. Join copper to zinc, copper to zinc, and the voltages **add up**. Cells joined together are called a **battery**.\n\n**Example:** 3 lemons give 2.8 V. That is enough for a red LED, which needs about 2 V.\n\nBut the current is tiny, less than 1 mA. A torch bulb needs a hundred times more and stays dark."
+  },
+  {
+    "title": "Inside a dry cell",
+    "content": "A dry cell has no liquid that could spill. It has:\n\n- a **zinc can**: the − end\n- a **moist paste**: the electrolyte\n- a **carbon rod with a metal cap**: the + end\n\nIt gives 1.5 V. When the zinc and the paste have reacted, the cell is finished. **Never try to charge it.**"
+  },
+  {
+    "title": "Use it again and again",
+    "content": "In a **rechargeable cell** the reaction can run backwards. The charger pushes a current through the cell, and it is ready again, hundreds of times. Phones, laptops and electric buses use such cells.\n\nOld cells contain harmful materials. Put them into an e-waste box, not into the dustbin.\n\n**At home:** which things use dry cells, and which use rechargeable ones?"
+  }
+]

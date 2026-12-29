@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Electromagnets and their uses · Class 8 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 8 Physics · Chapter 4 · Topic 2</p><h1>Electromagnets and their uses</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Build it</h3>
+    <ol><li>Switch on. The coil goes down and picks up what it can. Switch off and watch the clips.</li><li>Change only one thing: the cells, the turns or the nail. Test again and compare.</li></ol>
+    <h3>2 · Find the poles</h3>
+    <ol><li>Switch on. Watch the red tip of the compass on the left and the cart on the right.</li><li>Say which pole the left end is and press “Check”. Flip the battery and look again.</li></ol>
+    <h3>3 · Scrap crane</h3>
+    <ol><li>Drive the crane over a piece of scrap, choose a current and switch on.</li><li>If the piece hangs, drive it over the green bin and switch off. Leave the other metals and the plastic.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>Each cell gives 1 ampere, whatever the number of turns. A longer wire would really lower the current a little.</li><li>The number of clips grows evenly. A real iron nail reaches a limit, and no two tries give exactly the same number.</li><li>The coil in experiment 2 has no iron core, because the magnet on the cart would stick to iron even without current. The compass does not feel the cart.</li><li>The crane holds 20 kg for each ampere. A real crane does not grow so evenly.</li></ul>
+    <p><b>Stay safe:</b> use only cells, never the wall socket. Switch on for a few seconds at a time: a coil without a bulb in the circuit gets hot and empties the cells fast.</p>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>
