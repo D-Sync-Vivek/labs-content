@@ -1,0 +1,32 @@
+{
+  "slug": "04-artificial-satellites-c8",
+  "title": "Artificial satellites",
+  "description": "Launch a satellite at the right speed, see why higher satellites are slower, choose orbits for four Indian satellites, and fly a rocket in stages.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 11,
+    "chapter": "Keeping Time with the Skies",
+    "topicNo": 4,
+    "topic": "Artificial satellites"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Orbit Planner",
+    "description": "Can explain why a satellite does not fall down, how height changes its speed, and which orbit suits which job.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Launch it",
+    "Higher and slower",
+    "Jobs in orbit",
+    "Rocket stages",
+    "Challenge"
+  ]
+}

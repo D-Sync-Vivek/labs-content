@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "On which Moon does Diwali fall?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Full Moon"
+        },
+        {
+          "label": "B",
+          "text": "New Moon"
+        },
+        {
+          "label": "C",
+          "text": "Half Moon"
+        },
+        {
+          "label": "D",
+          "text": "First crescent"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Diwali is on Amavasya, the night of the new Moon. That night is dark."
+    },
+    {
+      "type": "single_choice",
+      "question": "Eid-ul-Fitr was on 31 March in 2025. About when was it in 2026?",
+      "options": [
+        {
+          "label": "A",
+          "text": "31 March"
+        },
+        {
+          "label": "B",
+          "text": "11 April"
+        },
+        {
+          "label": "C",
+          "text": "21 March"
+        },
+        {
+          "label": "D",
+          "text": "28 February"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A purely lunar date comes about 11 days earlier each year."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does Makar Sankranti fall on almost the same date every year?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It follows the position of the Sun"
+        },
+        {
+          "label": "B",
+          "text": "It follows the full Moon"
+        },
+        {
+          "label": "C",
+          "text": "It is always on a Monday"
+        },
+        {
+          "label": "D",
+          "text": "The Moon stops on that day"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It marks the day when the Sun enters the star sign Makara."
+    },
+    {
+      "type": "single_choice",
+      "question": "Diwali comes about 11 days earlier for a year or two and then about 19 days later. The reason for the jump is",
+      "options": [
+        {
+          "label": "A",
+          "text": "a leap day"
+        },
+        {
+          "label": "B",
+          "text": "a lunar eclipse"
+        },
+        {
+          "label": "C",
+          "text": "a longer winter"
+        },
+        {
+          "label": "D",
+          "text": "an extra month in the calendar"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The lunisolar calendar adds an extra month to stay in step with the seasons."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these festivals fall at full Moon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Holi"
+        },
+        {
+          "label": "B",
+          "text": "Buddha Purnima"
+        },
+        {
+          "label": "C",
+          "text": "Diwali"
+        },
+        {
+          "label": "D",
+          "text": "Guru Nanak Jayanti"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Diwali falls at new Moon."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which festivals follow the Sun and not the Moon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pongal"
+        },
+        {
+          "label": "B",
+          "text": "Eid-ul-Fitr"
+        },
+        {
+          "label": "C",
+          "text": "Vaisakhi"
+        },
+        {
+          "label": "D",
+          "text": "Raksha Bandhan"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Eid-ul-Fitr and Raksha Bandhan follow the Moon."
+    },
+    {
+      "type": "true_false",
+      "question": "Eid-ul-Fitr can fall in summer in some years and in winter in others.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It moves about 11 days earlier each year, so it passes through all the seasons in about 33 years."
+    },
+    {
+      "type": "true_false",
+      "question": "A festival that follows the Moon always falls on the same date in every country.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The Moon’s phase or the new crescent can come at another time there, so the date can differ by a day."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The Sanskrit word for the full Moon, used in many festival names, is ______.",
+      "correct_answer": [
+        "Purnima"
+      ],
+      "marks": 1,
+      "explanation": "Buddha Purnima is the full Moon of the month Vaishakha."
+    },
+    {
+      "type": "short_answer",
+      "question": "A festival was on 5 May last year and is on 24 April this year. What does it probably follow, and why?",
+      "correct_answer": [
+        "The Moon, because the date came 11 days earlier. A year of 12 Moon months is 11 days shorter than a solar year."
+      ],
+      "marks": 1,
+      "explanation": "A festival that follows the Sun would have kept its date."
+    }
+  ]
+}

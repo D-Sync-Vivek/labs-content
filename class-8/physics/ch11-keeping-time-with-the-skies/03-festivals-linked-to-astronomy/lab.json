@@ -1,0 +1,32 @@
+{
+  "slug": "03-festivals-linked-to-astronomy-c8",
+  "title": "Festivals linked to astronomy",
+  "description": "Find the Moon of each festival, follow Diwali and Eid through 33 years, watch the Sun enter Makara, and look for the first thin crescent.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 11,
+    "chapter": "Keeping Time with the Skies",
+    "topicNo": 3,
+    "topic": "Festivals linked to astronomy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Festival Finder",
+    "description": "Can tell whether a festival follows the Moon, the Sun or both, and explain why its date moves or stays.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Moon festivals",
+    "Why dates shift",
+    "Sun festivals",
+    "First crescent",
+    "Challenge"
+  ]
+}

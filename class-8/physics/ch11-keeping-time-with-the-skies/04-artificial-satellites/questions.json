@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What keeps a satellite on its path round the Earth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The push of its engine all the time"
+        },
+        {
+          "label": "B",
+          "text": "The Earth’s gravity"
+        },
+        {
+          "label": "C",
+          "text": "The air around it"
+        },
+        {
+          "label": "D",
+          "text": "The light of the Sun"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Gravity bends its path all the time. The engine is off for most of the flight."
+    },
+    {
+      "type": "single_choice",
+      "question": "A satellite moves to a higher circular orbit. Its time for one turn becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "longer"
+        },
+        {
+          "label": "B",
+          "text": "shorter"
+        },
+        {
+          "label": "C",
+          "text": "the same"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It moves more slowly and its path is longer."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why can a TV dish on a roof point at one fixed spot in the sky?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The satellite does not move at all"
+        },
+        {
+          "label": "B",
+          "text": "The dish follows the satellite"
+        },
+        {
+          "label": "C",
+          "text": "The Earth does not turn"
+        },
+        {
+          "label": "D",
+          "text": "The satellite turns together with the Earth"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A geostationary satellite goes round once in the time the Earth turns once."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which orbit is best for a satellite that takes sharp pictures for maps?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Geostationary orbit"
+        },
+        {
+          "label": "B",
+          "text": "As far away as the Moon"
+        },
+        {
+          "label": "C",
+          "text": "A low orbit over the poles"
+        },
+        {
+          "label": "D",
+          "text": "No orbit, it must stand still"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A low satellite is near the ground, so it sees small things. Over the poles it passes every place on the turning Earth."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are artificial satellites?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aryabhata"
+        },
+        {
+          "label": "B",
+          "text": "The Moon"
+        },
+        {
+          "label": "C",
+          "text": "Cartosat-3"
+        },
+        {
+          "label": "D",
+          "text": "The International Space Station"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The Moon is a natural satellite."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about space debris are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It includes old satellites and broken pieces"
+        },
+        {
+          "label": "B",
+          "text": "It moves very slowly"
+        },
+        {
+          "label": "C",
+          "text": "It can damage working satellites"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be tracked at all"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Debris moves at several kilometres per second. The bigger pieces are tracked."
+    },
+    {
+      "type": "true_false",
+      "question": "A satellite in orbit is falling towards the Earth all the time.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It also moves sideways so fast that it keeps missing the Earth."
+    },
+    {
+      "type": "true_false",
+      "question": "A satellite 400 km high takes longer for one turn than a satellite 35,786 km high.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The low one needs about 92 minutes and the high one about 24 hours."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The path of a satellite round the Earth is called its ______.",
+      "correct_answer": [
+        "orbit"
+      ],
+      "marks": 1,
+      "explanation": "An orbit can be a circle or an ellipse."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is a low satellite not good for sending TV programmes to a fixed dish?",
+      "correct_answer": [
+        "It moves quickly across the sky and is in sight only for a few minutes, so a fixed dish would lose it."
+      ],
+      "marks": 1,
+      "explanation": "A geostationary satellite stays at the same place in the sky all day."
+    }
+  ]
+}

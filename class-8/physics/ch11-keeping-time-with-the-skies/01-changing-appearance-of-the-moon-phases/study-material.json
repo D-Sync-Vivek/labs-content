@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A Moon that changes every night",
+    "content": "Look at the Moon tonight, and again after three days. It looks different! 🌙\n\nThe changing shapes of the bright part of the Moon are called the **phases of the Moon**. The Moon itself stays round all the time. Only the part that we see lit changes."
+  },
+  {
+    "title": "Why do we see phases?",
+    "content": "The Moon has no light of its own. It shines because sunlight bounces off it.\n\nThe Sun always lights **half** of the Moon. The Moon goes round the Earth, so we look at that bright half from a new side every day.\n\nMove the Moon in the tab **Moon and Sun** and compare it with the round window.\n\n- The bright half faces us: **full Moon**\n- The bright half faces away: **new Moon**\n- We see it from the side: **half Moon**"
+  },
+  {
+    "title": "Names of the phases",
+    "content": "| Days after new Moon | Phase | Lit side, seen from India |\n|---|---|---|\n| 0 | New Moon | none |\n| 1 to 6 | Growing (waxing) crescent | right |\n| 7 | Half Moon | right |\n| 8 to 14 | Growing (waxing) gibbous | right |\n| 15 | Full Moon | all |\n| 16 to 29 | Shrinking (waning) | left |\n\nFrom one new Moon to the next takes about **29½ days**. In many Indian calendars the growing half is called *Shukla Paksha* and the shrinking half *Krishna Paksha*."
+  },
+  {
+    "title": "It is not the Earth’s shadow",
+    "content": "Many people think that the Earth’s shadow covers part of the Moon every night. That is **wrong**.\n\nThe shadow always points away from the Sun. A crescent Moon is nowhere near it.\n\nThe Moon enters the shadow only at some full Moons. Then we see a **lunar eclipse**, and it is over in a few hours. The phases take a whole month.\n\nTry it in the tab **Lamp and ball**: only when the ball is exactly behind your head does your shadow fall on it."
+  },
+  {
+    "title": "Is there a dark side of the Moon?",
+    "content": "The same side of the Moon always faces the Earth. Many people call the other side the \"dark side\". But it is not dark for ever!\n\nEvery place on the Moon has about **two weeks of day** and then about **two weeks of night**. At new Moon the hidden side is fully in the sunlight.\n\nIn 2023 the Indian lander Vikram of *Chandrayaan-3* touched down in the lunar morning. Its solar panels then had almost two weeks of sunlight.\n\n**27.3 or 29.5 days?** The Moon goes once round the Earth in 27.3 days. In that time the Earth moves on round the Sun. So the Moon needs about 2.2 days more until we see the same phase again: **29.5 days**."
+  },
+  {
+    "title": "Every day about 50 minutes later",
+    "content": "The Moon rises about **50 minutes later** each day.\n\n| Phase | Rises near | Best time to look |\n|---|---|---|\n| Growing half Moon | noon | evening |\n| Full Moon | sunset | all night |\n| Shrinking half Moon | midnight | early morning |\n\nSo you can often see the Moon in **daylight**. Try the morning sky about a week after full Moon."
+  },
+  {
+    "title": "Keep a Moon diary",
+    "content": "Go out at the same time for ten evenings, starting two days after new Moon. Draw the Moon and note where it stands.\n\nYou will see it grow, and each evening you will find it further to the **east**.\n\nThen open the tab **When does it rise?**, set the same day and compare. Real times can differ from the average by up to an hour. Does the lab agree with your diary?\n\n*Never look at the Sun when you search for the Moon by day.*"
+  }
+]

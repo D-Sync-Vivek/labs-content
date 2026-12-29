@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Festivals written in the sky",
+    "content": "Why does Diwali come in October one year and in November the next? Why does Makar Sankranti stay in the middle of January? 🪔\n\nMany festivals are fixed by the **Moon**, some by the **Sun**, and some by **both**. If you know which one, you can say how the date will move."
+  },
+  {
+    "title": "Festivals of the Moon",
+    "content": "Some festivals share the same Moon:\n\n| Moon | Festival |\n|---|---|\n| New Moon (Amavasya) | Diwali |\n| First crescent | Eid-ul-Fitr |\n| Fourth day of the growing Moon | Ganesh Chaturthi |\n| Full Moon (Purnima) | Holi, Buddha Purnima, Raksha Bandhan, Guru Nanak Jayanti |\n| Eighth day after full Moon | Janmashtami |\n\nEaster also looks at the Moon: it is the Sunday after the first full Moon of spring."
+  },
+  {
+    "title": "Why Diwali stays in autumn",
+    "content": "Twelve Moon months are 11 days shorter than a solar year. So Diwali comes about 11 days earlier the next year.\n\nBut the calendar also watches the Sun. After two or three years it adds an extra month, and Diwali jumps later by about 19 days.\n\n**2024:** 31 October. **2025:** 20 October. **2026:** 8 November.\n\nThat is why Diwali always falls between the middle of October and the middle of November."
+  },
+  {
+    "title": "Why Eid moves through the year",
+    "content": "The Islamic calendar follows only the Moon and adds no extra month. Eid-ul-Fitr therefore comes about **11 days earlier each year**.\n\n**2024:** 11 April. **2025:** 31 March. **2026:** 21 March.\n\nIn about 33 years it passes through every season. The day itself depends on **seeing the new crescent**, so it can differ by a day between places."
+  },
+  {
+    "title": "Looking for the first crescent",
+    "content": "One day after new Moon, the Moon is still close to the Sun. It hangs low in the west after sunset, as thin as a thread, and soon sets. 🌙\n\nPeople can usually see it when it is about **20 hours old or more**. In a younger Moon the line of light is too thin for the bright evening sky.\n\nIn the west, evening comes later, so the Moon is older there. Clouds can hide it too. That is why a month, and a festival like Eid, can begin **a day apart** in different places."
+  },
+  {
+    "title": "Festivals of the Sun",
+    "content": "Makar Sankranti, Pongal and Magh Bihu mark the day when the Sun enters the star sign *Makara*, on **14 or 15 January**. Vaisakhi, Bohag Bihu, Puthandu and Vishu come on **13 or 14 April**, when the Sun enters *Mesha*.\n\nThey follow the Sun against the stars, so the Moon does not matter. Our calendar follows the seasons. The two slip apart by only **one day in about 72 years**. A thousand years ago the Sun entered Makara around 1 January."
+  },
+  {
+    "title": "Be a festival detective",
+    "content": "Take this year’s calendar and last year’s. Choose five festivals of your area, from any religion, and write down both dates.\n\n- Same date: it follows the **Sun**\n- About 11 days earlier: it follows the **Moon**\n- About 19 days later: a year with an **extra month**\n\nThen open **Why dates shift** in the lab, roll the drum, and check your idea with Diwali and Eid."
+  }
+]

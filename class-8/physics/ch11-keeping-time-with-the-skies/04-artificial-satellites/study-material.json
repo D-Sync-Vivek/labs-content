@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Moons made by people",
+    "content": "The Moon is a natural satellite of the Earth. A satellite built by people is called an **artificial satellite**.\n\nThe first one was Sputnik 1 in 1957. India’s first satellite, **Aryabhata**, was launched on 19 April 1975. 🛰️ Today thousands of satellites work for us, for phones, weather, maps and TV."
+  },
+  {
+    "title": "Why does it not fall down?",
+    "content": "It does fall! But it also moves sideways, very fast.\n\nIn one second it falls about 5 m. In the same second it moves about 8 km sideways, and the round Earth curves away by 5 m. So it falls and falls, and never reaches the ground.\n\nThe path of a satellite round the Earth is called its **orbit**."
+  },
+  {
+    "title": "Speed decides",
+    "content": "| Launch speed near the ground (without air) | What happens |\n|---|---|\n| less than 7.9 km/s | falls back |\n| about 7.9 km/s | circle |\n| between 7.9 and 11.2 km/s | long oval (ellipse) |\n| 11.2 km/s or more | leaves the Earth |\n\n7.9 km/s is more than 28,000 km/h. At that speed you would travel from Delhi to Mumbai in about two and a half minutes.\n\nHigher up the pull is weaker. On the 500 km tower in the lab, 7.6 km/s gives a circle and about 10.8 km/s is enough to leave."
+  },
+  {
+    "title": "Rockets drop their empty parts",
+    "content": "A satellite needs about 7.7 km/s at 400 km. One rocket alone can hardly reach that. 🚀\n\nMost of a rocket is fuel. When a tank is empty, it is only useless mass. So engineers put two, three or four rockets on top of each other. Each part is called a **stage**. When its fuel is used up, it falls off, and the lighter rest speeds up more.\n\nThe Indian rocket **LVM3** has three stages and a mass of 640 tonnes at the start. Its lower parts fall into the sea."
+  },
+  {
+    "title": "Higher means slower",
+    "content": "| Satellite | Height | Speed | One turn |\n|---|---|---|---|\n| Space station | 400 km | 7.7 km/s | 92 min |\n| GPS | 20,200 km | 3.9 km/s | 12 h |\n| INSAT | 35,786 km | 3.1 km/s | 23 h 56 min |\n\nAt 35,786 km above the equator, a satellite turns with the Earth. It seems to stand still in the sky. This is the **geostationary orbit**."
+  },
+  {
+    "title": "Indian satellites at work",
+    "content": "The Indian space agency **ISRO** has built many satellites.\n\n- **INSAT and GSAT:** television, telephone and weather pictures\n- **Cartosat:** sharp pictures for maps and city planning\n- **NavIC:** finding your position in and around India\n\nWarnings from weather satellites give people on the coast time to reach a safe place before a cyclone arrives."
+  },
+  {
+    "title": "Litter in space",
+    "content": "Old satellites, empty rocket stages and broken pieces also go round the Earth. This is **space debris**. Scientists estimate more than a million pieces larger than 1 cm.\n\nA small piece at 8 km/s can destroy a satellite. So engineers track the big pieces, steer satellites out of their way, and bring old satellites down.\n\nOn a clear evening, look for a steady point of light that crosses the sky in a few minutes. It is probably a satellite!"
+  }
+]

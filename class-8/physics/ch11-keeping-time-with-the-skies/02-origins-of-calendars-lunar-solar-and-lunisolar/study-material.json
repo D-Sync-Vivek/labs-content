@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The sky was the first clock",
+    "content": "Long before clocks and phones, people looked at the sky. Three things there repeat again and again:\n\n- the Sun comes back to its highest point: one **day**\n- the Moon comes back to the same phase: one **month**\n- the seasons come back: one **year**\n\nEvery calendar in the world is built from these three. 📅"
+  },
+  {
+    "title": "The Sun gives the day and the year",
+    "content": "Shadows are shortest at **noon**. From one noon to the next is one day.\n\nThe noon shadow also changes with the seasons. In north India it is longest around 22 December and shortest around 21 June. It takes about **365¼ days** to come back. This is the **solar year**.\n\nMaharaja Jai Singh’s *Jantar Mantar* in Jaipur measures time with the shadow of a giant stone sundial.\n\nMeasure it yourself in the tab **Shadow stick**. Noon by the Sun is not always 12 o’clock: in Dwarka, far in the west, the Sun is highest almost an hour later. *Never look at the Sun. The shadow tells you where it is.*"
+  },
+  {
+    "title": "Leap years",
+    "content": "A calendar cannot use a quarter of a day. So a normal year has 365 days, and the quarters are saved up.\n\n$$4 \\times \\tfrac{1}{4} = 1 \\text{ day}$$\n\nEvery fourth year we add **29 February**. The year then has 366 days and is called a **leap year**: 2024, 2028, 2032.\n\nThe year is really a little shorter than 365¼ days. So full hundreds such as 1900 and 2100 are **not** leap years. But a full hundred that divides by 400 is one: 2000 was a leap year.\n\nIn the tab **Leap year gates** a ball with the number of a year shows you the way."
+  },
+  {
+    "title": "Three kinds of calendar",
+    "content": "| Calendar | Follows | Year |\n|---|---|---|\n| Solar | the seasons | 365 or 366 days |\n| Lunar | the Moon | 354 or 355 days |\n| Lunisolar | both | 12 months, sometimes 13 |\n\nThe Gregorian calendar on your wall is solar. The Islamic (Hijri) calendar is lunar. Many Indian calendars, for example the Vikram Samvat, are lunisolar."
+  },
+  {
+    "title": "The extra month",
+    "content": "Twelve Moon months are **11 days shorter** than a solar year. After about three years the gap is as long as a month.\n\nA lunisolar calendar then adds one extra month, called **Adhika Maasa**. It comes about every 32 to 33 months. In 2026 there were two months of Jyeshtha: the extra one ran from about 17 May to 15 June.\n\nSo festivals like Diwali move, but they stay in their season. Try to be the calendar maker in the tab **The extra month**.\n\nIn 19 years 7 extra months are needed. Then Sun and Moon agree again."
+  },
+  {
+    "title": "India’s National Calendar",
+    "content": "India also has its own solar calendar, the **Indian National Calendar**. It counts years in the *Saka* era and has been in official use since **22 March 1957**.\n\n- The year begins with Chaitra, on 22 March (21 March in a leap year).\n- The months have 30 or 31 days.\n- The Saka year is 78 less than the ordinary year from 22 March on: March 2026 began Saka 1948.\n\nYou can find it on the Gazette of India and hear it on All India Radio. Can you write today’s date in it?"
+  }
+]
