@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two words that we mix up",
+    "content": "“This bag **weighs** 5 kilos.” We all say it, but in science it is not right.\n\n- **Mass**: how much matter is in the bag. Unit: kilogram (kg).\n- **Weight**: how hard the Earth pulls the bag. Unit: newton (N).\n\nWeight is a **force**, and it always points **down**."
+  },
+  {
+    "title": "From mass to weight",
+    "content": "The Earth pulls each kilogram with about **9.8 N**, nearly 10 N.\n\n| Thing | Mass | Weight |\n|---|---|---|\n| apple | 150 g | 1.5 N |\n| tiffin box | 400 g | 3.9 N |\n| packet of rice | 1 kg | 9.8 N |\n\n**Example:** a child of 40 kg has a weight of 40 × 9.8 = 392 N."
+  },
+  {
+    "title": "How a spring balance works",
+    "content": "Inside is a **spring**. Hang something on the hook, and the spring gets longer until it pulls up as hard as the Earth pulls down.\n\nTwice the weight stretches it **twice** as far. So the marks on the scale are **evenly spaced**.\n\nRead it only when the pointer is **still**."
+  },
+  {
+    "title": "Make one yourself",
+    "content": "You need a spring or a rubber band, a hook and a strip of paper.\n\n1. Empty hook: mark **0**\n2. Hang 100 g: mark **1 N** (nearly)\n3. Hang 200 g: mark **2 N**, and so on\n4. Hang an unknown thing and read\n\nSetting the marks with known weights is called **calibrating**. A steel spring gives equal gaps between the marks. A rubber band does not, but its own marks still work."
+  },
+  {
+    "title": "A trip to other worlds",
+    "content": "On the Moon the pull is only about **one sixth** of the pull on the Earth. 🌙\n\nA 6 kg school bag weighs 59 N here but only 10 N there. That is as light as 1 kg on the Earth!\n\nIts **mass** is still 6 kg. Nothing was taken out of the bag.\n\n| World | Pull on 1 kg | 5 kg bag weighs |\n|---|---|---|\n| Moon | 1.62 N | 8.1 N |\n| Mars | 3.7 N | 18.5 N |\n| Earth | 9.8 N | 49 N |\n| Jupiter | 24.8 N | 124 N |"
+  },
+  {
+    "title": "Which balance do you see?",
+    "content": "The vegetable seller with two pans **compares masses**. Her balance would show the same on the Moon.\n\nA luggage scale with a hook uses a **spring**. It feels the **weight**. On the Moon it would show less.\n\n**Find out at home:** which scales use a spring? In the lab, find the place where 6 kg weighs less than 10 N."
+  }
+]

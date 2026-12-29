@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Do forces need touch?",
+    "content": "You kick a ball: your foot **touches** it. A mango falls from the tree: what touches it? Nothing! 🥭\n\nSo there are two groups:\n\n- **Contact forces** act only when objects touch.\n- **Non-contact forces** act across a gap.\n\nIn every experiment of this lab, ask first: *is it touching?*"
+  },
+  {
+    "title": "Contact force 1: your muscles",
+    "content": "Lifting a school bag, pulling a rope, riding a cycle: your muscles make the force. It is called **muscular force**.\n\nAnimals use it too: a bullock pulls a cart, and your heart pumps blood without a rest.\n\nTo move something else with it, you must **touch** the thing, or a rope tied to it."
+  },
+  {
+    "title": "Contact force 2: friction",
+    "content": "Rub your palms together. You feel **friction**. It acts where two surfaces touch, and it works **against** the sliding.\n\n| Block of 500 g on | Friction |\n|---|---|\n| glass | 1.0 N |\n| wood | 1.7 N |\n| sandpaper | 2.9 N |\n\nRougher surface or heavier load: more friction. On rollers it is only about 0.15 N. Without friction you could not even walk!"
+  },
+  {
+    "title": "Non-contact 1: magnetic force",
+    "content": "Hold a magnet near an iron pin. The pin jumps **before** they touch. 🧲\n\n- **Unlike** poles (N and S) attract\n- **Like** poles (N and N, S and S) repel\n\nThe force gets weaker quickly when the gap grows. From 2 cm to 5 cm, the force in the lab drops to **one quarter**."
+  },
+  {
+    "title": "Non-contact 2: electrostatic force",
+    "content": "Comb dry hair, then hold the comb over tiny paper bits. They jump!\n\nRubbing gives the comb an electric **charge**. A charged object pulls light things from a distance. This is the **electrostatic force**.\n\nIt works best on dry winter days. In damp air, and on metal held in your hand, the charge runs away."
+  },
+  {
+    "title": "Non-contact 3: gravity",
+    "content": "The Earth pulls everything towards itself. This is the **gravitational force**, or gravity. It **never pushes**, and it needs no touch.\n\nA ball thrown up slows down, stops for a moment and falls back.\n\nA feather falls slowly only because the **air** pushes against it. In a tube without air, a feather and a steel ball land together!\n\n**Now you:** sort these into touch and no touch.\n\nbrakes of a cycle · compass needle · rain falling · pushing a swing\n\n*Touch: brakes, swing. No touch: compass, rain.*"
+  }
+]

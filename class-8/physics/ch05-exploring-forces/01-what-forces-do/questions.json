@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A trolley moves to the right. You push it to the left for a short time. What happens first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It goes faster to the right"
+        },
+        {
+          "label": "B",
+          "text": "It keeps the same speed"
+        },
+        {
+          "label": "C",
+          "text": "It turns upwards"
+        },
+        {
+          "label": "D",
+          "text": "It slows down"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A force against the motion makes an object slow down."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which unit do we use for force?",
+      "options": [
+        {
+          "label": "A",
+          "text": "kilogram"
+        },
+        {
+          "label": "B",
+          "text": "newton"
+        },
+        {
+          "label": "C",
+          "text": "metre"
+        },
+        {
+          "label": "D",
+          "text": "second"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Force is measured in newton (N)."
+    },
+    {
+      "type": "single_choice",
+      "question": "A ball rolls straight on a smooth table. What must you do to change its direction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Push it from the side"
+        },
+        {
+          "label": "B",
+          "text": "Wait for some time"
+        },
+        {
+          "label": "C",
+          "text": "Paint it"
+        },
+        {
+          "label": "D",
+          "text": "Nothing, it turns by itself"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The direction changes only when a force acts, for example a push from the side."
+    },
+    {
+      "type": "single_choice",
+      "question": "The same weight presses a clay ball, a sponge and a spring. The weight is taken away. Which one keeps its new shape?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The spring"
+        },
+        {
+          "label": "B",
+          "text": "The sponge"
+        },
+        {
+          "label": "C",
+          "text": "The clay ball"
+        },
+        {
+          "label": "D",
+          "text": "All three"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Clay stays as it was pressed. A sponge and a spring get their shape back."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can a force do to an object?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Start its motion"
+        },
+        {
+          "label": "B",
+          "text": "Change its direction"
+        },
+        {
+          "label": "C",
+          "text": "Change its shape"
+        },
+        {
+          "label": "D",
+          "text": "Change its colour"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A force can change speed, direction and shape. It does not paint things."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which cases does a force change the direction of motion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A batter flicks the ball to the side"
+        },
+        {
+          "label": "B",
+          "text": "A book lies on a table"
+        },
+        {
+          "label": "C",
+          "text": "A striker hits a moving carrom coin from the side"
+        },
+        {
+          "label": "D",
+          "text": "A sponge is squeezed"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The ball and the coin get a push from the side. The book does not move and the sponge only changes shape."
+    },
+    {
+      "type": "true_false",
+      "question": "In a tug of war each team pulls with 400 N in opposite directions. The rope at rest starts to move.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The two pulls are equal and opposite, so they balance. The rope stays where it is."
+    },
+    {
+      "type": "true_false",
+      "question": "A moving ball always needs a push in the direction of motion to keep moving on a very smooth track.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "On a very smooth track nearly no force slows it, so it keeps its speed without a push."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A push or a pull on an object is called a ______.",
+      "correct_answer": [
+        "force"
+      ],
+      "marks": 1,
+      "explanation": "We feel a force when we push or pull something."
+    },
+    {
+      "type": "short_answer",
+      "question": "You kick a slow ball and a fast ball from the side with the same force. Which one turns more?",
+      "correct_answer": [
+        "The slow ball turns more."
+      ],
+      "marks": 1,
+      "explanation": "The kick gives both the same sideways motion. The slow ball has less forward motion, so its path bends more."
+    }
+  ]
+}

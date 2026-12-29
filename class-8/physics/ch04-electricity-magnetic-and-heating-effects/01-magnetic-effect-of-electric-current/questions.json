@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A compass is kept near a wire. When the current is switched on, the needle turns. This shows that",
+      "options": [
+        {
+          "label": "A",
+          "text": "the wire became hot"
+        },
+        {
+          "label": "B",
+          "text": "a current produces a magnetic field"
+        },
+        {
+          "label": "C",
+          "text": "copper is a magnet"
+        },
+        {
+          "label": "D",
+          "text": "the Earth lost its magnetism"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Only a magnetic field can turn the needle, and it appears with the current."
+    },
+    {
+      "type": "single_choice",
+      "question": "What happens to the needle when the current is switched off?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It stays where it is"
+        },
+        {
+          "label": "B",
+          "text": "It spins round and round"
+        },
+        {
+          "label": "C",
+          "text": "It goes back to north–south"
+        },
+        {
+          "label": "D",
+          "text": "It points east"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Without current the wire has no magnetic field, so only the Earth pulls the needle."
+    },
+    {
+      "type": "single_choice",
+      "question": "Who noticed that an electric current can turn a compass needle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hans Christian Oersted"
+        },
+        {
+          "label": "B",
+          "text": "Isaac Newton"
+        },
+        {
+          "label": "C",
+          "text": "Alessandro Volta"
+        },
+        {
+          "label": "D",
+          "text": "Thomas Edison"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Oersted saw it in 1820."
+    },
+    {
+      "type": "single_choice",
+      "question": "The ends of the battery are swapped. The compass needle now",
+      "options": [
+        {
+          "label": "A",
+          "text": "does not turn at all"
+        },
+        {
+          "label": "B",
+          "text": "turns to the same side"
+        },
+        {
+          "label": "C",
+          "text": "turns to the opposite side"
+        },
+        {
+          "label": "D",
+          "text": "points straight up"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The current flows the other way, so its magnetic field is reversed."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the needle turn further?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Using more cells"
+        },
+        {
+          "label": "B",
+          "text": "Moving the compass closer to the wire"
+        },
+        {
+          "label": "C",
+          "text": "Moving the compass further away"
+        },
+        {
+          "label": "D",
+          "text": "Opening the switch"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "More current and a smaller distance both give a stronger field."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these use the magnetic effect of current?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electric bell"
+        },
+        {
+          "label": "B",
+          "text": "Loudspeaker"
+        },
+        {
+          "label": "C",
+          "text": "Candle"
+        },
+        {
+          "label": "D",
+          "text": "Electric fan"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A candle uses no electric current."
+    },
+    {
+      "type": "true_false",
+      "question": "A copper wire is a magnet even when no current flows in it.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Copper is not magnetic. The field is there only while current flows."
+    },
+    {
+      "type": "true_false",
+      "question": "The magnetic field around a straight wire carrying current forms circles around the wire.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Compasses placed around the wire point along a circle."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The space around a magnet or a current-carrying wire where its magnetic effect can be felt is called the magnetic ______.",
+      "correct_answer": [
+        "field"
+      ],
+      "marks": 1,
+      "explanation": "A compass needle turns when it is inside a magnetic field."
+    },
+    {
+      "type": "short_answer",
+      "question": "You have a compass. How can you find out whether a hidden wire connected to a battery is carrying current?",
+      "correct_answer": [
+        "Move the compass near the wire. If the needle turns away from north, the wire carries current."
+      ],
+      "marks": 1,
+      "explanation": "The current makes a magnetic field, and it passes through wood or plastic too."
+    }
+  ]
+}

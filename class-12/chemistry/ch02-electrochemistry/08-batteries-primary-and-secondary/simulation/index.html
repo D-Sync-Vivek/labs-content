@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Batteries · Class 12 Chemistry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><small>Class 12 · Ch 2 Electrochemistry</small><h1>Batteries</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button><button class="btn" id="manual" type="button">Manual</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+      <div class="stage" id="stage">
+        <div class="air" aria-hidden="true"><b></b><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="caption" id="hint" aria-live="polite"></p>
+        <div class="view-tools" role="group" aria-label="3D view"><button type="button" id="labels" aria-pressed="true">Labels</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="home">Reset view</button></div>
+        <div class="msg" id="msg" hidden></div>
+      </div>
+      <div class="actions" role="group" aria-label="Lab actions"></div>
+      <section class="readout panel" id="read" aria-label="Readings"><div class="cards"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div><div class="card banner"></div></section>
+    </div>
+    <aside class="side">
+      <nav class="secs" aria-label="Lab panel"><button type="button" data-sec="setup">Set up</button><button type="button" data-sec="read">Readings</button><button type="button" data-sec="data">Results</button><button type="button" data-sec="quests">Quests</button></nav>
+      <section class="card panel" id="setup"><p id="aim"></p><div id="controls"></div></section>
+      <section class="card panel" id="data"></section>
+      <section class="card panel" id="quests"><h2>Quests · <span id="count"></span></h2><ul class="quests"></ul></section>
+    </aside>
+  </main>
+  <p class="sr" id="say" aria-live="polite"></p>
+  <dialog aria-label="Lab manual"><h2>Lab manual</h2>
+    <h3>1 · Dry or mercury</h3><ol><li>Choose a cell and switch the torch on for some hours.</li><li>Repeat, then compare how the two voltages change.</li></ol>
+    <h3>2 · Car battery</h3><ol><li>Run the headlights and watch the plates and the acid.</li><li>Charge it again with the charger.</li></ol>
+    <h3>3 · Build a pack</h3><ol><li>Choose how many cells go in a row and how many rows.</li><li>Connect the lamp. Aim for exactly 6 V.</li></ol>
+    <h3>What is simplified</h3><ul><li>The torch is chosen so that each cell lasts 20 hours. The voltage curves show the usual shape, not one brand.</li><li>In the car battery, voltage and acid density are taken to change in a straight line with charge.</li><li>Inner resistance is ignored, and the lamp is taken as a fixed 12 Ω.</li><li>Only a few plates of the car battery are drawn.</li></ul>
+    <p class="note">Safety: battery acid burns skin, and mercury and lead are poisonous. Take old batteries to a collection point.</p>
+    <button class="btn main" type="button">Start working</button></dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/kit3d.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/cell.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

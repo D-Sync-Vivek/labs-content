@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which of these is a contact force?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gravity"
+        },
+        {
+          "label": "B",
+          "text": "Friction"
+        },
+        {
+          "label": "C",
+          "text": "Magnetic force"
+        },
+        {
+          "label": "D",
+          "text": "Electrostatic force"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Friction acts only where two surfaces touch."
+    },
+    {
+      "type": "single_choice",
+      "question": "The N pole of one magnet faces the N pole of another magnet. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They pull each other"
+        },
+        {
+          "label": "B",
+          "text": "Nothing happens"
+        },
+        {
+          "label": "C",
+          "text": "They push each other away"
+        },
+        {
+          "label": "D",
+          "text": "They lose their magnetism"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Like poles repel each other, even across a gap."
+    },
+    {
+      "type": "single_choice",
+      "question": "On which surface is the friction on the same block the largest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sandpaper"
+        },
+        {
+          "label": "B",
+          "text": "Glass"
+        },
+        {
+          "label": "C",
+          "text": "Polished wood"
+        },
+        {
+          "label": "D",
+          "text": "Ice"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The rougher the surface, the larger the friction."
+    },
+    {
+      "type": "single_choice",
+      "question": "A ball is thrown straight up. Why does it slow down on the way up?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The hand still pulls it"
+        },
+        {
+          "label": "B",
+          "text": "It loses its mass"
+        },
+        {
+          "label": "C",
+          "text": "The air is magnetic"
+        },
+        {
+          "label": "D",
+          "text": "The Earth pulls it down"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Gravity pulls the ball towards the Earth all the time, without touching it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which forces can act without touch?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gravitational force"
+        },
+        {
+          "label": "B",
+          "text": "Muscular force"
+        },
+        {
+          "label": "C",
+          "text": "Magnetic force"
+        },
+        {
+          "label": "D",
+          "text": "Electrostatic force"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Muscular force needs contact. The other three act across a gap."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You want a rubbed balloon to lift more paper bits. What helps?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rub it more often"
+        },
+        {
+          "label": "B",
+          "text": "Wipe it with a damp cloth"
+        },
+        {
+          "label": "C",
+          "text": "Hold it closer to the paper"
+        },
+        {
+          "label": "D",
+          "text": "Hold it further away"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More rubbing gives more charge, and a smaller gap makes the force stronger."
+    },
+    {
+      "type": "true_false",
+      "question": "At the highest point of its path, no force acts on a ball.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Its speed is zero for a moment, but the Earth still pulls it down."
+    },
+    {
+      "type": "true_false",
+      "question": "A heavier load on the block makes the friction larger.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The surfaces are pressed together more strongly, so they grip more."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The force that a rubbed comb uses to lift paper bits is called the ______ force.",
+      "correct_answer": [
+        "electrostatic"
+      ],
+      "marks": 1,
+      "explanation": "Rubbing gives the comb an electric charge that pulls light things."
+    },
+    {
+      "type": "short_answer",
+      "question": "How can you show that a magnet acts on an iron pin without touching it?",
+      "correct_answer": [
+        "Bring the magnet slowly near the pin. The pin moves towards the magnet before they touch."
+      ],
+      "marks": 1,
+      "explanation": "The pin moves while there is still a gap, so the magnetic force is a non-contact force."
+    }
+  ]
+}

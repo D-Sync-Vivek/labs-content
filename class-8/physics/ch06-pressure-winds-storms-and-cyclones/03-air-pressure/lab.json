@@ -1,0 +1,32 @@
+{
+  "slug": "03-air-pressure-c8",
+  "title": "Air pressure",
+  "description": "Let the air crush a tin, pull a suction cup off a glass plate, carry a barometer from the sea to Mount Everest, and find out who really lifts the drink in a straw.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Pressure, Winds, Storms, and Cyclones",
+    "topicNo": 3,
+    "topic": "Air pressure"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Air Weigher",
+    "description": "Can explain that the air around us presses on everything, use this to explain a crushed tin and a suction cup, and tell how air pressure changes with height.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Crush the can",
+    "Suction cup",
+    "Up the mountain",
+    "Straw",
+    "Challenge"
+  ]
+}

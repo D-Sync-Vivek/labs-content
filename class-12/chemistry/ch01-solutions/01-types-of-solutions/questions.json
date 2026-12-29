@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What decides whether a solution is called gaseous, liquid or solid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The state of the solute"
+        },
+        {
+          "label": "B",
+          "text": "The state of the solvent"
+        },
+        {
+          "label": "C",
+          "text": "The temperature only"
+        },
+        {
+          "label": "D",
+          "text": "The colour of the mixture"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The solvent is the larger part, and the solution takes its physical state."
+    },
+    {
+      "type": "single_choice",
+      "question": "Camphor vapour spread through nitrogen gas is a",
+      "options": [
+        {
+          "label": "A",
+          "text": "liquid solution"
+        },
+        {
+          "label": "B",
+          "text": "solid solution"
+        },
+        {
+          "label": "C",
+          "text": "suspension"
+        },
+        {
+          "label": "D",
+          "text": "gaseous solution"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The solvent, nitrogen, is a gas. The solid solute does not change that."
+    },
+    {
+      "type": "single_choice",
+      "question": "50 mL of water and 50 mL of ethanol are mixed at 20 °C. The total volume is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "96.5 mL"
+        },
+        {
+          "label": "B",
+          "text": "100 mL"
+        },
+        {
+          "label": "C",
+          "text": "103.5 mL"
+        },
+        {
+          "label": "D",
+          "text": "89.4 mL"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The molecules pack closer together. The number 89.4 is the mass in grams, not the volume."
+    },
+    {
+      "type": "single_choice",
+      "question": "A mixture never settles, but a laser beam can be seen inside it. It is a",
+      "options": [
+        {
+          "label": "A",
+          "text": "true solution"
+        },
+        {
+          "label": "B",
+          "text": "suspension"
+        },
+        {
+          "label": "C",
+          "text": "colloid"
+        },
+        {
+          "label": "D",
+          "text": "pure liquid"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Its particles are small enough to stay up but big enough to scatter light."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are solid solutions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrogen in palladium"
+        },
+        {
+          "label": "B",
+          "text": "Glucose in water"
+        },
+        {
+          "label": "C",
+          "text": "Copper in gold"
+        },
+        {
+          "label": "D",
+          "text": "Camphor in nitrogen"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "In both, the solvent is a solid metal."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true for a true solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is the same all the way through"
+        },
+        {
+          "label": "B",
+          "text": "Its particles settle after an hour"
+        },
+        {
+          "label": "C",
+          "text": "It scatters a beam of light"
+        },
+        {
+          "label": "D",
+          "text": "Its particles are smaller than about 1 nm"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Settling belongs to suspensions. Scattering light belongs to colloids and suspensions."
+    },
+    {
+      "type": "true_false",
+      "question": "A coloured liquid cannot be a true solution.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Copper sulfate solution is blue but clear. Particle size matters, not colour."
+    },
+    {
+      "type": "true_false",
+      "question": "In a mixture of 20 mL of water and 40 mL of ethanol, ethanol is the solvent.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The part present in the larger amount is the solvent."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The scattering of light by particles, which makes a beam visible, is called the ______ effect.",
+      "correct_answer": [
+        "Tyndall"
+      ],
+      "marks": 1,
+      "explanation": "It separates colloids from true solutions."
+    },
+    {
+      "type": "short_answer",
+      "question": "100 g of water dissolves 35.9 g of salt at 20 °C. If you add 50.0 g, how many grams stay undissolved?",
+      "correct_answer": [
+        "14.1 g"
+      ],
+      "marks": 1,
+      "explanation": "50.0 − 35.9 = 14.1 g. The solution above the solid is saturated."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A needle that moved by surprise",
+    "content": "Denmark, 1820. Hans Christian Oersted switches on a current near a compass. The needle **moves**, and nobody touched it! 🧭\n\nBefore that day, electricity and magnetism looked like two separate things. Oersted showed that they are connected."
+  },
+  {
+    "title": "Current makes a wire magnetic",
+    "content": "A compass needle is a tiny magnet. Only another magnetic pull can turn it.\n\nSo when the needle turns, the wire must be acting like a magnet. This is called the **magnetic effect of electric current**.\n\n- Switch on: the needle turns\n- Switch off: the needle goes back to north\n\n**No current, no magnet.** The copper itself is not magnetic."
+  },
+  {
+    "title": "The magnetic field",
+    "content": "The space around a magnet or a current where a compass needle feels a pull is called a **magnetic field**.\n\nYou cannot see it, but a compass can feel it. Around a straight wire, the field runs in **circles**, with the wire at the centre."
+  },
+  {
+    "title": "Stronger, weaker, reversed",
+    "content": "| Change | What the needle does |\n|---|---|\n| More cells (more current) | Turns further |\n| Compass further from the wire | Turns less |\n| Battery flipped | Turns to the other side |\n| Wire moved from above to below | Turns to the other side |\n\n**Think:** flip the battery *and* move the wire below. Two swaps bring the needle back to the first side!"
+  },
+  {
+    "title": "Why does it stop part way?",
+    "content": "The Earth is a big magnet too, and it always pulls the needle **north**. The wire pulls it **sideways**.\n\nThe needle stops where the two pulls balance. A strong current wins by more, so the needle turns further. It never quite reaches east or west, because the Earth keeps pulling."
+  },
+  {
+    "title": "Where do we use it?",
+    "content": "The magnetic effect of current is at work in:\n\n- electric bells and fans\n- loudspeakers and headphones\n- cranes that lift scrap iron\n\nMost of these use a wire wound into a coil, which makes the effect much stronger. That is an **electromagnet**, your next topic.\n\n**Stay safe:** experiment only with cells, never with the wall socket. Switch on for a few seconds only, because the wire and the cells get hot."
+  }
+]

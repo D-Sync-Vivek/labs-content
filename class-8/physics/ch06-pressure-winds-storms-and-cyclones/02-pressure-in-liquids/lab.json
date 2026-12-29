@@ -1,0 +1,32 @@
+{
+  "slug": "02-pressure-in-liquids-c8",
+  "title": "Pressure in liquids",
+  "description": "Let water shoot out of holes in a bottle, lower a pressure probe into three liquids, choose the height of a water tank for a house, find the right shape for a dam wall, and solve five missions.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Pressure, Winds, Storms, and Cyclones",
+    "topicNo": 2,
+    "topic": "Pressure in liquids"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Depth Diver",
+    "description": "Can show that the pressure in a liquid grows with depth, acts in all directions, and depends on the height of the water and not on the shape of the tank.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Bottle with holes",
+    "Pressure probe",
+    "Water tank",
+    "Dam wall",
+    "Challenge"
+  ]
+}

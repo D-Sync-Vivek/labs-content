@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One nail, two ends 🔨",
+    "content": "Hold a drawing pin between your thumb and a wall. The push on the flat head and the push at the tip are **the same**. Yet the tip goes into the wall and the head does not hurt your thumb.\n\nThe force is not the whole story. It also matters **how much surface shares that force**."
+  },
+  {
+    "title": "What is pressure?",
+    "content": "**Pressure** is the force on each unit of area.\n\n$$\\text{pressure} = \\frac{\\text{force}}{\\text{area}}$$\n\nIts SI unit is newton per square metre (N/m²). This unit has its own name: **pascal (Pa)**.\n\nFor small things we often use N/cm². One N/cm² is 10,000 Pa."
+  },
+  {
+    "title": "A worked example",
+    "content": "You push with 20 N.\n\n| Pushed with | Area | Pressure |\n|---|---|---|\n| Point of a nail | 0.01 cm² | 2000 N/cm² |\n| Head of the nail | 1 cm² | 20 N/cm² |\n| Block | 4 cm² | 5 N/cm² |\n\nThe force never changed. Four times the area gives **one quarter** of the pressure."
+  },
+  {
+    "title": "When we want high pressure",
+    "content": "Sometimes we want a tool to go in easily. Then we make the area **small**.\n\n- A sharp knife cuts a tomato, a blunt one squashes it\n- Needles, nails and pins have fine points\n- Football boots have studs that press into the ground\n\nSharpening a knife does not add force. It makes the edge thinner."
+  },
+  {
+    "title": "When we want low pressure",
+    "content": "At other times nothing should sink in or hurt. Then we make the area **large**.\n\n- Snowshoes and skis carry people over soft snow\n- Wide feet help a camel to walk on sand 🐪\n- School bags have broad straps\n- Railway tracks lie on wide sleepers\n- A porter puts a round cloth ring under a heavy load on the head"
+  },
+  {
+    "title": "Look around you",
+    "content": "Take your school bag and lift it by the thin loop at the top. Now carry it by its broad straps. The weight is the same. Can you feel the difference?\n\n**Back in the lab:** open “Bag straps” and find three different ways to make a bag more comfortable. Which one would you use tomorrow?"
+  }
+]

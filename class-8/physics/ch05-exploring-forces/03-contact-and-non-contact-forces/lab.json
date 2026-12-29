@@ -1,0 +1,32 @@
+{
+  "slug": "03-contact-and-non-contact-forces-c8",
+  "title": "Contact and non-contact forces",
+  "description": "Pull a block and read the friction, let magnets and a rubbed balloon act across a gap, and drop a feather in a tube without air: which forces need touch?",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Exploring Forces",
+    "topicNo": 3,
+    "topic": "Contact and non-contact forces"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Force Sorter",
+    "description": "Can sort forces into contact and non-contact forces and show what makes friction, magnetic, electrostatic and gravitational force act.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Friction",
+    "Magnets",
+    "Rubbed balloon",
+    "Falling",
+    "Challenge"
+  ]
+}

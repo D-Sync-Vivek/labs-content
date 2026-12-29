@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Full up!",
+    "content": "Keep adding sugar to tea and one day it stops dissolving. The tea is **saturated**.\n\n**Solubility** is the most solute that dissolves in a fixed amount of solvent at a given temperature.\n\nBut the solid at the bottom is not asleep. Some of it dissolves every second, and just as much crystallises back. This is a **dynamic equilibrium**.\n\nRule of thumb: **like dissolves like**. Salt and sugar dissolve in water. Naphthalene dissolves in benzene."
+  },
+  {
+    "title": "Hot or cold?",
+    "content": "Le Chatelier's principle decides:\n\n- Dissolving **takes in** heat → heating **increases** solubility.\n- Dissolving **gives out** heat → heating **decreases** solubility.\n\n| Salt (g in 100 g water) | 0 °C | 40 °C | 80 °C |\n|---|---|---|---|\n| Potassium nitrate | 13.3 | 63.9 | 169 |\n| Common salt | 35.7 | 36.4 | 38.0 |\n| Cerium(III) sulfate | 21.4 | 5.6 | 3.0 |\n\n**Pressure** does almost nothing here, because solids and liquids can hardly be squeezed."
+  },
+  {
+    "title": "Gases play by other rules",
+    "content": "- **Pressure up → more gas dissolves.** More gas particles hit the surface and get in.\n- **Temperature up → less gas dissolves.** Dissolving a gas gives out heat, like condensing.\n\nThat is why fish are happier in cold water. It holds more oxygen."
+  },
+  {
+    "title": "Henry's law",
+    "content": "The pressure of a gas is proportional to its mole fraction in the solution.\n\n$$p = K_H \\, x$$\n\nA **bigger** Henry constant means the gas is **less** soluble.\n\n| Gas | K (kbar) |\n|---|---|\n| Carbon dioxide (298 K) | 1.67 |\n| Oxygen (293 K) | 34.86 |\n| Nitrogen (293 K) | 76.48 |\n| Helium (293 K) | 144.97 |\n\n**Example.** Carbon dioxide at 3.0 bar:\n\n$$x = \\frac{3.0}{1670} = 1.80 \\times 10^{-3}$$"
+  },
+  {
+    "title": "Soda, divers and mountains",
+    "content": "- **Soda** is sealed under high pressure. Open it, the pressure drops, and out rushes the gas.\n- **Divers** breathe air at high pressure, so extra nitrogen dissolves in the blood. Rise too fast and it bubbles out. This is **the bends**. Tanks are therefore filled with air diluted with helium: 11.7 % helium, 56.2 % nitrogen and 32.1 % oxygen.\n- **Climbers** breathe thin air. Less oxygen dissolves in the blood, so they feel weak and cannot think clearly. This is **anoxia**."
+  },
+  {
+    "title": "Your turn",
+    "content": "At 30 m under water the pressure is about 4 bar, so about four times as much nitrogen dissolves in the blood.\n\n**In the lab:** find a salt that hides when it is heated, and bring your diver home without a single bubble."
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "slug": "02-expressing-concentration-c12",
+  "title": "Expressing concentration of solutions",
+  "description": "Make a standard solution in a volumetric flask, heat it to see which measure of concentration stays the same, and count solute molecules among 100.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 1,
+    "chapter": "Solutions",
+    "topicNo": 2,
+    "topic": "Expressing concentration"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mark Maker",
+    "description": "Can prepare a standard solution and convert between mass per cent, mole fraction, molarity and molality.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill to the mark",
+    "Warm the flask",
+    "100 molecules"
+  ]
+}

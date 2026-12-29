@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A tin with boiling water is closed and then cooled. Why is it crushed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The cold water pulls its walls inwards"
+        },
+        {
+          "label": "B",
+          "text": "The air outside presses harder than what is left inside"
+        },
+        {
+          "label": "C",
+          "text": "The metal melts"
+        },
+        {
+          "label": "D",
+          "text": "The steam pulls the walls inwards"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The steam turns back into water, so almost nothing inside presses back against the outside air."
+    },
+    {
+      "type": "single_choice",
+      "question": "What holds a suction cup on a glass plate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glue"
+        },
+        {
+          "label": "B",
+          "text": "Magnetism"
+        },
+        {
+          "label": "C",
+          "text": "The weight of the cup"
+        },
+        {
+          "label": "D",
+          "text": "The pressure of the air outside"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Little air is left under the cup, so the air outside presses it onto the glass."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where is the air pressure lowest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "On top of Mount Everest"
+        },
+        {
+          "label": "B",
+          "text": "In Leh"
+        },
+        {
+          "label": "C",
+          "text": "In Shimla"
+        },
+        {
+          "label": "D",
+          "text": "On a beach in Mumbai"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Mount Everest is the highest of these places, so the least air lies above it."
+    },
+    {
+      "type": "single_choice",
+      "question": "An empty soft bottle is closed in Leh and brought down to Mumbai. What happens to it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It swells"
+        },
+        {
+          "label": "B",
+          "text": "Nothing changes"
+        },
+        {
+          "label": "C",
+          "text": "It is squeezed"
+        },
+        {
+          "label": "D",
+          "text": "It becomes heavier"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The air pressure in Mumbai is higher than the pressure of the air closed in at Leh."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make a suction cup hold more strongly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A wider cup"
+        },
+        {
+          "label": "B",
+          "text": "Less air left under the cup"
+        },
+        {
+          "label": "C",
+          "text": "A place high in the mountains"
+        },
+        {
+          "label": "D",
+          "text": "More air left under the cup"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A larger area and less air under the cup make it hold more strongly."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about air pressure are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is caused by the weight of the air"
+        },
+        {
+          "label": "B",
+          "text": "It acts only downwards"
+        },
+        {
+          "label": "C",
+          "text": "It becomes lower as we go higher"
+        },
+        {
+          "label": "D",
+          "text": "A barometer measures it"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Air presses from all sides, also from below."
+    },
+    {
+      "type": "true_false",
+      "question": "A tin that is heated and then cooled with its cap open is also crushed.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Air flows back in through the open cap, so the pressure is equal on both sides."
+    },
+    {
+      "type": "true_false",
+      "question": "A sealed packet of chips swells when it is taken up a mountain.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The air outside presses less, so the air in the packet pushes the packet outwards."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The instrument that measures air pressure is called a ______.",
+      "correct_answer": [
+        "barometer"
+      ],
+      "marks": 1,
+      "explanation": "Its needle falls when we climb a mountain."
+    },
+    {
+      "type": "short_answer",
+      "question": "The air presses on us with a large force. Why does it not crush our body?",
+      "correct_answer": [
+        "The liquids and gases inside our body press outwards with an equal pressure, so the two pushes balance."
+      ],
+      "marks": 1,
+      "explanation": "We notice air pressure only when it is different on two sides."
+    }
+  ]
+}

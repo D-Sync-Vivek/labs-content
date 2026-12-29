@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which part of an electric kettle makes the water hot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The lid"
+        },
+        {
+          "label": "B",
+          "text": "The plug"
+        },
+        {
+          "label": "C",
+          "text": "The heating element"
+        },
+        {
+          "label": "D",
+          "text": "The copper cable"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The current heats the element because it has a high resistance."
+    },
+    {
+      "type": "single_choice",
+      "question": "A kettle of 1000 W needs 6 minutes to boil 1 litre of water. A kettle of 2000 W needs about",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 minutes"
+        },
+        {
+          "label": "B",
+          "text": "6 minutes"
+        },
+        {
+          "label": "C",
+          "text": "12 minutes"
+        },
+        {
+          "label": "D",
+          "text": "30 seconds"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Twice the power gives the same heat in half the time."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does the thermostat in an iron do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It makes the current stronger"
+        },
+        {
+          "label": "B",
+          "text": "It lights the room"
+        },
+        {
+          "label": "C",
+          "text": "It cools the iron with water"
+        },
+        {
+          "label": "D",
+          "text": "It switches the heater off and on to hold the temperature"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Its strip of two metals bends when hot and opens the circuit."
+    },
+    {
+      "type": "single_choice",
+      "question": "The wires of a circuit are safe up to 6 A. Its appliances need 1 A. Which fuse is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A thick copper wire"
+        },
+        {
+          "label": "B",
+          "text": "5 A"
+        },
+        {
+          "label": "C",
+          "text": "15 A"
+        },
+        {
+          "label": "D",
+          "text": "30 A"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The fuse must be above 1 A, but below the 6 A that the wires can carry."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which appliances use the heating effect of current?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Toaster"
+        },
+        {
+          "label": "B",
+          "text": "Geyser"
+        },
+        {
+          "label": "C",
+          "text": "Loudspeaker"
+        },
+        {
+          "label": "D",
+          "text": "Room heater"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A loudspeaker uses the magnetic effect."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are safe habits?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Putting a thick wire in place of a fuse"
+        },
+        {
+          "label": "B",
+          "text": "Boiling only the water you need and keeping away from the steam"
+        },
+        {
+          "label": "C",
+          "text": "Letting an electrician repair the fuse box"
+        },
+        {
+          "label": "D",
+          "text": "Running heater, iron and kettle from one socket"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Too many appliances overload the wires, and a thick wire does not protect them."
+    },
+    {
+      "type": "true_false",
+      "question": "A fuse melts when the current is too large.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The large current heats the thin fuse wire until it melts and breaks the circuit."
+    },
+    {
+      "type": "true_false",
+      "question": "A kettle of 2000 W uses twice as much energy as one of 1000 W to boil the same water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It needs only about half the time, so the energy is nearly the same."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The unit of electric power is the ______.",
+      "correct_answer": [
+        "watt"
+      ],
+      "marks": 1,
+      "explanation": "1 watt means 1 joule in each second."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is it dangerous to use a 15 A fuse for wires that are safe only up to 6 A?",
+      "correct_answer": [
+        "With a current between 6 A and 15 A the fuse does not melt, but the wires get too hot and can start a fire."
+      ],
+      "marks": 1,
+      "explanation": "The fuse must be the first part of the circuit to melt."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "02-forces-as-interactions-c8",
+  "title": "Forces as interactions",
+  "description": "Hook two spring balances together, let two skaters push off, fly a balloon rocket and jump from a boat to see that forces always come in equal pairs.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Exploring Forces",
+    "topicNo": 2,
+    "topic": "Forces as interactions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Pair Finder",
+    "description": "Can show that a force needs two objects, and that each one pushes or pulls the other equally hard.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Spring balances",
+    "Push on skates",
+    "Balloon rocket",
+    "Jump off a boat",
+    "Challenge"
+  ]
+}

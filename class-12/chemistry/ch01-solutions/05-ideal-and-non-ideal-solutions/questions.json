@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which pair forms a nearly ideal solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Acetone and chloroform"
+        },
+        {
+          "label": "B",
+          "text": "Ethanol and water"
+        },
+        {
+          "label": "C",
+          "text": "Benzene and toluene"
+        },
+        {
+          "label": "D",
+          "text": "Acetone and carbon disulfide"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Benzene and toluene molecules are alike, so all the attractions are nearly equal."
+    },
+    {
+      "type": "single_choice",
+      "question": "Acetone and chloroform are mixed. The mixture",
+      "options": [
+        {
+          "label": "A",
+          "text": "gets warmer"
+        },
+        {
+          "label": "B",
+          "text": "gets colder"
+        },
+        {
+          "label": "C",
+          "text": "stays at the same temperature"
+        },
+        {
+          "label": "D",
+          "text": "freezes"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "New hydrogen bonds form between them, and this gives out heat."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a solution with positive deviation, the A–B attraction is",
+      "options": [
+        {
+          "label": "A",
+          "text": "stronger than A–A and B–B"
+        },
+        {
+          "label": "B",
+          "text": "the same as A–A and B–B"
+        },
+        {
+          "label": "C",
+          "text": "zero"
+        },
+        {
+          "label": "D",
+          "text": "weaker than A–A and B–B"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Molecules escape more easily, so the vapour pressure is higher than Raoult's law predicts."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why can ethanol not be distilled beyond about 95.6 % by mass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It decomposes"
+        },
+        {
+          "label": "B",
+          "text": "Liquid and vapour then have the same composition"
+        },
+        {
+          "label": "C",
+          "text": "Water boils first"
+        },
+        {
+          "label": "D",
+          "text": "The flask is too small"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The mixture is an azeotrope."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for an ideal solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No heat is given out or taken in on mixing"
+        },
+        {
+          "label": "B",
+          "text": "The volumes add up"
+        },
+        {
+          "label": "C",
+          "text": "It obeys Raoult's law at every composition"
+        },
+        {
+          "label": "D",
+          "text": "It always forms an azeotrope"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "An azeotrope needs a large deviation from Raoult's law."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A mixture shows a large negative deviation. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The volume shrinks a little on mixing"
+        },
+        {
+          "label": "B",
+          "text": "Heat is taken in"
+        },
+        {
+          "label": "C",
+          "text": "It can form a maximum boiling azeotrope"
+        },
+        {
+          "label": "D",
+          "text": "Its vapour pressure is lower than Raoult's law predicts"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Heat is given out, because the A–B attraction is stronger."
+    },
+    {
+      "type": "true_false",
+      "question": "An azeotrope boils at a constant temperature, like a pure liquid.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its liquid and vapour have the same composition."
+    },
+    {
+      "type": "true_false",
+      "question": "Ethanol and water form a maximum boiling azeotrope.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is a minimum boiling azeotrope, because the deviation is positive."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Acetone and chloroform show negative deviation because a ______ bond forms between them.",
+      "correct_answer": [
+        "hydrogen"
+      ],
+      "marks": 1,
+      "explanation": "It holds the molecules back from escaping."
+    },
+    {
+      "type": "short_answer",
+      "question": "Mixing gives out 1200 J and the mixture needs 100 J to warm by 1 °C. What is the rise in temperature?",
+      "correct_answer": [
+        "12 °C"
+      ],
+      "marks": 1,
+      "explanation": "1200 ÷ 100 = 12 °C."
+    }
+  ]
+}

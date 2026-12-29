@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which setup makes electricity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two copper plates in salt water"
+        },
+        {
+          "label": "B",
+          "text": "A zinc plate and a copper plate in lemon juice"
+        },
+        {
+          "label": "C",
+          "text": "Two zinc plates in pure water"
+        },
+        {
+          "label": "D",
+          "text": "One copper plate in lemon juice"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A cell needs two different plates and a liquid that conducts."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the liquid or paste that conducts inside a cell called?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electrode"
+        },
+        {
+          "label": "B",
+          "text": "Voltmeter"
+        },
+        {
+          "label": "C",
+          "text": "Element"
+        },
+        {
+          "label": "D",
+          "text": "Electrolyte"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The plates are the electrodes. The conducting liquid or paste between them is the electrolyte."
+    },
+    {
+      "type": "single_choice",
+      "question": "One lemon gives 0.9 V. How many lemons in a row does an LED need if it takes about 2 V?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "10"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "2 lemons give 1.8 V, which is too little. 3 lemons give 2.7 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which part of a zinc-carbon dry cell is its − end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The carbon rod"
+        },
+        {
+          "label": "B",
+          "text": "The metal cap"
+        },
+        {
+          "label": "C",
+          "text": "The zinc can"
+        },
+        {
+          "label": "D",
+          "text": "The paper"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The zinc can is the − end. The cap on the carbon rod is the + end."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "An LED in a lemon battery stays dark. What can be the reason?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The LED is the wrong way round"
+        },
+        {
+          "label": "B",
+          "text": "The room is too warm"
+        },
+        {
+          "label": "C",
+          "text": "There are too few lemons"
+        },
+        {
+          "label": "D",
+          "text": "One lemon is turned round"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "An LED lets current pass one way only and needs enough voltage. A turned lemon takes voltage away."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about a rechargeable cell are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It can never become empty"
+        },
+        {
+          "label": "B",
+          "text": "Charging runs the reaction backwards"
+        },
+        {
+          "label": "C",
+          "text": "It can be used again after charging"
+        },
+        {
+          "label": "D",
+          "text": "It needs no electrodes"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Charging stores energy in the cell again, so it can be used many times."
+    },
+    {
+      "type": "true_false",
+      "question": "A used dry cell can be made new with a charger.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The zinc has been used up. A dry cell can leak or burst when somebody tries to charge it."
+    },
+    {
+      "type": "true_false",
+      "question": "Two plates of the same metal in salt water give no voltage.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Both plates push equally hard, so there is no difference between them."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Several cells joined together are called a ______.",
+      "correct_answer": [
+        "battery"
+      ],
+      "marks": 1,
+      "explanation": "The voltages of cells in a row add up."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does a dry cell stop working after some time?",
+      "correct_answer": [
+        "The chemical reaction uses up the zinc and the paste. When they have reacted, there is nothing left to push the current."
+      ],
+      "marks": 1,
+      "explanation": "The energy of the cell comes from this reaction."
+    }
+  ]
+}

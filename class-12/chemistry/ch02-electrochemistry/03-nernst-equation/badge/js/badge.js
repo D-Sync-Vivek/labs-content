@@ -1,1 +1,9 @@
-BADGE.create({title:'NERNST EQUATION',chapter:2,topic:3,backLines:['CONCENTRATION CHANGES CELL VOLTAGE'],formula:'E = E° − RT lnQ/nF',particles:'mixed',emblem:function(ctx,p,H){var C=H.C,y=C-15;ctx.save();H.line([[C-100,y+65],[C-100,y-60]],p.text,7);H.line([[C-100,y+65],[C+105,y+65]],p.text,7);H.line([[C-78,y+35],[C-35,y+10],[C+5,y-5],[C+55,y-35],[C+92,y-48]],p.line,10);H.sphere(C+55,y-35,17,1);H.text('ln Q',C,y+95,22,p.white);ctx.restore()}});
+BADGE.create({
+  title: 'NERNST EQUATION', class: 12, subject: 'Chemistry', chapter: 2, topic: 3, backLines: ['Nernst', 'Equation'],
+  formula: 'E = E° − k log Q', particles: 'mixed',
+  emblem(ctx, p, H) {
+    const c = H.C, y = c - 60;
+    /* the falling straight line of voltage against log Q */
+    H.line([[c - 150, y - 150], [c - 150, y + 140], [c + 160, y + 140]], p.line, 11); H.line([[c, y - 140], [c, y + 135]], p.line, 6, [16, 12]); H.line([[c - 135, y - 110], [c + 145, y + 80]], p.pos, 12); for (const [a, b, s] of [[-90, -80, 1], [0, -18, -1], [90, 43, 1]]) H.sphere(c + a, y + b, 21, s);
+  }
+});

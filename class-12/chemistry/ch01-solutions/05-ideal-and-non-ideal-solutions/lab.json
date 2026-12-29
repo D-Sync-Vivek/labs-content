@@ -1,0 +1,29 @@
+{
+  "slug": "05-ideal-and-non-ideal-solutions-c12",
+  "title": "Ideal and non-ideal solutions",
+  "description": "Feel the heat when liquids mix, plot mixtures that bend away from Raoult’s line, and distil alcohol until it hits the azeotrope.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 1,
+    "chapter": "Solutions",
+    "topicNo": 5,
+    "topic": "Ideal and non-ideal solutions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Line Bender",
+    "description": "Can tell ideal from non-ideal solutions and explain azeotropes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Warm or cold?",
+    "The bent line",
+    "Distil to the limit"
+  ]
+}

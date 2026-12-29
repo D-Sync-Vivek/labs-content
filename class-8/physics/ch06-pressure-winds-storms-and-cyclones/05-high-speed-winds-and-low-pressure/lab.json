@@ -1,0 +1,32 @@
+{
+  "slug": "05-high-speed-winds-and-low-pressure-c8",
+  "title": "High-speed winds and low pressure",
+  "description": "Blow between two balloons, lift paper with a stream of air, hold a ball in a leaning stream, and keep a tin roof on a house in a storm.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Pressure, Winds, Storms, and Cyclones",
+    "topicNo": 5,
+    "topic": "High-speed winds and low pressure"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Storm Shield",
+    "description": "Can explain why things are pushed towards fast air, and how strong wind lifts a roof and what keeps it in place.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Two balloons",
+    "Paper strip",
+    "Floating ball",
+    "Roof in a storm",
+    "Challenge"
+  ]
+}

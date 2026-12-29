@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How batteries generate electricity · Class 8 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 8 Physics · Chapter 4 · Topic 5</p><h1>How batteries generate electricity</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Make a cell</h3>
+    <ol><li>Read the voltmeter with pure water. Then change the liquid and the plates.</li><li>Write your tests down. Which pair gives the highest voltage?</li></ol>
+    <h3>2 · Lemon battery</h3>
+    <ol><li>Close the switch and look at the LED. Add lemons until it lights up.</li><li>Turn the LED round, or turn the second lemon round. What happens?</li></ol>
+    <h3>3 · Inside a dry cell</h3>
+    <ol><li>Look at the whole cell, cut it open, and take it apart.</li><li>Let the torch shine until the cell is empty. Try the same with the rechargeable cell and charge it.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>Tables of metals promise 1.10 V for zinc and copper. A simple cell gives less, so the lab shows 75 % of it in salt water and 85 % in lemon juice. A real reading moves up and down a little.</li><li>In pure water a sensitive voltmeter can still show a voltage, but the cell gives almost no current. The lab shows 0 V.</li><li>The voltmeter shows the lemons without the LED. When the LED takes current, the voltage falls.</li><li>The torch bulb takes 0.1 A all the time, and one hour passes in a second.</li></ul>
+    <p><b>Stay safe:</b> never cut open, heat or charge a dry cell: what is inside can hurt your skin and eyes. Do not eat a lemon that held metal strips. Bring used cells to an e-waste box.</p>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

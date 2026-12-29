@@ -1,0 +1,32 @@
+{
+  "slug": "04-movement-of-particles-in-solids-liquids-and-gases-c8",
+  "title": "Movement of particles in solids, liquids and gases",
+  "description": "Follow a smell across a room, watch colour spread in cold and hot water, see dust dance in a light beam, and put a solid, a liquid and a gas into different containers.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Particulate Nature of Matter",
+    "topicNo": 4,
+    "topic": "Movement of particles in solids, liquids and gases"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Motion Tracker",
+    "description": "Can tell solids, liquids and gases apart by the way their particles move, and knows that warmer particles move faster.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Smell in a room",
+    "Colour in water",
+    "Dancing dust",
+    "Shape and volume",
+    "Challenge"
+  ]
+}

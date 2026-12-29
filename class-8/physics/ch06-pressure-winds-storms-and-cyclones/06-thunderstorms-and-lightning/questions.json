@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How do the bits of ice in a storm cloud get their charge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They touch the Sun’s rays"
+        },
+        {
+          "label": "B",
+          "text": "They rub and bump against each other"
+        },
+        {
+          "label": "C",
+          "text": "They fall into the sea"
+        },
+        {
+          "label": "D",
+          "text": "They melt slowly"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Rubbing separates charge, just as when you rub a comb on dry hair."
+    },
+    {
+      "type": "single_choice",
+      "question": "The thunder comes 9 s after the flash. About how far away is the lightning?",
+      "options": [
+        {
+          "label": "A",
+          "text": "300 m"
+        },
+        {
+          "label": "B",
+          "text": "900 m"
+        },
+        {
+          "label": "C",
+          "text": "9 km"
+        },
+        {
+          "label": "D",
+          "text": "3 km"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "340 m/s × 9 s = 3060 m, about 3 km."
+    },
+    {
+      "type": "single_choice",
+      "question": "The low part of a storm cloud has − charge. What charge does the ground below it get?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+"
+        },
+        {
+          "label": "B",
+          "text": "−"
+        },
+        {
+          "label": "C",
+          "text": "No charge"
+        },
+        {
+          "label": "D",
+          "text": "First −, then none"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The − charge above pushes − charge in the ground away, so the ground below becomes +."
+    },
+    {
+      "type": "single_choice",
+      "question": "You are in an open field far from any shelter when a storm starts. What is the best thing to do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lie flat on the ground"
+        },
+        {
+          "label": "B",
+          "text": "Run to the lone tree"
+        },
+        {
+          "label": "C",
+          "text": "Crouch low with your feet together"
+        },
+        {
+          "label": "D",
+          "text": "Stand up straight and wait"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Crouching keeps you low and lets you touch only a little ground. It makes the risk smaller, but shelter is always better."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which places are safe in a thunderstorm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Inside a house"
+        },
+        {
+          "label": "B",
+          "text": "On an open rooftop"
+        },
+        {
+          "label": "C",
+          "text": "Under a lone tree"
+        },
+        {
+          "label": "D",
+          "text": "Inside a closed car"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A building and a closed car keep the charge away from you."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things belong to a lightning conductor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A pointed metal rod on top of the building"
+        },
+        {
+          "label": "B",
+          "text": "A metal plate in the soil"
+        },
+        {
+          "label": "C",
+          "text": "A thick metal wire down the wall"
+        },
+        {
+          "label": "D",
+          "text": "A glass ball on the roof"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Rod, wire and plate give the charge an easy path into the ground."
+    },
+    {
+      "type": "true_false",
+      "question": "We see the flash before we hear the thunder because light travels much faster than sound.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Light needs almost no time. Sound needs about 3 s for each kilometre."
+    },
+    {
+      "type": "true_false",
+      "question": "During a thunderstorm it is safe to talk on a phone that is joined to the wall by a wire.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Charge from a strike can travel along the wire. A mobile phone without a cable is fine indoors."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In a storm cloud, the light ice bits that are carried to the top have a ______ charge.",
+      "correct_answer": [
+        "positive"
+      ],
+      "marks": 1,
+      "explanation": "The light bits become +, the heavy bits become −."
+    },
+    {
+      "type": "short_answer",
+      "question": "You time three flashes. The thunder comes after 12 s, then 9 s, then 5 s. What does this tell you, and what should you do?",
+      "correct_answer": [
+        "The times get shorter, so the storm is coming closer. Go into a house or a closed car at once."
+      ],
+      "marks": 1,
+      "explanation": "A shorter time means a shorter distance."
+    }
+  ]
+}

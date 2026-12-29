@@ -1,0 +1,26 @@
+[
+  {
+    "title": "How strong is strong?",
+    "content": "\"Strong\" tea to you may be weak tea to your grandmother. Science needs a number.\n\n**Concentration** tells you how much solute is in a given amount of solution or solvent. There are several ways to say it, and each has its own job."
+  },
+  {
+    "title": "Per cent and ppm",
+    "content": "**Mass per cent** = mass of solute ÷ mass of solution × 100\n\n**Example.** 10 g of glucose in 90 g of water makes 100 g of solution, so it is **10 %** by mass.\n\n- **Volume per cent (v/v):** 35 mL of glycol in 100 mL of coolant is 35 %.\n- **Mass by volume (w/v):** grams in 100 mL. Medicines use this.\n- **Parts per million (ppm):** for tiny amounts. Drinking water with 1 ppm of fluoride has 1 mg in each kilogram."
+  },
+  {
+    "title": "Counting molecules: mole fraction",
+    "content": "**Mole fraction** is one part's share of all the moles.\n\n$$x_A = \\frac{n_A}{n_A + n_B}$$\n\n**Example.** 40 g of glucose and 60 g of water:\n\n$$n = \\frac{40}{180.16} = 0.222 \\qquad n = \\frac{60}{18.015} = 3.331$$\n\n$$x = \\frac{0.222}{0.222 + 3.331} = 0.062$$\n\nSo it is 40 % glucose by mass, but only about **6 in every 100 molecules** are glucose. All the mole fractions in a solution add up to 1."
+  },
+  {
+    "title": "Molarity: moles in a litre",
+    "content": "$$M = \\frac{\\text{moles of solute}}{\\text{litres of solution}}$$\n\n**Example.** 10.0 g of salt (58.44 g/mol) made up to 250 mL:\n\n$$\\frac{10.0}{58.44} = 0.171 \\text{ mol} \\qquad \\frac{0.171}{0.250} = 0.684 \\text{ mol/L}$$\n\n**Watch out!** It is litres of *solution*, not litres of water. That is why you dissolve first and then fill the flask up to the mark."
+  },
+  {
+    "title": "Molality: moles in a kilogram",
+    "content": "$$m = \\frac{\\text{moles of solute}}{\\text{kilograms of solvent}}$$\n\n**Example.** 0.25 mol of salt in 250 g of water is 0.25 ÷ 0.250 = **1.0 mol/kg**."
+  },
+  {
+    "title": "Which one should I use?",
+    "content": "Liquids expand when they are heated. Kilograms do not.\n\n| Measure | Uses | Changes with temperature? |\n|---|---|---|\n| Mass % | mass | No |\n| ppm (by mass) | mass | No |\n| Mole fraction | moles | No |\n| **Molality** | moles, mass | No |\n| **Molarity** | moles, **volume** | **Yes** |\n\n**In the lab:** warm the flask, and see which line falls and which one never moves."
+  }
+]

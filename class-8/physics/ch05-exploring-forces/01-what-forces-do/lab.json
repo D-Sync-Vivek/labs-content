@@ -1,0 +1,32 @@
+{
+  "slug": "01-what-forces-do-c8",
+  "title": "What forces do",
+  "description": "Push a loaded cart and stop it, kick a rolling ball into a goal, press clay, a sponge and a spring, and balance a tug of war to see what a force can do.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Exploring Forces",
+    "topicNo": 1,
+    "topic": "What forces do"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Force Starter",
+    "description": "Can show that a force starts, stops, speeds up, slows down, turns or reshapes an object.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Start and stop",
+    "Change direction",
+    "Change shape",
+    "Tug of war",
+    "Challenge"
+  ]
+}

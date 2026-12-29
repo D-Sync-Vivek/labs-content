@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "You grind a stick of chalk to fine powder. What has changed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The material: it is no longer chalk"
+        },
+        {
+          "label": "B",
+          "text": "The mass of all the chalk together"
+        },
+        {
+          "label": "C",
+          "text": "The size of the pieces"
+        },
+        {
+          "label": "D",
+          "text": "The kind of particles in it"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Grinding changes only the size of the pieces. The powder is still chalk and still writes on the board."
+    },
+    {
+      "type": "single_choice",
+      "question": "You stir 20 g of sugar into 200 g of water until you see no crystals. What is the mass of the sugar water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "220 g"
+        },
+        {
+          "label": "B",
+          "text": "200 g"
+        },
+        {
+          "label": "C",
+          "text": "180 g"
+        },
+        {
+          "label": "D",
+          "text": "20 g"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The sugar particles are still there, between the water particles. 200 g + 20 g = 220 g."
+    },
+    {
+      "type": "single_choice",
+      "question": "A purple solution is made 10 times thinner, four times in a row. How many times thinner is it now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "40 times"
+        },
+        {
+          "label": "B",
+          "text": "400 times"
+        },
+        {
+          "label": "C",
+          "text": "1000 times"
+        },
+        {
+          "label": "D",
+          "text": "10,000 times"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "10 × 10 × 10 × 10 = 10,000."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which list goes from large to small?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hair, sand grain, water particle, germ"
+        },
+        {
+          "label": "B",
+          "text": "Sand grain, hair, germ, water particle"
+        },
+        {
+          "label": "C",
+          "text": "Germ, sand grain, hair, water particle"
+        },
+        {
+          "label": "D",
+          "text": "Sand grain, germ, water particle, hair"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A sand grain is about 0.5 mm wide, a hair 0.07 mm, a germ 0.002 mm and a water particle only 0.3 nm."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Salt dissolves in a glass of water. Which sentences are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The salt particles are still in the glass"
+        },
+        {
+          "label": "B",
+          "text": "The salt particles have turned into water"
+        },
+        {
+          "label": "C",
+          "text": "The mass of the salt is still there"
+        },
+        {
+          "label": "D",
+          "text": "Only the bottom of a well stirred glass tastes salty"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The salt particles spread between the water particles. So the taste and the mass stay, although you see no crystals."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do we learn when a solution is still pink after it was made 10,000 times thinner?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The water has made new colour particles"
+        },
+        {
+          "label": "B",
+          "text": "The first drop held a very large number of colour particles"
+        },
+        {
+          "label": "C",
+          "text": "The colour particles grow in water"
+        },
+        {
+          "label": "D",
+          "text": "Each colour particle is very small"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The colour is seen everywhere, so every drop holds colour particles. That is only possible if there are very many and each one is very small."
+    },
+    {
+      "type": "true_false",
+      "question": "A water particle can be seen with a school microscope.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is only about 0.3 nm wide. A school microscope shows germs, which are thousands of times wider."
+    },
+    {
+      "type": "true_false",
+      "question": "Chalk powder stirred into water sinks after some time, because water cannot pull its particles apart.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Chalk does not dissolve. Its grains stay together, float for a while and then sink."
+    },
+    {
+      "type": "fill_blank",
+      "question": "When sugar particles spread into the spaces between water particles, we say the sugar ______ in water.",
+      "correct_answer": [
+        "dissolves"
+      ],
+      "marks": 1,
+      "explanation": "Dissolving means that the particles of one thing spread evenly between the particles of another."
+    },
+    {
+      "type": "short_answer",
+      "question": "One glass holds plain water, another holds water with dissolved sugar. Both look the same. How can you find the sugar without tasting?",
+      "correct_answer": [
+        "Weigh both glasses. With the same glass and the same amount of water, the one with sugar has more mass."
+      ],
+      "marks": 1,
+      "explanation": "Dissolved sugar cannot be seen, but its mass is still there. You could also let the water dry up: then the sugar is left."
+    }
+  ]
+}

@@ -1,1 +1,50 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Electrochemical cells | Class 12 Chemistry</title><link rel="stylesheet" href="css/style.css"></head><body><header class="top"><div class="brand" aria-hidden="true"><b style="color:#e6b44c;font-size:26px">e⁻</b></div><div class="titles"><p class="eyebrow">Class 12 · Chemistry · Ch 2 Electrochemistry · Topic 1</p><h1>Electrochemical (galvanic) cells</h1></div></header><main><section class="act"><div class="stage"><canvas id="lab" aria-label="Galvanic cell with two half-cells, salt bridge and electron-flow wire"></canvas><p class="hint">Choose the cell pair and follow electrons through the wire; ions move through the salt bridge.</p></div><aside class="panel"><div class="card"><h2>Build the cell</h2><label class="field" for="cell">Half-cell pair<select id="cell"><option value="zncu">Zn | Zn²⁺ || Cu²⁺ | Cu</option><option value="mgcu">Mg | Mg²⁺ || Cu²⁺ | Cu</option><option value="fecu">Fe | Fe²⁺ || Cu²⁺ | Cu</option></select></label><label class="field" for="s0">External current <output id="v0">0.50 A</output><input id="s0" type="range" min="0.1" max="2" value="0.5" step="0.1"></label><label class="field" for="s1">Salt-bridge ion flow <output id="v1">50%</output><input id="s1" type="range" min="0" max="100" value="50" step="1"></label><div class="btns"><button class="primary" id="toggle" type="button">Run electron flow</button><button class="ghost" id="reset" type="button">Reset</button></div></div><div class="card readout"><h2>Cell readings</h2><div class="row"><span>Anode (oxidation)</span><b id="r1"></b></div><div class="row"><span>Cathode (reduction)</span><b id="r2"></b></div><div class="row total"><span>Standard cell emf E°cell</span><b id="r3"></b></div><div class="formula" id="formula">E°cell = E°cathode − E°anode</div></div><div class="card note"><h3>Electron and ion paths</h3><p id="explain"></p></div></aside></section></main><footer class="keys"><span><i class="dot p"></i> Electrons in wire</span><span><i class="dot e"></i> Cations toward cathode</span><span><i class="dot y"></i> Anions toward anode</span></footer><script src="js/lab-ui.js"></script><script src="js/common.js"></script><script src="js/main.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Galvanic cells · Class 12 Chemistry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><small>Class 12 · Ch 2 Electrochemistry</small><h1>Galvanic cells</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button><button class="btn" id="manual" type="button">Manual</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+      <div class="stage" id="stage">
+        <div class="air" aria-hidden="true"><b></b><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="caption" id="hint" aria-live="polite"></p>
+        <div class="view-tools" role="group" aria-label="3D view"><button type="button" id="labels" aria-pressed="true">Labels</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="home">Reset view</button></div>
+        <div class="msg" id="msg" hidden></div>
+      </div>
+      <div class="actions" role="group" aria-label="Lab actions"></div>
+      <section class="readout panel" id="read" aria-label="Readings"><div class="cards"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div><div class="card banner"></div></section>
+    </div>
+    <aside class="side">
+      <nav class="secs" aria-label="Lab panel"><button type="button" data-sec="setup">Set up</button><button type="button" data-sec="read">Readings</button><button type="button" data-sec="data">Results</button><button type="button" data-sec="quests">Quests</button></nav>
+      <section class="card panel" id="setup"><p id="aim"></p><div id="controls"></div></section>
+      <section class="card panel" id="data"></section>
+      <section class="card panel" id="quests"><h2>Quests · <span id="count"></span></h2><ul class="quests"></ul></section>
+    </aside>
+  </main>
+  <p class="sr" id="say" aria-live="polite"></p>
+  <dialog aria-label="Lab manual"><h2>Lab manual</h2>
+    <h3>1 · Build a cell</h3><ol><li>Dip the strips and read the voltmeter.</li><li>Add the salt bridge, then connect the fan and let it run.</li><li>Compare the masses of the two strips.</li></ol>
+    <h3>2 · Swap the metals</h3><ol><li>Choose two metals and guess which way electrons flow.</li><li>Dip them, read the meter and look at the ladder.</li></ol>
+    <h3>3 · Push back</h3><ol><li>Set an outside voltage that pushes against the cell.</li><li>Run it for an hour and see which strip grows.</li></ol>
+    <h3>What is simplified</h3><ul><li>The fan is taken to draw a steady 0.2 A, and the inside of the cell to have no resistance.</li><li>The strips change thickness far more in the picture than in real life. The masses are calculated correctly.</li><li>Atoms, ions and electrons are drawn far too big, and electrons really drift very slowly.</li><li>The outside voltage is taken to reverse the reaction cleanly. In real life some hydrogen may form at the zinc as well.</li></ul>
+    <p class="note">Safety: copper sulfate, nickel and silver salts are harmful. Wear gloves and goggles, and wash your hands.</p>
+    <button class="btn main" type="button">Start working</button></dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/kit3d.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

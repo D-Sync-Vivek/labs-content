@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The van 't Hoff factor i is the",
+      "options": [
+        {
+          "label": "A",
+          "text": "mass of the solute"
+        },
+        {
+          "label": "B",
+          "text": "molality of the solution"
+        },
+        {
+          "label": "C",
+          "text": "boiling point of the solvent"
+        },
+        {
+          "label": "D",
+          "text": "measured effect divided by the expected effect"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It shows how many particles each formula unit really gives."
+    },
+    {
+      "type": "single_choice",
+      "question": "In benzene, benzoic acid molecules",
+      "options": [
+        {
+          "label": "A",
+          "text": "join in pairs"
+        },
+        {
+          "label": "B",
+          "text": "split into ions"
+        },
+        {
+          "label": "C",
+          "text": "stay single"
+        },
+        {
+          "label": "D",
+          "text": "react with benzene"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Hydrogen bonds join two molecules into a dimer."
+    },
+    {
+      "type": "single_choice",
+      "question": "If a solute splits into ions, the molar mass found from the freezing point is",
+      "options": [
+        {
+          "label": "A",
+          "text": "too big"
+        },
+        {
+          "label": "B",
+          "text": "too small"
+        },
+        {
+          "label": "C",
+          "text": "correct"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "More particles give a bigger drop, so the calculated molar mass is too small."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is i for K₂SO₄ if it splits completely?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It gives two K⁺ ions and one SO₄²⁻ ion."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For which solutes in water is i greater than 1?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NaCl"
+        },
+        {
+          "label": "B",
+          "text": "Glucose"
+        },
+        {
+          "label": "C",
+          "text": "K₂SO₄"
+        },
+        {
+          "label": "D",
+          "text": "Urea"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Salts split into ions. Glucose and urea stay whole."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A solute has i = 0.5. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All the molecules have joined in pairs"
+        },
+        {
+          "label": "B",
+          "text": "It has split into two ions"
+        },
+        {
+          "label": "C",
+          "text": "The calculated molar mass is twice the real one"
+        },
+        {
+          "label": "D",
+          "text": "The colligative effect is half of what is expected"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Half as many particles means half the effect."
+    },
+    {
+      "type": "true_false",
+      "question": "The van 't Hoff factor of NaCl gets closer to 2 as the solution gets weaker.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The ions are further apart, so fewer of them pair up."
+    },
+    {
+      "type": "true_false",
+      "question": "Glucose in water has a van 't Hoff factor of 2.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Glucose neither splits nor joins, so i = 1."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Two molecules joined together to act as one particle are called a ______.",
+      "correct_answer": [
+        "dimer"
+      ],
+      "marks": 1,
+      "explanation": "Benzoic acid forms dimers in benzene."
+    },
+    {
+      "type": "short_answer",
+      "question": "Half of a salt MX splits into M⁺ and X⁻. What is i?",
+      "correct_answer": [
+        "1.5"
+      ],
+      "marks": 1,
+      "explanation": "i = 1 + 0.5 × (2 − 1) = 1.5."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A girl pushes a nail into foam with 10 N, first with the point and then with the head. Why does the point go deeper?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The force on the point is larger"
+        },
+        {
+          "label": "B",
+          "text": "The point is heavier"
+        },
+        {
+          "label": "C",
+          "text": "The same force acts on a smaller area"
+        },
+        {
+          "label": "D",
+          "text": "The foam is softer at the point"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The force is the same. The point has a much smaller area, so the pressure is much higher."
+    },
+    {
+      "type": "single_choice",
+      "question": "A force of 40 N acts evenly on an area of 8 cm². What is the pressure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.2 N/cm²"
+        },
+        {
+          "label": "B",
+          "text": "5 N/cm²"
+        },
+        {
+          "label": "C",
+          "text": "32 N/cm²"
+        },
+        {
+          "label": "D",
+          "text": "320 N/cm²"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "40 N ÷ 8 cm² = 5 N/cm²."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do school bags have broad straps?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To lower the pressure on the shoulders"
+        },
+        {
+          "label": "B",
+          "text": "To make the bag lighter"
+        },
+        {
+          "label": "C",
+          "text": "To raise the pressure on the shoulders"
+        },
+        {
+          "label": "D",
+          "text": "To make the force zero"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A broad strap spreads the weight of the bag over a larger area, so the pressure on the shoulder is lower."
+    },
+    {
+      "type": "single_choice",
+      "question": "A walker changes from boots of 200 cm² to snowshoes of 800 cm². The pressure on the snow becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "four times as large"
+        },
+        {
+          "label": "B",
+          "text": "twice as large"
+        },
+        {
+          "label": "C",
+          "text": "half as large"
+        },
+        {
+          "label": "D",
+          "text": "one quarter as large"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Four times the area shares the same weight, so the pressure is one quarter."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the pressure on a surface smaller?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Use a sharper tip"
+        },
+        {
+          "label": "B",
+          "text": "Use a larger area"
+        },
+        {
+          "label": "C",
+          "text": "Push harder"
+        },
+        {
+          "label": "D",
+          "text": "Push with a smaller force"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Pressure is force ÷ area. A larger area or a smaller force makes it smaller."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these work well because they press on a small area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A needle"
+        },
+        {
+          "label": "B",
+          "text": "A snowshoe"
+        },
+        {
+          "label": "C",
+          "text": "A sharp knife"
+        },
+        {
+          "label": "D",
+          "text": "A drawing pin"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Snowshoes are made wide, to lower the pressure."
+    },
+    {
+      "type": "true_false",
+      "question": "Snowshoes stop a walker from sinking because they make the walker lighter.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The weight stays the same. It is spread over a larger area."
+    },
+    {
+      "type": "true_false",
+      "question": "A small force can produce a high pressure.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "If the area is tiny, as at the tip of a needle, even a small force gives a high pressure."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The SI unit of pressure, newton per square metre, is also called the ______.",
+      "correct_answer": [
+        "pascal"
+      ],
+      "marks": 1,
+      "explanation": "1 pascal (Pa) = 1 N/m²."
+    },
+    {
+      "type": "short_answer",
+      "question": "It is easier to cut a fruit with a sharp knife than with a blunt knife. Why?",
+      "correct_answer": [
+        "A sharp knife has a very thin edge. The same force acts on a smaller area, so the pressure is higher and the knife cuts more easily."
+      ],
+      "marks": 1,
+      "explanation": "Sharpening makes the area smaller. It does not add any force."
+    }
+  ]
+}

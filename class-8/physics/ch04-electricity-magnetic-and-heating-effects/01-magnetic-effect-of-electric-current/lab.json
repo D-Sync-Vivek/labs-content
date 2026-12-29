@@ -1,0 +1,30 @@
+{
+  "slug": "01-magnetic-effect-of-electric-current-c8",
+  "title": "Magnetic effect of electric current",
+  "description": "Turn a compass needle with an electric current, see the magnetic field circle a wire, and find a hidden live wire under a floor.",
+  "subject": "Physics",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Electricity: Magnetic and Heating Effects",
+    "topicNo": 1,
+    "topic": "Magnetic effect of electric current"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Needle Mover",
+    "description": "Can show that a wire carrying current acts like a magnet, and explain what makes its effect stronger, weaker or reversed.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Switch and needle",
+    "Ring of compasses",
+    "Hidden wire"
+  ]
+}

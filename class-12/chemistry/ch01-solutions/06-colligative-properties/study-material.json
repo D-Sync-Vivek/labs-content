@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Only the count matters",
+    "content": "Some properties of a solution do not care *what* you dissolve, only *how many* particles there are. They are called **colligative properties**. There are four:\n\n1. Relative lowering of vapour pressure\n2. Elevation of boiling point\n3. Depression of freezing point\n4. Osmotic pressure\n\nThe formulas work best for **dilute** solutions."
+  },
+  {
+    "title": "Boils higher, freezes lower",
+    "content": "$$\\Delta T_b = K_b \\, m \\qquad \\Delta T_f = K_f \\, m$$\n\nHere *m* is the **molality**. K belongs to the solvent, not the solute.\n\n| Solvent | Boils at (°C) | Kb | Kf |\n|---|---|---|---|\n| Water | 100.0 | 0.52 | 1.86 |\n| Benzene | 80.1 | 2.53 | 5.12 |\n\nThe unit of K is K kg/mol."
+  },
+  {
+    "title": "Worked example: boiling",
+    "content": "18 g of glucose (180.16 g/mol) in 100 g of water:\n\n$$m = \\frac{18 \\div 180.16}{0.100} = 1.00 \\text{ mol/kg}$$\n\n$$\\Delta T_b = 0.52 \\times 1.00 = 0.52 \\, ^{\\circ}\\text{C}$$\n\nThe solution boils at **100.52 °C**.\n\nTurn the formula around and you can **weigh a molecule**:\n\n$$M = \\frac{K_b \\times w_{\\text{solute}} \\times 1000}{\\Delta T_b \\times w_{\\text{solvent}}}$$"
+  },
+  {
+    "title": "Saving the radiator",
+    "content": "Pure water freezes at 0 °C, swells and cracks the pipes. Ethylene glycol (62.07 g/mol) keeps it liquid.\n\n**Example.** 350 g in 1 kg of water:\n\n$$\\Delta T_f = 1.86 \\times \\frac{350}{62.07} = 10.5 \\, ^{\\circ}\\text{C}$$\n\nIt starts to freeze at about −10.5 °C. Salt on icy roads works in the same way."
+  },
+  {
+    "title": "Osmosis: water on the move",
+    "content": "A **semipermeable membrane** lets water through but holds the solute back. Water flows towards the stronger solution. This is **osmosis**.\n\nThe pressure that just stops it is the **osmotic pressure**:\n\n$$\\pi = C R T$$\n\n**Example.** 0.30 mol/L at 298 K:\n\n$$\\pi = 0.30 \\times 0.0831 \\times 298 = 7.43 \\text{ bar}$$\n\nIt is large even for thin solutions, so it is perfect for weighing proteins and polymers."
+  },
+  {
+    "title": "Cells, pickles and sea water",
+    "content": "- **Isotonic:** 0.9 % salt water has the same osmotic pressure as blood. Cells stay happy.\n- **Hypertonic:** stronger. Water leaves and cells shrink. That is how mango turns into pickle.\n- **Hypotonic:** weaker. Water enters and cells swell.\n\nPush harder than the osmotic pressure and water flows **backwards**. This is **reverse osmosis**, and it turns sea water into drinking water.\n\n**In the lab:** find the exact push that stops osmosis, then go beyond it."
+  }
+]
