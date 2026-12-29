@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Twenty-three pairs",
+    "content": "Almost every cell of your body holds **46 chromosomes**. They come in **23 pairs**: one of each pair from the mother, one from the father. 🧬\n\n- **22 pairs** look the same in women and men. They are called **autosomes**.\n- **1 pair** can differ. These two are the **sex chromosomes**.\n\n| | Autosomes | Last pair | Together |\n|---|---|---|---|\n| Woman | 22 pairs | **XX** | 46 |\n| Man | 22 pairs | **XY** | 46 |\n\nThe X is of normal size. The **Y is short**, so XY is a pair that does not match."
+  },
+  {
+    "title": "Eggs and sperm",
+    "content": "A germ cell gets only **one** chromosome of every pair: 23 instead of 46.\n\nWhat can a germ cell get from the last pair?\n\n- The mother has **XX**. Every egg carries an **X**. 🥚\n- The father has **XY**. Half of the sperm carry **X**, the other half carry **Y**.\n\n**Example:** of 1000 sperm, about 500 carry X and about 500 carry Y. Of 10 eggs, all 10 carry X."
+  },
+  {
+    "title": "Two ways to join",
+    "content": "One egg and one sperm join. The new cell again has 46 chromosomes.\n\n| Egg | Sperm | New cell | Child |\n|---|---|---|---|\n| X | X | XX | girl |\n| X | Y | XY | boy |\n\nLook at the column of the egg: it is always X. **Only the sperm makes the difference.** All children get an X from the mother. A girl gets the X of the father, a boy gets his Y.\n\nNobody chooses the sperm. It is pure chance which one reaches the egg. 🎲"
+  },
+  {
+    "title": "Half and half, every time",
+    "content": "Half of the sperm carry X and half carry Y. So the chance is **1/2 for a girl and 1/2 for a boy**.\n\nEvery birth is a **new chance**. The chromosomes do not know which children are already there.\n\n**Example:** a family has three daughters. What is the chance that the next child is a boy? Still **1/2**, not more. 👧👧👧❓\n\nIn a small group the numbers can be uneven. Among very many births they come close to half and half."
+  },
+  {
+    "title": "Fair words",
+    "content": "In some places a mother is blamed because she has only daughters. Biology shows that this is **wrong**: 🤝\n\n- every egg carries X, so the mother cannot change the result\n- the sperm makes the difference, but the father does not choose it either\n- it is chance, so **nobody is to blame**\n\nA daughter and a son are **equally welcome** and have the same rights. In India it is **against the law** to find out the sex of an unborn child. The law protects girls."
+  },
+  {
+    "title": "Other animals, other ways",
+    "content": "Not every living thing uses X and Y. 🐢\n\n- In some **reptiles** the **temperature** of the eggs decides. Which temperature gives males and which gives females is different from species to species.\n- Some **snails** can change their sex during life. So here it is not fixed by the genes.\n\nIn humans the genes decide: the sex chromosomes that we get from our parents.\n\n**In the lab:** sort 46 chromosomes until two are left, change the egg and the sperm one at a time, and count the next child in up to 2000 model families."
+  }
+]

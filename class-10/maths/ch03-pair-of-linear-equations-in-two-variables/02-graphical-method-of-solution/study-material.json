@@ -1,0 +1,26 @@
+[
+  {
+    "title": "An equation is a line",
+    "content": "Every solution (x, y) of a linear equation is a point. All these points together make a **straight line**. 📏\n\n**Example:** x + y = 5\n\n- (0, 5), (1, 4), (2.5, 2.5) and (5, 0) are on the line.\n- (2, 1) is **not** on the line, because 2 + 1 = 3.\n\nSo a point is on the line exactly when its x and y fit the equation."
+  },
+  {
+    "title": "Plot a line from a table",
+    "content": "Choose x, find y, plot the point. Two points are enough. A third point checks your work. 📌\n\n**Example:** 2x − y = 4, so y = 2x − 4\n\n| x | y = 2x − 4 | Point |\n|---|---|---|\n| 0 | −4 | (0, −4) |\n| 2 | 0 | (2, 0) |\n| 4 | 4 | (4, 4) |\n\n**Good choices:**\n\n- x = 0 and y = 0 are often easy.\n- Take points that are far from each other. Then the line is more exact.\n- If the three points are not on one straight line, look for a mistake."
+  },
+  {
+    "title": "The crossing point",
+    "content": "Draw both lines on the same graph. The crossing point is on the first line **and** on the second line. So it fits **both** equations: it is the solution of the pair. 🎯\n\n**Example:** x + y = 5 and 2x − y = 4\n\nThe lines cross at (3, 2).\n\n- 3 + 2 = 5 ✅\n- 2 × 3 − 2 = 4 ✅\n\nThe solution is **x = 3, y = 2**.\n\nStraight lines can also be parallel or lie on each other. You will study these cases in the next topic."
+  },
+  {
+    "title": "A graph tells a story",
+    "content": "Two cycle shops: 🚲\n\n- Shop A: ₹40 and ₹10 for each hour, y = 10x + 40\n- Shop B: ₹20 and ₹15 for each hour, y = 15x + 20\n\n| Hours x | Shop A | Shop B |\n|---|---|---|\n| 0 | ₹40 | ₹20 |\n| 2 | ₹60 | ₹50 |\n| 4 | ₹80 | ₹80 |\n| 6 | ₹100 | ₹110 |\n\nThe lines cross at **(4, 80)**. For 4 hours both shops cost the same.\n\n- Less than 4 hours: shop B is cheaper.\n- More than 4 hours: shop A is cheaper."
+  },
+  {
+    "title": "How exact is a drawing?",
+    "content": "You read a crossing point with your eyes. A thick pencil line or a small shift gives a small mistake. 🔎\n\n**Example:** 3x + 2y = 12 and x − y = 1. You read (3, 2).\n\n- 3 × 3 + 2 × 2 = 13, not 12 ❌\n\nLook again: (2.8, 1.8).\n\n- 3 × 2.8 + 2 × 1.8 = 8.4 + 3.6 = 12 ✅\n- 2.8 − 1.8 = 1 ✅\n\nFor x + y = 4 and 2x − y = 3 the solution is x = 7/3, y = 5/3. Nobody can read this exactly from a drawing. For such pairs you need algebra. It comes later in this chapter."
+  },
+  {
+    "title": "Your plan for a problem",
+    "content": "1. Say what x and y mean.\n2. Write the two equations.\n3. Make a table with two or three points for each line.\n4. Choose a good scale and draw both lines. ✏️\n5. Read the crossing point.\n6. **Check it in both equations.**\n\n**Common mistakes:**\n\n- mixing up x and y: in (3, 2) the 3 is on the x-axis\n- a different scale in different parts of one axis\n- stopping before the check\n\n**In the lab:** stretch strings between pins, tell when two tanks are level and check your readings with a lens."
+  }
+]

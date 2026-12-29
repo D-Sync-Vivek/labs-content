@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How do you find the area of a minor segment?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Triangle − sector"
+        },
+        {
+          "label": "B",
+          "text": "Sector + triangle"
+        },
+        {
+          "label": "C",
+          "text": "Sector − triangle"
+        },
+        {
+          "label": "D",
+          "text": "Circle − triangle"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The chord cuts the sector into the triangle and the segment."
+    },
+    {
+      "type": "single_choice",
+      "question": "A chord makes an angle of 90° at the centre of a circle with r = 14 cm. How large is the minor segment? (π = 22/7)",
+      "options": [
+        {
+          "label": "A",
+          "text": "252 cm²"
+        },
+        {
+          "label": "B",
+          "text": "98 cm²"
+        },
+        {
+          "label": "C",
+          "text": "56 cm²"
+        },
+        {
+          "label": "D",
+          "text": "154 cm²"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Sector 154 cm² minus triangle 98 cm² = 56 cm²."
+    },
+    {
+      "type": "single_choice",
+      "question": "A circle has an area of 314 cm². Its minor segment is 28.5 cm². How large is the major segment?",
+      "options": [
+        {
+          "label": "A",
+          "text": "28.5 cm²"
+        },
+        {
+          "label": "B",
+          "text": "257 cm²"
+        },
+        {
+          "label": "C",
+          "text": "342.5 cm²"
+        },
+        {
+          "label": "D",
+          "text": "285.5 cm²"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "314 − 28.5 = 285.5 cm²."
+    },
+    {
+      "type": "single_choice",
+      "question": "At which angle does the triangle between two radii of the same circle have the largest area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "180°"
+        },
+        {
+          "label": "B",
+          "text": "90°"
+        },
+        {
+          "label": "C",
+          "text": "120°"
+        },
+        {
+          "label": "D",
+          "text": "60°"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The area is 1/2 × r × r × sin θ, and sin θ is largest at 90°."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The angle at the centre is 60° and the radius is r. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The triangle is equilateral"
+        },
+        {
+          "label": "B",
+          "text": "The chord is as long as 2r"
+        },
+        {
+          "label": "C",
+          "text": "The chord is as long as r"
+        },
+        {
+          "label": "D",
+          "text": "The segment is larger than the triangle"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Two sides are r and the angle between them is 60°, so all sides are r. The segment is thin and much smaller."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The angle grows from 90° to 180°. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The triangle gets smaller"
+        },
+        {
+          "label": "B",
+          "text": "The triangle gets larger"
+        },
+        {
+          "label": "C",
+          "text": "The segment gets larger"
+        },
+        {
+          "label": "D",
+          "text": "The sector gets smaller"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The sector grows, but the triangle shrinks to nothing at 180°."
+    },
+    {
+      "type": "true_false",
+      "question": "A lying round tank is filled to a quarter of its height. Then it holds a quarter of its water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The segment at the bottom is only about 20 % of the circle."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A segment is the part of a circle between an arc and a ______.",
+      "correct_answer": [
+        "chord"
+      ],
+      "marks": 1,
+      "explanation": "A sector lies between an arc and two radii."
+    },
+    {
+      "type": "short_answer",
+      "question": "A sector has the radius 7 cm, the angle 90° and the area 38.5 square centimetres. How large is the segment, in square centimetres?",
+      "correct_answer": [
+        "14"
+      ],
+      "marks": 1,
+      "explanation": "Triangle: 1/2 × 7 × 7 = 24.5. Segment: 38.5 − 24.5 = 14."
+    },
+    {
+      "type": "short_answer",
+      "question": "A round cover has 8 equal designs, each cut off by one chord. How large is the angle of one design at the centre, in degrees?",
+      "correct_answer": [
+        "45"
+      ],
+      "marks": 1,
+      "explanation": "360° ÷ 8 = 45°."
+    }
+  ]
+}

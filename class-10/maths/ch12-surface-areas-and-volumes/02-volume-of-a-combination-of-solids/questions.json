@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A cone stands on a cylinder. Both have r = 7 cm. The cylinder is 10 cm high, the cone 6 cm. What is the volume? (π = 22/7)",
+      "options": [
+        {
+          "label": "A",
+          "text": "1540 cm³"
+        },
+        {
+          "label": "B",
+          "text": "1848 cm³"
+        },
+        {
+          "label": "C",
+          "text": "1232 cm³"
+        },
+        {
+          "label": "D",
+          "text": "2464 cm³"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "154 × 10 + 1/3 × 154 × 6 = 1540 + 308 = 1848 cm³."
+    },
+    {
+      "type": "single_choice",
+      "question": "A cone is cut out of a cylinder with the same base and the same height. The cylinder had 90 cm³. How much is left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "60 cm³"
+        },
+        {
+          "label": "B",
+          "text": "30 cm³"
+        },
+        {
+          "label": "C",
+          "text": "45 cm³"
+        },
+        {
+          "label": "D",
+          "text": "90 cm³"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The cone is 1/3 of the cylinder: 90 − 30 = 60 cm³."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two solids are glued together at two equal circles. What must you do with these circles when you find the volume?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Add both circles"
+        },
+        {
+          "label": "B",
+          "text": "Take away both circles"
+        },
+        {
+          "label": "C",
+          "text": "Nothing"
+        },
+        {
+          "label": "D",
+          "text": "Take away one circle"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A circle has an area, but no volume. The volumes are just added."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which solids have the same volume as a hemisphere with r = 3 cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A cylinder with r = 3 cm, h = 3 cm"
+        },
+        {
+          "label": "B",
+          "text": "A cone with r = 3 cm, h = 3 cm"
+        },
+        {
+          "label": "C",
+          "text": "A cone with r = 3 cm, h = 6 cm"
+        },
+        {
+          "label": "D",
+          "text": "A cylinder with r = 3 cm, h = 2 cm"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The hemisphere has 2/3 × π × 27 = 18π cm³. The cone has 1/3 × π × 9 × 6 = 18π and the cylinder π × 9 × 2 = 18π."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A metal ball is melted and made into a cone. No metal is lost. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The volume stays the same"
+        },
+        {
+          "label": "B",
+          "text": "The volume becomes one third"
+        },
+        {
+          "label": "C",
+          "text": "The surface area can change"
+        },
+        {
+          "label": "D",
+          "text": "The cone must have the same height as the ball"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Melting changes only the shape, not the volume."
+    },
+    {
+      "type": "true_false",
+      "question": "If only the radius of a cylinder is doubled, its volume becomes 4 times as large.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The radius is squared in πr²h, so 2² = 4."
+    },
+    {
+      "type": "true_false",
+      "question": "A raised bottom inside a glass makes the glass hold more juice.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The raised part takes away room. Its volume must be subtracted."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Half of a sphere is called a ______.",
+      "correct_answer": [
+        "hemisphere"
+      ],
+      "marks": 1,
+      "explanation": "Its volume is 2/3 πr³."
+    },
+    {
+      "type": "short_answer",
+      "question": "A glass is full of water. Steel balls of 2 cm³ each are dropped in and 60 cm³ of water run out. How many balls are in the glass?",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "60 ÷ 2 = 30 balls."
+    },
+    {
+      "type": "short_answer",
+      "question": "A cylinder holds 308 cm³. A cone with the volume 77 cm³ is put on top. What is the volume of the whole solid, in cm³?",
+      "correct_answer": [
+        "385"
+      ],
+      "marks": 1,
+      "explanation": "308 + 77 = 385 cm³."
+    }
+  ]
+}

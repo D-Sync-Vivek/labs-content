@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Two different coins are tossed. What is P(exactly one head)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/2"
+        },
+        {
+          "label": "B",
+          "text": "3/4"
+        },
+        {
+          "label": "C",
+          "text": "1/4"
+        },
+        {
+          "label": "D",
+          "text": "1/3"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "HT and TH fit: 2 of 4 outcomes."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two dice are rolled. What is P(sum 4)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/9"
+        },
+        {
+          "label": "B",
+          "text": "1/18"
+        },
+        {
+          "label": "C",
+          "text": "1/11"
+        },
+        {
+          "label": "D",
+          "text": "1/12"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "(1, 3), (2, 2) and (3, 1): 3/36 = 1/12."
+    },
+    {
+      "type": "single_choice",
+      "question": "One card is drawn from a full pack. What is P(a black face card)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3/13"
+        },
+        {
+          "label": "B",
+          "text": "2/13"
+        },
+        {
+          "label": "C",
+          "text": "1/26"
+        },
+        {
+          "label": "D",
+          "text": "3/26"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "3 face cards in spades and 3 in clubs: 6/52 = 3/26."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about a pack of 52 cards are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There are 12 face cards"
+        },
+        {
+          "label": "B",
+          "text": "An ace is a face card"
+        },
+        {
+          "label": "C",
+          "text": "There are 4 hearts"
+        },
+        {
+          "label": "D",
+          "text": "There are 26 black cards"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Face cards are J, Q and K in 4 suits. Every suit, also hearts, has 13 cards."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Two dice are rolled. Which events have the probability 1/6?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The sum is 6"
+        },
+        {
+          "label": "B",
+          "text": "The sum is 7"
+        },
+        {
+          "label": "C",
+          "text": "The sum is 12"
+        },
+        {
+          "label": "D",
+          "text": "Both numbers are the same"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Sum 7 and equal numbers have 6 of 36 outcomes each. Sum 6 has 5 and sum 12 has 1."
+    },
+    {
+      "type": "true_false",
+      "question": "If two coins are tossed, “two heads”, “two tails” and “one of each” are equally likely.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "One of each has two outcomes, HT and TH. The others have one each."
+    },
+    {
+      "type": "true_false",
+      "question": "P(red or a king) is 28/52, because the two red kings are counted only once.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "26 + 4 − 2 = 28."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Two dice are rolled. An event like “the sum is 13” can never happen. It is called an ______ event.",
+      "correct_answer": [
+        "impossible"
+      ],
+      "marks": 1,
+      "explanation": "The largest sum is 12, so P = 0."
+    },
+    {
+      "type": "short_answer",
+      "question": "Three coins are tossed. How many equally likely outcomes are there?",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "2 × 2 × 2 = 8."
+    },
+    {
+      "type": "short_answer",
+      "question": "All 4 aces are taken out of a full pack. One card is drawn. What is P(king)? (fraction in lowest terms)",
+      "correct_answer": [
+        "1/12"
+      ],
+      "marks": 1,
+      "explanation": "48 cards are left, 4 of them are kings: 4/48 = 1/12."
+    }
+  ]
+}

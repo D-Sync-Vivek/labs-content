@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A gene is a recipe",
+    "content": "A gene is a piece of the DNA, and it is a **recipe for one protein**. 🧬\n\nMany proteins are **enzymes**. An enzyme is the worker of the cell: it takes one thing and turns it into another, over and over.\n\nSo a gene never makes a tall plant by itself. It makes an enzyme, and the enzyme does a job. The trait you see at the end is the result of that job."
+  },
+  {
+    "title": "Tall or dwarf pea",
+    "content": "In a pea plant one gene carries the recipe for the enzyme that makes the hormone **gibberellin**. Gibberellin makes the stem long. 🌱\n\nThe changed form of the gene, written **t**, still builds an enzyme, but a weak one. Little enzyme means little hormone, and little hormone means a short stem.\n\n| Pair | Working enzyme | Hormone a day | Stem |\n|---|---|---|---|\n| TT | 200 units | 100 units | 198 cm |\n| Tt | 102 units | 51 units | 194 cm |\n| tt | 4 units | 2 units | 37 cm |\n\nThe units and heights in this table are model numbers for the lab; a tall pea really does grow about two metres and a dwarf one stays near the ground."
+  },
+  {
+    "title": "Why one good copy is enough",
+    "content": "A plant has **two copies** of the gene, one from each parent. The pair **Tt** has one good copy and one weak copy.\n\nOne good copy already makes about 51 units of hormone a day, and the stem needs only 16 units to grow tall. Three times as much as it needs is still only one tall stem. 📏\n\nThat is what **dominant** means: T shows up whenever it is there. The weak form **t** is **recessive**: it shows only in **tt**, where no good copy is left."
+  },
+  {
+    "title": "Two copies on two chromosomes",
+    "content": "The two copies are not loose in the cell. Each sits on one chromosome of a **pair**.\n\nA pea body cell holds **7 pairs**, that is 14 chromosomes. A human body cell holds **23 pairs**, that is 46. One chromosome of every pair came from the mother, the other from the father. ⚖️\n\nSo \"two copies of a gene\" and \"two chromosomes of a pair\" are the same thing seen twice."
+  },
+  {
+    "title": "One set for the germ cell",
+    "content": "If the egg and the pollen each carried 14 chromosomes, the seed would have 28, and the next seed 56. That does not happen.\n\nWhen germ cells are made, the pairs are pulled apart: **each germ cell gets one chromosome of every pair**, so 7 in a pea. A germ cell of a **Tt** plant carries T or t, never both, and half of them carry each. 🎲\n\nEgg plus pollen gives 7 + 7 = 14 again. The number stays the same in every generation."
+  },
+  {
+    "title": "A hormone from outside",
+    "content": "Spray gibberellin on a dwarf pea plant and it grows tall. The stem only asks for the hormone; it does not ask where the hormone came from. 💧\n\nBut the gene pair of that plant is still **tt**. Its germ cells still carry t, and its seeds grow into dwarf plants again. The spray changed the plant, not the recipe.\n\n**In the lab:** grow a pea plant from its gene pair and spray a dwarf with the hormone, measure the hormone of TT, Tt and tt against the 16 units a tall stem needs, and divide a body cell into germ cells to count the chromosomes."
+  }
+]

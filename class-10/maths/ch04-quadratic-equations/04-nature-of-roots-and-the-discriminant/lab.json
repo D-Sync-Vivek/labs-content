@@ -1,0 +1,30 @@
+{
+  "slug": "nature-of-roots-and-the-discriminant-c10",
+  "title": "Nature of roots and the discriminant",
+  "description": "Compare b² with 4ac on a seesaw, find the numbers k that give equal roots and use the discriminant to decide if a sheep pen can be built.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 4,
+    "chapter": "Quadratic Equations",
+    "topicNo": 4,
+    "topic": "Nature of roots and the discriminant"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Root Judge",
+    "description": "Can tell the nature of the roots from the discriminant.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare b² with 4ac on a seesaw and find all three cases",
+    "Change k and trace where the roots go",
+    "Predict if a rope can fence a given area, then test it",
+    "Solve five missions about the discriminant"
+  ]
+}

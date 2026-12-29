@@ -1,0 +1,30 @@
+{
+  "slug": "graphical-method-of-solution-c10",
+  "title": "Graphical method of solution",
+  "description": "Plot two lines from their points, read the crossing point, use it to predict when two water tanks hold the same amount and check how exact a reading is.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 3,
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "topicNo": 2,
+    "topic": "Graphical method of solution"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Crossing Finder",
+    "description": "Can plot two linear equations, read their crossing point and check it in both equations.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Put pins on two lines and find the crossing point",
+    "Predict when two water tanks are level",
+    "Read a crossing point and check it in the equations",
+    "Solve five missions about graphs"
+  ]
+}

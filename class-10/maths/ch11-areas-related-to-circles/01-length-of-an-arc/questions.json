@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "An arc has the radius 21 cm and the angle 120°. How long is it? (π = 22/7)",
+      "options": [
+        {
+          "label": "A",
+          "text": "22 cm"
+        },
+        {
+          "label": "B",
+          "text": "44 cm"
+        },
+        {
+          "label": "C",
+          "text": "462 cm"
+        },
+        {
+          "label": "D",
+          "text": "132 cm"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "2πr = 132 cm and 120/360 = 1/3, so the arc is 44 cm."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which formula gives the length of an arc with angle θ in degrees?",
+      "options": [
+        {
+          "label": "A",
+          "text": "θ/360 × πr²"
+        },
+        {
+          "label": "B",
+          "text": "θ/360 × 2πr"
+        },
+        {
+          "label": "C",
+          "text": "360/θ × 2πr"
+        },
+        {
+          "label": "D",
+          "text": "θ/180 × 2πr"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The arc is the part θ/360 of the circumference 2πr."
+    },
+    {
+      "type": "single_choice",
+      "question": "The minute hand of a clock is 7 cm long. How far does its tip move in 30 minutes? (π = 22/7)",
+      "options": [
+        {
+          "label": "A",
+          "text": "22 cm"
+        },
+        {
+          "label": "B",
+          "text": "11 cm"
+        },
+        {
+          "label": "C",
+          "text": "44 cm"
+        },
+        {
+          "label": "D",
+          "text": "14 cm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Half a turn: 1/2 × 2 × 22/7 × 7 = 22 cm."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make an arc exactly twice as long?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Halving only the angle"
+        },
+        {
+          "label": "B",
+          "text": "Doubling the angle and the radius"
+        },
+        {
+          "label": "C",
+          "text": "Doubling only the radius"
+        },
+        {
+          "label": "D",
+          "text": "Doubling only the angle"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The length grows in step with the angle and with the radius. Doubling both makes it 4 times as long."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which arcs are 11 cm long? (π = 22/7)",
+      "options": [
+        {
+          "label": "A",
+          "text": "r = 7 cm, angle 90°"
+        },
+        {
+          "label": "B",
+          "text": "r = 7 cm, angle 60°"
+        },
+        {
+          "label": "C",
+          "text": "r = 10.5 cm, angle 60°"
+        },
+        {
+          "label": "D",
+          "text": "r = 14 cm, angle 90°"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "1/4 of 44 cm = 11 cm and 1/6 of 66 cm = 11 cm. The other two are 7.33 cm and 22 cm."
+    },
+    {
+      "type": "true_false",
+      "question": "Two runners run half a circle in neighbouring lanes. On a larger track the outer runner needs a larger head start.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The difference is π × distance between the lanes. The radius of the track does not matter."
+    },
+    {
+      "type": "true_false",
+      "question": "The minor arc and the major arc together are as long as the whole circle.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Their angles add up to 360°, so their lengths add up to 2πr."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The length of the whole circle, 2πr, is called the ______ of the circle.",
+      "correct_answer": [
+        "circumference"
+      ],
+      "marks": 1,
+      "explanation": "An arc is a part of the circumference."
+    },
+    {
+      "type": "short_answer",
+      "question": "An arc is 11 cm long and its radius is 21 cm. How large is its angle, in degrees? (π = 22/7)",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "2πr = 132 cm, 11/132 = 1/12 and 360° ÷ 12 = 30°."
+    },
+    {
+      "type": "short_answer",
+      "question": "A sector has the radius 14 cm and the angle 90°. How long is its whole edge (arc and two radii), in cm? (π = 22/7)",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "Arc: 1/4 of 88 cm = 22 cm. Edge: 22 + 14 + 14 = 50 cm."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "consistency-of-linear-equations-c10",
+  "title": "Consistency: one, none or infinitely many solutions",
+  "description": "Find out when a pair of linear equations has one solution, no solution or infinitely many solutions, and use the ratios of the coefficients to tell before you draw.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 3,
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "topicNo": 3,
+    "topic": "Consistency — unique, infinitely many or no solutions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Consistency Captain",
+    "description": "Can tell from the ratios whether a pair of linear equations has one, no or infinitely many solutions.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Change an equation until one peg, no peg or a whole row fits both",
+    "Predict whether two runners are ever side by side",
+    "Compare three ratios and predict the number of solutions",
+    "Solve five missions about consistency"
+  ]
+}

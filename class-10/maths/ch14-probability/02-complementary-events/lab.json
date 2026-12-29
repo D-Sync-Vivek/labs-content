@@ -1,0 +1,30 @@
+{
+  "slug": "complementary-events-c10",
+  "title": "Complementary events",
+  "description": "Paint the parts of a wheel, count \"at least one right answer\" in two ways and test which pairs of events are really complementary.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 14,
+    "chapter": "Probability",
+    "topicNo": 2,
+    "topic": "Complementary events"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Complement Captain",
+    "description": "Uses the event “not E” to find probabilities quickly.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Paint a wheel and predict the probability of not red",
+    "Count at least one right answer in two ways",
+    "Test which two events are complementary",
+    "Solve five problems about complementary events"
+  ]
+}

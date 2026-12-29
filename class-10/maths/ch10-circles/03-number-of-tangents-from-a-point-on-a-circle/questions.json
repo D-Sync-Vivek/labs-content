@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many tangents to a circle pass through a point inside it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "None"
+        },
+        {
+          "label": "B",
+          "text": "As many as you like"
+        },
+        {
+          "label": "C",
+          "text": "One"
+        },
+        {
+          "label": "D",
+          "text": "Two"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Every line through an inside point cuts the circle at two points."
+    },
+    {
+      "type": "single_choice",
+      "question": "A circle has a diameter of 20 cm. P is 12 cm from the centre. How many tangents pass through P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "None"
+        },
+        {
+          "label": "B",
+          "text": "Two"
+        },
+        {
+          "label": "C",
+          "text": "Three"
+        },
+        {
+          "label": "D",
+          "text": "One"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The radius is 10 cm. 12 cm is more, so P is outside."
+    },
+    {
+      "type": "single_choice",
+      "question": "A circle has the centre (0, 0) and the radius 13. Through which point does exactly one tangent pass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(13, 1)"
+        },
+        {
+          "label": "B",
+          "text": "(6, 8)"
+        },
+        {
+          "label": "C",
+          "text": "(5, 12)"
+        },
+        {
+          "label": "D",
+          "text": "(10, 10)"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "√(25 + 144) = 13, so this point is on the circle."
+    },
+    {
+      "type": "single_choice",
+      "question": "P moves from far away towards a circle. What happens to the angle between the two tangents from P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It grows towards 180°"
+        },
+        {
+          "label": "B",
+          "text": "It is always 90°"
+        },
+        {
+          "label": "C",
+          "text": "It shrinks towards 0°"
+        },
+        {
+          "label": "D",
+          "text": "It stays the same"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The tangents open up. At the circle they form one straight line."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true for a circle with radius 7 cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "OP = 6.9 cm: one tangent through P"
+        },
+        {
+          "label": "B",
+          "text": "OP = 7 cm: one tangent through P"
+        },
+        {
+          "label": "C",
+          "text": "OP = 70 cm: no tangent through P"
+        },
+        {
+          "label": "D",
+          "text": "OP = 7.1 cm: two tangents through P"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only the comparison of OP with r counts. A far point also has two tangents."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Every line through the point P is a secant of the circle. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P is inside the circle"
+        },
+        {
+          "label": "B",
+          "text": "OP is smaller than the radius"
+        },
+        {
+          "label": "C",
+          "text": "Two tangents pass through P"
+        },
+        {
+          "label": "D",
+          "text": "P is on the circle"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Only through an inside point is there no tangent."
+    },
+    {
+      "type": "true_false",
+      "question": "If P is very far away from a circle, only one tangent passes through P.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "There are always two tangents from an outside point. Only the angle between them gets small."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A line that cuts a circle at two points is called a ______.",
+      "correct_answer": [
+        "secant"
+      ],
+      "marks": 1,
+      "explanation": "A tangent has only one common point with the circle."
+    },
+    {
+      "type": "short_answer",
+      "question": "Exactly one tangent to a circle passes through P. P is 8 cm from the centre. How long is the diameter of the circle, in cm?",
+      "correct_answer": [
+        "16"
+      ],
+      "marks": 1,
+      "explanation": "P is on the circle, so r = 8 cm and the diameter is 16 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "A circle has the centre (0, 0) and the radius 5. How many tangents pass through the point (3, 3)? Write a number.",
+      "correct_answer": [
+        "0"
+      ],
+      "marks": 1,
+      "explanation": "√18 = 4.24 is less than 5: the point is inside."
+    }
+  ]
+}

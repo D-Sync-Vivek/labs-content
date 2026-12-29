@@ -1,0 +1,30 @@
+{
+  "slug": "volume-of-a-combination-of-solids-c10",
+  "title": "Volume of a combination of solids",
+  "description": "Measure the volume of joined and hollow solids with water, find out how much juice is really in a glass with a raised bottom, and design a silo from a cylinder and a cone.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 12,
+    "chapter": "Surface Areas and Volumes",
+    "topicNo": 2,
+    "topic": "Volume of a combination of solids"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Volume Mixer",
+    "description": "Finds the volume of joined and hollow solids by adding and taking away.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure joined and hollow solids with water",
+    "Compare a glass with a raised bottom with a plain glass",
+    "Design a silo that holds enough wheat",
+    "Solve five missions about volumes"
+  ]
+}

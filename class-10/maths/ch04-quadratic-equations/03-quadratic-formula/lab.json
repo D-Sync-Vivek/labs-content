@@ -1,0 +1,30 @@
+{
+  "slug": "quadratic-formula-c10",
+  "title": "Quadratic formula",
+  "description": "Complete a square to see where the quadratic formula comes from, put a, b and c into a formula machine and use the formula to pave a path round a garden.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 4,
+    "chapter": "Quadratic Equations",
+    "topicNo": 3,
+    "topic": "Quadratic formula"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Formula Pilot",
+    "description": "Can solve every quadratic equation that has real roots with the formula.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Cut a strip and find the corner that completes the square",
+    "Put a, b and c into the machine and test the two roots",
+    "Calculate the width of a garden path and lay the tiles",
+    "Solve five missions about the quadratic formula"
+  ]
+}

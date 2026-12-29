@@ -1,0 +1,30 @@
+{
+  "slug": "area-of-a-sector-c10",
+  "title": "Area of a sector",
+  "description": "Turn a sector into a rectangle to see where its area comes from, find out how much grass a goat can reach and make two different slices of pizza equally heavy.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 11,
+    "chapter": "Areas Related to Circles",
+    "topicNo": 2,
+    "topic": "Area of a sector"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Slice Master",
+    "description": "Can find the area of a sector and compare slices of different circles.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Lay the slices of a sector as a block and find its width",
+    "Find the shortest rope that gives a goat enough grass",
+    "Choose the angle that makes two slices equally heavy",
+    "Solve five missions about sectors"
+  ]
+}

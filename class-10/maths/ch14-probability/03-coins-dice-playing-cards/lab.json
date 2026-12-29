@@ -1,0 +1,30 @@
+{
+  "slug": "coins-dice-playing-cards-c10",
+  "title": "Problems with coins, dice and playing cards",
+  "description": "Toss two or three coins and find a fair rule for three friends, predict how many of the 36 results of two dice fit an event, and build events with “and”, “or” and “but not” in a pack of 52 cards.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 14,
+    "chapter": "Probability",
+    "topicNo": 3,
+    "topic": "Problems with coins, dice and playing cards"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Pack Master",
+    "description": "Counts the results of coins, dice and a pack of 52 cards.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Test a coin rule and make it fair",
+    "Predict and count the results of two dice",
+    "Build card events with a given probability",
+    "Solve five problems about coins, dice and cards"
+  ]
+}

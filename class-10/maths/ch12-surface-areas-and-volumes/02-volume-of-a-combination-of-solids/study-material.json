@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Volumes you already know",
+    "content": "Volume tells how much space a solid takes, or how much fits into it. 🧊\n\n| Solid | Volume |\n|---|---|\n| Cuboid | l × b × h |\n| Cylinder | πr²h |\n| Cone | 1/3 πr²h |\n| Sphere | 4/3 πr³ |\n| Hemisphere | 2/3 πr³ |\n\n**Remember:** a cone is one third of the cylinder around it. A hemisphere has the same volume as a cone with height 2r.\n\n**Units:** 1 cm³ = 1 mL, 1000 cm³ = 1 litre, 1 m³ = 1000 litres."
+  },
+  {
+    "title": "Joined solids: add",
+    "content": "Glue a cone onto a cylinder. How large is the new solid? Just **add** the two volumes. ➕\n\n**Example:** cylinder r = 3.5 cm, h = 8 cm, with a cone 6 cm high on top\n\n- cylinder: 22/7 × 3.5² × 8 = 308 cm³\n- cone: 1/3 × 22/7 × 3.5² × 6 = 77 cm³\n- together: 308 + 77 = **385 cm³**\n\n**This is different from surface areas!** There, the two glued circles are hidden and do not count. With volumes nothing gets lost.\n\nYou can test it: under water, the solid pushes the water up by exactly 385 mL."
+  },
+  {
+    "title": "Hollow solids: take away",
+    "content": "Drill a cone or a hemisphere **out** of a cylinder. Then its volume must be taken away. ➖\n\n**Example:** the same cylinder (308 cm³), with a cone 6 cm high cut out\n\n- 308 − 77 = **231 cm³**\n\n**The tricky juice glass:** a glass has the inner radius 3 cm and a raised bottom like a hemisphere. The juice stands 10 cm high.\n\n- cylinder: 22/7 × 9 × 10 = 282.86 cm³\n- hemisphere: 2/3 × 22/7 × 27 = 56.57 cm³\n- real juice: 282.86 − 56.57 = **226.29 cm³**\n\nThe glass looks full, but there is as much juice in it as in a plain glass filled to 8 cm."
+  },
+  {
+    "title": "Design a silo",
+    "content": "A silo for wheat is a cylinder with a cone below it. 🌾\n\n**Example:** r = 3.5 m, cylinder 3 m high, cone 3.5 m high\n\n- cylinder: 22/7 × 3.5² × 3 = 115.5 m³\n- cone: 1/3 × 22/7 × 3.5² × 3.5 = 44.9 m³\n- together: **160.4 m³**\n\nWhat helps most, if you need more room?\n\n- 1 m more **cylinder** gives 38.5 m³\n- 1 m more **cone** gives only a third of it: 12.8 m³\n- twice the **radius** gives 4 times the volume, because r is squared"
+  },
+  {
+    "title": "Melting and pouring",
+    "content": "Metal is melted and poured into a new form. The shape changes, but the **volume stays the same**. 🔥\n\n**Example:** a hemisphere with r = 4 cm becomes a cone with the same radius. How high is the cone?\n\n- 2/3 × π × 4³ = 1/3 × π × 4² × h\n- 2 × 4 = h, so h = **8 cm**\n\n**How many small ones?** Divide the volumes.\n\n**Example:** steel balls of 0.5 cm³ are dropped into a full glass and 50 cm³ of water run out.\n\n- 50 ÷ 0.5 = **100 balls**\n\n**Tip:** leave π in the equation. It often cancels out."
+  },
+  {
+    "title": "Practise",
+    "content": "Try first, then check. 🤔 (π = 22/7)\n\n1. **Two cones, base to base, r = 3.5 cm, heights 6 cm and 12 cm. Volume?** 1/3 × 38.5 × 18 = 231 cm³.\n2. **A cone is cut out of a cylinder with the same base and height. What is left?** 2/3 of the cylinder.\n3. **A cylinder (r = 7 cm, h = 10 cm) has a hemisphere on top. Volume?** 1540 + 718.67 = 2258.67 cm³.\n4. **You glue two cubes with the edge 5 cm together. Volume?** 2 × 125 = 250 cm³.\n\n**In the lab:** put four solids under water, unmask a tricky juice glass and design a silo for 150 m³ of wheat."
+  }
+]

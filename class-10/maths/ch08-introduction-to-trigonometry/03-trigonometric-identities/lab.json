@@ -1,0 +1,30 @@
+{
+  "slug": "trigonometric-identities-c10",
+  "title": "Trigonometric identities",
+  "description": "See sin²A + cos²A = 1 as water in square tanks, divide a triangle by cos A or sin A to find the other two identities and use a balance to tell an identity from an ordinary equation.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 8,
+    "chapter": "Introduction to Trigonometry",
+    "topicNo": 3,
+    "topic": "Trigonometric identities"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Identity Detective",
+    "description": "Can use and prove the three trigonometric identities and tell an identity from an ordinary equation.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pour two square tanks into a tank of 1 × 1",
+    "Divide all sides by cos A or sin A and find two new identities",
+    "Test equations at many angles with a balance",
+    "Solve five problems with the identities"
+  ]
+}

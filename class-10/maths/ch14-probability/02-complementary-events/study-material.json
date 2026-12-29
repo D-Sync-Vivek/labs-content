@@ -1,0 +1,26 @@
+[
+  {
+    "title": "E or not E 🌗",
+    "content": "Every event has a partner: **it does not happen**.\n\n- E: it rains tomorrow. Not E: it does not rain tomorrow\n- E: the bus is late. Not E: the bus is not late\n- E: the number is even. Not E: the number is not even\n\nThe event **not E** contains **all outcomes that are not in E**. It is called the **complement** of E. You can write it as E with a bar on top.\n\nE and not E are **complementary events**. One of them must happen, and they can never happen together."
+  },
+  {
+    "title": "Together they are 1",
+    "content": "A wheel has 12 equal parts. 5 are red.\n\n| Event | Outcomes | Probability |\n|---|---|---|\n| red | 5 | 5/12 |\n| not red | 7 | 7/12 |\n| together | 12 | 12/12 = **1** |\n\nThis works for every event:\n\n**P(E) + P(not E) = 1**\n\nSo **P(not E) = 1 − P(E)**.\n\n**Example:** the probability that a train is late is 0.15. The probability that it is not late is 1 − 0.15 = **0.85** 🚆"
+  },
+  {
+    "title": "Sure and impossible",
+    "content": "- **Impossible event:** no outcome fits. P(E) = **0**. Example: the month after April is June\n- **Sure (certain) event:** all outcomes fit. P(E) = **1**. Example: a week has a Sunday\n\nThey are partners! If E is sure, then not E is impossible, because 1 − 1 = 0.\n\n⚠️ **Impossible is not the same as unlikely.** An event with P = 0.001 is very unlikely, but it can happen."
+  },
+  {
+    "title": "The shortcut: at least one 🚀",
+    "content": "You guess 4 true or false questions. What is P(at least one right)?\n\n**The long way:** write all 2 × 2 × 2 × 2 = 16 results and count those with 1, 2, 3 or 4 right answers. There are 15.\n\n**The short way:** the complement of \"at least one right\" is \"**none** right\". This is only 1 result: all wrong.\n\nP(at least one right) = 1 − 1/16 = **15/16** ✅\n\n| Event | Complement |\n|---|---|\n| at least one | none |\n| all | at least one is not |\n| more than 5 | 5 or less |\n\nFirst look which event has fewer outcomes. Count that one."
+  },
+  {
+    "title": "Real partners and false partners",
+    "content": "Two events are complementary only if\n\n1. **nothing is in both**, and\n2. **nothing is left out**\n\nOne number from 1 to 10 is chosen:\n\n| A | B | Problem |\n|---|---|---|\n| more than 6 | 6 or less | none, complementary ✅ |\n| more than 6 | less than 6 | 6 is left out ❌ |\n| even | more than 3 | 4, 6, 8, 10 are in both ❌ |\n\n**Be careful:** \"even\" and \"5 or less\" have the probabilities 5/10 and 5/10. The sum is 1. But 2 and 4 are in both, and 7 and 9 are in none. So they are **not** complementary! 🕵️"
+  },
+  {
+    "title": "Practise",
+    "content": "**1. Birthdays 🎂** The probability that two students have **different** birthdays is 0.992. Same birthday: 1 − 0.992 = **0.008**.\n\n**2. Seeds 🌱** A seed grows with probability 0.9. It does not grow with probability **0.1**. Of 200 seeds, about 0.1 × 200 = 20 will not grow.\n\n**3. Backwards** P(not E) is 4 times as large as P(E). Both together are 5 equal parts, so P(E) = 1/5 and P(not E) = **4/5**.\n\n**Common mistakes** ⚠️\n\n- \"not taller than 150 cm\" is read as \"shorter than 150 cm\". Exactly 150 cm is forgotten\n- 100 − 0.3 is used instead of 1 − 0.3\n\n**In the lab:** paint a wheel, count quiz results in two ways and find the false partners."
+  }
+]

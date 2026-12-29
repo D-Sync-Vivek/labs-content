@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Triangle ABC has its right angle at B. AB = 24 cm, BC = 7 cm and AC = 25 cm. What is sin A?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7/24"
+        },
+        {
+          "label": "B",
+          "text": "7/25"
+        },
+        {
+          "label": "C",
+          "text": "24/25"
+        },
+        {
+          "label": "D",
+          "text": "25/7"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "BC is opposite A and AC is the hypotenuse: 7/25."
+    },
+    {
+      "type": "single_choice",
+      "question": "cos A = 5/13. What is tan A?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12/13"
+        },
+        {
+          "label": "B",
+          "text": "5/12"
+        },
+        {
+          "label": "C",
+          "text": "13/5"
+        },
+        {
+          "label": "D",
+          "text": "12/5"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "13² − 5² = 144, so the opposite side is 12. tan A = 12/5."
+    },
+    {
+      "type": "single_choice",
+      "question": "All sides of a right triangle are made 5 times as long. What happens to sin A?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It becomes 5 times as small"
+        },
+        {
+          "label": "B",
+          "text": "It stays the same"
+        },
+        {
+          "label": "C",
+          "text": "It becomes 5 times as large"
+        },
+        {
+          "label": "D",
+          "text": "It becomes 25 times as large"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The new triangle is similar to the old one, so the ratios are equal."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which values are possible for an acute angle A?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sin A = 0.98"
+        },
+        {
+          "label": "B",
+          "text": "sec A = 0.5"
+        },
+        {
+          "label": "C",
+          "text": "cos A = 1.5"
+        },
+        {
+          "label": "D",
+          "text": "tan A = 4"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "cos A is never more than 1 and sec A is never less than 1. tan A can have any positive value."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sec A = 1/sin A"
+        },
+        {
+          "label": "B",
+          "text": "cosec A = 1/sin A"
+        },
+        {
+          "label": "C",
+          "text": "cot A = 1/cos A"
+        },
+        {
+          "label": "D",
+          "text": "tan A = sin A / cos A"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "sec A = 1/cos A and cot A = 1/tan A."
+    },
+    {
+      "type": "true_false",
+      "question": "In a right triangle ABC with the right angle at B, sin A is equal to cos C.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "BC is opposite A and adjacent to C. Both ratios are BC/AC."
+    },
+    {
+      "type": "true_false",
+      "question": "sin A means sin multiplied by A.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "sin A is one number: the ratio opposite/hypotenuse for the angle A."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The longest side of a right triangle, opposite the right angle, is called the ______.",
+      "correct_answer": [
+        "hypotenuse"
+      ],
+      "marks": 1,
+      "explanation": "It is the same side from both acute angles."
+    },
+    {
+      "type": "short_answer",
+      "question": "tan A = 3/4 and the hypotenuse is 30 cm. How long is the side opposite A, in cm?",
+      "correct_answer": [
+        "18"
+      ],
+      "marks": 1,
+      "explanation": "The sides are in the ratio 3 : 4 : 5, so sin A = 3/5 and 3/5 of 30 cm is 18 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "sin A = 1/4. What is cosec A?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "cosec A is sin A turned over: 4/1 = 4."
+    }
+  ]
+}

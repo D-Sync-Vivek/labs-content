@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the discriminant of x² − 6x + 5 = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "56"
+        },
+        {
+          "label": "B",
+          "text": "−16"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "D = 36 − 20 = 16."
+    },
+    {
+      "type": "single_choice",
+      "question": "What are the roots of 2x² + 3x + 5 = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 and 5"
+        },
+        {
+          "label": "B",
+          "text": "two equal real roots"
+        },
+        {
+          "label": "C",
+          "text": "two distinct real roots"
+        },
+        {
+          "label": "D",
+          "text": "not real"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "D = 9 − 40 = −31, less than 0."
+    },
+    {
+      "type": "single_choice",
+      "question": "For which k has x² + 8x + k = 0 two equal real roots?",
+      "options": [
+        {
+          "label": "A",
+          "text": "16"
+        },
+        {
+          "label": "B",
+          "text": "8"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "64"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "D = 64 − 4k = 0, so k = 16."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is true if D = 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both roots are 0"
+        },
+        {
+          "label": "B",
+          "text": "One root is positive, one is negative"
+        },
+        {
+          "label": "C",
+          "text": "There are no roots"
+        },
+        {
+          "label": "D",
+          "text": "Both roots are −b / 2a"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "√0 = 0, so + and − give the same number."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which equations have two distinct real roots?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x² + 4x − 1 = 0"
+        },
+        {
+          "label": "B",
+          "text": "x² − 5x + 6 = 0"
+        },
+        {
+          "label": "C",
+          "text": "x² + x + 1 = 0"
+        },
+        {
+          "label": "D",
+          "text": "x² + 2x + 1 = 0"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "D = 20 and D = 1. The others have D = 0 and D = −3."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For which k has x² + kx + 4 = 0 two equal real roots?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "−4"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "D = k² − 16 = 0 gives k = 4 or k = −4."
+    },
+    {
+      "type": "true_false",
+      "question": "If a is positive and c is negative, a quadratic equation always has two distinct real roots.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "−4ac is positive, so D = b² − 4ac is greater than 0."
+    },
+    {
+      "type": "true_false",
+      "question": "A rope of 40 m can fence a rectangle of 120 m².",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "x² − 20x + 120 = 0 has D = 400 − 480 = −80. The largest area is 100 m²."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The number b² − 4ac is called the ______ of the quadratic equation.",
+      "correct_answer": [
+        "discriminant"
+      ],
+      "marks": 1,
+      "explanation": "It tells the nature of the roots."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the discriminant of 3x² + 2x + 1 = 0?",
+      "correct_answer": [
+        "-8"
+      ],
+      "marks": 1,
+      "explanation": "D = 4 − 12 = −8. There are no real roots."
+    }
+  ]
+}

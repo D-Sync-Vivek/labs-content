@@ -1,0 +1,30 @@
+{
+  "slug": "lengths-of-tangents-from-an-external-point-c10",
+  "title": "Lengths of tangents from an external point",
+  "description": "Find out by folding that the two tangents from one point are equally long, then use this to place a round pond in a field and a straight bar on two wheels.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 10,
+    "chapter": "Circles",
+    "topicNo": 4,
+    "topic": "Lengths of tangents from an external point are equal"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Tangent Twin",
+    "description": "Knows that the two tangents from one point are equally long and can use it.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fold a sheet so that one tangent falls on the other",
+    "Place the largest round pond in a field with three fences",
+    "Find the point where the tangents to two wheels form one line",
+    "Solve five missions with equal tangents"
+  ]
+}

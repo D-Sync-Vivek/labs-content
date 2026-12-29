@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One formula for all",
+    "content": "Factorisation is fast, but often no nice factors exist. This formula always works: 🔑\n\n**x = (−b ± √(b² − 4ac)) / 2a**\n\nIt gives the roots of **ax² + bx + c = 0** (a is not 0), if b² − 4ac is not negative.\n\nThe sign **±** means: calculate once with + and once with −. So you get two roots.\n\nThe Indian mathematician **Sridharacharya** gave a rule of this kind more than 1000 years ago. In India the formula is often called by his name. 🇮🇳"
+  },
+  {
+    "title": "Where does it come from?",
+    "content": "Take a square with the side x and a strip with the area 6x. Cut the strip into two halves and put them on two sides of the square. Only one corner is missing. Its side is 3, so its area is 9. 🟦🟩🟨\n\n**x² + 6x = 16**\n\n- add 9 on both sides: x² + 6x + 9 = 25\n- write it as a square: (x + 3)² = 25\n- take the root: x + 3 = 5 or x + 3 = −5\n- **x = 2 or x = −8**\n\nThis is called **completing the square**. The rule: add **(b/2)²**, half of b, squared.\n\nIf you do the same with the letters a, b and c, you get\n\n(x + b/2a)² = (b² − 4ac) / 4a²\n\nand from this the quadratic formula."
+  },
+  {
+    "title": "How to use the formula",
+    "content": "**Example:** 2x² = 5x − 2\n\n**1. Standard form:** 2x² − 5x + 2 = 0\n\n**2. Read the numbers:** a = 2, b = −5, c = 2\n\n**3. Under the root:** b² − 4ac = 25 − 16 = 9\n\n**4. Put it in:** x = (5 ± 3) / 4\n\n| Sign | Calculation | Root |\n|---|---|---|\n| + | (5 + 3) / 4 | **2** |\n| − | (5 − 3) / 4 | **0.5** |\n\n**5. Check** in the first equation: x = 2 gives 8 = 8 ✅ and x = 0.5 gives 0.5 = 0.5 ✅\n\nThe two roots lie equally far from the **middle −b / 2a** = 1.25. 🎯"
+  },
+  {
+    "title": "Roots that are not nice",
+    "content": "**Example:** x² − 2x − 1 = 0\n\n- b² − 4ac = 4 + 4 = 8\n- x = (2 ± √8) / 2\n- √8 = 2√2, so **x = 1 ± √2**\n\nAs decimals: about 2.41 and −0.41.\n\n1 ± √2 is the **exact** answer. The decimals are rounded. In an exam give the exact form, if the question does not ask for decimals. ✍️\n\n⚠️ Divide **both** parts by 2a: (4 ± 2√3) / 2 is 2 ± √3, not 4 ± √3."
+  },
+  {
+    "title": "A path round a garden",
+    "content": "A garden is 8 m by 5 m. A path of the width x goes round it. There are tiles for 30 m². How broad can the path be? 🌼\n\n- outside: (8 + 2x)(5 + 2x) = 4x² + 26x + 40\n- path = outside − garden: 4x² + 26x = 30\n- standard form: **4x² + 26x − 30 = 0**\n- b² − 4ac = 676 + 480 = 1156, and √1156 = 34\n- x = (−26 + 34) / 8 = **1 m**\n\nThe other root is (−26 − 34) / 8 = −7.5. A width cannot be negative, so it does not fit.\n\nWith tiles for 20 m² you get x = (−26 + √996) / 8, about 0.69 m. No factors would help you here!"
+  },
+  {
+    "title": "Common mistakes",
+    "content": "⚠️ **Not in standard form.** In 2x² − 9 = 3x the number b is −3 and c is −9.\n\n⚠️ **−b forgotten.** If b = −5, then −b = +5.\n\n⚠️ **b² is never negative.** (−5)² = 25.\n\n⚠️ **Minus and minus.** For a = 1, b = 3, c = −4: b² − 4ac = 9 **+** 16 = 25.\n\n⚠️ **Only the root divided.** The whole line −b ± √(b² − 4ac) is divided by 2a.\n\n**Practise:** x² + 3x = 4. Here a = 1, b = 3, c = −4. x = (−3 ± 5) / 2, so x = 1 or x = −4. ✅\n\n**In the lab:** cut a strip to complete a square, feed the formula machine and pave a garden path."
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is sin 60°?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/2"
+        },
+        {
+          "label": "B",
+          "text": "√3/2"
+        },
+        {
+          "label": "C",
+          "text": "1/√2"
+        },
+        {
+          "label": "D",
+          "text": "√3"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "In half an equilateral triangle the side opposite 60° is a√3 and the hypotenuse is 2a."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these is not defined?",
+      "options": [
+        {
+          "label": "A",
+          "text": "cosec 90°"
+        },
+        {
+          "label": "B",
+          "text": "cos 90°"
+        },
+        {
+          "label": "C",
+          "text": "cot 90°"
+        },
+        {
+          "label": "D",
+          "text": "sec 90°"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "sec 90° = 1/cos 90° = 1/0. You cannot divide by 0. cot 90° and cos 90° are 0, cosec 90° is 1."
+    },
+    {
+      "type": "single_choice",
+      "question": "Angle A grows from 0° to 90°. What happens to cos A?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It grows from 0 to 1"
+        },
+        {
+          "label": "B",
+          "text": "It falls from 1 to 0"
+        },
+        {
+          "label": "C",
+          "text": "It stays the same"
+        },
+        {
+          "label": "D",
+          "text": "It grows without end"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The shadow of the arm gets shorter: cos 0° = 1 and cos 90° = 0."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which values are equal to 1?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sin 90°"
+        },
+        {
+          "label": "B",
+          "text": "sin 45°"
+        },
+        {
+          "label": "C",
+          "text": "tan 45°"
+        },
+        {
+          "label": "D",
+          "text": "cos 90°"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "cos 90° = 0 and sin 45° = 1/√2, about 0.71."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sin 30° = cos 60°"
+        },
+        {
+          "label": "B",
+          "text": "tan 60° = √3"
+        },
+        {
+          "label": "C",
+          "text": "sin 0° = 1"
+        },
+        {
+          "label": "D",
+          "text": "sin 60° = 2 × sin 30°"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "sin 0° = 0. And 2 × sin 30° = 1, but sin 60° is about 0.87."
+    },
+    {
+      "type": "true_false",
+      "question": "sin (A + B) = sin A + sin B is true for all angles A and B.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "For A = B = 30° the left side is √3/2, but the right side is 1."
+    },
+    {
+      "type": "true_false",
+      "question": "tan 45° = 1 because both short sides of half a square are equal.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Opposite and adjacent side have the same length, so their ratio is 1."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The ratio tan 90° has no value. We say that it is not ______.",
+      "correct_answer": [
+        "defined"
+      ],
+      "marks": 1,
+      "explanation": "tan 90° would be 1 ÷ 0, and division by 0 is not possible."
+    },
+    {
+      "type": "short_answer",
+      "question": "Work out 4 sin² 30° + tan² 60°. Write a number.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "4 × 1/4 = 1 and tan² 60° = 3. Together 4."
+    },
+    {
+      "type": "short_answer",
+      "question": "θ is acute and 2 cos θ = 1. How many degrees is θ? Write only the number.",
+      "correct_answer": [
+        "60"
+      ],
+      "marks": 1,
+      "explanation": "cos θ = 1/2, and cos 60° = 1/2."
+    }
+  ]
+}

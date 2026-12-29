@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "PA and PB are the tangents from P to a circle. PA = 9 cm. How long is PB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9 cm"
+        },
+        {
+          "label": "B",
+          "text": "It depends on the radius"
+        },
+        {
+          "label": "C",
+          "text": "18 cm"
+        },
+        {
+          "label": "D",
+          "text": "4.5 cm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The two tangents from an external point are equally long."
+    },
+    {
+      "type": "single_choice",
+      "question": "A point P is 17 cm from the centre of a circle with radius 8 cm. How long is each tangent from P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9 cm"
+        },
+        {
+          "label": "B",
+          "text": "17 cm"
+        },
+        {
+          "label": "C",
+          "text": "25 cm"
+        },
+        {
+          "label": "D",
+          "text": "15 cm"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "√(289 − 64) = √225 = 15 cm."
+    },
+    {
+      "type": "single_choice",
+      "question": "PA and PB are tangents to a circle with centre O. The angle APB is 80°. How large is the angle AOB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "100°"
+        },
+        {
+          "label": "B",
+          "text": "40°"
+        },
+        {
+          "label": "C",
+          "text": "80°"
+        },
+        {
+          "label": "D",
+          "text": "160°"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The two angles add up to 180°."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which rule shows that the triangles OAP and OBP are congruent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AAA"
+        },
+        {
+          "label": "B",
+          "text": "ASA"
+        },
+        {
+          "label": "C",
+          "text": "SSA"
+        },
+        {
+          "label": "D",
+          "text": "RHS"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Right angle at A and B, the same hypotenuse OP and OA = OB."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "PA and PB are the tangents from P to a circle with centre O. Which statements are always true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Angle APO = angle BPO"
+        },
+        {
+          "label": "B",
+          "text": "PA = PB"
+        },
+        {
+          "label": "C",
+          "text": "Angle APB = angle AOB"
+        },
+        {
+          "label": "D",
+          "text": "PA = PO"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The two triangles are congruent. PO is the hypotenuse, so it is longer than PA."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A circle touches all four sides of ABCD. Which side lengths AB, BC, CD, DA are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5, 5, 5, 5 cm"
+        },
+        {
+          "label": "B",
+          "text": "9, 7, 6, 8 cm"
+        },
+        {
+          "label": "C",
+          "text": "9, 7, 6, 4 cm"
+        },
+        {
+          "label": "D",
+          "text": "10, 5, 10, 5 cm"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "AB + CD must be equal to BC + DA: 15 = 15 and 10 = 10 are right, 15 = 11 and 20 = 10 are not."
+    },
+    {
+      "type": "true_false",
+      "question": "If P moves further away from the circle, one tangent gets longer than the other.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Both get longer, but they stay equal: both are √(OP² − r²)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A parallelogram whose four sides all touch one circle is a ______.",
+      "correct_answer": [
+        "rhombus"
+      ],
+      "marks": 1,
+      "explanation": "AB + CD = BC + DA gives AB = BC, so all four sides are equal."
+    },
+    {
+      "type": "short_answer",
+      "question": "A circle touches the sides of a triangle with AB = 12 cm, BC = 16 cm and CA = 20 cm. How long are the tangents from A, in cm?",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "(12 + 20 − 16) ÷ 2 = 8 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "The tangents PA and PB are 7 cm long and the angle APB is 60°. How long is the chord AB, in cm?",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "PA = PB and the angle is 60°, so the triangle PAB is equilateral."
+    }
+  ]
+}

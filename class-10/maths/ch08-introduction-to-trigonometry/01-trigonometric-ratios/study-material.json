@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Names of the sides",
+    "content": "Trigonometry means **measuring triangles**. We start with a right triangle ABC with its right angle at B. 📐\n\nStand at one of the two other angles and look at the triangle:\n\n- **hypotenuse**: the side opposite the right angle, always the longest\n- **opposite side**: the side across from your angle\n- **adjacent side**: the short side that touches your angle\n\n**Take care:** if you move from angle A to angle C, opposite and adjacent change places. The hypotenuse stays the hypotenuse.\n\n| | from angle A | from angle C |\n|---|---|---|\n| BC | opposite | adjacent |\n| AB | adjacent | opposite |\n| AC | hypotenuse | hypotenuse |"
+  },
+  {
+    "title": "Six ratios",
+    "content": "Put one side over another and you have a ratio. There are six ways: 🧩\n\n- **sin A** = opposite / hypotenuse\n- **cos A** = adjacent / hypotenuse\n- **tan A** = opposite / adjacent\n- **cosec A** = hypotenuse / opposite = 1/sin A\n- **sec A** = hypotenuse / adjacent = 1/cos A\n- **cot A** = adjacent / opposite = 1/tan A\n\nThe last three are the first three turned over.\n\n**Example:** AB = 4 cm, BC = 3 cm, AC = 5 cm\n\n- sin A = 3/5, cos A = 4/5, tan A = 3/4\n- cosec A = 5/3, sec A = 5/4, cot A = 4/3\n\nsin A is **one** number. It does not mean \"sin times A\"."
+  },
+  {
+    "title": "Only the angle counts",
+    "content": "Draw a small and a large right triangle with the same angle A. All sides are different. But the ratios are the same! 🔍\n\nWhy? Both triangles have a right angle and the angle A. So they are **similar** (AA), and similar triangles have sides in the same ratio.\n\n| Triangle | opposite | hypotenuse | sin A |\n|---|---|---|---|\n| small | 3 cm | 5 cm | 0.6 |\n| twice as large | 6 cm | 10 cm | 0.6 |\n| ten times as large | 30 cm | 50 cm | 0.6 |\n\nIf you change the **angle**, the ratios change."
+  },
+  {
+    "title": "Never more than 1",
+    "content": "The hypotenuse is the longest side. So opposite/hypotenuse and adjacent/hypotenuse are always **smaller than 1**. 🚧\n\nFor an acute angle A:\n\n- sin A and cos A lie between 0 and 1\n- cosec A and sec A are larger than 1\n- tan A can have any positive value\n\ntan A is more than 1 when the opposite side is longer than the adjacent side, for example 15/8.\n\n**So sin A = 1.2 is impossible**, but tan A = 1.2 is fine.\n\nThere is also a link between them: **tan A = sin A / cos A**, because the hypotenuse cancels out."
+  },
+  {
+    "title": "One ratio gives all",
+    "content": "You know only one ratio? That is enough. 🗝️\n\n**Example:** tan A = 8/15. Find sin A and cos A.\n\n1. Draw a right triangle: opposite 8, adjacent 15.\n2. Pythagoras: 8² + 15² = 64 + 225 = 289 = 17². The hypotenuse is 17.\n3. Read: sin A = 8/17, cos A = 15/17.\n\n**Example:** sin A = 7/25\n\n- adjacent² = 25² − 7² = 576 = 24²\n- cos A = 24/25, tan A = 7/24\n\nThe real sides may be 8 and 15, or 16 and 30. The ratios are the same."
+  },
+  {
+    "title": "Practise",
+    "content": "Try first, then check. 🤔\n\n1. **PQ = 8, QR = 15, PR = 17, right angle at Q. tan R?** From R the opposite side is PQ: 8/15.\n2. **cos A = 5/13. sin A?** 13² − 5² = 144, so the opposite side is 12: sin A = 12/13.\n3. **tan A = 3/4 and AC = 20 cm. BC?** sin A = 3/5, so BC = 12 cm.\n4. **sin A = 1/2. cosec A?** Turned over: 2.\n5. **Can sec A be 0.8?** No, sec A is never less than 1.\n\n**In the lab:** collect all six ratios of an angle, change the size of a triangle and rebuild one from a single ratio."
+  }
+]

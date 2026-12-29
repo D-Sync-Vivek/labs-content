@@ -1,0 +1,30 @@
+{
+  "slug": "standard-form-of-a-quadratic-equation-c10",
+  "title": "Standard form of a quadratic equation",
+  "description": "Bring equations into the form ax² + bx + c = 0, find out which ones are really quadratic, write equations for vegetable beds and test which numbers are roots.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 4,
+    "chapter": "Quadratic Equations",
+    "topicNo": 1,
+    "topic": "Standard form of a quadratic equation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Form Finder",
+    "description": "Can bring an equation into standard form and tell if it is quadratic.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Add the same on both sides until the right side is 0",
+    "Predict which equations stay quadratic, then simplify them",
+    "Write equations for three vegetable beds and test roots",
+    "Solve five missions about quadratic equations"
+  ]
+}

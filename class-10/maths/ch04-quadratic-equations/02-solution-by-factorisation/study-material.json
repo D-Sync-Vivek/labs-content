@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The idea: a product that is 0",
+    "content": "Two numbers are multiplied and the result is 0. What do you know? **At least one of them is 0.** 💡\n\nSo the equation\n\n**(x + 2)(x − 3) = 0**\n\nis easy to solve:\n\n- x + 2 = 0 gives x = −2\n- x − 3 = 0 gives x = 3\n\nThe roots are **−2 and 3**.\n\nThis works **only for 0**. If a product is 6, the factors can be 1 and 6, 2 and 3, −2 and −3 and many more.\n\n**The plan:** bring the equation into standard form, write the left side as a product, and put each factor equal to 0."
+  },
+  {
+    "title": "Split the middle term",
+    "content": "**Example:** x² + 7x + 10 = 0\n\nLook for two numbers with\n\n- the **sum 7** (the number b)\n- the **product 10** (the number c)\n\n| Numbers | Sum | Product |\n|---|---|---|\n| 1 and 6 | 7 | 6 |\n| 2 and 5 | 7 | **10** ✅ |\n| 3 and 4 | 7 | 12 |\n\nNow split 7x into 2x + 5x and take out common factors:\n\nx² + 2x + 5x + 10 = x(x + 2) + 5(x + 2) = **(x + 2)(x + 5)**\n\nThe roots are −2 and −5. **The signs change!** From x + 2 = 0 follows x = −2. 🔄"
+  },
+  {
+    "title": "When a is not 1",
+    "content": "For ax² + bx + c the two numbers need\n\n- the sum **b**\n- the product **a × c**\n\n**Example:** 6x² − x − 2 = 0\n\n- a × c = 6 × (−2) = −12, and b = −1\n- 3 and −4: product −12, sum −1 ✅\n\n6x² + 3x − 4x − 2 = 3x(2x + 1) − 2(2x + 1) = **(3x − 2)(2x + 1)**\n\n- 3x − 2 = 0 gives x = 2/3\n- 2x + 1 = 0 gives x = −1/2\n\n**Help with the signs:** 🧭\n\n| Product | Sum | The two numbers |\n|---|---|---|\n| positive | positive | both positive |\n| positive | negative | both negative |\n| negative | any | one positive, one negative |"
+  },
+  {
+    "title": "No number term? No problem",
+    "content": "**Example:** x² = 5x\n\nBring everything to the left: x² − 5x = 0. Take out x:\n\n**x(x − 5) = 0**\n\nThe roots are **0 and 5**.\n\n⚠️ Do not divide x² = 5x by x. You would get only x = 5, and the root 0 would be lost. Division by x is not allowed when x can be 0.\n\n**Look for a common factor first:** 5t² − 15t − 20 = 0. Divide all terms by 5: t² − 3t − 4 = 0. This is much easier. ✂️"
+  },
+  {
+    "title": "A ball and a hall",
+    "content": "**The ball** 🏏 A ball is thrown up at 15 m/s from a tower 20 m high. Its height after t seconds is about 20 + 15t − 5t² metres. When does it land?\n\n- height 0: 5t² − 15t − 20 = 0\n- divide by 5: t² − 3t − 4 = 0\n- factors: (t − 4)(t + 1) = 0\n- roots: 4 and −1\n\nIt lands after **4 s**. The time −1 s lies before the throw, so it does not fit.\n\n**The hall** 🏛️ A hall is 1 m longer than twice its breadth. Its area is 300 m².\n\n- x(2x + 1) = 300, so 2x² + x − 300 = 0\n- numbers: 25 and −24 (product −600, sum 1)\n- (x − 12)(2x + 25) = 0\n- roots: 12 and −12.5\n\nThe breadth is **12 m** and the length is 25 m."
+  },
+  {
+    "title": "Check and common mistakes",
+    "content": "**Always check:** put the root into the first equation. For x = −5: 25 − 35 + 10 = 0 ✅\n\n⚠️ **Wrong sign.** (x + 5) belongs to the root −5, not 5.\n\n⚠️ **Right side not 0.** (x − 1)(x − 2) = 6 does **not** give x − 1 = 6. First multiply out: x² − 3x − 4 = 0. Then (x − 4)(x + 1) = 0.\n\n⚠️ **Not every equation has nice factors.** For x² + 7x + 8 no whole numbers fit. Then you use the quadratic formula. It is the topic of the next lab. 🔜\n\n**In the lab:** fill a tile rectangle, make a sheet vanish and tell the landing time of a ball."
+  }
+]

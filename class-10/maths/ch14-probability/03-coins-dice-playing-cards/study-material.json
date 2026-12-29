@@ -1,0 +1,26 @@
+[
+  {
+    "title": "First list, then count 📝",
+    "content": "All problems of this topic use one formula:\n\n**P(E) = number of outcomes that fit E / number of all outcomes**\n\nIt works only if all outcomes are **equally likely**. So the most important step is a **complete list**.\n\n| Experiment | Equally likely outcomes |\n|---|---|\n| 1 coin | 2 |\n| 2 coins | 2 × 2 = 4 |\n| 3 coins | 2 × 2 × 2 = 8 |\n| 1 die | 6 |\n| 2 dice | 6 × 6 = 36 |\n| 1 card from a full pack | 52 |"
+  },
+  {
+    "title": "Two and three coins 🪙",
+    "content": "Take a ₹1 coin and a ₹2 coin. The four outcomes are **HH, HT, TH, TT**.\n\nHT means: head on the ₹1 coin, tail on the ₹2 coin. TH is the other way round. These are **two different outcomes**!\n\n- P(two heads) = 1/4\n- P(exactly one head) = 2/4 = 1/2\n- P(at least one head) = 3/4\n\n**Three tosses:** HHH, HHT, HTH, THH, HTT, THT, TTH, TTT. P(all the same) = 2/8 = 1/4. P(not all the same) = 6/8 = 3/4.\n\n⚠️ Common mistake: \"two heads, two tails, one of each: so 1/3 for each\". These three are **not equally likely**."
+  },
+  {
+    "title": "Two dice, 36 outcomes 🎲",
+    "content": "Roll a red and a blue die. Write an outcome as (red, blue). There are **36**.\n\n| Sum | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Outcomes | 1 | 2 | 3 | 4 | 5 | 6 | 5 | 4 | 3 | 2 | 1 |\n\n**Sum 8:** (2, 6), (3, 5), (4, 4), (5, 3), (6, 2). P = **5/36**.\n\n- (2, 6) and (6, 2) are two outcomes\n- (4, 4) is only one outcome\n- Sum 13 is impossible: P = 0\n- Sum 12 or less is sure: P = 1"
+  },
+  {
+    "title": "A pack of 52 cards 🃏",
+    "content": "- 4 suits: spades ♠, hearts ♥, diamonds ♦, clubs ♣\n- 13 cards in each suit: A, 2 to 10, J, Q, K\n- 26 red cards (♥ ♦) and 26 black cards (♠ ♣)\n- 12 **face cards**: J, Q and K of each suit. An **ace is not a face card**\n\n| Event | Cards | P |\n|---|---|---|\n| a king | 4 | 4/52 = 1/13 |\n| a face card | 12 | 12/52 = 3/13 |\n| a red face card | 6 | 6/52 = 3/26 |\n| not an ace | 48 | 48/52 = 12/13 |\n| the jack of hearts | 1 | 1/52 |"
+  },
+  {
+    "title": "And, or, but not",
+    "content": "**And:** the card must fit both parts. Red **and** a king: 2 cards.\n\n**Or:** one part is enough. Red **or** a king: 26 red cards and 4 kings. But 2 kings are red. They are already counted!\n\n26 + 4 − 2 = **28** cards, so P = 28/52 = **7/13**.\n\n**But not:** take away. Red **but not** a king: 26 − 2 = 24 cards, P = 24/52 = 6/13.\n\n🕵️ With \"or\", always ask: which cards are in both parts?"
+  },
+  {
+    "title": "Cards are missing",
+    "content": "If cards are taken out, count **again**: all cards and the fitting cards.\n\n**Example 1:** The J, Q and K of clubs are taken out. 49 cards are left.\n- P(heart) = 13/49\n- P(king) = 3/49\n\n**Example 2:** Ten, J, Q, K and A of diamonds are shuffled. P(queen) = 1/5. The queen is drawn and put aside. Now 4 cards are left.\n- P(ace) = 1/4\n- P(queen) = 0\n\n**Common mistakes** ⚠️\n- the total is still taken as 52\n- HT and TH are counted as one outcome\n- the ace is counted as a face card\n\n**In the lab:** find a fair coin rule for three friends, count the 36 results of two dice and build card events for five given probabilities."
+  }
+]
