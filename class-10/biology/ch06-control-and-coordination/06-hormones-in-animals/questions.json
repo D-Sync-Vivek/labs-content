@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which gland makes insulin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The pituitary"
+        },
+        {
+          "label": "B",
+          "text": "The pancreas"
+        },
+        {
+          "label": "C",
+          "text": "The adrenal gland"
+        },
+        {
+          "label": "D",
+          "text": "The thyroid"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The pancreas sends insulin into the blood after a meal."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which hormone needs iodine?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Insulin"
+        },
+        {
+          "label": "B",
+          "text": "Thyroxine"
+        },
+        {
+          "label": "C",
+          "text": "Growth hormone"
+        },
+        {
+          "label": "D",
+          "text": "Adrenaline"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The thyroid uses iodine to make thyroxine. This is why salt is iodised."
+    },
+    {
+      "type": "single_choice",
+      "question": "A dog barks at you and your heart beats fast. Which hormone did this?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adrenaline"
+        },
+        {
+          "label": "B",
+          "text": "Thyroxine"
+        },
+        {
+          "label": "C",
+          "text": "Insulin"
+        },
+        {
+          "label": "D",
+          "text": "Oestrogen"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The adrenal glands send out adrenaline in a moment of danger."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does adrenaline do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The heart beats faster"
+        },
+        {
+          "label": "B",
+          "text": "More blood goes to the muscles"
+        },
+        {
+          "label": "C",
+          "text": "The stomach gets more blood"
+        },
+        {
+          "label": "D",
+          "text": "Breathing becomes slower"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The body gets ready to run or fight, so digestion gets less blood."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for endocrine glands?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They have no tube"
+        },
+        {
+          "label": "B",
+          "text": "They pour hormones into the blood"
+        },
+        {
+          "label": "C",
+          "text": "Their hormones reach only one organ"
+        },
+        {
+          "label": "D",
+          "text": "They send messages through nerve cells"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Hormones travel in the blood to the whole body, but only the right organ answers."
+    },
+    {
+      "type": "true_false",
+      "question": "Too little insulin causes diabetes.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Without insulin the sugar cannot get into the cells and stays in the blood."
+    },
+    {
+      "type": "true_false",
+      "question": "A hormone acts on every organ of the body.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only organs that can read the hormone answer it."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A swelling of the neck caused by too little thyroxine is called ______.",
+      "correct_answer": [
+        "goitre"
+      ],
+      "marks": 1,
+      "explanation": "Iodised salt helps to stop it."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which gland under the brain makes growth hormone?",
+      "correct_answer": [
+        "pituitary"
+      ],
+      "marks": 1,
+      "explanation": "People call it the master gland, because it also controls other glands."
+    },
+    {
+      "type": "short_answer",
+      "question": "In a healthy person the blood sugar stays between 70 mg/dL and which value in mg/dL, also after a meal?",
+      "correct_answer": [
+        "140"
+      ],
+      "marks": 1,
+      "explanation": "A healthy person stays between 70 and 140 mg/dL. For diabetes the target band is wider: 70 to 180 mg/dL."
+    }
+  ]
+}

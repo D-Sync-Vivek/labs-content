@@ -1,0 +1,30 @@
+{
+  "slug": "refraction-through-a-prism-c10",
+  "title": "Refraction of light through a prism",
+  "description": "Trace a ray with pins as in the textbook, change the angle and the material of a prism, find out when no light comes out, and plot the angle of deviation until you find its minimum.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "The Human Eye and the Colourful World",
+    "topicNo": 3,
+    "topic": "Refraction of light through a prism"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Prism Pilot",
+    "description": "Steers light through a prism and finds the smallest deviation.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Line up four pins and draw the emergent ray",
+    "Send a laser through different prisms",
+    "Plot deviation and find the smallest one",
+    "Solve five problems about prisms"
+  ]
+}

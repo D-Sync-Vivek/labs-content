@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Where is auxin made in a shoot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At the tip"
+        },
+        {
+          "label": "B",
+          "text": "In the stomata"
+        },
+        {
+          "label": "C",
+          "text": "In the oldest leaf"
+        },
+        {
+          "label": "D",
+          "text": "In the root hairs"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The tip of the shoot makes auxin. It moves down from there."
+    },
+    {
+      "type": "single_choice",
+      "question": "Light falls on a shoot from the right. Where is more auxin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only in the roots"
+        },
+        {
+          "label": "B",
+          "text": "On the left side"
+        },
+        {
+          "label": "C",
+          "text": "On the right side"
+        },
+        {
+          "label": "D",
+          "text": "Equal on both sides"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Auxin moves to the shaded side, here the left side."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which hormone promotes cell division?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Insulin"
+        },
+        {
+          "label": "B",
+          "text": "Abscisic acid"
+        },
+        {
+          "label": "C",
+          "text": "Cytokinin"
+        },
+        {
+          "label": "D",
+          "text": "Adrenaline"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Cytokinin is found in large amounts where cells divide fast. Insulin and adrenaline are animal hormones."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which hormones help a stem to grow longer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adrenaline"
+        },
+        {
+          "label": "B",
+          "text": "Auxin"
+        },
+        {
+          "label": "C",
+          "text": "Abscisic acid"
+        },
+        {
+          "label": "D",
+          "text": "Gibberellin"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Abscisic acid stops growth, and adrenaline is an animal hormone."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does abscisic acid do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It makes cells divide faster"
+        },
+        {
+          "label": "B",
+          "text": "It makes the stem longer"
+        },
+        {
+          "label": "C",
+          "text": "It stops growth"
+        },
+        {
+          "label": "D",
+          "text": "It closes the stomata"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It is the hormone that says stop. It helps the plant to save water."
+    },
+    {
+      "type": "true_false",
+      "question": "A shoot with a black cap on its tip bends towards light from the side.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The tip feels the light. Under the cap it is dark, so the shoot grows straight."
+    },
+    {
+      "type": "true_false",
+      "question": "Too much auxin can harm a cutting.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Hormones work in small amounts. A very high dose damages the plant."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A shoot bends because the cells on the shaded side grow ______ than the cells on the light side.",
+      "correct_answer": [
+        "longer"
+      ],
+      "marks": 1,
+      "explanation": "More auxin on the shaded side makes these cells longer."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which plant hormone causes the wilting of leaves?",
+      "correct_answer": [
+        "Abscisic acid"
+      ],
+      "marks": 1,
+      "explanation": "Its effects include the wilting of leaves."
+    },
+    {
+      "type": "short_answer",
+      "question": "In one day the shaded side of a shoot grows 4 mm and the light side 2 mm. How much longer is the shaded side?",
+      "correct_answer": [
+        "2 mm"
+      ],
+      "marks": 1,
+      "explanation": "4 mm − 2 mm = 2 mm. This difference bends the shoot."
+    }
+  ]
+}

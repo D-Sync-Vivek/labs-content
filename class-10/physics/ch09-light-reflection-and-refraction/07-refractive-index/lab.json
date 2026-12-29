@@ -1,0 +1,30 @@
+{
+  "slug": "refractive-index-c10",
+  "title": "Refractive index",
+  "description": "Let two light pulses race and find n = c/v, measure the refractive index of unknown blocks with an angle scale and see how light bends between two media.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 7,
+    "topic": "Refractive index"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Light Speed Judge",
+    "description": "Can compare the speed of light in different materials and use the refractive index.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Race light pulses and find n = c/v",
+    "Measure n of an unknown block and identify it",
+    "Compare two media and the way light bends",
+    "Solve five problems about the refractive index"
+  ]
+}

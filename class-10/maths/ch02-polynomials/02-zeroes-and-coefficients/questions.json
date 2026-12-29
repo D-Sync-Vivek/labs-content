@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the sum of the zeroes of 3x² − 12x + 9?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12"
+        },
+        {
+          "label": "B",
+          "text": "−4"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "−b/a = 12/3 = 4. The zeroes are 1 and 3."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which polynomial has zeroes with the sum 5 and the product −14?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x² − 5x − 14"
+        },
+        {
+          "label": "B",
+          "text": "x² − 14x + 5"
+        },
+        {
+          "label": "C",
+          "text": "x² + 5x − 14"
+        },
+        {
+          "label": "D",
+          "text": "x² − 5x + 14"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Use x² − (sum)x + product. The zeroes are 7 and −2."
+    },
+    {
+      "type": "single_choice",
+      "question": "One zero of x² + 3x − 10 is 2. What is the other zero?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "−12"
+        },
+        {
+          "label": "C",
+          "text": "−5"
+        },
+        {
+          "label": "D",
+          "text": "−3"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The sum is −3, so the other zero is −3 − 2 = −5."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which polynomials have one positive and one negative zero?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x² + 6x + 8"
+        },
+        {
+          "label": "B",
+          "text": "x² − 7x + 12"
+        },
+        {
+          "label": "C",
+          "text": "x² + x − 6"
+        },
+        {
+          "label": "D",
+          "text": "2x² − 3x − 5"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The product c/a must be negative."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The zeroes of a polynomial are −1 and 4. Which polynomials are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x² − 4x − 1"
+        },
+        {
+          "label": "B",
+          "text": "x² − 3x − 4"
+        },
+        {
+          "label": "C",
+          "text": "2x² − 6x − 8"
+        },
+        {
+          "label": "D",
+          "text": "x² + 3x − 4"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Sum 3 and product −4. Multiplying by 2 does not change the zeroes."
+    },
+    {
+      "type": "true_false",
+      "question": "If b = 0 and the polynomial has two zeroes, their sum is 0.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The sum is −b/a = 0. The zeroes are opposite numbers, such as 3 and −3."
+    },
+    {
+      "type": "true_false",
+      "question": "For 2x² + 7x + 3 the sum of the zeroes is 7/2.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The sum is −b/a = −7/2."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The product of the zeroes of 4x² − 9x + 2 is 2 divided by ______.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "The rule is c/a with a = 4 and c = 2. The zeroes are 2 and 1/4."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the product of the zeroes of 5x² + 2x − 15?",
+      "correct_answer": [
+        "-3"
+      ],
+      "marks": 1,
+      "explanation": "c/a = −15/5 = −3."
+    },
+    {
+      "type": "short_answer",
+      "question": "The zeroes of x² − 9x + c are 4 and 5. What is c?",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "c = αβ = 4 × 5 = 20."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A clever boy in class",
+    "content": "A teacher told the class: add all numbers from 1 to 100. Young **Gauss** was finished in a moment. 🧠\n\nHe wrote the list twice, once backwards:\n\n1 + 2 + 3 + … + 100\n100 + 99 + 98 + … + 1\n\nEach pair makes **101**. There are 100 pairs, so both lists together make 100 × 101 = 10100. One list is half of it: **5050**."
+  },
+  {
+    "title": "Two stairs, one rectangle",
+    "content": "Build an AP as a stair of blocks 🧱. Put an equal stair upside down on top. You get a **rectangle**:\n\n- wide: **n** columns\n- high: **a + l** blocks (first term + last term)\n\nYour stair is half of the rectangle:\n\n**S = n/2 × (a + l)**\n\n**Example:** 3 + 5 + 7 + 9 + 11 → 5/2 × (3 + 11) = 5 × 14 ÷ 2 = **35**"
+  },
+  {
+    "title": "When you do not know l",
+    "content": "The last term is l = a + (n − 1)d. Put it into the formula:\n\n**S = n/2 × [2a + (n − 1)d]**\n\n| You know | Use |\n|---|---|\n| a, l, n | n/2 × (a + l) |\n| a, d, n | n/2 × [2a + (n − 1)d] |\n\n**Example:** first 22 terms of 8, 3, −2, …\na = 8, d = −5\nS = 22/2 × [16 + 21 × (−5)] = 11 × (−89) = **−979**"
+  },
+  {
+    "title": "Useful sums to know",
+    "content": "**First n natural numbers:** 1 + 2 + … + n = n(n + 1)/2\n1 to 10: 10 × 11 ÷ 2 = 55\n\n**First n odd numbers:** 1 + 3 + 5 + … = n²\nThe first 20 odd numbers make 20² = 400.\n\n**From sum to term:** aₙ = Sₙ − Sₙ₋₁\nIf the sum of 5 terms is 35 and the sum of 4 terms is 24, then the 5th term is **11**. 🔎"
+  },
+  {
+    "title": "How many terms?",
+    "content": "**200 logs** are stacked 🪵: 20 in the bottom row, then 19, then 18, … How many rows?\n\na = 20, d = −1, S = 200\nn/2 × [40 − (n − 1)] = 200\nn(41 − n) = 400\nn² − 41n + 400 = 0\n(n − 16)(n − 25) = 0\n\nn = 16 or n = 25. But row 25 would have 20 − 24 = −4 logs! That makes no sense. So there are **16 rows**, and the top row has 20 − 15 = **5 logs**."
+  },
+  {
+    "title": "The potato race",
+    "content": "The first potato is 5 m from the bucket, the others lie 3 m apart. There are 10 potatoes 🥔. Each one is fetched alone.\n\nTrips (out **and** back): 10 m, 16 m, 22 m, …\na = 10, d = 6, n = 10\nS = 10/2 × [20 + 9 × 6] = 5 × 74 = **370 m**\n\n⚠️ Common mistakes: you forget the way back, or you forget to halve.\n\n**In the lab:** join two stairs to a rectangle, stack exactly 200 logs and plan a race of 300 m."
+  }
+]

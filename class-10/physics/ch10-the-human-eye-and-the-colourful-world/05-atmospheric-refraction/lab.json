@@ -1,0 +1,30 @@
+{
+  "slug": "atmospheric-refraction-c10",
+  "title": "Atmospheric refraction",
+  "description": "Compare a star with a planet at night, measure how many minutes the air adds to the day at the beach, and see a picture waver behind the hot air of a stove.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "The Human Eye and the Colourful World",
+    "topicNo": 5,
+    "topic": "Atmospheric refraction — twinkling of stars, early sunrise and delayed sunset"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Star Watcher",
+    "description": "Knows the tricks that air plays with light.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare the light of a star and a planet",
+    "Find the first and the last minute of sunlight",
+    "Watch a picture waver behind hot air",
+    "Solve five problems about light in the air"
+  ]
+}

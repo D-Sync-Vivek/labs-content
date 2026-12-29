@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "You look at an object below the horizontal line through your eye. What is the angle called?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Right angle"
+        },
+        {
+          "label": "B",
+          "text": "Angle of depression"
+        },
+        {
+          "label": "C",
+          "text": "Angle of elevation"
+        },
+        {
+          "label": "D",
+          "text": "Straight angle"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Below the horizontal line you lower your head: depression."
+    },
+    {
+      "type": "single_choice",
+      "question": "From a tower the depression of a boat is 40°. What is the elevation of the tower top seen from the boat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20°"
+        },
+        {
+          "label": "B",
+          "text": "140°"
+        },
+        {
+          "label": "C",
+          "text": "50°"
+        },
+        {
+          "label": "D",
+          "text": "40°"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Alternate angles between parallel horizontal lines are equal."
+    },
+    {
+      "type": "single_choice",
+      "question": "The shadow of a pole is exactly as long as the pole. What is the elevation of the Sun?",
+      "options": [
+        {
+          "label": "A",
+          "text": "45°"
+        },
+        {
+          "label": "B",
+          "text": "90°"
+        },
+        {
+          "label": "C",
+          "text": "60°"
+        },
+        {
+          "label": "D",
+          "text": "30°"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "tan 45° = 1, so height and shadow are equal."
+    },
+    {
+      "type": "single_choice",
+      "question": "A ship sails away from a lighthouse. What happens to its angle of depression?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It gets smaller"
+        },
+        {
+          "label": "B",
+          "text": "It becomes 90°"
+        },
+        {
+          "label": "C",
+          "text": "It stays the same"
+        },
+        {
+          "label": "D",
+          "text": "It gets larger"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "tan of the angle = height / distance, and the distance grows."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "From which line are the angles of elevation and depression measured, and where does this line start?",
+      "options": [
+        {
+          "label": "A",
+          "text": "From the horizontal line"
+        },
+        {
+          "label": "B",
+          "text": "From the wall of the tower"
+        },
+        {
+          "label": "C",
+          "text": "It starts at the foot of the tower"
+        },
+        {
+          "label": "D",
+          "text": "It starts at the eye of the observer"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both angles lie between the horizontal line through the eye and the line of sight."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The Sun rises higher in the morning. What is true for a pole on flat ground?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its shadow gets longer"
+        },
+        {
+          "label": "B",
+          "text": "The pole gets shorter"
+        },
+        {
+          "label": "C",
+          "text": "The elevation of the Sun grows"
+        },
+        {
+          "label": "D",
+          "text": "Its shadow gets shorter"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "tan (elevation) = height / shadow. A larger angle means a shorter shadow."
+    },
+    {
+      "type": "true_false",
+      "question": "The same drone can have an angle of elevation for one person and an angle of depression for another person.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It depends on whether the eye is lower or higher than the drone."
+    },
+    {
+      "type": "true_false",
+      "question": "The angle of depression is measured between the line of sight and the vertical wall.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is measured from the horizontal line."
+    },
+    {
+      "type": "fill_blank",
+      "question": "If you look up at a kite, the angle between the horizontal line and the line of sight is the angle of ______.",
+      "correct_answer": [
+        "elevation"
+      ],
+      "marks": 1,
+      "explanation": "The kite is above the horizontal line."
+    },
+    {
+      "type": "short_answer",
+      "question": "From a cliff 50 m above the sea, a boat has a depression of 45 degrees. How far is the boat from the foot of the cliff, in metres?",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "50 / tan 45° = 50 m."
+    }
+  ]
+}

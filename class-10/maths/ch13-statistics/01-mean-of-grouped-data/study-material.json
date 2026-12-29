@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One number for many",
+    "content": "A school has 20 marks, a village has 400 electricity bills. Nobody wants to read them all. 📚 The **mean** puts all of them into one number.\n\nLarge data come in **groups** (classes):\n\n| Marks | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 |\n|---|---|---|---|---|---|\n| Students f | 2 | 4 | 7 | 5 | 2 |\n\nThe number of students in a class is its **frequency f**. The single marks are lost. So we let the middle of the class speak for everybody in it.\n\n**Class mark x = (lower limit + upper limit) / 2.** For 20–30 it is (20 + 30) / 2 = **25**."
+  },
+  {
+    "title": "The direct method",
+    "content": "Multiply every class mark by its frequency, add, and divide by the number of students.\n\n| x | f | fx |\n|---|---|---|\n| 5 | 2 | 10 |\n| 15 | 4 | 60 |\n| 25 | 7 | 175 |\n| 35 | 5 | 175 |\n| 45 | 2 | 90 |\n| **Sum** | **20** | **510** |\n\n**Mean = Σfx / Σf** = 510 / 20 = **25.5 marks** ✅\n\nΣ (sigma) means \"add them all\"."
+  },
+  {
+    "title": "The mean is a balance point ⚖️",
+    "content": "Put one block for each student on a plank. The plank is level only when the wedge stands at the **mean**.\n\nWhy? A block far from the wedge turns the plank more than a near one. At the mean, both sides turn equally:\n\n**Σf(x − mean) = 0**\n\n**Surprise:** there may be almost nobody at the mean! In a class with many low and many high marks, the mean lies in the empty middle."
+  },
+  {
+    "title": "Guess first: the assumed mean",
+    "content": "Large numbers make long sums. So guess a mean **a** and work only with the distances **d = x − a**.\n\n**Mean = a + Σfd / Σf**\n\nElectricity used by 40 houses, with a = 110 units:\n\n| x | f | d | fd |\n|---|---|---|---|\n| 70 | 4 | −40 | −160 |\n| 90 | 9 | −20 | −180 |\n| 110 | 14 | 0 | 0 |\n| 130 | 8 | 20 | 160 |\n| 150 | 5 | 40 | 200 |\n\nΣfd = 20, so the mean = 110 + 20/40 = **110.5 units**.\n\nIs another guess wrong? No! 🎯 With a = 70 the correction is +40.5: again **110.5**."
+  },
+  {
+    "title": "Smaller still: step deviation",
+    "content": "When all classes have the same size **h**, divide the distances by h: **u = (x − a) / h**.\n\n**Mean = a + h × Σfu / Σf**\n\nDaily wages of 30 workers, a = ₹650, h = ₹100:\n\n| x | f | u | fu |\n|---|---|---|---|\n| 450 | 3 | −2 | −6 |\n| 550 | 8 | −1 | −8 |\n| 650 | 10 | 0 | 0 |\n| 750 | 6 | 1 | 6 |\n| 850 | 3 | 2 | 6 |\n\nΣfu = −2. Mean = 650 + 100 × (−2)/30 = 650 − 6.67 = **₹643.33** 💰\n\n⚠️ The most common mistake: forgetting to multiply by h at the end."
+  },
+  {
+    "title": "Which method should I use?",
+    "content": "All three give **the same mean**. Choose the one with the least work.\n\n- **Direct:** x and f are small numbers\n- **Assumed mean:** x is large\n- **Step deviation:** x is large and all classes have the same size\n\n**Tips:** take a from the middle of the x values. Check the signs of d. The mean must lie between the smallest and the largest class mark. If it does not, look for a mistake. 🔍\n\n**In the lab:** balance a histogram on a wedge, correct three different guesses and find the jump that makes the numbers small."
+  }
+]

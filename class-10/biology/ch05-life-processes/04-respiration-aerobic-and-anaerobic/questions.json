@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Where is glucose split into pyruvate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the lungs"
+        },
+        {
+          "label": "B",
+          "text": "In the mitochondria"
+        },
+        {
+          "label": "C",
+          "text": "In the cytoplasm"
+        },
+        {
+          "label": "D",
+          "text": "In the nucleus"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "This first step happens in the cytoplasm and needs no oxygen."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does yeast make from glucose without oxygen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen and water"
+        },
+        {
+          "label": "B",
+          "text": "Ethanol and carbon dioxide"
+        },
+        {
+          "label": "C",
+          "text": "Lactic acid"
+        },
+        {
+          "label": "D",
+          "text": "Carbon dioxide and water"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "This is fermentation."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which way gives the most energy from one glucose?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aerobic respiration"
+        },
+        {
+          "label": "B",
+          "text": "Making lactic acid"
+        },
+        {
+          "label": "C",
+          "text": "All give the same"
+        },
+        {
+          "label": "D",
+          "text": "Fermentation in yeast"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "With oxygen glucose is broken down completely."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is made in aerobic respiration?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lactic acid"
+        },
+        {
+          "label": "B",
+          "text": "Water"
+        },
+        {
+          "label": "C",
+          "text": "Ethanol"
+        },
+        {
+          "label": "D",
+          "text": "Carbon dioxide"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Glucose + oxygen → carbon dioxide + water + energy."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these happen without oxygen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Everything in the mitochondria"
+        },
+        {
+          "label": "B",
+          "text": "Pyruvate → CO₂ + water"
+        },
+        {
+          "label": "C",
+          "text": "Glucose → pyruvate"
+        },
+        {
+          "label": "D",
+          "text": "Pyruvate → lactic acid"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only the complete breakdown in the mitochondria needs oxygen."
+    },
+    {
+      "type": "true_false",
+      "question": "Boiled yeast with sugar solution soon turns lime water milky.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Boiling kills the yeast. Only living cells respire."
+    },
+    {
+      "type": "true_false",
+      "question": "During a sprint lactic acid can build up in the muscles.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The blood cannot bring enough oxygen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The gas that turns lime water milky is carbon ______.",
+      "correct_answer": [
+        "dioxide"
+      ],
+      "marks": 1,
+      "explanation": "CO₂ makes a white solid in lime water."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many carbon atoms does one molecule of pyruvate have?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Glucose has 6 C and is split into two equal parts."
+    },
+    {
+      "type": "short_answer",
+      "question": "In which part of the cell is pyruvate broken down with oxygen?",
+      "correct_answer": [
+        "mitochondria"
+      ],
+      "marks": 1,
+      "explanation": "There it becomes carbon dioxide and water."
+    }
+  ]
+}

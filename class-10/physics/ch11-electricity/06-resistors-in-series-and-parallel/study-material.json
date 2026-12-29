@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Two ways to join",
+    "content": "You have two resistors and one battery. There are two ways to connect them:\n\n- **In series:** one behind the other. There is only **one path**. 🚶\n- **In parallel:** side by side. Each has its **own path**. 🚶🚶\n\nThink of water: one long narrow pipe, or two pipes next to each other. Through which does more water flow?"
+  },
+  {
+    "title": "In series",
+    "content": "**The current is the same everywhere.** It is not used up! The ammeter shows the same value before, between and after the resistors.\n\n**The voltages add up:** V = V₁ + V₂\n\n**The resistances add up:** R = R₁ + R₂\n\nExample: 4 Ω and 8 Ω at 6 V\n\n1. R = 4 + 8 = 12 Ω\n2. I = 6 V ÷ 12 Ω = **0.5 A**\n3. V₁ = 0.5 × 4 = 2 V and V₂ = 0.5 × 8 = 4 V\n4. Check: 2 V + 4 V = 6 V ✅"
+  },
+  {
+    "title": "In parallel",
+    "content": "**The voltage is the same** at both resistors.\n\n**The currents add up:** I = I₁ + I₂\n\n**1/R = 1/R₁ + 1/R₂**\n\nExample: 6 Ω and 3 Ω at 6 V\n\n1. I₁ = 6 ÷ 6 = 1 A and I₂ = 6 ÷ 3 = 2 A\n2. I = 1 + 2 = **3 A**\n3. R = 6 V ÷ 3 A = **2 Ω**\n\n😮 The total is **smaller than the smallest** resistor! A second path always makes it easier for the current."
+  },
+  {
+    "title": "Compare",
+    "content": "| | Series | Parallel |\n|---|---|---|\n| Paths | one | several |\n| Current | the same | adds up |\n| Voltage | adds up | the same |\n| Total R | larger than the largest | smaller than the smallest |\n| One part fails | all stop | the others go on |\n| Used for | fuse, switch | lamps and sockets at home |\n\n**Shortcut:** n equal resistors R in parallel give R ÷ n. Three of 12 Ω give 4 Ω."
+  },
+  {
+    "title": "Mixed circuits",
+    "content": "Solve them step by step. 🧩\n\nExample: 7 Ω in series with a pair of 8 Ω and 8 Ω in parallel.\n\n1. The pair: 8 ÷ 2 = **4 Ω**\n2. Now it is a simple series circuit: 7 + 4 = **11 Ω**\n\nAlways start **inside**, with the group that you can join. Draw the simpler circuit after each step.\n\n⚠️ Do not forget the last step in parallel: 1/R = 1/2 means R = **2 Ω**, not 0.5 Ω."
+  },
+  {
+    "title": "Why your home is in parallel",
+    "content": "If all lamps in a house were in series: 🏠\n\n- one broken lamp makes the whole house dark\n- you cannot switch one lamp off alone\n- each lamp gets only a part of the 220 V, so it is weak\n\nIn **parallel** each device gets the full 220 V and has its own switch.\n\nSome old chains of festival lights are in series. When one tiny bulb fails, the whole chain is dark. 🎉\n\n**In the lab:** move an ammeter through both circuits, and predict which bulbs stay on when one fails."
+  }
+]

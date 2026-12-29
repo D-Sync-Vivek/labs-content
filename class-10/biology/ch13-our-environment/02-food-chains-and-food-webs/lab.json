@@ -1,0 +1,30 @@
+{
+  "slug": "food-chains-and-food-webs-c10",
+  "title": "Food chains and food webs",
+  "description": "Put living things in the right order until energy flows through the whole chain, remove one kind from a food web to see who gains and who loses, and find out how frogs and snakes protect a rice field.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 13,
+    "chapter": "Our Environment",
+    "topicNo": 2,
+    "topic": "Food chains and food webs"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Food Web Ranger",
+    "description": "Can follow energy through food chains and food webs.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Put a food chain in order and send energy through it",
+    "Remove one kind from a food web and see who gains and who loses",
+    "Protect a rice field with frogs and snakes",
+    "Solve five problems about food chains"
+  ]
+}

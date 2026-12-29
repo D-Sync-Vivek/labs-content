@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In Fleming’s left-hand rule, what does the forefinger show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The current"
+        },
+        {
+          "label": "B",
+          "text": "The force"
+        },
+        {
+          "label": "C",
+          "text": "The speed of the electrons"
+        },
+        {
+          "label": "D",
+          "text": "The magnetic field"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Forefinger: field. Middle finger: current. Thumb: force."
+    },
+    {
+      "type": "single_choice",
+      "question": "The magnetic field points up. The current in a wire flows towards you. Where is the wire pushed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To the left"
+        },
+        {
+          "label": "B",
+          "text": "Up"
+        },
+        {
+          "label": "C",
+          "text": "To the right"
+        },
+        {
+          "label": "D",
+          "text": "Down"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Left hand: forefinger up, middle finger towards you. The thumb points to the left."
+    },
+    {
+      "type": "single_choice",
+      "question": "An electron moves to the right in a magnetic field that points up. Which way is it pushed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is not pushed"
+        },
+        {
+          "label": "B",
+          "text": "Towards you"
+        },
+        {
+          "label": "C",
+          "text": "Up"
+        },
+        {
+          "label": "D",
+          "text": "Away from you"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The electron is negative, so the current points to the left. The left hand gives a force away from you."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the force on a current-carrying wire in a magnetic field larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reversing the current"
+        },
+        {
+          "label": "B",
+          "text": "A larger current"
+        },
+        {
+          "label": "C",
+          "text": "Turning the wire until it is parallel to the field"
+        },
+        {
+          "label": "D",
+          "text": "A stronger magnet"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Current and field make the force larger. Reversing the current only changes the direction."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A wire is pushed to the right. Which changes push it to the left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reversing the current and the field"
+        },
+        {
+          "label": "B",
+          "text": "Reversing only the current"
+        },
+        {
+          "label": "C",
+          "text": "Making the current larger"
+        },
+        {
+          "label": "D",
+          "text": "Reversing only the field"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "One change reverses the force. Two changes cancel each other."
+    },
+    {
+      "type": "true_false",
+      "question": "A wire with a current that runs parallel to the magnetic field feels no force.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The force is largest at right angles and zero along the field."
+    },
+    {
+      "type": "true_false",
+      "question": "The force on a straight wire with a current points in the direction of the magnetic field.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The force is at right angles to the field and to the current."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In Fleming’s left-hand rule the ______ shows the direction of the force on the conductor.",
+      "correct_answer": [
+        "thumb"
+      ],
+      "marks": 1,
+      "explanation": "The thumb shows the force, that is the motion of the wire."
+    },
+    {
+      "type": "short_answer",
+      "question": "A wire feels a force of 6 mN with a current of 3 A. How large is the force, in mN, with 5 A in the same place?",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "6 ÷ 3 = 2 mN for each ampere, and 5 × 2 = 10 mN."
+    },
+    {
+      "type": "short_answer",
+      "question": "A wire has 3 cm of its length in a magnetic field and feels 9 mN. How large is the force, in mN, if 5 cm are in the same field with the same current?",
+      "correct_answer": [
+        "15"
+      ],
+      "marks": 1,
+      "explanation": "9 ÷ 3 = 3 mN for each centimetre, and 5 × 3 = 15 mN."
+    }
+  ]
+}

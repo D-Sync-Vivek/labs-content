@@ -1,0 +1,30 @@
+{
+  "slug": "respiration-aerobic-and-anaerobic-c10",
+  "title": "Respiration: with and without oxygen",
+  "description": "Catch the gas of yeast in lime water, follow glucose through a cell with and without oxygen, and find out how fast a runner can go before lactic acid builds up.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Life Processes",
+    "topicNo": 4,
+    "topic": "Respiration — aerobic and anaerobic"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Energy Detective",
+    "description": "Knows how cells get energy from glucose with and without oxygen.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Test the gas of yeast with lime water",
+    "Make energy from glucose with and without oxygen",
+    "Measure lactic acid during a run and a rest",
+    "Solve five problems about respiration"
+  ]
+}

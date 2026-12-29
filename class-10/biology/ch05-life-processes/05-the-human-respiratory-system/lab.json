@@ -1,0 +1,30 @@
+{
+  "slug": "the-human-respiratory-system-c10",
+  "title": "The human respiratory system",
+  "description": "Move the rubber sheet of a bell-jar chest, find out why the lungs have millions of alveoli, and compare room air with breath in lime water.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Life Processes",
+    "topicNo": 5,
+    "topic": "Human respiratory system"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Breathing Expert",
+    "description": "Knows how air gets into the lungs and how oxygen gets into the blood.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Make a bell-jar model breathe",
+    "Bring enough oxygen into the blood",
+    "Compare room air and breath with lime water",
+    "Solve five problems about breathing"
+  ]
+}

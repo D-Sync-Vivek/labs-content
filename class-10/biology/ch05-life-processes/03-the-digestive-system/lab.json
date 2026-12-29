@@ -1,0 +1,30 @@
+{
+  "slug": "the-digestive-system-c10",
+  "title": "The human digestive system",
+  "description": "Choose the right juice at the right place for starch, protein and fat, test with iodine what saliva does to starch, and compare a smooth intestine with one that has folds and villi.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Life Processes",
+    "topicNo": 3,
+    "topic": "Nutrition in human beings — the digestive system"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Digestion Doctor",
+    "description": "Knows which juice digests which food, and why villi are so important.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Choose the place and the juice for starch, protein and fat",
+    "Test the action of saliva on starch with iodine",
+    "Build an inner wall that absorbs the food",
+    "Solve five problems about digestion"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "resistors-in-series-and-parallel-c10",
+  "title": "Resistors in series and in parallel",
+  "description": "Measure current and voltage in a series circuit, find how the current divides in a parallel circuit, and predict which bulbs stay on when one bulb fails in three circuits.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Electricity",
+    "topicNo": 6,
+    "topic": "Resistors in series and in parallel"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Branch Boss",
+    "description": "Can join resistors in series and in parallel and find the total.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure the current at three places of a series circuit",
+    "Find how the current divides in two branches",
+    "Predict what happens when one of three bulbs fails",
+    "Solve five problems about combined resistors"
+  ]
+}

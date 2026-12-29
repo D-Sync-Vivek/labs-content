@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A shield in the sky",
+    "content": "High above us, mostly 15 to 35 km up, the air holds a little **ozone**. Its molecule has three oxygen atoms: **O₃**. 🛡️\n\nIt stops most of the harmful **UV light** of the Sun. Too much UV can cause skin cancer, harms the eyes and damages crops.\n\n⚠️ Near the ground ozone is a **poison**. It harms our lungs. The same gas is good in one place and bad in another."
+  },
+  {
+    "title": "How ozone is made",
+    "content": "Strong UV light does the work in two steps:\n\n1. O₂ → O + O (UV splits an oxygen molecule)\n2. O + O₂ → O₃ (each free atom joins another O₂)\n\nBoth free atoms make ozone. So **3 O₂ → 2 O₃**.\n\n**Count the atoms:** 3 × 2 = 6 and 2 × 3 = 6 ✅"
+  },
+  {
+    "title": "How we broke it",
+    "content": "**CFCs** (chlorofluorocarbons) were used in fridges, air conditioners, spray cans and fire extinguishers. They do not burn and do not react. That looked perfect!\n\nBut high in the air UV light sets **chlorine** free:\n\nCl + O₃ → ClO + O₂\nClO + O → Cl + O₂\n\nAt the end the chlorine atom is **free again**. One atom can break up to 100 000 ozone molecules. 😮"
+  },
+  {
+    "title": "How do we measure it?",
+    "content": "Imagine all the ozone above you as pure gas on the ground. It would be only about **3 mm** thick! We measure it in **Dobson units (DU)**: 1 mm = 100 DU.\n\n| Place | Ozone |\n|---|---|\n| Normal | about 300 DU |\n| Ozone hole | below 220 DU |\n| Lowest value over Antarctica (1994) | 73 DU |\n\nThe hole is not empty. The ozone there is only very thin."
+  },
+  {
+    "title": "How the world acted",
+    "content": "Around 1980 the ozone over Antarctica began to drop sharply. In **1987** the United Nations Environment Programme (**UNEP**) brought the countries together. They agreed to freeze the making of CFCs at the level of 1986. 🌍\n\nLater rules stopped CFCs almost completely. New fridges use other gases without chlorine.\n\nIt works! Experts expect that the ozone over Antarctica will be as it was in 1980 again in about **2066**."
+  },
+  {
+    "title": "Practise",
+    "content": "**Problem 1:** The ozone above a city has 280 DU. How thick is it as pure gas?\n280 ÷ 100 = **2.8 mm** ✅\n\n**Problem 2:** 12 O₂ molecules turn into ozone. How many O₃ molecules?\n12 × 2 = 24 atoms, 24 ÷ 3 = **8 molecules** ✅\n\n**What can you do?** Give old fridges and air conditioners to a proper recycling centre, so that the gas is collected and does not escape.\n\n**In the lab:** make ozone, see how thin ozone changes the UV light in Delhi and choose a rule to close the ozone hole."
+  }
+]

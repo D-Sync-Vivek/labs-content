@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Count, do not guess 🎲",
+    "content": "Will it be a six? Nobody knows. But we can say **how likely** it is, without rolling once.\n\n**P(E) = number of outcomes favourable to E / number of all possible outcomes**\n\n- An **outcome** is one possible result, for example \"the die shows 4\"\n- An **event E** is what you are interested in, for example \"an even number\"\n- **Favourable** means: this outcome fits the event. It does not mean \"good\"!\n\n**Example:** one die, E = \"a number greater than 4\". Favourable: 5 and 6. So P(E) = 2/6 = **1/3**.\n\nThis is the **theoretical** or **classical** probability. The mathematician Pierre Simon Laplace wrote about it in 1795."
+  },
+  {
+    "title": "Equally likely outcomes",
+    "content": "The formula has one condition: all outcomes must be **equally likely**.\n\n| Situation | Equally likely? |\n|---|---|\n| a fair coin: head or tail | yes ✅ |\n| a fair die: 1 to 6 | yes ✅ |\n| a marble from a bag, without looking | yes, each marble ✅ |\n| a loaded die | no ❌ |\n| \"I win or I do not win the race\" | no ❌ |\n\n⚠️ **Two outcomes do not always mean 1/2!** A bag has 1 red and 9 blue marbles. The colours are red or blue, but P(red) is **1/10**. Count marbles, not colours."
+  },
+  {
+    "title": "Theory and experiment",
+    "content": "Toss a coin 10 times. You may get 7 heads. Is the theory wrong? No!\n\n- **Theoretical probability:** you think and count. P(head) = 1/2\n- **Experimental probability:** you do it. Heads / tosses, for example 7/10\n\n| Tosses | A typical share of heads |\n|---|---|\n| 10 | from 30 % to 70 % |\n| 100 | from 40 % to 60 % |\n| 10,000 | from 49 % to 51 % |\n\nWith **many** trials the experimental value comes near the theoretical one. 📉\n\n**The coin has no memory.** After five heads in a row, P(head) is still 1/2."
+  },
+  {
+    "title": "From 0 to 1",
+    "content": "There are never fewer than 0 favourable outcomes, and never more than all of them. So:\n\n**0 ≤ P(E) ≤ 1**\n\n- P = 0: the event cannot happen\n- P = 1: the event always happens\n- P = 1/2: it happens in about half of many trials\n\nYou can write the same probability in three ways: 1/4 = 0.25 = 25 %.\n\nIf your result is 1.4 or −0.2, there is a mistake. 🔍 Often the two numbers of the fraction are the wrong way round."
+  },
+  {
+    "title": "Worked examples",
+    "content": "**1. Marbles.** A bag has 3 red, 5 blue and 4 white marbles. Find P(blue).\n\nAll outcomes: 3 + 5 + 4 = 12. Favourable: 5. P(blue) = **5/12**.\n\n**2. Letters.** One letter of the word INDIA is chosen at random. Find P(I).\n\nThere are 5 letters and I stands twice. P(I) = **2/5**.\n\n**3. Bad pens.** 12 bad pens are mixed with 132 good ones. You take one pen. Find P(good).\n\nAll: 144. Favourable: 132. P(good) = 132/144 = **11/12**. 🖊️\n\n**At random** means: every one has the same chance."
+  },
+  {
+    "title": "Think backwards",
+    "content": "Sometimes you know the probability and look for the number.\n\n**Example:** a bag has 5 red marbles and some blue ones. P(red) = 1/4. How many blue marbles are there?\n\n5 is one quarter of all marbles. All marbles: 5 × 4 = 20. Blue: 20 − 5 = **15** 🔵\n\n**Common mistakes** ⚠️\n\n- red / blue is used instead of red / **all**\n- equal things are counted only once\n- the outcomes are not equally likely\n\n**In the lab:** toss a coin hundreds of times, find the loaded dice and fill a bag so that red has the probability 1/4."
+  }
+]

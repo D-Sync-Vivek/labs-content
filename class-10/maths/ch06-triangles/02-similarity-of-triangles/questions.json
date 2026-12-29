@@ -1,0 +1,167 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Angle A = angle R, angle B = angle P and angle C = angle Q. Which statement is written correctly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ABC ~ PQR"
+        },
+        {
+          "label": "B",
+          "text": "ABC ~ QRP"
+        },
+        {
+          "label": "C",
+          "text": "ABC ~ RPQ"
+        },
+        {
+          "label": "D",
+          "text": "ABC ~ RQP"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The partner of A comes first, then the partner of B, then the partner of C."
+    },
+    {
+      "type": "single_choice",
+      "question": "ABC ~ DEF with AB = 5 cm, DE = 15 cm and BC = 7 cm. How long is EF?",
+      "options": [
+        {
+          "label": "A",
+          "text": "17 cm"
+        },
+        {
+          "label": "B",
+          "text": "21 cm"
+        },
+        {
+          "label": "C",
+          "text": "35 cm"
+        },
+        {
+          "label": "D",
+          "text": "10 cm"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The ratio is 15 ÷ 5 = 3 and 7 × 3 = 21."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why are the shadow triangles of a stick and a tower similar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The stick and the tower are equally high"
+        },
+        {
+          "label": "B",
+          "text": "The tower is made of stone"
+        },
+        {
+          "label": "C",
+          "text": "Both shadows have the same length"
+        },
+        {
+          "label": "D",
+          "text": "The Sun shines at the same angle on both"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both triangles have a right angle and the same angle of the Sun."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "ABC ~ PQR. Which statements are always true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Angle A = angle R"
+        },
+        {
+          "label": "B",
+          "text": "AB = PQ"
+        },
+        {
+          "label": "C",
+          "text": "Angle B = angle Q"
+        },
+        {
+          "label": "D",
+          "text": "AB ÷ PQ = BC ÷ QR"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Partners are A–P, B–Q and C–R. The sides may have different lengths."
+    },
+    {
+      "type": "true_false",
+      "question": "If two angles of one triangle are equal to two angles of another triangle, the third angles are equal too.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The three angles always add up to 180°."
+    },
+    {
+      "type": "true_false",
+      "question": "If you flip a triangle over, it is no longer similar to the first one.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Flipping changes the position, not the angles or the sides."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In similar triangles, matching sides are in the same ______.",
+      "correct_answer": [
+        "ratio"
+      ],
+      "marks": 1,
+      "explanation": "Matching angles are equal."
+    },
+    {
+      "type": "short_answer",
+      "question": "A 2 m pole has a 3 m shadow. At the same time a temple has a 45 m shadow. How high is the temple, in metres?",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "45 ÷ 3 = 15 and 15 × 2 = 30."
+    },
+    {
+      "type": "short_answer",
+      "question": "Two angles of a triangle are 35 and 85 degrees. How many degrees has the third angle of a similar triangle?",
+      "correct_answer": [
+        "60"
+      ],
+      "marks": 1,
+      "explanation": "180 − 35 − 85 = 60. Similar triangles have the same angles."
+    },
+    {
+      "type": "short_answer",
+      "question": "A lamp is 4.5 m high. A boy of 1.5 m stands 5 m from the post. How long is his shadow, in metres?",
+      "correct_answer": [
+        "2.5"
+      ],
+      "marks": 1,
+      "explanation": "4.5 ÷ 1.5 = 3, so 5 + s = 3s and s = 2.5."
+    }
+  ]
+}

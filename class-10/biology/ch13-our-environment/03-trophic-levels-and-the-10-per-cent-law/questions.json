@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "About how much of the sunlight on their leaves do green plants turn into food energy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 %"
+        },
+        {
+          "label": "B",
+          "text": "50 %"
+        },
+        {
+          "label": "C",
+          "text": "90 %"
+        },
+        {
+          "label": "D",
+          "text": "10 %"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Green plants catch only about 1 % of the energy of sunlight."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which living thing is on the first trophic level?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Grass"
+        },
+        {
+          "label": "B",
+          "text": "Tiger"
+        },
+        {
+          "label": "C",
+          "text": "Frog"
+        },
+        {
+          "label": "D",
+          "text": "Deer"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Producers are always on the first level."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where does most of the energy go that an animal takes in?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It goes back to the Sun"
+        },
+        {
+          "label": "B",
+          "text": "It goes back to the plants"
+        },
+        {
+          "label": "C",
+          "text": "It is used for living and lost as heat"
+        },
+        {
+          "label": "D",
+          "text": "It goes to the next level"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Only about 10 % is stored and can go to the next level."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why do most food chains have only 3 to 5 levels?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Too little energy is left at the top"
+        },
+        {
+          "label": "B",
+          "text": "Top animals eat only plants"
+        },
+        {
+          "label": "C",
+          "text": "Plants are too small"
+        },
+        {
+          "label": "D",
+          "text": "Energy gets less at each level"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "After a few steps there is not enough energy for one more level."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are primary consumers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wheat"
+        },
+        {
+          "label": "B",
+          "text": "Snake"
+        },
+        {
+          "label": "C",
+          "text": "Grasshopper"
+        },
+        {
+          "label": "D",
+          "text": "Goat"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They eat plants, so they are on the second level."
+    },
+    {
+      "type": "true_false",
+      "question": "A field feeds more people if they eat the grain themselves than if goats eat it first.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Each extra level costs about 90 % of the energy."
+    },
+    {
+      "type": "true_false",
+      "question": "In a pyramid of energy the top level has the most energy.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The first level, the producers, has the most."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Each step of a food chain is called a ______ level.",
+      "correct_answer": [
+        "trophic"
+      ],
+      "marks": 1,
+      "explanation": "Producers are level 1, plant eaters are level 2."
+    },
+    {
+      "type": "short_answer",
+      "question": "Plants have 20 000 J. How many J get to the second level (primary consumers)?",
+      "correct_answer": [
+        "2000"
+      ],
+      "marks": 1,
+      "explanation": "10 % of 20 000 J is 2 000 J."
+    },
+    {
+      "type": "short_answer",
+      "question": "Grass → grasshopper → frog → snake. The grass has 6 000 J. How many J get to the snake?",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "Three steps: 6 000 → 600 → 60 → 6 J."
+    }
+  ]
+}

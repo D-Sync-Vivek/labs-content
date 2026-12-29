@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Air bends light too",
+    "content": "Glass and water bend light. Air does it as well, but only a little. 🌬️\n\n- **Cool, dense air** has a slightly larger refractive index.\n- **Hot or thin air** has a slightly smaller one.\n\n| Medium | Refractive index |\n|---|---|\n| Empty space | 1 |\n| Air at 400 °C | about 1.0001 |\n| Air at 15 °C | about 1.0003 |\n| Water | 1.33 |\n\nThe air around the Earth is dense near the ground and gets thinner higher up. So light from space passes from rarer into denser air, layer by layer. It bends a little more in each layer.\n\nThis bending in the air is called **atmospheric refraction**."
+  },
+  {
+    "title": "Why stars twinkle",
+    "content": "A star is very far away. For us it is **one single point** of light. ⭐\n\nOn its way down the light passes moving pockets of warm and cool air. They bend it a little, in a new way every moment. So:\n\n1. The star seems to move a little.\n2. Sometimes more light enters the eye, sometimes less.\n\nThe star gets brighter and dimmer again and again. We say: **it twinkles**.\n\nA star near the horizon twinkles more, because its light passes through much more air. Astronauts above the air see no twinkling at all. 🧑‍🚀"
+  },
+  {
+    "title": "Why planets do not twinkle",
+    "content": "Planets are much nearer to us than stars. A planet is not one point but a tiny **disc**: a collection of **many points** of light. 🪐\n\nEach point twinkles for itself. But when one gets dimmer, another one gets brighter. Together the changes **cancel**.\n\n| | Star | Planet |\n|---|---|---|\n| Distance | very large | much smaller |\n| Looks like | one point | many points |\n| Light | twinkles | steady |\n\n**Try it tonight:** look for a bright light that does not twinkle. It is probably Venus or Jupiter!"
+  },
+  {
+    "title": "Early sunrise, late sunset",
+    "content": "Look at the Sun at the horizon. Its light enters the air at a slant and bends **down** to you. Your eye thinks that light comes straight. So the Sun seems to be **higher** than it is. 🌅\n\nAt the horizon the lift is about **half a degree**. This is about as much as the width of the Sun!\n\n- **Sunrise:** you see the Sun about **2 minutes before** it really crosses the horizon.\n- **Sunset:** you still see it about **2 minutes after** it has really set.\n\n**Example:** near the equator the Sun climbs 1° in 4 minutes. For half a degree it needs 4 × 0.5 = **2 minutes**.\n\nSo the day is about 2 + 2 = **4 minutes** longer than it would be without air.\n⚠️ Never look straight at the Sun. It can harm your eyes for ever."
+  },
+  {
+    "title": "A flat Sun and a high star",
+    "content": "Air plays two more tricks. 🎭\n\n**The flat Sun.** Near the horizon the lower edge of the Sun is lifted more than the upper edge. So the Sun looks a little flattened, like an egg on its side.\n\n**The star that is too high.** A star near the horizon also seems to stand a little higher than it really does. Straight above your head there is no lift, because the light comes in along the normal.\n\n**Practise:** the top edge of the true Sun is 0.4° below the horizon. The air lifts it by 0.55°. Can you see it?\n\n0.55° − 0.4° = 0.15° above the horizon. **Yes**, a thin edge! ✅"
+  },
+  {
+    "title": "Hot air over a stove",
+    "content": "Look at the air above a hot stove, a hot road or a bus engine. Things behind it seem to **waver**. 🔥\n\nHot air rises and mixes with cool air. Hot air has a smaller refractive index. So the light on its way to your eye is bent, and the bending changes every moment.\n\nIt is the same effect as with the stars, only on a small scale.\n\n- More heat → more wavering\n- Object further behind the hot air → more wavering\n\n⚠️ Look from a distance. Keep your face and paper away from the flame.\n\n**In the lab:** compare a star with a planet, find the first minute of sunlight at Kanyakumari, and watch a calendar waver behind a stove."
+  }
+]

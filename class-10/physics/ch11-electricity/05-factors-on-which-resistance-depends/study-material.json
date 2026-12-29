@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why does a wire resist?",
+    "content": "Electrons move through a metal, but they bump into its atoms all the time. This makes it harder to push the current. We call it **resistance R**, measured in **ohm (Ω)**. 🚧\n\nThink of students in a school corridor:\n\n- a **long** corridor takes more effort\n- a **wide** corridor is easier\n- a corridor full of bags is harder: that is the **material**"
+  },
+  {
+    "title": "Length and area",
+    "content": "**Length l:** double length, double resistance. R ∝ l\n\n**Area of cross-section A:** double area, half resistance. R ∝ 1/A\n\n| Nichrome wire | R |\n|---|---|\n| 0.5 m, 0.2 mm² | 2.5 Ω |\n| 1 m, 0.2 mm² | 5 Ω |\n| 1 m, 0.4 mm² | 2.5 Ω |\n\n⚠️ Careful with the **diameter**: if the diameter is doubled, the area is 4 times larger. So R falls to **one quarter**."
+  },
+  {
+    "title": "The formula and ρ",
+    "content": "Put both rules together: **R = ρ l / A**\n\n**ρ (rho)** is the **resistivity**. It belongs to the material, not to the size of the wire. Its unit is **Ω m**.\n\nExample: copper, l = 10 m, A = 1 mm² = 1 × 10⁻⁶ m²\n\nR = 1.62 × 10⁻⁸ × 10 ÷ (1 × 10⁻⁶) = **0.16 Ω**\n\nThe same wire made of nichrome has **10 Ω**. That is 62 times more! 😮"
+  },
+  {
+    "title": "A table of materials",
+    "content": "Resistivity at 20 °C:\n\n| Material | ρ in Ω m | Used for |\n|---|---|---|\n| Silver | 1.60 × 10⁻⁸ | the best conductor, but expensive |\n| Copper | 1.62 × 10⁻⁸ | wires in houses |\n| Aluminium | 2.63 × 10⁻⁸ | long lines on pylons |\n| Tungsten | 5.20 × 10⁻⁸ | filament of a bulb |\n| Iron | 10.0 × 10⁻⁸ | not good for cables |\n| Constantan | 49 × 10⁻⁸ | exact resistors |\n| Nichrome | 100 × 10⁻⁸ | heaters, irons, toasters |\n| Glass | 10¹⁰ to 10¹⁴ | insulator |\n\nMetals conduct well. Glass, rubber and dry wood hardly conduct at all: they are **insulators**. 🧤"
+  },
+  {
+    "title": "Alloys and heat",
+    "content": "An **alloy** is a mixture of metals. Its resistivity is usually **higher** than that of the pure metals in it.\n\nHeat makes a difference too: 🌡️\n\n- pure metals like copper or iron resist **more** when they are hot\n- constantan and nichrome hardly change\n\nAlloys also do not **burn (oxidise)** easily at high temperature. So a toaster and an electric iron use an alloy like nichrome.\n\n**Worked example.** A heater needs 48 Ω. The nichrome wire has A = 0.2 × 10⁻⁶ m². How long must it be?\n\nl = R × A ÷ ρ = 48 × 0.2 × 10⁻⁶ ÷ (1 × 10⁻⁶) = **9.6 m**. It is wound to a coil to save space."
+  },
+  {
+    "title": "The stretched wire",
+    "content": "A favourite exam question: a wire of 3 Ω is pulled until it is **twice as long**. What is R now? 🤔\n\n1. The length is doubled: × 2\n2. The amount of metal is the same, so the area is **halved**: × 2 again\n3. Together: 2 × 2 = 4 times\n\nR = 4 × 3 Ω = **12 Ω**\n\n**In the lab:** slide a clip along a wire, compare six metals cold and hot, and design a wire for a heater and for a cable."
+  }
+]

@@ -2818,7 +2818,9 @@ LAB.PLACE = ['lab','stage','stage','stage'];
   /* Refraction: angle in degrees going from index a to index b; NaN if no light passes */
   LAB.snell = (i, a, b) => Math.asin(a * Math.sin(i * Math.PI / 180) / b) * 180 / Math.PI;
   /* Follow a value smoothly */
-  LAB.glide = (o, k, v, e = .002) => { const c = o[k]; o[k] = c === undefined || c === null ? v : Math.abs(v - c) < e ? v : c + (v - c) * .2; return o[k]; };
+  LAB.glide = (o, k, v, e = .002) => { const c = o[k]; o[k] = c === undefined || c === null ? v : Math.abs(v - c) < e ? v : c + (v - c) * .2; if (Math.abs(v - o[k]) > 0) LAB.moving = true; return o[k]; };
+  /* A paused lab keeps drawing until every gliding part has reached its value */
+  const act = LAB.act; LAB.act = (cfg, ...at) => act(Object.assign({}, cfg, { make(s, B) { const m = cfg.make(s, B); if (!m.ease) m.ease = () => { const on = LAB.moving; LAB.moving = false; return on && (!LAB.app.playing || !!s.done); }; return m; } }), ...at);
   LAB.deg = v => LAB.num(v, 1) + '°';
 })();
 

@@ -1,0 +1,30 @@
+{
+  "slug": "mean-of-grouped-data-c10",
+  "title": "Mean of grouped data",
+  "description": "Find the mean as the balance point of a histogram, correct an assumed mean with deviations and make big numbers small with the step-deviation method.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 13,
+    "chapter": "Statistics",
+    "topicNo": 1,
+    "topic": "Mean of grouped data — direct, assumed mean and step-deviation methods"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mean Machine",
+    "description": "Finds the mean of grouped data in three ways and always gets the same answer.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Move a wedge until a histogram of marks balances",
+    "Start from different assumed means and compare the results",
+    "Divide deviations by different numbers and find the best one",
+    "Solve five problems about the mean"
+  ]
+}

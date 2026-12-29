@@ -1,0 +1,30 @@
+{
+  "slug": "fundamental-theorem-of-arithmetic-c10",
+  "title": "Fundamental Theorem of Arithmetic",
+  "description": "Split a number in different ways and always get the same prime blocks, build numbers from the blocks 2, 3 and 5, and find out which powers can end in the digit 0.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 1,
+    "chapter": "Real Numbers",
+    "topicNo": 1,
+    "topic": "Fundamental Theorem of Arithmetic"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Prime Architect",
+    "description": "Can split every number into its own set of prime blocks.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Split a number in different ways and compare the prime blocks",
+    "Build six numbers from the prime blocks 2, 3 and 5",
+    "Test which powers can end in the digit 0",
+    "Solve five missions about prime factors"
+  ]
+}

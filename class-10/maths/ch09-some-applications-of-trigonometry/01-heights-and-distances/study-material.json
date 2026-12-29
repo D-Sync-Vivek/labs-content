@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Measure without climbing",
+    "content": "How high is the water tank in your village? 🗼 You do not need a ladder. You need:\n\n- a **tape** for the distance on the ground\n- a **clinometer** for the angle\n- the word **tan**\n\nThe line from your eye to the top is the **line of sight**. The angle between this line and the horizontal is the **angle of elevation**.\n\nEye, foot and top make a **right triangle**. The tower stands upright, so the right angle is at the tower."
+  },
+  {
+    "title": "The main formula",
+    "content": "tan θ = opposite side / adjacent side = height / distance\n\nSo **height = distance × tan θ**.\n\n**Example:** you stand 20 m from a tank. Your eye is 1.5 m above the ground. The angle is 39.5°.\n\n1. tan 39.5° = 0.824\n2. 20 × 0.824 = 16.5 m (above your eye)\n3. 16.5 + 1.5 = **18 m**\n\nDo not forget your own eye height! 👀\n\n| Angle | tan | Height from 10 m |\n|---|---|---|\n| 30° | 0.577 | 5.8 m |\n| 45° | 1 | 10 m |\n| 60° | 1.732 | 17.3 m |"
+  },
+  {
+    "title": "Which ratio do I need?",
+    "content": "First mark what you **know** and what you **want**.\n\n| You have | You want | Use |\n|---|---|---|\n| distance on the ground | height | tan |\n| height | length of a string or ladder | sin |\n| distance on the ground | length of a ladder | cos |\n\n**Example:** a kite flies 60 m high. 🪁 The string makes 60° with the ground. Height is opposite, the string is the hypotenuse:\n\nsin 60° = 60 / string → string = 60 / 0.866 = **69.3 m**"
+  },
+  {
+    "title": "Two places, one tower",
+    "content": "Sometimes a fence or a river stops you. You cannot reach the foot. Then measure **two angles** on one straight line. 🚧\n\nFrom the near place: angle α. Walk back D metres: angle β.\n\n- Distance to the near place: h / tan α\n- Distance to the far place: h / tan β\n- The difference is **D**\n\nThis gives: h = D × tan α × tan β / (tan α − tan β)\n\n**Example:** α = 60°, β = 30°, D = 40 m. Then h = 40 × 1.732 × 0.577 / (1.732 − 0.577) = **34.6 m**, which is 20√3.\n\n⚠️ If D is small, the angles are nearly equal. Then a small reading error makes a large mistake."
+  },
+  {
+    "title": "The broken tree",
+    "content": "A storm breaks a tree. 🌳 The tip touches the ground **8 m** from the foot, at an angle of **30°**. How high was the tree?\n\n- Standing part: 8 × tan 30° = 4.6 m\n- Broken part: 8 / cos 30° = 9.2 m\n- Whole tree: 4.6 + 9.2 = **13.9 m** (exactly 8√3 m, both parts rounded)\n\nSurprise: when a tree breaks **lower**, its tip lands **further away**."
+  },
+  {
+    "title": "Your plan for every problem",
+    "content": "1. **Draw** the triangle and mark the right angle ✏️\n2. Write down the known side and the known angle\n3. Choose sin, cos or tan\n4. Calculate, then add the eye height if it is given\n5. **Check:** at 45° height and distance are equal. Below 45° the height is smaller than the distance.\n\n**In the lab:** aim a tube at a temple, measure the Qutub Minar from two places and break a tree in a storm."
+  }
+]

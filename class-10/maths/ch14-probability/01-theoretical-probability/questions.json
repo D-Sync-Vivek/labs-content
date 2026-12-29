@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A bag has 2 green and 6 red marbles. You draw one without looking. What is P(green)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/3"
+        },
+        {
+          "label": "B",
+          "text": "2/6"
+        },
+        {
+          "label": "C",
+          "text": "1/4"
+        },
+        {
+          "label": "D",
+          "text": "1/2"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All marbles: 8. Favourable: 2. So 2/8 = 1/4."
+    },
+    {
+      "type": "single_choice",
+      "question": "One letter of the word BANANA is chosen at random. What is P(A)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2/3"
+        },
+        {
+          "label": "B",
+          "text": "1/6"
+        },
+        {
+          "label": "C",
+          "text": "1/2"
+        },
+        {
+          "label": "D",
+          "text": "1/3"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A stands 3 times among 6 letters: 3/6 = 1/2."
+    },
+    {
+      "type": "single_choice",
+      "question": "A fair coin showed tail four times in a row. What is P(head) for the next toss?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4/5"
+        },
+        {
+          "label": "B",
+          "text": "1/5"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "1/2"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The coin has no memory. The two sides are still equally likely."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which numbers can be a probability?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−0.2"
+        },
+        {
+          "label": "B",
+          "text": "0.35"
+        },
+        {
+          "label": "C",
+          "text": "1.5"
+        },
+        {
+          "label": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A probability is never below 0 and never above 1."
+    },
+    {
+      "type": "true_false",
+      "question": "If you toss a fair coin 10 times, you always get exactly 5 heads.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The result of a few tosses can be different. Only with many tosses the share comes near 1/2."
+    },
+    {
+      "type": "true_false",
+      "question": "The formula P(E) = favourable / all outcomes needs equally likely outcomes.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "For a loaded die, for example, you must not use it."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Outcomes that have the same chance are called ______ likely outcomes.",
+      "correct_answer": [
+        "equally"
+      ],
+      "marks": 1,
+      "explanation": "This is the condition for the classical formula."
+    },
+    {
+      "type": "short_answer",
+      "question": "A box has 25 bulbs. 4 of them do not work. You take one at random. What is the probability of a bad bulb in percent? (number only)",
+      "correct_answer": [
+        "16"
+      ],
+      "marks": 1,
+      "explanation": "4/25 = 16/100 = 16 %."
+    },
+    {
+      "type": "short_answer",
+      "question": "A bag has 6 red marbles and some blue ones. P(red) = 1/3. How many blue marbles are in the bag?",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "All marbles: 6 × 3 = 18. Blue: 18 − 6 = 12."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which cases are the two outcomes equally likely?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A fair coin: head or tail"
+        },
+        {
+          "label": "B",
+          "text": "A fair die: six or not six"
+        },
+        {
+          "label": "C",
+          "text": "A bag with 5 red and 5 blue marbles: red or blue"
+        },
+        {
+          "label": "D",
+          "text": "A bag with 1 red and 9 blue marbles: red or blue"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Two outcomes are not always equally likely. Count the single marbles or faces."
+    }
+  ]
+}

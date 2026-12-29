@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the distance between the points (1, 2) and (7, 10)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "100"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "14"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The differences are 6 and 8. 36 + 64 = 100 and √100 = 10."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which point is 10 units away from the origin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(−6, 8)"
+        },
+        {
+          "label": "B",
+          "text": "(7, 7)"
+        },
+        {
+          "label": "C",
+          "text": "(5, 5)"
+        },
+        {
+          "label": "D",
+          "text": "(9, 1)"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "(−6)² + 8² = 36 + 64 = 100 and √100 = 10."
+    },
+    {
+      "type": "single_choice",
+      "question": "A quadrilateral has four equal sides, but its two diagonals are different. What is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A rectangle, but not a square"
+        },
+        {
+          "label": "B",
+          "text": "A rhombus, but not a square"
+        },
+        {
+          "label": "C",
+          "text": "A triangle"
+        },
+        {
+          "label": "D",
+          "text": "A square"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A square also has equal diagonals."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which points have the distance 5 from the point (1, 1)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(4, 5)"
+        },
+        {
+          "label": "B",
+          "text": "(5, 5)"
+        },
+        {
+          "label": "C",
+          "text": "(3, 4)"
+        },
+        {
+          "label": "D",
+          "text": "(1, −4)"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "3² + 4² = 25 and 0² + 5² = 25. The other two give 32 and 13."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which lengths AB, BC and AC belong to three points on one line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4, 9 and 5"
+        },
+        {
+          "label": "B",
+          "text": "2, 5 and 7"
+        },
+        {
+          "label": "C",
+          "text": "3, 4 and 5"
+        },
+        {
+          "label": "D",
+          "text": "6, 6 and 6"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The two shorter lengths together must be equal to the longest one: 2 + 5 = 7 and 4 + 5 = 9."
+    },
+    {
+      "type": "true_false",
+      "question": "The distance from A to B is the same as the distance from B to A.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The differences only change their signs, and the squares stay the same."
+    },
+    {
+      "type": "true_false",
+      "question": "The distance between (0, 0) and (3, 4) is 7.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "7 is the way along both short sides. The straight distance is √(9 + 16) = 5."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The distance of the point (x, y) from the ______ is √(x² + y²).",
+      "correct_answer": [
+        "origin"
+      ],
+      "marks": 1,
+      "explanation": "The origin has the coordinates (0, 0)."
+    },
+    {
+      "type": "short_answer",
+      "question": "Find the distance between the points (−3, 4) and (5, −2).",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "The differences are 8 and −6. 64 + 36 = 100 and √100 = 10."
+    },
+    {
+      "type": "short_answer",
+      "question": "The distance between (0, 0) and (9, y) is 15 and y is positive. Find y.",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "81 + y² = 225, so y² = 144 and y = 12."
+    }
+  ]
+}

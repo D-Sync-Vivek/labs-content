@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A wire is replaced by one of the same metal and thickness, but three times as long. What happens to R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is 3 times smaller"
+        },
+        {
+          "label": "B",
+          "text": "It stays the same"
+        },
+        {
+          "label": "C",
+          "text": "It is 9 times larger"
+        },
+        {
+          "label": "D",
+          "text": "It is 3 times larger"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "R grows in step with the length."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the SI unit of resistivity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ω"
+        },
+        {
+          "label": "B",
+          "text": "Ω m"
+        },
+        {
+          "label": "C",
+          "text": "V/A"
+        },
+        {
+          "label": "D",
+          "text": "Ω/m"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "From ρ = R A / l: Ω × m² / m = Ω m."
+    },
+    {
+      "type": "single_choice",
+      "question": "The diameter of a wire is doubled. Length and metal stay the same. What is the new resistance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One quarter"
+        },
+        {
+          "label": "B",
+          "text": "Double"
+        },
+        {
+          "label": "C",
+          "text": "One half"
+        },
+        {
+          "label": "D",
+          "text": "Four times"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Double diameter means four times the area."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why is nichrome used in toasters?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It does not oxidise easily when hot"
+        },
+        {
+          "label": "B",
+          "text": "Its resistivity is smaller than that of copper"
+        },
+        {
+          "label": "C",
+          "text": "Its resistivity is large"
+        },
+        {
+          "label": "D",
+          "text": "It is an insulator"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "An alloy with large resistivity that survives high temperature."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the resistance of a wire smaller?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A thicker wire"
+        },
+        {
+          "label": "B",
+          "text": "A shorter wire"
+        },
+        {
+          "label": "C",
+          "text": "A longer wire"
+        },
+        {
+          "label": "D",
+          "text": "Nichrome instead of copper"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "R = ρ l / A."
+    },
+    {
+      "type": "true_false",
+      "question": "A long copper wire has a larger resistivity than a short copper wire.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Resistivity belongs to the material. Only the resistance is larger."
+    },
+    {
+      "type": "true_false",
+      "question": "The resistivity of an alloy is usually higher than that of its pure metals.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The mixture of different atoms disturbs the electrons more."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Wires in houses are usually made of the metal ______.",
+      "correct_answer": [
+        "copper"
+      ],
+      "marks": 1,
+      "explanation": "Its resistivity is very small."
+    },
+    {
+      "type": "short_answer",
+      "question": "ρ = 1 × 10⁻⁶ Ω m, l = 2 m, A = 0.5 × 10⁻⁶ m². Find R in Ω.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "1 × 10⁻⁶ × 2 ÷ (0.5 × 10⁻⁶) = 4 Ω."
+    },
+    {
+      "type": "short_answer",
+      "question": "A wire of 5 Ω is stretched to twice its length. What is its resistance now in Ω?",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "Length × 2 and area ÷ 2: four times 5 Ω."
+    }
+  ]
+}

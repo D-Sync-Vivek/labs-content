@@ -1,0 +1,30 @@
+{
+  "slug": "surface-area-of-a-combination-of-solids-c10",
+  "title": "Surface area of a combination of solids",
+  "description": "Glue and paint a toy top, a tower and a capsule, put a hemisphere on a cube or cut it out, and order the right amount of canvas for a tent.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 12,
+    "chapter": "Surface Areas and Volumes",
+    "topicNo": 1,
+    "topic": "Surface area of a combination of solids"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Glue and Paint Master",
+    "description": "Finds the surface area of joined solids and leaves out the hidden faces.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Glue two or three solids together and find the hidden circles",
+    "Compare a hemisphere on a cube with a hollow in a cube",
+    "Order the right amount of canvas for a tent",
+    "Solve five missions about joined solids"
+  ]
+}

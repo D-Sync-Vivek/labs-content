@@ -1,0 +1,30 @@
+{
+  "slug": "introduction-to-arithmetic-progressions-c10",
+  "title": "Introduction to arithmetic progressions",
+  "description": "Measure the jumps in rows of towers, choose the first term and the common difference for the rungs of a ladder, and find the rule in three rickshaw meters.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 5,
+    "chapter": "Arithmetic Progressions",
+    "topicNo": 1,
+    "topic": "Introduction to arithmetic progressions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Step Detective",
+    "description": "Can tell whether a list of numbers is an arithmetic progression and find its common difference.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare the jumps between neighbouring towers",
+    "Cut 11 rungs that fit a ladder",
+    "Find the rule of three rickshaw meters",
+    "Solve five problems about APs"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "distance-formula-c10",
+  "title": "Distance formula",
+  "description": "Use the right triangle between two points to find their distance, predict which villages a phone tower reaches and test with three distances if points make an isosceles triangle, a straight line or a square.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 7,
+    "chapter": "Coordinate Geometry",
+    "topicNo": 1,
+    "topic": "Distance formula"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Distance Detective",
+    "description": "Can find the distance between two points from their coordinates.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find all points of the grid with distance 5 from a point",
+    "Predict which villages a phone tower reaches",
+    "Test points for an isosceles triangle, a straight line and a square",
+    "Solve five missions about distances"
+  ]
+}

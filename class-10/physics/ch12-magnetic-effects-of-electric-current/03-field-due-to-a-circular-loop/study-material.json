@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Bend the wire",
+    "content": "A straight wire has circles of field lines around it. Now bend the wire into a **loop**. What happens? ⭕\n\n- **Near the wire** the lines are still small circles\n- Further away the circles become larger and larger\n- **At the centre** of the loop the circles are so large that the line looks **straight**\n\nThe field goes through the loop on the inside and comes back on the outside. So a compass inside the loop and a compass outside it point in **opposite** directions."
+  },
+  {
+    "title": "Why is it strong inside?",
+    "content": "Use your right hand at different places of the loop. 👍\n\nThumb along the current on the left side, then at the top, then on the right side. Each time your fingers go through the loop **in the same direction**.\n\nSo every small part of the wire helps. All the fields **add up** inside the loop. That is why the field inside is stronger than beside a straight wire with the same current at the same distance."
+  },
+  {
+    "title": "Make it stronger",
+    "content": "Three things decide how strong the field at the centre is: 💪\n\n| You change | The field B |\n|---|---|\n| twice the current I | twice as strong |\n| twice the turns N | twice as strong |\n| twice the radius R | half as strong |\n\n**Why turns?** The current is the same in every turn and has the same direction. So the fields of all turns add up. A coil with 20 turns has a field 20 times as strong as one turn.\n\nFor fast learners: B = μ₀ × N × I ÷ (2 × R)\n\n**Example:** 1 turn gives 0.05 mT. A coil with 20 turns of the same size and the same current gives 20 × 0.05 = **1.0 mT**."
+  },
+  {
+    "title": "The clock rule",
+    "content": "A current loop acts like a flat magnet. One face is a north pole, the other face is a south pole. 🕐\n\nLook straight at one face:\n\n- Current **anticlockwise** → this face is **N**\n- Current **clockwise** → this face is **S**\n\n**Trick:** write a big N and a big S. Put an arrow head on both ends of each letter. The arrows on N turn anticlockwise, the arrows on S turn clockwise.\n\nIf one face is N, the other face is always S."
+  },
+  {
+    "title": "Coils around you",
+    "content": "Where do you meet current loops? 📻\n\n- **Loudspeaker:** a small coil in a magnet moves the paper cone\n- **Electric bell and relay:** a coil pulls a piece of iron\n- **Wireless charger:** a flat coil sends energy to your phone\n- **MRI scanner in a hospital:** large coils make a very strong field, more than 10 000 times as strong as the field of the Earth\n\nEach of them uses many turns, because turns make a strong field without a dangerous current."
+  },
+  {
+    "title": "Practise",
+    "content": "Try first, then check. 🤔\n\n1. **You see a clockwise current. Which pole?** S.\n2. **From 5 turns to 50 turns?** The field is 10 times as strong.\n3. **0.6 mT at R = 4 cm. What about R = 8 cm?** Half of it: 0.3 mT.\n4. **Twice the current and twice the radius?** 2 × ½ = 1. The field stays the same.\n\n**In the lab:** move a compass through a loop, build a coil with a field of 1.0 mT and test the faces of a hanging coil with a magnet."
+  }
+]

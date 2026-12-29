@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why do we draw symbols?",
+    "content": "Imagine you must draw a real bulb, a real switch and every bend of the wire. It takes an hour. 😩\n\nA **circuit diagram** is faster. Every part has a small **symbol**, and wires are straight lines. An electrician in Chennai and an engineer in Japan can read the same plan. 🌍\n\nA diagram shows **what is connected to what**. It does not show the true size or the true place of the parts."
+  },
+  {
+    "title": "The symbols",
+    "content": "| Part | Symbol | Job |\n|---|---|---|\n| Electric cell | one long thin line (+), one short thick line (−) | pushes the charge |\n| Battery | several cells in a row | pushes harder |\n| Plug key, open | brackets ( ) | there is a gap |\n| Plug key, closed | brackets with a dot (•) | the path is closed |\n| Bulb | circle with a small loop | gives light |\n| Resistor | zigzag line | limits the current |\n| Rheostat | zigzag line with an arrow | changes the current |\n| Ammeter | circle with A | measures current |\n| Voltmeter | circle with V | measures voltage |\n\nA **dot** where lines meet means: these wires are joined. 🔗"
+  },
+  {
+    "title": "The closed path",
+    "content": "A current flows only when the path is **closed**: from the + of the battery, through every part, to the −.\n\nOne gap is enough to stop everything. An open key is a gap that we make on purpose. 🔑\n\n**Direction:** we draw the current from **+ to −** outside the cell. The electrons really move the other way, from − to +.\n\nExample: two cells of 1.5 V give 3 V. With a bulb of 10 Ω the current is 3 V ÷ 10 Ω = **0.3 A**. With four cells it is 6 V ÷ 10 Ω = **0.6 A**."
+  },
+  {
+    "title": "Where do the meters go?",
+    "content": "This is the most common mistake in the practical exam! ⚠️\n\n- **Ammeter: in series.** The current must pass through it. It has almost no resistance.\n- **Voltmeter: in parallel**, across the part. It has a very large resistance.\n\nWhat if you change them?\n\n- Voltmeter in series: almost no current can pass, so the bulb stays dark.\n- Ammeter in parallel: it is a short cut. A very large current can damage it.\n\nThe **+** of each meter must look towards the **+** of the battery."
+  },
+  {
+    "title": "How to find a fault",
+    "content": "The bulb is dark. What now? 🕵️\n\n1. Is the key closed?\n2. Follow the wire from + to −. Is there a gap?\n3. Do all cells point in the same direction?\n4. Is the ammeter in series and the voltmeter in parallel?\n5. Is the bulb broken?\n\n**Turned cell:** three cells give 1.5 + 1.5 + 1.5 = 4.5 V. If one is turned, you get 1.5 + 1.5 − 1.5 = only **1.5 V**."
+  },
+  {
+    "title": "Draw your own",
+    "content": "Draw a circuit with a battery of three cells, a closed key, a bulb, an ammeter and a voltmeter across the bulb. ✏️\n\n- Use a **ruler**. Wires are straight and corners are square.\n- Draw the main path first. Add the voltmeter **last**, like a small bridge over the bulb.\n- Mark + and − at the battery and at both meters.\n- Put a dot at each joint.\n\n**In the lab:** match eight real parts to their symbols, watch a diagram draw itself, and repair the circuits of four students."
+  }
+]

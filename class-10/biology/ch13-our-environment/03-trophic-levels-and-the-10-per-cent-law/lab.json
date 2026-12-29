@@ -1,0 +1,30 @@
+{
+  "slug": "trophic-levels-and-the-10-per-cent-law-c10",
+  "title": "Trophic levels and the 10 per cent law",
+  "description": "Follow sunlight through a pyramid of energy, compare how many people a field can feed with grain or with meat and find out how many trophic levels a piece of land can carry.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 13,
+    "chapter": "Our Environment",
+    "topicNo": 3,
+    "topic": "Trophic levels and the 10 per cent law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Pyramid Climber",
+    "description": "Can calculate energy at every trophic level.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Follow the energy of sunlight up a pyramid",
+    "Find out how many people a field feeds with grain or with meat",
+    "Find out how many trophic levels a piece of land can carry",
+    "Solve five problems with the 10 per cent law"
+  ]
+}

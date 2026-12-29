@@ -1,0 +1,30 @@
+{
+  "slug": "pair-of-linear-equations-c10",
+  "title": "Pair of linear equations in two variables",
+  "description": "Turn bills, animals and coins into linear equations with x and y, and test which pair of numbers makes both equations true.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 3,
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "topicNo": 1,
+    "topic": "Pair of linear equations in two variables"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Pair Matcher",
+    "description": "Can turn a situation into two linear equations and test which pair of numbers fits both.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the two prices that make two bills right",
+    "Write a rule for the legs in a farmyard and test it",
+    "Find how many ₹2 and ₹5 coins are in a locked box",
+    "Solve five missions about situations and equations"
+  ]
+}

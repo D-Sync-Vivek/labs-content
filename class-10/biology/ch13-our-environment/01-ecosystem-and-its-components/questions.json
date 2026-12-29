@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which one is an abiotic part of a pond?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Temperature of the water"
+        },
+        {
+          "label": "B",
+          "text": "Algae"
+        },
+        {
+          "label": "C",
+          "text": "Snails"
+        },
+        {
+          "label": "D",
+          "text": "Bacteria"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Temperature does not live. The other three are living things."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which ecosystem is made by people?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Crop field"
+        },
+        {
+          "label": "B",
+          "text": "River"
+        },
+        {
+          "label": "C",
+          "text": "Forest"
+        },
+        {
+          "label": "D",
+          "text": "Lake"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "People plant it, water it and care for it."
+    },
+    {
+      "type": "single_choice",
+      "question": "What happens first in a forest without decomposers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dead leaves pile up"
+        },
+        {
+          "label": "B",
+          "text": "The trees grow faster"
+        },
+        {
+          "label": "C",
+          "text": "The soil gets more minerals"
+        },
+        {
+          "label": "D",
+          "text": "The deer become more"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Nothing breaks the leaves down, so they stay on the ground."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are decomposers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Grass"
+        },
+        {
+          "label": "B",
+          "text": "Fungi"
+        },
+        {
+          "label": "C",
+          "text": "Bacteria"
+        },
+        {
+          "label": "D",
+          "text": "Snakes"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Bacteria and fungi break down dead matter."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do green plants need to make food?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Darkness"
+        },
+        {
+          "label": "B",
+          "text": "Sunlight"
+        },
+        {
+          "label": "C",
+          "text": "Dead animals"
+        },
+        {
+          "label": "D",
+          "text": "Carbon dioxide"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Photosynthesis uses light, CO₂ and water."
+    },
+    {
+      "type": "true_false",
+      "question": "In the dark a green plant uses oxygen.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It breathes all the time, but it makes oxygen only in light."
+    },
+    {
+      "type": "true_false",
+      "question": "An aquarium stays healthy without any care, just like a lake.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is made by people. It needs feeding and cleaning."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Living things that make their own food are called ______.",
+      "correct_answer": [
+        "producers"
+      ],
+      "marks": 1,
+      "explanation": "Green plants and some bacteria are producers."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many of these are consumers: goat, mushroom, frog, algae, human?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Goat, frog and human eat others. The mushroom is a decomposer and algae are producers."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which one word names an animal that eats only plants?",
+      "correct_answer": [
+        "herbivore"
+      ],
+      "marks": 1,
+      "explanation": "Herbivores, such as deer and goats, are consumers of plants."
+    }
+  ]
+}

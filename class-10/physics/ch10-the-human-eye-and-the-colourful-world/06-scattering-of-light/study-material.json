@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Why can you see a beam?",
+    "content": "Switch on a torch in a clean, dark room. You see the bright spot on the wall, but not the beam itself. 🔦\n\nYou see light only when it **enters your eye**. The light of the torch flies past you. But when there is **smoke, dust or mist** in the air, small particles send a part of the light to all sides. Some of it reaches your eye.\n\nThis is called **scattering of light**.\n\nYou know it from daily life:\n\n- a sunbeam that enters a smoky or dusty room through a small hole\n- sunlight in a misty forest 🌲\n- the headlights of a car in fog"
+  },
+  {
+    "title": "The Tyndall effect",
+    "content": "A **colloid** is a mixture with small particles that float in it: milk, smoke, mist. When a beam passes through a colloid, its path becomes visible. This is the **Tyndall effect**.\n\n| In the glass | Particles | Beam visible? |\n|---|---|---|\n| Clean water | none | no |\n| Salt water | ions, below 1 nm | no |\n| Soap water | clusters of soap | yes |\n| Water with a little milk | fat drops, about 1000 nm | yes |\n\n(1 nm is a millionth of a millimetre.)\n\nSo you can use light to **test** a liquid: true solution or colloid?\n\n**Careful:** too much milk is not better. Then the light is scattered again and again. The whole glass glows and the beam gets blurred."
+  },
+  {
+    "title": "Size decides the colour",
+    "content": "Which colour is scattered? That depends on the **size of the particles**. 🔍\n\n- **Very small particles** scatter mainly **blue** light, because it has shorter waves.\n- **Larger particles** also scatter light with longer waves.\n- **Large particles** scatter all colours about equally. The light looks **white**.\n\nThat is why clouds are white: their water drops are large. ☁️\n\n**Example:** for very small particles, half the wavelength means 2 × 2 × 2 × 2 = **16 times** more scattering. Red light has about 1.8 times the wavelength of blue-violet light. So 1.8 × 1.8 × 1.8 × 1.8 ≈ **10 times** less red is scattered."
+  },
+  {
+    "title": "Why the sky is blue",
+    "content": "The molecules of the air are much smaller than the waves of light. So they scatter **blue** light more strongly than red. 💙\n\nSunlight crosses the air. Blue light is sent to all sides, and it comes to your eye from **every part of the sky**. So the whole sky looks blue.\n\nAnd without air? Then nothing scatters the light. The sky is **dark**, even when the Sun shines. Astronauts in space and on the Moon see it like this. 🧑‍🚀\n\n**Why is a danger signal red?** Red light is scattered least by air and fine smoke. So it can be seen from far away."
+  },
+  {
+    "title": "Why the low Sun is red",
+    "content": "At noon the sunlight takes a short way through the air. At sunrise and sunset it crosses the air at a slant. The way is about **38 times** longer! 🌅\n\nOn this long way most of the blue light is scattered away. Mostly red light is left. So the Sun looks reddish.\n\n| Sun above the horizon | Air on the way | Blue arriving | Red arriving |\n|---|---|---|---|\n| 90° | 1 × | 80 % | 95 % |\n| 10° | 5.6 × | 28 % | 75 % |\n| 0° | 38 × | below 0.1 % | 15 % |\n\n(Calculated for clean air, 450 nm and 650 nm.)\n\n⚠️ **Never look straight at the Sun**, not even when it is low. It can harm your eyes for ever."
+  },
+  {
+    "title": "Test yourself",
+    "content": "Can you explain these things? 🤔\n\n1. **Bluish smoke:** thin smoke looks blue in front of a dark wall. → Its particles are very small, so they scatter blue.\n2. **White mist:** mist looks white. → Its drops are large. They scatter all colours.\n3. **Pale sky:** over a dusty city the sky is pale. → Dust is larger than air molecules, so other colours are scattered too.\n\n**Remember the chain:** size of the particle → colour that is scattered → colour that is left.\n\n**In the lab:** make a beam visible with a few drops of milk, change the grains in a tank from white to blue, and move the Sun down to the horizon."
+  }
+]

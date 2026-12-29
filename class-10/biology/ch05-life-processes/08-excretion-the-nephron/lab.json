@@ -1,0 +1,30 @@
+{
+  "slug": "excretion-the-nephron-c10",
+  "title": "Excretion: kidneys and nephron",
+  "description": "Find out how much to drink on a cool and on a hot day, decide what a nephron takes back from 180 litres a day, and choose the right fluid for dialysis.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Life Processes",
+    "topicNo": 8,
+    "topic": "Excretion — human excretory system and the nephron"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Nephron Navigator",
+    "description": "Knows how the kidneys clean the blood and what a nephron takes back.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Balance water and urine on a cool and a hot day",
+    "Decide what a nephron takes back into the blood",
+    "Clean blood with an artificial kidney",
+    "Solve five problems about excretion"
+  ]
+}

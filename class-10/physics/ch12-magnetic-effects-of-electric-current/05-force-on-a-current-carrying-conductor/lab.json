@@ -1,0 +1,30 @@
+{
+  "slug": "force-on-a-current-carrying-conductor-c10",
+  "title": "Force on a current-carrying conductor in a magnetic field",
+  "description": "Swing a hanging rod between the poles of a magnet, predict the force with Fleming’s left-hand rule and measure how it depends on current, length and angle.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Magnetic Effects of Electric Current",
+    "topicNo": 5,
+    "topic": "Force on a current-carrying conductor in a magnetic field — Fleming's left-hand rule"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Left-Hand Ranger",
+    "description": "Can find the force on a current-carrying conductor with the left hand.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Swing a hanging aluminium rod with current and magnet",
+    "Predict the direction of the force with the left hand",
+    "Measure the force for different currents, lengths and angles",
+    "Solve five problems about the force on a conductor"
+  ]
+}

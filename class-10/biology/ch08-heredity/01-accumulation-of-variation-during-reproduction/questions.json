@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which way of reproduction gives the most variation in one generation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One parent, asexual"
+        },
+        {
+          "label": "B",
+          "text": "Two parents, sexual"
+        },
+        {
+          "label": "C",
+          "text": "Cutting a potato into pieces"
+        },
+        {
+          "label": "D",
+          "text": "A hydra growing a bud"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Each young one gets a new mixture of the genes of both parents."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a line of bacteria with only one parent, where does the small variation come from?",
+      "options": [
+        {
+          "label": "A",
+          "text": "From errors while the DNA is copied"
+        },
+        {
+          "label": "B",
+          "text": "From the warm water"
+        },
+        {
+          "label": "C",
+          "text": "From the second parent"
+        },
+        {
+          "label": "D",
+          "text": "From the food in the water"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The copy of the DNA is almost perfect, but not quite."
+    },
+    {
+      "type": "single_choice",
+      "question": "One cell divides. Every cell divides again, six times in all. How many cells are in the last generation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "128"
+        },
+        {
+          "label": "B",
+          "text": "36"
+        },
+        {
+          "label": "C",
+          "text": "64"
+        },
+        {
+          "label": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Each generation is twice the one before: 2, 4, 8, 16, 32, 64."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for sexual reproduction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two parents give the genes"
+        },
+        {
+          "label": "B",
+          "text": "It gives less variation than copying"
+        },
+        {
+          "label": "C",
+          "text": "The young are copies of one parent"
+        },
+        {
+          "label": "D",
+          "text": "The young are new mixtures"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Each parent gives one copy of every gene, so every young one is new."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A heat wave warms a pond. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The heat makes new variants on purpose"
+        },
+        {
+          "label": "B",
+          "text": "The pond after the week stands more heat"
+        },
+        {
+          "label": "C",
+          "text": "Bacteria above the new limit live on"
+        },
+        {
+          "label": "D",
+          "text": "All bacteria die, whatever their limit"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The variation was already there. The heat only decides who stays."
+    },
+    {
+      "type": "true_false",
+      "question": "Two bacteria of one asexual line are always exactly the same in every way.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Copying errors make small differences even in one line."
+    },
+    {
+      "type": "true_false",
+      "question": "Variation gives a group a better chance when the surroundings change.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Somebody in a mixed group may fit the new conditions."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Reproduction with only one parent is called ______ reproduction.",
+      "correct_answer": [
+        "asexual"
+      ],
+      "marks": 1,
+      "explanation": "Bacteria, hydra and a potato plant do it this way."
+    },
+    {
+      "type": "short_answer",
+      "question": "A mixed pond has 60 bacteria. A heat wave comes and 15 of them live through it. How many percent is this?",
+      "correct_answer": [
+        "25"
+      ],
+      "marks": 1,
+      "explanation": "15 ÷ 60 = 0.25 = 25 %. These 15 are the parents of the new pond."
+    },
+    {
+      "type": "short_answer",
+      "question": "A cell divides 4 times. How many cells are there then?",
+      "correct_answer": [
+        "16"
+      ],
+      "marks": 1,
+      "explanation": "2, 4, 8, 16: each generation is twice the one before."
+    }
+  ]
+}

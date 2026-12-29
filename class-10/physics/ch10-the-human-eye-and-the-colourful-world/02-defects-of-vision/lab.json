@@ -1,0 +1,30 @@
+{
+  "slug": "defects-of-vision-c10",
+  "title": "Defects of vision and their correction — myopia, hypermetropia, presbyopia",
+  "description": "Find the far point of three short-sighted eyes, calculate reading glasses with the lens formula, and put together bifocal glasses for three older people.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "The Human Eye and the Colourful World",
+    "topicNo": 2,
+    "topic": "Defects of vision and their correction — myopia, hypermetropia, presbyopia"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Vision Fixer",
+    "description": "Can find a defect of vision and calculate the right glasses.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the far point and choose the concave lens",
+    "Calculate reading glasses, then try them",
+    "Put together bifocal glasses for older people",
+    "Solve five problems about defects of vision"
+  ]
+}

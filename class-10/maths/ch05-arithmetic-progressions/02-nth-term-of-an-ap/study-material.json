@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Jump, do not count",
+    "content": "Meena saves ₹50 in week 1 and ₹20 more in each next week: 50, 70, 90, 110, … 💰\n\nHow much does she save in week 40? You could write 40 numbers. Or you could **jump**.\n\nFrom week 1 to week 40 there are only **39 steps** of ₹20:\n\n50 + 39 × 20 = 50 + 780 = **₹830**\n\nThat is the whole idea of this topic."
+  },
+  {
+    "title": "The formula",
+    "content": "Look at the steps:\n\n| Term | Steps from a | Value |\n|---|---|---|\n| a₁ | 0 | a |\n| a₂ | 1 | a + d |\n| a₃ | 2 | a + 2d |\n| a₁₀ | 9 | a + 9d |\n| aₙ | n − 1 | a + (n − 1)d |\n\n**aₙ = a + (n − 1)d**\n\na = first term, d = common difference, n = number of the term.\n\n**Example:** 2, 7, 12, … → a₁₀ = 2 + 9 × 5 = **47** 🎯"
+  },
+  {
+    "title": "Which term is it?",
+    "content": "Sometimes you know the number and look for **n**.\n\n**Which term of 21, 18, 15, … is −81?**\na = 21, d = −3\n21 + (n − 1) × (−3) = −81\n(n − 1) × (−3) = −102\nn − 1 = 34, so **n = 35**\n\nA theatre works the same way 🎭: row 1 has 8 seats, each next row has 3 more. 38 seats? (38 − 8) ÷ 3 = 10 steps, so it is row **11**."
+  },
+  {
+    "title": "Is the number in the list?",
+    "content": "n counts terms, so n must be a **positive whole number**.\n\n**Is 301 a term of 5, 11, 17, 23, …?**\na = 5, d = 6\n(301 − 5) ÷ 6 = 296 ÷ 6 = 49.33…\n\nThis is not whole. So 301 is **not** in the list ❌.\n\n**Is 299 in the list?**\n(299 − 5) ÷ 6 = 49 ✅ It is term **50**."
+  },
+  {
+    "title": "Count multiples",
+    "content": "How many **two-digit numbers** are divisible by 3?\n\nThe list 12, 15, 18, … , 99 is an AP with a = 12 and d = 3.\nn = (99 − 12) ÷ 3 + 1 = 29 + 1 = **30**\n\n⚠️ Do not forget the **+ 1**. Between 30 numbers there are only 29 steps, like 5 fingers with 4 gaps. ✋\n\nFirst find the first and the last multiple *inside* the range. 10 and 100 themselves are not in this list."
+  },
+  {
+    "title": "Two clues are enough",
+    "content": "**The 3rd term is 5 and the 7th term is 9. Find the AP.**\n\na + 2d = 5\na + 6d = 9\nSubtract: 4d = 4, so **d = 1** and **a = 3**.\nThe AP is 3, 4, 5, 6, 7, …\n\n**From the end:** the last term is l. The nth term from the end is **l − (n − 1)d**.\nExample: 10, 7, 4, … , −62. The 11th term from the end is −62 − 10 × (−3) = **−32**.\n\n**In the lab:** count hops on a stair, find the right row in a theatre and let a number wall push out the multiples."
+  }
+]

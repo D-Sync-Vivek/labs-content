@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What is a linear equation in two variables?",
+    "content": "An equation that can be written as **ax + by + c = 0** is a linear equation in two variables. a, b and c are real numbers, and a and b are not both 0. 📐\n\n- 2x + 3y = 12 is linear.\n- x = 4y is linear: x − 4y + 0 = 0.\n- x² + y = 5 is **not** linear, because of x².\n- xy = 6 is **not** linear, because x and y are multiplied.\n\nA **solution** is a pair (x, y) that makes the equation true.\n\n**Example:** (3, 2) is a solution of 2x + 3y = 12, because 2 × 3 + 3 × 2 = 12. ✅"
+  },
+  {
+    "title": "From words to equations",
+    "content": "Work in three steps. 📝\n\n1. Say what x and y mean. Write the unit too.\n2. Find the two facts in the text.\n3. Write one equation for each fact.\n\n**Example:** Asha buys 2 samosas and 1 tea for ₹40. Ravi buys 1 samosa and 3 teas for ₹45.\n\n- x = price of one samosa in ₹, y = price of one tea in ₹\n- Asha: **2x + y = 40**\n- Ravi: **x + 3y = 45**\n\nTwo equations with the same x and y are called a **pair of linear equations**."
+  },
+  {
+    "title": "Testing a pair",
+    "content": "One equation has very many solutions. The pair of equations asks for more: x and y must fit **both**. ⚖️\n\n| x | y | 2x + y = 40? | x + 3y = 45? |\n|---|---|---|---|\n| 10 | 20 | 40, yes | 70, no |\n| 30 | 5 | 65, no | 45, yes |\n| 15 | 10 | 40, yes | 45, yes |\n\nOnly (15, 10) makes both equations true. It is the **solution of the pair**: a samosa costs ₹15 and a tea costs ₹10. 🥟"
+  },
+  {
+    "title": "Words that become signs",
+    "content": "Small words change the equation. 🔤\n\n| Words | Equation |\n|---|---|\n| the sum of x and y is 27 | x + y = 27 |\n| x is 5 more than y | x = y + 5 |\n| x is 4 times as much as y | x = 4y |\n| the difference is 6, x is larger | x − y = 6 |\n| 3 pens at ₹x and 2 books at ₹y | 3x + 2y |\n\n**Test with easy numbers.** A father (x) is 4 times as old as his daughter (y). If she is 10, he is 40. So x = 4y is right and y = 4x is wrong. 👨‍👧"
+  },
+  {
+    "title": "Counting things of two kinds",
+    "content": "Many problems have things of two kinds. One equation counts the **things**, the other counts **legs, wheels or rupees**. 🐔🐐\n\n**Example:** A yard has hens and goats: 8 heads and 22 legs.\n\n- x hens, y goats\n- heads: x + y = 8\n- legs: 2x + 4y = 22\n\nTest x = 5, y = 3: 5 + 3 = 8 ✅ and 10 + 12 = 22 ✅\n\nSo there are 5 hens and 3 goats."
+  },
+  {
+    "title": "Check the answer in the situation",
+    "content": "Equations do not know the story. You must check the answer. 🔍\n\n**Example:** 9 coins of ₹2 and ₹5 are worth ₹31.\n\n- x + y = 9 and 2x + 5y = 31\n- 9 coins can be worth ₹30 (5 and 4) or ₹33 (4 and 5), but never ₹31.\n- The two equations have the solution x = 14/3, y = 13/3. But there is no third of a coin!\n\nSo the numbers in the story are wrong.\n\nNext you will learn to find solutions with graphs and with algebra.\n\n**In the lab:** make two bills right, test your rule in three farmyards and open the coin box."
+  }
+]

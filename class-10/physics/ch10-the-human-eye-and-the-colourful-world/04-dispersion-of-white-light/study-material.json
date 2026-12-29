@@ -1,0 +1,26 @@
+[
+  {
+    "title": "White is not a single colour",
+    "content": "Let a thin beam of sunlight fall on a glass prism. Behind it you see a band of colours. 🌈\n\nThe band is called a **spectrum**. The splitting of white light into its colours is called **dispersion**.\n\nFrom the bottom of the band to the top the colours are:\n\n**V**iolet, **I**ndigo, **B**lue, **G**reen, **Y**ellow, **O**range, **R**ed\n\nRemember them with the word **VIBGYOR**.\n\nThere are no sharp borders. Each colour slowly changes into the next one."
+  },
+  {
+    "title": "Why does glass split the light?",
+    "content": "In empty space all colours travel at the same speed. In glass they do **not**. Violet is a little slower than red. 🐢\n\nSlower light is bent more. So each colour leaves the prism at its own angle.\n\nThese are values for flint glass, with A = 60° and i = 55°:\n\n| Colour | Wavelength | n | Deviation D |\n|---|---|---|---|\n| Red | 700 nm | 1.613 | 47.5° |\n| Yellow | 589 nm | 1.620 | 48.2° |\n| Violet | 400 nm | 1.652 | 51.4° |\n\n**Example:** the angle between red and violet is 51.4° − 47.5° = **3.9°**.\n\nSo **red bends least** and **violet bends most**."
+  },
+  {
+    "title": "Newton asks a question",
+    "content": "Does the glass perhaps **make** the colours? Isaac Newton tested this with a second prism. 🔬\n\n1. The first prism splits white light into a spectrum.\n2. A second equal prism stands **upside down** behind it.\n3. It bends every colour back by the same angle.\n4. The colours lie on each other again: the light is **white**!\n\nHe also let only **one** colour go on to the second prism. This colour was bent, but no new colour appeared.\n\n**Result:** the colours were in the sunlight from the start. The prism only sorts them. ✅"
+  },
+  {
+    "title": "One raindrop",
+    "content": "A rainbow is a spectrum made by many small water drops. Each drop works in three steps: 💧\n\n1. **Refraction** and dispersion, when the light goes in\n2. **Internal reflection** at the back of the drop\n3. **Refraction** again, when the light comes out\n\nThe light turns back towards the Sun. Most of the red light comes back at an angle of about **42°**, and most of the violet light at about **40°**.\n\nSo red reaches your eye from higher drops, and violet from lower drops. This is why red is on the **outside** of the bow."
+  },
+  {
+    "title": "Where should I look?",
+    "content": "Three things are needed: sunshine, water drops in the air, and you **between** them. The Sun must be **behind you**. ☀️🧍🌧️\n\nMeasure 42° from the shadow of your head. The shadow lies as far below the horizon as the Sun stands above it. So:\n\n**Top of the bow = 42° − height of the Sun**\n\n| Height of the Sun | Top of the bow |\n|---|---|\n| 0° (sunset) | 42° |\n| 12° | 30° |\n| 30° | 12° |\n| 50° | no rainbow in the sky |\n\nThat is why we see rainbows in the morning and in the evening, and hardly ever at noon."
+  },
+  {
+    "title": "See it yourself",
+    "content": "- Stand with your back to the Sun and spray water from a garden pipe. 🚿\n- Look at the spray of a waterfall or a fountain in sunshine.\n- Hold a CD in the light. It shows colours too, but there the reason is different: very fine tracks, not refraction.\n\n⚠️ **Never look straight at the Sun.** It can damage your eyes for ever.\n\n**Think:** a yellow street lamp shines through a prism. What do you see? If it sends out only one yellow, you see only one yellow line. A prism cannot add what is not there.\n\n**In the lab:** split white, yellow and mixed light, make white again with a second prism, and predict the height of a rainbow for Meena."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What is a zero?",
+    "content": "A **zero** of a polynomial p(x) is a number k with **p(k) = 0**. 🎯\n\n**Example:** p(x) = x² − 2x − 3\n\n- p(0) = −3, so 0 is not a zero\n- p(3) = 9 − 6 − 3 = 0, so **3 is a zero**\n- p(−1) = 1 + 2 − 3 = 0, so **−1 is a zero**\n\nOn the graph of y = p(x), the height y is 0 exactly on the x-axis. So:\n\n**The zeroes are the x-coordinates of the points where the graph meets the x-axis.**"
+  },
+  {
+    "title": "Straight lines",
+    "content": "The graph of ax + b (a ≠ 0) is a straight line. It crosses the x-axis at exactly one point, (−b/a, 0). 📏\n\n| p(x) | Zero | Check |\n|---|---|---|\n| 2x − 4 | 2 | 2 × 2 − 4 = 0 |\n| −x − 3 | −3 | 3 − 3 = 0 |\n| 2x + 3 | −3/2 | −3 + 3 = 0 |\n\n**Careful:** the line also crosses the y-axis. That point shows p(0) = b, not a zero.\n\nA constant such as p(x) = 3 has no zero: its line is parallel to the x-axis."
+  },
+  {
+    "title": "Parabolas",
+    "content": "The graph of ax² + bx + c (a ≠ 0) is a **parabola**.\n\n- **a > 0:** open to the top ⋃\n- **a < 0:** open to the bottom ⋂\n\n| The parabola | Zeroes | Example |\n|---|---|---|\n| crosses the x-axis twice | 2 | x² − 2x − 3 |\n| touches the x-axis | 1 (two equal zeroes) | x² − 2x + 1 |\n| does not meet the x-axis | 0 | x² − 2x + 4 |\n\nSo a quadratic polynomial has **at most two** zeroes. 🎢"
+  },
+  {
+    "title": "Cubic polynomials",
+    "content": "The graph of a cubic polynomial can go up, down and up again, like hills and valleys. ⛰️\n\n- x³ − 4x = x(x − 2)(x + 2) has **three** zeroes: −2, 0 and 2\n- x³ − x² = x²(x − 1) has **two** zeroes: 0 and 1. At 0 the graph only touches the axis.\n- x³ has **one** zero: 0\n\nA cubic polynomial has **at most three** zeroes."
+  },
+  {
+    "title": "The general rule",
+    "content": "A polynomial of degree n has **at most n zeroes**. 🏆\n\n| Degree | Name | Most zeroes |\n|---|---|---|\n| 1 | linear | 1 |\n| 2 | quadratic | 2 |\n| 3 | cubic | 3 |\n| n | | n |\n\n**At most** means: it can also have fewer.\n\n**Think of water:** pour water over hills. The water line is the x-axis and every shore point is a zero. 🌊"
+  },
+  {
+    "title": "Read a graph step by step",
+    "content": "1. Put your finger on the x-axis at the far left. 👆\n2. Move to the right along the axis.\n3. Count each place where the curve crosses **or touches** the axis.\n4. Read the x-value there: this is the zero.\n\n**Three common mistakes:**\n\n- counting the crossing with the **y-axis**\n- forgetting a place where the curve only **touches** the x-axis\n- giving the point (3, 0) as the zero. The zero is the number **3**.\n\n**In the lab:** put a flag on the zero of a line, bend a parabola and fill hills with water."
+  }
+]

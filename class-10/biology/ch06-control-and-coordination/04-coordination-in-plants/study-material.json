@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Plants move too",
+    "content": "Plants have **no nerves and no muscles**. Still, they answer when something happens. 🌿\n\nThere are two kinds of movement:\n\n| Movement | Example | Speed | Growth? |\n|---|---|---|---|\n| Immediate response | touch-me-not folds | about a second | no |\n| Tropic movement | shoot bends to light | hours to days | yes |\n\nSo ask two questions about every plant movement: *Is it fast?* and *Did the plant grow?*"
+  },
+  {
+    "title": "The shy plant",
+    "content": "Touch a leaf of the **touch-me-not** (*Mimosa pudica*, chhui-mui). The leaflets fold up in a moment. 🤏\n\nWhat happens inside?\n\n1. The place that you touch and the place that moves are **not the same**. So a message must travel.\n2. The message goes from cell to cell in an **electrical-chemical** way. Plants have no special tissue for it, such as nerves.\n3. Cells in the joint **lose water and shrink**. The joint bends.\n\nAfter some minutes the water comes back and the leaf opens again. A leaflet that was 11 mm long is still 11 mm long: **no growth**."
+  },
+  {
+    "title": "Tropic movements",
+    "content": "A **tropism** is a movement by growth. The direction depends on the signal.\n\n| Signal | Name | Example |\n|---|---|---|\n| light | phototropism | shoot bends to a window ☀️ |\n| gravity | geotropism | root grows down 🌍 |\n| water | hydrotropism | root grows to wet soil 💧 |\n| chemicals | chemotropism | pollen tube grows to the ovule 🌸 |\n\n**Positive** means towards the signal. **Negative** means away from it."
+  },
+  {
+    "title": "Shoots up, roots down",
+    "content": "The two ends of a plant answer in opposite ways:\n\n- **Shoot:** towards light (+), against gravity (−)\n- **Root:** away from light (−), with gravity (+)\n\n**Example.** A pot falls over on Monday. On Wednesday the end of the shoot points up again. The old part of the stem is still lying flat, because only the **growing part** can bend.\n\nWhy is this useful? Leaves reach the light for photosynthesis, and roots reach water and hold the plant. 🌱"
+  },
+  {
+    "title": "An experiment with a box",
+    "content": "Place bean seedlings on a glass with water and put them into a box that is open on **one side**.\n\n- After 2–3 days the shoots bend **to the light**.\n- The roots bend **away from the light**.\n- Turn the glass: new parts bend to the light again, but the old bend stays. The stem now looks like an **S**.\n- Turn the glass slowly **all the time**: every side gets the same light, and the plant grows straight.\n\n**Worked example:** a stem is 3 cm long and grows 1.6 cm a day. After 5 days it is 3 + 5 × 1.6 = **11 cm** long."
+  },
+  {
+    "title": "Fast or slow?",
+    "content": "Compare the two ways once more:\n\n| | Touch-me-not | Pea tendril |\n|---|---|---|\n| signal | touch | touch |\n| cause | water leaves cells | one side grows faster |\n| time | about 1 s | hours |\n| can it go back? | yes, in minutes | hardly |\n\nA **tendril** touches a stick. The side away from the stick grows faster, so the tendril winds round it. 🪴\n\n**In the lab:** touch a shy plant and wait until it opens, bend beans with light from one side, and find out what shows a root or a pollen tube the way."
+  }
+]

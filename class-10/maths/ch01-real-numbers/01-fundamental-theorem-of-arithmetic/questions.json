@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the prime factorisation of 84?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2² × 3 × 7"
+        },
+        {
+          "label": "B",
+          "text": "2 × 3² × 7"
+        },
+        {
+          "label": "C",
+          "text": "4 × 21"
+        },
+        {
+          "label": "D",
+          "text": "2 × 6 × 7"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "4 × 3 × 7 = 84, and 2, 3 and 7 are primes."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two students split 90 in different ways until only primes are left. What do they find?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The same primes only if both start with 2"
+        },
+        {
+          "label": "B",
+          "text": "The same primes, perhaps in another order"
+        },
+        {
+          "label": "C",
+          "text": "Different primes"
+        },
+        {
+          "label": "D",
+          "text": "One of them must have made a mistake"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The prime factorisation of a number is unique."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these powers ends in the digit 0 for every natural number n?",
+      "options": [
+        {
+          "label": "A",
+          "text": "15ⁿ"
+        },
+        {
+          "label": "B",
+          "text": "4ⁿ"
+        },
+        {
+          "label": "C",
+          "text": "6ⁿ"
+        },
+        {
+          "label": "D",
+          "text": "20ⁿ"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "20 = 2² × 5 has both a 2 and a 5."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which products are prime factorisations?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 × 7"
+        },
+        {
+          "label": "B",
+          "text": "2 × 9 × 5"
+        },
+        {
+          "label": "C",
+          "text": "3 × 7 × 11"
+        },
+        {
+          "label": "D",
+          "text": "2³ × 5"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "9 and 4 are not prime numbers."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which prime factors must a number have to end in 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "7"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "10 = 2 × 5."
+    },
+    {
+      "type": "true_false",
+      "question": "The number 1 is a prime number.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A prime has exactly two factors. 1 has only one factor."
+    },
+    {
+      "type": "true_false",
+      "question": "The number 7 × 11 × 13 + 13 is composite.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is equal to 13 × 78."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A number that has more than two factors is called a ______ number.",
+      "correct_answer": [
+        "composite"
+      ],
+      "marks": 1,
+      "explanation": "It can be split into smaller factors."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which number has the prime factorisation 2² × 3² × 5?",
+      "correct_answer": [
+        "180"
+      ],
+      "marks": 1,
+      "explanation": "4 × 9 × 5 = 180."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many times does the prime 2 appear in the prime factorisation of 96?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "96 = 2⁵ × 3."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A wire that jumps",
+    "content": "A current makes a magnetic field and pushes a compass needle. But every push works both ways! So a magnet must also push the **wire**. André-Marie Ampère said this about 200 years ago. 🧲\n\nTry it: hang an aluminium rod between the poles of a horseshoe magnet.\n\n- **No current:** nothing happens. Aluminium does not stick to a magnet\n- **Current on:** the rod swings to one side\n- **Current reversed:** it swings to the other side\n- **Magnet turned over:** the side changes again\n\nA current-carrying conductor in a magnetic field feels a **force**."
+  },
+  {
+    "title": "Fleming’s left-hand rule",
+    "content": "Where does the force point? Your **left hand** knows. ✋\n\nStretch the thumb, the forefinger and the middle finger so that they are at right angles to each other.\n\n| Finger | Shows |\n|---|---|\n| **F**orefinger | **F**ield, from N to S |\n| Middle finger | Current, from + to − |\n| Thumb | Force, the motion of the wire |\n\n**Example:** the field points up and the current flows towards you. Forefinger up, middle finger towards your face: the thumb points to the **left**.\n\n**Take care:** use the left hand. The right hand gives the opposite direction."
+  },
+  {
+    "title": "Two changes",
+    "content": "What happens to a wire that is pushed **up**? 🔄\n\n| You reverse | The force points |\n|---|---|\n| only the current | down |\n| only the field | down |\n| both | up, as before |\n\nThis is like a minus sign. One minus turns the direction round. Two minus signs cancel each other.\n\nThe force is never along the field and never along the wire. It is always at **right angles to both**."
+  },
+  {
+    "title": "How strong is the push?",
+    "content": "Four things decide it: 💪\n\n- **More current:** twice the current, twice the force\n- **More wire in the field:** twice the length, twice the force\n- **A stronger magnet:** twice the field, twice the force\n- **The angle:** the force is largest at 90°. If the current runs along the field, the force is **zero**\n\nFor fast learners, at right angles: F = B × I × l. B is the field in tesla (T), I the current in ampere and l the length of the wire in the field in metres.\n\n**Example:** B = 0.1 T, I = 4 A, l = 6 cm = 0.06 m. F = 0.1 × 4 × 0.06 = 0.024 N = **24 mN**. This is about the weight of 2.4 g.\n\nAt 30° the force is only half as large."
+  },
+  {
+    "title": "Moving charges are pushed too",
+    "content": "A current is made of moving charges. So a magnet also pushes a beam of particles. ⚡\n\n- **Positive** particles, such as protons: the current has the direction of their motion\n- **Negative** particles, such as electrons: the current has the **opposite** direction\n\n**Example:** an electron flies to the right. The field points up. The current then points to the **left**. Left hand: forefinger up, middle finger to the left. The thumb points **away from you**.\n\n**Where is the force used?** In fans, mixers, electric cars and pumps a motor turns, because wires with a current are pushed by magnets. In a loudspeaker the push moves a paper cone to and fro, and you hear music."
+  },
+  {
+    "title": "Practise",
+    "content": "Try first, then check. 🤔\n\n1. **Field to the right, current towards you. Which force?** Up.\n2. **The same field, but the current flows away from you?** Down.\n3. **5 mN with 2 A. What about 8 A?** 4 times as much current gives 4 times as much force: 20 mN.\n4. **A wire lies parallel to the field lines. Which force?** None.\n5. **A proton flies up, the field points to the right. Which force?** Away from you.\n\n**In the lab:** swing a rod with a magnet, find the force with your left hand and measure it with a balance."
+  }
+]

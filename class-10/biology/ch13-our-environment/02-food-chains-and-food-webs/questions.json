@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does the arrow in \"grass → deer\" show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The grass eats the deer"
+        },
+        {
+          "label": "B",
+          "text": "The deer gives energy to the grass"
+        },
+        {
+          "label": "C",
+          "text": "The energy goes from the grass to the deer"
+        },
+        {
+          "label": "D",
+          "text": "The deer goes to the grass"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The arrow points from the food to the eater."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which food chain is in the right order?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Algae → small fish → heron"
+        },
+        {
+          "label": "B",
+          "text": "Algae → heron → small fish"
+        },
+        {
+          "label": "C",
+          "text": "Small fish → algae → heron"
+        },
+        {
+          "label": "D",
+          "text": "Heron → small fish → algae"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It starts with the producer and ends with the top consumer."
+    },
+    {
+      "type": "single_choice",
+      "question": "All frogs are taken out of the chain grass → grasshopper → frog → snake. What happens first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There are more grasshoppers"
+        },
+        {
+          "label": "B",
+          "text": "There are fewer grasshoppers"
+        },
+        {
+          "label": "C",
+          "text": "There are more snakes"
+        },
+        {
+          "label": "D",
+          "text": "There is more grass"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Nobody eats the grasshoppers now."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these can be the first link of a food chain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Grass"
+        },
+        {
+          "label": "B",
+          "text": "Frog"
+        },
+        {
+          "label": "C",
+          "text": "Mushroom"
+        },
+        {
+          "label": "D",
+          "text": "Algae"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only producers can catch the energy of sunlight."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a food web?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is always a single straight line"
+        },
+        {
+          "label": "B",
+          "text": "One animal can have several foods"
+        },
+        {
+          "label": "C",
+          "text": "It has many linked food chains"
+        },
+        {
+          "label": "D",
+          "text": "It has no producers"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A web is made of many chains that share the same living things."
+    },
+    {
+      "type": "true_false",
+      "question": "In a food chain energy moves in one direction only.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It goes from the producer to the consumers and never back."
+    },
+    {
+      "type": "true_false",
+      "question": "If one kind disappears from a food web, all the other kinds stay the same.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Its food can increase and its eaters can decrease."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Many food chains that are linked together form a food ______.",
+      "correct_answer": [
+        "web"
+      ],
+      "marks": 1,
+      "explanation": "Most animals belong to more than one chain."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many consumers are in the chain: tree → caterpillar → myna → hawk?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "The tree is the producer. The caterpillar, the myna and the hawk eat."
+    },
+    {
+      "type": "short_answer",
+      "question": "Put in the missing animal: grass → grasshopper → ? → snake. Choose from frog, goat, tiger.",
+      "correct_answer": [
+        "frog"
+      ],
+      "marks": 1,
+      "explanation": "A frog eats grasshoppers, and a snake eats frogs."
+    }
+  ]
+}

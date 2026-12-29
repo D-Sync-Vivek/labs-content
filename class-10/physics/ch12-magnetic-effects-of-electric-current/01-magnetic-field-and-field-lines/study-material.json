@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Something in the empty space",
+    "content": "Bring a compass near a magnet. The needle turns, although nothing touches it. 🧭\n\nThe space round a magnet where its force can be found is its **magnetic field**.\n\n- A compass needle is a tiny bar magnet\n- The end that points north is its **north pole** (N), the other end is its **south pole** (S)\n- Equal poles push each other away. Different poles attract each other.\n\nA magnetic field has a **strength** and a **direction**. The direction is where the N pole of a compass points."
+  },
+  {
+    "title": "Draw a line with a compass",
+    "content": "How do you make the field visible with a pencil? ✏️\n\n1. Put a small compass near the N pole of the magnet.\n2. Make a dot at each end of the needle.\n3. Move the compass until its S end is at the last dot.\n4. Make a new dot at the N end. Repeat until you reach the S pole.\n5. Join the dots with a smooth curve.\n\nThis curve is a **field line**. Every new start gives a new line."
+  },
+  {
+    "title": "The rules of field lines",
+    "content": "Learn these well. They are asked often. 📌\n\n| Rule | What it means |\n|---|---|\n| Outside: N → S | lines leave N and enter S |\n| Inside: S → N | so every line is a **closed curve** |\n| Close lines | strong field |\n| Lines far apart | weak field |\n| Lines never cross | a needle cannot point in two directions |\n\nThe last rule is the most interesting. If two lines crossed, the needle at that point would have to show two directions at the same time. That is impossible."
+  },
+  {
+    "title": "Iron filings",
+    "content": "Sprinkle iron filings round a magnet and tap the board. 🧲\n\nEach bit of iron becomes a small magnet and turns along the field. Together they show the whole pattern at once.\n\n- **Near the poles** the filings are crowded: strong field\n- **Beside the middle** of a bar magnet there are few: weak field\n- **Horseshoe magnet:** the field is strong between its two ends\n\nBreak a bar magnet and each piece has its own N and S again. You never get a single pole."
+  },
+  {
+    "title": "Two magnets",
+    "content": "The fields of two magnets add up at each point. Directions matter!\n\n**Example:** Left magnet 0.4 mT to the right, right magnet 0.4 mT to the left. Total: 0.4 − 0.4 = **0**. This place is a **neutral point**.\n\n**Example:** Both point to the right: 0.4 + 0.4 = **0.8 mT**.\n\n- **N and N:** the lines bend away from each other. Between them is a neutral point.\n- **N and S:** the lines run straight across the gap.\n\nIf one magnet is weaker, the neutral point lies nearer to the weaker one."
+  },
+  {
+    "title": "Practise",
+    "content": "Answer first, then read on. 🤔\n\n1. **Where is the field of a bar magnet strongest?** Near its poles.\n2. **Which way do the lines run inside the magnet?** From S to N.\n3. **A bar magnet is cut into 4 pieces. How many poles?** 4 × 2 = 8.\n4. **Why do lines never cross?** The field has only one direction at each point.\n\n**In the lab:** draw field lines dot by dot, tap iron filings round three magnets and search for the neutral point between two magnets."
+  }
+]

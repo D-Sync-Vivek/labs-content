@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does the long thin line in the symbol of a cell show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The positive terminal"
+        },
+        {
+          "label": "B",
+          "text": "A wire joint"
+        },
+        {
+          "label": "C",
+          "text": "An open key"
+        },
+        {
+          "label": "D",
+          "text": "The negative terminal"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Long and thin is plus, short and thick is minus."
+    },
+    {
+      "type": "single_choice",
+      "question": "How must an ammeter be connected?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In parallel with the part"
+        },
+        {
+          "label": "B",
+          "text": "Only next to the battery without wires"
+        },
+        {
+          "label": "C",
+          "text": "In series with the part"
+        },
+        {
+          "label": "D",
+          "text": "It does not matter"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The current that you measure must pass through the ammeter."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which symbol is a zigzag line with an arrow across it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A voltmeter"
+        },
+        {
+          "label": "B",
+          "text": "A bulb"
+        },
+        {
+          "label": "C",
+          "text": "A rheostat"
+        },
+        {
+          "label": "D",
+          "text": "A battery"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The arrow shows that the resistance can be changed."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which mistakes leave the bulb dark?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The key is open"
+        },
+        {
+          "label": "B",
+          "text": "A voltmeter is in series with the bulb"
+        },
+        {
+          "label": "C",
+          "text": "The wires are a little longer"
+        },
+        {
+          "label": "D",
+          "text": "The ammeter is in series with the bulb"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "An open key is a gap. A voltmeter in series lets almost no current pass."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about a voltmeter are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is connected in series"
+        },
+        {
+          "label": "B",
+          "text": "It has a very large resistance"
+        },
+        {
+          "label": "C",
+          "text": "It measures current"
+        },
+        {
+          "label": "D",
+          "text": "It is connected in parallel"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It lies across the part and takes almost no current."
+    },
+    {
+      "type": "true_false",
+      "question": "A circuit diagram shows the true size of all parts.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It only shows how the parts are connected."
+    },
+    {
+      "type": "true_false",
+      "question": "A single gap stops the current in a circuit that has only one path.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The path must be closed everywhere."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Two or more cells joined together are called a ______.",
+      "correct_answer": [
+        "battery"
+      ],
+      "marks": 1,
+      "explanation": "The symbol shows long and short lines in turn."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many cells of 1.5 V in series give 6 V?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "6 V ÷ 1.5 V = 4."
+    },
+    {
+      "type": "short_answer",
+      "question": "Three cells of 1.5 V are in a row, but one is turned around. What is the total voltage in volts?",
+      "correct_answer": [
+        "1.5"
+      ],
+      "marks": 1,
+      "explanation": "1.5 + 1.5 − 1.5 = 1.5 V."
+    }
+  ]
+}

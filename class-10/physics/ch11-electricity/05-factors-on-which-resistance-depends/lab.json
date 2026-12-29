@@ -1,0 +1,30 @@
+{
+  "slug": "factors-on-which-resistance-depends-c10",
+  "title": "Resistance and resistivity",
+  "description": "Slide a clip along a nichrome wire and find how resistance depends on length and area, compare the resistivity of six materials cold and hot, and design a wire for a room heater and an extension cable.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Electricity",
+    "topicNo": 5,
+    "topic": "Factors on which resistance depends, resistivity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wire Designer",
+    "description": "Can choose length, thickness and metal of a wire for every job.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure how length and area of a wire change its resistance",
+    "Compare the resistivity of six materials, cold and hot",
+    "Design a wire for a heater and for an extension cable",
+    "Solve five problems with R = ρl/A"
+  ]
+}

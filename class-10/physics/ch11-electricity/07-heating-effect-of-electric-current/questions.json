@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The current through a resistor is doubled. The heat in the same time becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 times larger"
+        },
+        {
+          "label": "B",
+          "text": "half as large"
+        },
+        {
+          "label": "C",
+          "text": "8 times larger"
+        },
+        {
+          "label": "D",
+          "text": "4 times larger"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "H depends on I²."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is a filament bulb filled with argon or nitrogen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To carry the current"
+        },
+        {
+          "label": "B",
+          "text": "To make the light blue"
+        },
+        {
+          "label": "C",
+          "text": "So that the hot filament does not burn"
+        },
+        {
+          "label": "D",
+          "text": "To make the glass stronger"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "These gases do not react with hot tungsten."
+    },
+    {
+      "type": "single_choice",
+      "question": "An iron takes 4.5 A. Which fuse is best?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 A"
+        },
+        {
+          "label": "B",
+          "text": "1 A"
+        },
+        {
+          "label": "C",
+          "text": "5 A"
+        },
+        {
+          "label": "D",
+          "text": "30 A"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The next fuse above the normal current."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which devices use the heating effect of the current on purpose?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electric iron"
+        },
+        {
+          "label": "B",
+          "text": "Toaster"
+        },
+        {
+          "label": "C",
+          "text": "Electric fan"
+        },
+        {
+          "label": "D",
+          "text": "Mobile phone"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Iron and toaster have a hot nichrome wire."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which properties must a fuse wire have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A low melting point"
+        },
+        {
+          "label": "B",
+          "text": "A very high melting point"
+        },
+        {
+          "label": "C",
+          "text": "It is connected in series"
+        },
+        {
+          "label": "D",
+          "text": "It is connected in parallel"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It must melt when the whole current gets too large."
+    },
+    {
+      "type": "true_false",
+      "question": "The cord of a heater stays cool because no current flows through it.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The same current flows, but the resistance of the cord is very small."
+    },
+    {
+      "type": "true_false",
+      "question": "In a filament bulb most of the energy becomes heat, not light.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Less than one tenth is light."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The filament of a bulb is made of the metal ______.",
+      "correct_answer": [
+        "tungsten"
+      ],
+      "marks": 1,
+      "explanation": "It melts only at a very high temperature."
+    },
+    {
+      "type": "short_answer",
+      "question": "A current of 3 A flows through 4 Ω for 10 s. Find the heat in joule.",
+      "correct_answer": [
+        "360"
+      ],
+      "marks": 1,
+      "explanation": "3² × 4 × 10 = 360 J."
+    },
+    {
+      "type": "short_answer",
+      "question": "A device of 440 W works at 220 V. Find the current in ampere.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "I = P ÷ V = 440 ÷ 220 = 2 A."
+    }
+  ]
+}

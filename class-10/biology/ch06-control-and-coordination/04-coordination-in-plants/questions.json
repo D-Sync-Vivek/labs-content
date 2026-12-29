@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How do the leaflets of a touch-me-not fold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "New cells form"
+        },
+        {
+          "label": "B",
+          "text": "Cells grow longer"
+        },
+        {
+          "label": "C",
+          "text": "Cells lose water and shrink"
+        },
+        {
+          "label": "D",
+          "text": "Muscles pull them"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The amount of water in the cells changes. It is not growth."
+    },
+    {
+      "type": "single_choice",
+      "question": "A shoot bends towards a window. What is this movement called?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrotropism"
+        },
+        {
+          "label": "B",
+          "text": "Phototropism"
+        },
+        {
+          "label": "C",
+          "text": "Geotropism"
+        },
+        {
+          "label": "D",
+          "text": "Chemotropism"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Light is the signal, so it is phototropism."
+    },
+    {
+      "type": "single_choice",
+      "question": "What guides a pollen tube to the ovule?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chemicals"
+        },
+        {
+          "label": "B",
+          "text": "Light"
+        },
+        {
+          "label": "C",
+          "text": "Gravity"
+        },
+        {
+          "label": "D",
+          "text": "Touch"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Growth towards chemicals is called chemotropism."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which movements are caused by growth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A dog pulls its paw back"
+        },
+        {
+          "label": "B",
+          "text": "A root bends towards water"
+        },
+        {
+          "label": "C",
+          "text": "A shoot bends towards light"
+        },
+        {
+          "label": "D",
+          "text": "A touch-me-not folds its leaves"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Tropic movements are growth. Folding needs only water, and the dog uses muscles."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for the root of a plant?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It grows with gravity"
+        },
+        {
+          "label": "B",
+          "text": "It bends away from light"
+        },
+        {
+          "label": "C",
+          "text": "It grows against gravity"
+        },
+        {
+          "label": "D",
+          "text": "It bends towards light"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Roots show positive geotropism and negative phototropism."
+    },
+    {
+      "type": "true_false",
+      "question": "A touch-me-not has nerves that carry the message of a touch.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Plants have no nerves. The message passes from cell to cell."
+    },
+    {
+      "type": "true_false",
+      "question": "A plant that is turned slowly all the time grows straight, even with light from one side.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Every side of the shoot then gets the same amount of light."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Growth of a root towards water is called ______.",
+      "correct_answer": [
+        "hydrotropism"
+      ],
+      "marks": 1,
+      "explanation": "Hydro means water."
+    },
+    {
+      "type": "short_answer",
+      "question": "A stem is 3 cm long and grows 1.6 cm a day. How long is it after 5 days?",
+      "correct_answer": [
+        "11 cm"
+      ],
+      "marks": 1,
+      "explanation": "3 cm + 5 × 1.6 cm = 11 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which part of a plant shows negative geotropism?",
+      "correct_answer": [
+        "The shoot"
+      ],
+      "marks": 1,
+      "explanation": "The shoot grows upwards, against gravity."
+    }
+  ]
+}

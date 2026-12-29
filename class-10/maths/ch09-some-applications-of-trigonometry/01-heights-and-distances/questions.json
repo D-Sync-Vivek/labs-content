@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "You stand 30 m from a tower and see its top at 45°. How high is it? Ignore your own height.",
+      "options": [
+        {
+          "label": "A",
+          "text": "15 m"
+        },
+        {
+          "label": "B",
+          "text": "45 m"
+        },
+        {
+          "label": "C",
+          "text": "30 m"
+        },
+        {
+          "label": "D",
+          "text": "60 m"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "tan 45° = 1, so the height equals the distance."
+    },
+    {
+      "type": "single_choice",
+      "question": "You know the distance to the foot of a tower and the angle of elevation. Which ratio gives the height directly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "None of them"
+        },
+        {
+          "label": "B",
+          "text": "cos"
+        },
+        {
+          "label": "C",
+          "text": "tan"
+        },
+        {
+          "label": "D",
+          "text": "sin"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Height is opposite, distance is adjacent: tan."
+    },
+    {
+      "type": "single_choice",
+      "question": "You walk towards a tower. What happens to the angle of elevation of its top?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It stays the same"
+        },
+        {
+          "label": "B",
+          "text": "It becomes 0°"
+        },
+        {
+          "label": "C",
+          "text": "It gets smaller"
+        },
+        {
+          "label": "D",
+          "text": "It gets larger"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The height is the same, but the distance is smaller, so tan θ grows."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do you need to find the height of a tower from one place on flat ground?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Weight of the tower"
+        },
+        {
+          "label": "B",
+          "text": "Distance to the foot"
+        },
+        {
+          "label": "C",
+          "text": "Angle of elevation of the top"
+        },
+        {
+          "label": "D",
+          "text": "Colour of the tower"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Height = distance × tan θ, plus the height of the eye."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A ladder leans on an upright wall. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The angle between wall and ground is 90°"
+        },
+        {
+          "label": "B",
+          "text": "The ladder is the shortest side"
+        },
+        {
+          "label": "C",
+          "text": "The ladder is the hypotenuse"
+        },
+        {
+          "label": "D",
+          "text": "The wall is the hypotenuse"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The hypotenuse is opposite the right angle."
+    },
+    {
+      "type": "true_false",
+      "question": "With two angles from two places you can find a height without going to the foot of the tower.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The walk between the two places replaces the unknown distance."
+    },
+    {
+      "type": "true_false",
+      "question": "If you stand twice as far from a tower, the angle of elevation is always exactly half as large.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "tan θ is halved, not the angle. For example 45° becomes 26.6°."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The line from the eye of a person to the object is called the line of ______.",
+      "correct_answer": [
+        "sight"
+      ],
+      "marks": 1,
+      "explanation": "The angle of elevation lies between this line and the horizontal."
+    },
+    {
+      "type": "short_answer",
+      "question": "From a point on the ground, 10 m from the foot of a tower, you see its top at 60°. How high is the tower, in metres, to one decimal place?",
+      "correct_answer": [
+        "17.3"
+      ],
+      "marks": 1,
+      "explanation": "10 × tan 60° = 10 × 1.732 = 17.3 m."
+    },
+    {
+      "type": "short_answer",
+      "question": "A ladder 6 m long makes an angle of 30° with the ground. How high does it reach on the wall, in metres?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "6 × sin 30° = 6 × 0.5 = 3 m."
+    }
+  ]
+}

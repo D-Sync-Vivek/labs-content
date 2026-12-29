@@ -1,0 +1,30 @@
+{
+  "slug": "tangent-is-perpendicular-to-the-radius-c10",
+  "title": "Tangent is perpendicular to the radius",
+  "description": "Slide a point along a tangent and measure its distance from the centre, find the spoke that meets a sloping road at 90° and calculate the length of a thread with Pythagoras.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 10,
+    "chapter": "Circles",
+    "topicNo": 2,
+    "topic": "Tangent is perpendicular to the radius"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Right-Angle Ranger",
+    "description": "Finds the right angle between radius and tangent, and uses it with Pythagoras.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the point of a tangent that is nearest to the centre",
+    "Find the spoke that meets the road at 90°",
+    "Calculate a length with Pythagoras and test it",
+    "Solve five problems with the right angle"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does biodegradable mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It can never be broken"
+        },
+        {
+          "label": "B",
+          "text": "It is made of plastic"
+        },
+        {
+          "label": "C",
+          "text": "Microbes can break it down"
+        },
+        {
+          "label": "D",
+          "text": "It is a poison"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Bacteria and fungi break biodegradable things into simple substances."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a plastic bag not rot like a banana peel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Microbes have no fitting enzymes for it"
+        },
+        {
+          "label": "B",
+          "text": "It is too light"
+        },
+        {
+          "label": "C",
+          "text": "It has too much water inside"
+        },
+        {
+          "label": "D",
+          "text": "Microbes do not like its colour"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Enzymes fit only to certain substances. For most plastics there is no fitting enzyme."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kulhads are made of clay. Why is it a problem to make very many of them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clay is a poison"
+        },
+        {
+          "label": "B",
+          "text": "Clay burns easily"
+        },
+        {
+          "label": "C",
+          "text": "Fertile soil is dug up"
+        },
+        {
+          "label": "D",
+          "text": "Tea cannot be hot in clay"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Large numbers of kulhads use up the good top soil of fields."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things are biodegradable?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cotton cloth"
+        },
+        {
+          "label": "B",
+          "text": "Glass bottle"
+        },
+        {
+          "label": "C",
+          "text": "Dry leaves"
+        },
+        {
+          "label": "D",
+          "text": "Nylon rope"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Cotton and leaves come from plants."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things belong to special care waste?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Old batteries"
+        },
+        {
+          "label": "B",
+          "text": "Potato peels"
+        },
+        {
+          "label": "C",
+          "text": "Newspapers"
+        },
+        {
+          "label": "D",
+          "text": "Old medicine"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They hold substances that can be poisonous. Never mix them with wet waste."
+    },
+    {
+      "type": "true_false",
+      "question": "All paper cups rot completely, because paper comes from trees.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Most paper cups have a thin plastic lining inside. It does not rot."
+    },
+    {
+      "type": "true_false",
+      "question": "In a very dry place things rot more slowly.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Microbes need water to live and work."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Microbes turn kitchen waste into a dark food for the soil. It is called ______.",
+      "correct_answer": [
+        "compost"
+      ],
+      "marks": 1,
+      "explanation": "Compost makes the soil fertile."
+    },
+    {
+      "type": "short_answer",
+      "question": "A school throws away 4 kg of waste a day. 3 kg of it is wet waste and becomes compost. How many kg are left after 20 days?",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "4 − 3 = 1 kg a day. 1 × 20 = 20 kg."
+    },
+    {
+      "type": "short_answer",
+      "question": "A stall sells 400 cups of tea a day in paper cups of 5 g. How many kg of cups are thrown away each day?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "400 × 5 g = 2 000 g = 2 kg."
+    }
+  ]
+}

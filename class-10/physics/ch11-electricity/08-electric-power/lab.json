@@ -1,0 +1,30 @@
+{
+  "slug": "electric-power-c10",
+  "title": "Electric power",
+  "description": "Measure P = VI with two meters, let a day pass at home and read the energy meter in kWh, and join two lamps of different power in series and in parallel.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Electricity",
+    "topicNo": 8,
+    "topic": "Electric power"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Watt Wizard",
+    "description": "Can calculate electric power, units and the electricity bill.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find how the power depends on voltage and resistance",
+    "Find which device at home uses the most energy in a month",
+    "Compare the brightness of two lamps in series and in parallel",
+    "Solve five problems about power and energy"
+  ]
+}

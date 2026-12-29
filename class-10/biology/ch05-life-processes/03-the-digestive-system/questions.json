@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which food does the enzyme in saliva act on?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Protein"
+        },
+        {
+          "label": "B",
+          "text": "Fat"
+        },
+        {
+          "label": "C",
+          "text": "Starch"
+        },
+        {
+          "label": "D",
+          "text": "Salt"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Salivary amylase changes starch into sugar."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where is the digestion of starch, protein and fat completed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the large intestine"
+        },
+        {
+          "label": "B",
+          "text": "In the small intestine"
+        },
+        {
+          "label": "C",
+          "text": "In the stomach"
+        },
+        {
+          "label": "D",
+          "text": "In the mouth"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Pancreatic juice, bile and intestinal juice work there."
+    },
+    {
+      "type": "single_choice",
+      "question": "Pepsin does not work in the mouth. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It needs iodine"
+        },
+        {
+          "label": "B",
+          "text": "It needs light"
+        },
+        {
+          "label": "C",
+          "text": "It needs an acidic medium"
+        },
+        {
+          "label": "D",
+          "text": "It needs a basic medium"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Pepsin works in the acid of the stomach."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are made by the glands of the stomach wall?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrochloric acid"
+        },
+        {
+          "label": "B",
+          "text": "Trypsin"
+        },
+        {
+          "label": "C",
+          "text": "Bile"
+        },
+        {
+          "label": "D",
+          "text": "Mucus"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Bile comes from the liver, trypsin from the pancreas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do villi do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They bring blood vessels close to the food"
+        },
+        {
+          "label": "B",
+          "text": "They make the inner surface larger"
+        },
+        {
+          "label": "C",
+          "text": "They make bile"
+        },
+        {
+          "label": "D",
+          "text": "They push the food forward"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A large surface with many blood vessels takes in the food quickly."
+    },
+    {
+      "type": "true_false",
+      "question": "Bile is an enzyme that cuts fat into fatty acids.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Bile only makes tiny drops. The enzyme lipase cuts the fat."
+    },
+    {
+      "type": "true_false",
+      "question": "Starch solution with boiled saliva turns blue-black when iodine is added.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Boiling destroys the enzyme, so the starch is still there."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The finger-like parts on the inner wall of the small intestine are called ______.",
+      "correct_answer": [
+        "villi"
+      ],
+      "marks": 1,
+      "explanation": "They increase the surface for absorption."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which organ makes bile?",
+      "correct_answer": [
+        "liver"
+      ],
+      "marks": 1,
+      "explanation": "The gall bladder only stores it."
+    },
+    {
+      "type": "short_answer",
+      "question": "Into what are proteins finally changed by digestion?",
+      "correct_answer": [
+        "amino acids"
+      ],
+      "marks": 1,
+      "explanation": "Pepsin and trypsin begin, the intestinal juice finishes."
+    }
+  ]
+}

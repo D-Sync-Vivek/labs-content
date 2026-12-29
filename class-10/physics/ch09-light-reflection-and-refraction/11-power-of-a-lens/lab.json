@@ -1,0 +1,30 @@
+{
+  "slug": "power-of-a-lens-c10",
+  "title": "Power of a lens",
+  "description": "Choose the power that puts the focus in the right place, predict the power of two lenses in contact and find the right lenses for three patients.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 11,
+    "topic": "Power of a lens"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Dioptre Doctor",
+    "description": "Can calculate the power of a lens and of two lenses in contact.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Choose the power that puts the focus in the right place",
+    "Predict the power of two lenses in contact",
+    "Find the right lenses for three patients",
+    "Solve five problems about the power of a lens"
+  ]
+}

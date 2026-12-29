@@ -1,0 +1,30 @@
+{
+  "slug": "median-of-grouped-data-c10",
+  "title": "Median of grouped data",
+  "description": "Cut a histogram so that half of the students are on each side, build cumulative frequency and ogives, and compare mean, median and mode when one value is extreme.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 13,
+    "chapter": "Statistics",
+    "topicNo": 3,
+    "topic": "Median of grouped data"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Middle Master",
+    "description": "Finds the value that has half of the data on each side.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Move a line until half of the students are on each side",
+    "Predict the median class and build an ogive",
+    "Raise one value and see which average moves",
+    "Solve five problems about the median"
+  ]
+}

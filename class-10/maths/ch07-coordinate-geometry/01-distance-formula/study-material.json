@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Hidden right triangle",
+    "content": "Two points A and B are on graph paper. How far is it from A to B? You need no ruler! 📐\n\nGo from A **along x**, then **along y** to B. Your way and the straight line AB make a **right triangle**.\n\n**Example:** A(1, 1) and B(4, 5)\n\n- along x: 4 − 1 = 3\n- along y: 5 − 1 = 4\n- Theorem of Pythagoras: AB² = 3² + 4² = 9 + 16 = 25\n- AB = √25 = **5**\n\nWalking along both short sides would be 3 + 4 = 7. The straight line is shorter."
+  },
+  {
+    "title": "The distance formula",
+    "content": "For any two points A(x₁, y₁) and B(x₂, y₂): ✏️\n\n**AB = √((x₂ − x₁)² + (y₂ − y₁)²)**\n\nThree steps:\n\n1. Subtract: x₂ − x₁ and y₂ − y₁\n2. Square both and add\n3. Take the square root\n\n| A | B | Differences | Sum of squares | AB |\n|---|---|---|---|---|\n| (2, 3) | (8, 11) | 6 and 8 | 36 + 64 = 100 | 10 |\n| (−1, 2) | (2, −2) | 3 and −4 | 9 + 16 = 25 | 5 |\n| (0, 1) | (4, 5) | 4 and 4 | 16 + 16 = 32 | √32 ≈ 5.66 |\n\n**Good news:** the order of the points does not matter. A minus sign goes away when you square."
+  },
+  {
+    "title": "From the origin",
+    "content": "The origin is O(0, 0). Then the formula becomes very short: 📡\n\n**OP = √(x² + y²)**\n\n- P(6, 8): √(36 + 64) = √100 = 10\n- P(−5, 12): √(25 + 144) = √169 = 13\n- P(7, −7): √(49 + 49) = √98 ≈ 9.90\n\nAll points with the same distance from O lie on a **circle** around O.\n\n**Trick:** to compare distances you need no root. Compare the sums of the squares. 98 is less than 100, so P(7, −7) is nearer than 10."
+  },
+  {
+    "title": "Which triangle is it?",
+    "content": "With three distances you can name a triangle. 🔺\n\n- Two equal sides: **isosceles**\n- Three equal sides: **equilateral**\n- The squares of two sides add up to the square of the third: **right-angled**\n\n**Example:** A(0, 0), B(6, 0), C(3, 4)\n\n- AB = 6\n- BC² = (3 − 6)² + 4² = 9 + 16 = 25, so BC = 5\n- AC² = 3² + 4² = 25, so AC = 5\n\nBC = AC: the triangle is isosceles."
+  },
+  {
+    "title": "Lines and squares",
+    "content": "**Do three points lie on one line?** Find all three distances. If the two shorter ones together are exactly as long as the longest one, the points are **collinear**: they lie on one line. 📏\n\n**Example:** A(1, 1), B(2, 2), C(4, 4) give AB = √2, BC = 2√2 and AC = 3√2. √2 + 2√2 = 3√2, so they lie on one line.\n\n**Is it a square?** You need four sides and two diagonals.\n\n| Four sides | Diagonals | Name |\n|---|---|---|\n| all equal | equal | square |\n| all equal | different | rhombus |\n| only opposite sides equal | equal | rectangle |\n| only opposite sides equal | different | parallelogram |"
+  },
+  {
+    "title": "Practise",
+    "content": "Try first, then check. 🤔\n\n1. **From (3, 2) to (8, 14)?** 5² + 12² = 25 + 144 = 169. The distance is 13.\n2. **From the origin to (−3, −4)?** √(9 + 16) = 5.\n3. **P(x, 0) has the same distance from (2, −5) and (−2, 9). What is x?** (x − 2)² + 25 = (x + 2)² + 81. This gives −8x = 56, so x = −7.\n4. **AB = 3, BC = 4, AC = 7. One line or a triangle?** 3 + 4 = 7: one line.\n\n**Take care:** √(9 + 16) is 5, not 3 + 4. Add first, then take the root.\n\n**In the lab:** collect all grid points with distance 5, switch on a phone tower and test triangles, lines and squares."
+  }
+]

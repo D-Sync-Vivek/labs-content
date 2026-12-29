@@ -1,0 +1,30 @@
+{
+  "slug": "mode-of-grouped-data-c10",
+  "title": "Mode of grouped data",
+  "description": "Find the modal class in a shoe shop, see the mode formula as two crossing lines and group the same marks again to compare the mode with the mean.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 13,
+    "chapter": "Statistics",
+    "topicNo": 2,
+    "topic": "Mode of grouped data"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Peak Finder",
+    "description": "Finds the modal class and the mode of grouped data.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Predict the most common shoe size class of a shop",
+    "Move the mode by changing the neighbours of the tallest block",
+    "Group the same marks in three ways and compare mode and mean",
+    "Solve five problems about the mode"
+  ]
+}

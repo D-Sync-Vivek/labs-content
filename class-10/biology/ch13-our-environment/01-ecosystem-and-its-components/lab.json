@@ -1,0 +1,30 @@
+{
+  "slug": "ecosystem-and-its-components-c10",
+  "title": "Ecosystem and its components",
+  "description": "Stock an aquarium so that every fish stays healthy for a month, find producers, consumers and decomposers with a closed jar and see what happens to a forest when one part is missing.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 13,
+    "chapter": "Our Environment",
+    "topicNo": 1,
+    "topic": "Ecosystem and its components"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Ecosystem Keeper",
+    "description": "Knows the parts of an ecosystem and how they help each other.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Stock an aquarium that stays healthy for 30 days",
+    "Find out with a closed jar what is a producer, a consumer or a decomposer",
+    "Remove one part of a forest and follow it for 20 years",
+    "Solve five problems about ecosystems"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What do the field lines of a straight wire with a current look like?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Curves from one end to the other"
+        },
+        {
+          "label": "B",
+          "text": "Straight lines along the wire"
+        },
+        {
+          "label": "C",
+          "text": "Circles round the wire"
+        },
+        {
+          "label": "D",
+          "text": "Straight lines away from the wire"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The field lines are concentric circles with the wire at the centre."
+    },
+    {
+      "type": "single_choice",
+      "question": "In the right-hand thumb rule, what does the thumb show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The strength of the current"
+        },
+        {
+          "label": "B",
+          "text": "The direction of the field"
+        },
+        {
+          "label": "C",
+          "text": "The north pole"
+        },
+        {
+          "label": "D",
+          "text": "The direction of the current"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The thumb shows the current and the curled fingers show the field."
+    },
+    {
+      "type": "single_choice",
+      "question": "A current flows straight down. You look from above. Which way do the field lines run?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clockwise"
+        },
+        {
+          "label": "B",
+          "text": "Anticlockwise"
+        },
+        {
+          "label": "C",
+          "text": "Upwards"
+        },
+        {
+          "label": "D",
+          "text": "Towards the wire"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Right thumb down: seen from above, the fingers curl clockwise."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the field at a point near a straight wire stronger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A larger distance to the wire"
+        },
+        {
+          "label": "B",
+          "text": "A smaller distance to the wire"
+        },
+        {
+          "label": "C",
+          "text": "A larger current"
+        },
+        {
+          "label": "D",
+          "text": "Reversing the current"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "B grows with the current and falls with the distance. Reversing changes only the direction."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A compass needle lies below a wire and turns when the current flows. What makes it turn the other way?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Making the current larger"
+        },
+        {
+          "label": "B",
+          "text": "Moving the wire a little higher"
+        },
+        {
+          "label": "C",
+          "text": "Holding the wire below the needle"
+        },
+        {
+          "label": "D",
+          "text": "Reversing the current"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The field is reversed when the current is reversed, and it is opposite on the other side of the wire."
+    },
+    {
+      "type": "true_false",
+      "question": "If you double the distance from a long straight wire, the field becomes half as strong.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "B is proportional to 1 ÷ r."
+    },
+    {
+      "type": "true_false",
+      "question": "A compass near a wire with a large current points straight at the wire.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It points along the circle round the wire."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The scientist who discovered in 1820 that a current turns a compass needle was Hans Christian ______.",
+      "correct_answer": [
+        "Oersted"
+      ],
+      "marks": 1,
+      "explanation": "His observation connected electricity and magnetism."
+    },
+    {
+      "type": "short_answer",
+      "question": "Use B in µT = 20 × I ÷ r, with r in cm. What is B, in µT, for I = 6 A and r = 3 cm?",
+      "correct_answer": [
+        "40"
+      ],
+      "marks": 1,
+      "explanation": "20 × 6 ÷ 3 = 40 µT."
+    },
+    {
+      "type": "short_answer",
+      "question": "A current flows from east to west in a power line. In which direction does the field point directly above the line?",
+      "correct_answer": [
+        "north"
+      ],
+      "marks": 1,
+      "explanation": "Right thumb to the west: above the wire the fingers point north, below it south."
+    }
+  ]
+}

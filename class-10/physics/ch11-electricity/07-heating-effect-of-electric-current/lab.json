@@ -1,0 +1,30 @@
+{
+  "slug": "heating-effect-of-electric-current-c10",
+  "title": "Heating effect of electric current",
+  "description": "Find H = I²Rt with a heating coil in water, choose a fuse for a bulb, an iron and a kettle, and heat copper, nichrome and tungsten until they glow, burn or melt.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Electricity",
+    "topicNo": 7,
+    "topic": "Heating effect of electric current and its applications"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Heat Master",
+    "description": "Can calculate the heat of a current and use it safely.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find how current, resistance and time change the heat",
+    "Choose a fuse that works and protects",
+    "Choose the metal and temperature for an iron and a filament bulb",
+    "Solve five problems about the heating effect"
+  ]
+}

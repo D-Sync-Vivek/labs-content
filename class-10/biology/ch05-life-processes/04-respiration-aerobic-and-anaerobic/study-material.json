@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Breathing is not respiration",
+    "content": "**Breathing** moves air in and out. **Respiration** happens in every living cell: it breaks down glucose and sets energy free. ⚡\n\nThe cell stores this energy in small packets called **ATP**. ATP pays for everything: moving, growing, thinking.\n\n| | Breathing | Respiration |\n|---|---|---|\n| Where | nose, windpipe, lungs | in every cell |\n| What | air moves | glucose is broken down |\n| Energy | uses energy | gives energy |\n\nPlants respire too, by day and by night. 🌱"
+  },
+  {
+    "title": "The first step is always the same",
+    "content": "One glucose has **6 carbon atoms**. In the **cytoplasm** it is split into two **pyruvate** with 3 carbon atoms each:\n\n**glucose (6 C) → 2 pyruvate (3 C each) + a little energy**\n\nThis step needs **no oxygen**. After that there are three ways:\n\n| Where | Oxygen | Products | ATP from 1 glucose |\n|---|---|---|---|\n| yeast | none | ethanol (2 C) + CO₂ | 2 |\n| muscle | too little | lactic acid (3 C) | 2 |\n| mitochondria | enough | CO₂ + water | about 30 |\n\nCount the carbon: 2 ethanol + 2 CO₂ = 4 C + 2 C = **6 C**. Nothing is lost. ✅"
+  },
+  {
+    "title": "With oxygen: aerobic",
+    "content": "**Aerobic** means with air. Pyruvate goes into the **mitochondria**. There it is broken down completely:\n\n**glucose + 6 O₂ → 6 CO₂ + 6 H₂O + much energy** 🔥\n\n**Example:** a cell needs 60 ATP.\n\n- With oxygen: 60 ÷ 30 = **2 glucose**\n- Without oxygen: 60 ÷ 2 = **30 glucose**\n\nSo oxygen makes glucose worth 15 times as much! (Older books say 38 ATP. Newer measurements give about 30.)"
+  },
+  {
+    "title": "Yeast and lime water",
+    "content": "Yeast can live without oxygen. This way is called **fermentation**. 🍞\n\n**The experiment:** put yeast and sugar solution into a closed flask. Lead the gas through a tube into **lime water**.\n\n- The lime water turns **milky** → the gas is **carbon dioxide**\n- After some days the flask smells of **alcohol** (ethanol)\n- Without sugar or with boiled yeast almost nothing happens\n\nPeople use this: the CO₂ makes the dough of bread and naan soft. In the oven the alcohol goes away."
+  },
+  {
+    "title": "The runner",
+    "content": "In an easy run the blood brings enough oxygen. In a **sprint** the muscles need more than the blood can bring. 🏃‍♀️\n\nThen a part of the energy comes **without oxygen**, and **lactic acid** builds up in the muscles.\n\n**Example:** a runner can take in 45 mL of oxygen per minute and kilogram.\n\n| Speed | Oxygen needed | Enough? |\n|---|---|---|\n| 10 km/h | 37 mL | yes |\n| 12 km/h | 44 mL | just enough |\n| 20 km/h | 70 mL | no |\n\nThe textbook says that lactic acid causes **cramps**. Today many researchers see other causes too, such as very tired muscles.\n\nAfter the run you breathe fast for some time. The oxygen helps to remove the lactic acid."
+  },
+  {
+    "title": "Did you know?",
+    "content": "- **Fish** breathe much faster than land animals, because water holds much less oxygen than air. 🐟\n- The dough of **idli** and dosa rises because tiny living things make gas in it.\n- Your body makes and uses about its own weight in ATP every day!\n\n**Common mistake:** \"Anaerobic respiration always makes alcohol.\" No! Muscles make lactic acid. Only some living things, such as yeast, make ethanol.\n\n**In the lab:** test yeast with lime water, make 60 ATP in a cell and find the best speed for a runner."
+  }
+]

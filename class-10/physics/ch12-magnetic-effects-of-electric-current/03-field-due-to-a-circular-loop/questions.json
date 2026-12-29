@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How does the field line at the centre of a circular current loop look?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Like a straight line"
+        },
+        {
+          "label": "B",
+          "text": "Like a spiral"
+        },
+        {
+          "label": "C",
+          "text": "There is no field line there"
+        },
+        {
+          "label": "D",
+          "text": "Like a very small circle"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The circles become larger towards the centre, so the line there looks straight."
+    },
+    {
+      "type": "single_choice",
+      "question": "You look at a loop and see a clockwise current. Which pole is this face?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No pole"
+        },
+        {
+          "label": "B",
+          "text": "North pole"
+        },
+        {
+          "label": "C",
+          "text": "Both poles"
+        },
+        {
+          "label": "D",
+          "text": "South pole"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Clockwise means S and anticlockwise means N."
+    },
+    {
+      "type": "single_choice",
+      "question": "A coil with 1 turn is replaced by a coil with 15 turns, same radius and same current. The field at the centre becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "15 times as weak"
+        },
+        {
+          "label": "C",
+          "text": "225 times as strong"
+        },
+        {
+          "label": "D",
+          "text": "15 times as strong"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The fields of all turns have the same direction and add up."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the field at the centre of a circular coil stronger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A larger radius"
+        },
+        {
+          "label": "B",
+          "text": "Reversing the current"
+        },
+        {
+          "label": "C",
+          "text": "More turns"
+        },
+        {
+          "label": "D",
+          "text": "A larger current"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "B grows with the turns and the current. A larger radius makes it weaker."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a circular loop with a current?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Near the wire the field lines are circles"
+        },
+        {
+          "label": "B",
+          "text": "One face is N and the other face is S"
+        },
+        {
+          "label": "C",
+          "text": "The field at the centre is zero"
+        },
+        {
+          "label": "D",
+          "text": "Both faces are N"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A loop acts like a flat magnet with two different faces."
+    },
+    {
+      "type": "true_false",
+      "question": "If the current in a loop is reversed, its N face becomes an S face.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The field is reversed, so the poles change places."
+    },
+    {
+      "type": "true_false",
+      "question": "A compass inside a loop and a compass beside it on the outside, in the plane of the loop, point in the same direction.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The field runs through the loop on the inside and comes back on the outside."
+    },
+    {
+      "type": "fill_blank",
+      "question": "If you see an anticlockwise current in a loop, the face that you look at is a ______ pole.",
+      "correct_answer": [
+        "north"
+      ],
+      "marks": 1,
+      "explanation": "The arrows on the letter N turn anticlockwise."
+    },
+    {
+      "type": "short_answer",
+      "question": "A coil with 10 turns gives 0.2 mT at its centre. What does a coil with 30 turns give, in mT, with the same radius and current?",
+      "correct_answer": [
+        "0.6"
+      ],
+      "marks": 1,
+      "explanation": "Three times the turns give three times the field: 3 × 0.2 = 0.6 mT."
+    },
+    {
+      "type": "short_answer",
+      "question": "The field at the centre of a loop with a radius of 4 cm is 90 µT. What is it, in µT, for a radius of 12 cm and the same current?",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "Three times the radius gives one third of the field: 90 ÷ 3 = 30 µT."
+    }
+  ]
+}

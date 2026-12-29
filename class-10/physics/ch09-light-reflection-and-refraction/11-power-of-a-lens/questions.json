@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A convex lens has a focal length of 20 cm. What is its power?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+5 D"
+        },
+        {
+          "label": "B",
+          "text": "−5 D"
+        },
+        {
+          "label": "C",
+          "text": "+0.05 D"
+        },
+        {
+          "label": "D",
+          "text": "+20 D"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "f = 0.2 m, so P = 1 / 0.2 = +5 D."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the unit of the power of a lens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "dioptre"
+        },
+        {
+          "label": "B",
+          "text": "metre"
+        },
+        {
+          "label": "C",
+          "text": "joule"
+        },
+        {
+          "label": "D",
+          "text": "watt"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "One dioptre is 1 divided by 1 metre."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two thin lenses of +3 D and −1 D touch each other. What is the power of the pair?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−3 D"
+        },
+        {
+          "label": "B",
+          "text": "−2 D"
+        },
+        {
+          "label": "C",
+          "text": "+2 D"
+        },
+        {
+          "label": "D",
+          "text": "+4 D"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "P = 3 − 1 = +2 D."
+    },
+    {
+      "type": "single_choice",
+      "question": "Lens P has f = 10 cm, lens Q has f = 40 cm. Both are convex. What is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q is 4 times as strong as P"
+        },
+        {
+          "label": "B",
+          "text": "P is 4 times as strong as Q"
+        },
+        {
+          "label": "C",
+          "text": "Both have the same power"
+        },
+        {
+          "label": "D",
+          "text": "P is 30 times as strong as Q"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The powers are 10 D and 2.5 D."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "An eye doctor writes −2 D. What is true for this lens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is concave"
+        },
+        {
+          "label": "B",
+          "text": "Its focal length is −2 m"
+        },
+        {
+          "label": "C",
+          "text": "It is convex"
+        },
+        {
+          "label": "D",
+          "text": "Its focal length is −50 cm"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Minus means concave. f = 1/(−2) m = −0.5 m."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs of thin lenses in contact have a power of +3 D?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+3 D and −3 D"
+        },
+        {
+          "label": "B",
+          "text": "+1 D and +2 D"
+        },
+        {
+          "label": "C",
+          "text": "+6 D and −2 D"
+        },
+        {
+          "label": "D",
+          "text": "+5 D and −2 D"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Add the powers with their signs."
+    },
+    {
+      "type": "true_false",
+      "question": "A lens with a longer focal length has a smaller power.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "P = 1 / f: when f grows, P gets smaller."
+    },
+    {
+      "type": "true_false",
+      "question": "For two lenses in contact you add the focal lengths.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "You add the powers: P = P₁ + P₂."
+    },
+    {
+      "type": "fill_blank",
+      "question": "To get the power in dioptre, the focal length must be in ______.",
+      "correct_answer": [
+        "metres"
+      ],
+      "marks": 1,
+      "explanation": "1 D = 1 / m."
+    },
+    {
+      "type": "short_answer",
+      "question": "A lens has a power of -4 D. What is its focal length in cm, with its sign?",
+      "correct_answer": [
+        "-25"
+      ],
+      "marks": 1,
+      "explanation": "f = 1/(−4) m = −0.25 m = −25 cm."
+    }
+  ]
+}

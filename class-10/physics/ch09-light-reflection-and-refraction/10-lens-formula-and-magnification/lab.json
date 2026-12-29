@@ -1,0 +1,30 @@
+{
+  "slug": "lens-formula-and-magnification-c10",
+  "title": "Lens formula and magnification",
+  "description": "Catch the sharp image of a candle and find f, draw 1/v against 1/u for three unknown lenses and set up a projector with the right magnification.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 10,
+    "topic": "Lens formula and magnification"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Lens Calculator",
+    "description": "Can find image distance, focal length and magnification with the lens formula.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Catch the image and find f with the lens formula",
+    "Find f of three unknown lenses with a graph",
+    "Focus a projector and find its magnification",
+    "Solve five problems with the lens formula"
+  ]
+}

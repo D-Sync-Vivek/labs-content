@@ -1,0 +1,30 @@
+{
+  "slug": "field-due-to-a-circular-loop-c10",
+  "title": "Magnetic field of a circular loop",
+  "description": "Follow the field through a current loop, choose current, turns and radius to reach a wanted field and test the faces of a hanging coil with a magnet.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 12,
+    "chapter": "Magnetic Effects of Electric Current",
+    "topicNo": 3,
+    "topic": "Field due to a circular loop"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Loop Navigator",
+    "description": "Can read the magnetic field of a current loop.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Move a compass through a current loop and see where it turns round",
+    "Choose current, turns and radius to make a field of 1.0 mT",
+    "Predict if a magnet pulls or pushes a hanging coil",
+    "Solve five problems about current loops"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The classes 0–5, 5–10, 10–15, 15–20 have the frequencies 4, 9, 7, 3. Which is the modal class?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0–5"
+        },
+        {
+          "label": "B",
+          "text": "5–10"
+        },
+        {
+          "label": "C",
+          "text": "10–15"
+        },
+        {
+          "label": "D",
+          "text": "15–20"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The highest frequency is 9. It belongs to 5–10."
+    },
+    {
+      "type": "single_choice",
+      "question": "l = 50, h = 10, f₁ = 15, f₀ = 9, f₂ = 9. What is the mode?",
+      "options": [
+        {
+          "label": "A",
+          "text": "55"
+        },
+        {
+          "label": "B",
+          "text": "50"
+        },
+        {
+          "label": "C",
+          "text": "56"
+        },
+        {
+          "label": "D",
+          "text": "60"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "50 + 6/12 × 10 = 55. With equal neighbours the mode is in the middle."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does f₀ mean in the mode formula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The highest frequency"
+        },
+        {
+          "label": "B",
+          "text": "The frequency of the class before the modal class"
+        },
+        {
+          "label": "C",
+          "text": "The frequency of the class after the modal class"
+        },
+        {
+          "label": "D",
+          "text": "The frequency of the first class of the table"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "f₀ stands before, f₂ stands after the modal class."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For which questions do you need the mode?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Which bus route do most students use?"
+        },
+        {
+          "label": "B",
+          "text": "What is the total cost of all shirts?"
+        },
+        {
+          "label": "C",
+          "text": "How many units does a house use on average?"
+        },
+        {
+          "label": "D",
+          "text": "Which shirt size is sold most often?"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The mode answers questions about \"most often\"."
+    },
+    {
+      "type": "true_false",
+      "question": "The mode found with the formula always lies inside the modal class.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The fraction (f₁ − f₀) / (2f₁ − f₀ − f₂) lies between 0 and 1."
+    },
+    {
+      "type": "true_false",
+      "question": "If you group the same data in other classes, the mode can never change.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The modal class can be a different one, so the mode can jump."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The class with the highest frequency is called the ______ class.",
+      "correct_answer": [
+        "modal"
+      ],
+      "marks": 1,
+      "explanation": "The mode lies in the modal class."
+    },
+    {
+      "type": "short_answer",
+      "question": "l = 20, h = 10, f₁ = 14, f₀ = 6, f₂ = 12. Find the mode.",
+      "correct_answer": [
+        "28"
+      ],
+      "marks": 1,
+      "explanation": "20 + 8 / (28 − 18) × 10 = 20 + 8 = 28."
+    },
+    {
+      "type": "short_answer",
+      "question": "l = 100, h = 20, f₁ = 18, f₀ = 12, f₂ = 0. Find the mode.",
+      "correct_answer": [
+        "105"
+      ],
+      "marks": 1,
+      "explanation": "100 + 6 / (36 − 12) × 20 = 100 + 5 = 105."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "f₀ and f₁ stay the same and f₂ grows, but stays below f₁. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The mode does not change"
+        },
+        {
+          "label": "B",
+          "text": "The mode falls"
+        },
+        {
+          "label": "C",
+          "text": "The mode grows"
+        },
+        {
+          "label": "D",
+          "text": "The mode moves towards the class after the modal class"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The taller neighbour pulls the mode to its side."
+    }
+  ]
+}

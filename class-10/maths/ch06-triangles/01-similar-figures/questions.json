@@ -1,0 +1,167 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which figures are always similar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two isosceles triangles"
+        },
+        {
+          "label": "B",
+          "text": "Two rectangles"
+        },
+        {
+          "label": "C",
+          "text": "Two rhombuses"
+        },
+        {
+          "label": "D",
+          "text": "Two circles"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A circle has only one measure, its radius. The other figures can have different shapes."
+    },
+    {
+      "type": "single_choice",
+      "question": "A photo of 6 cm × 4 cm is enlarged to a width of 15 cm. What is the correct height?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9 cm"
+        },
+        {
+          "label": "B",
+          "text": "10 cm"
+        },
+        {
+          "label": "C",
+          "text": "13 cm"
+        },
+        {
+          "label": "D",
+          "text": "12 cm"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "15 ÷ 6 = 2.5 and 4 × 2.5 = 10."
+    },
+    {
+      "type": "single_choice",
+      "question": "A square and a rhombus with an angle of 60° are not similar. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Their sides are not in the same ratio"
+        },
+        {
+          "label": "B",
+          "text": "They have different numbers of sides"
+        },
+        {
+          "label": "C",
+          "text": "The rhombus is always smaller"
+        },
+        {
+          "label": "D",
+          "text": "Their angles are not equal"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "All sides are in the same ratio, but 60° is not 90°."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What must be true for two similar quadrilaterals?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All matching angles are equal"
+        },
+        {
+          "label": "B",
+          "text": "All matching sides are in the same ratio"
+        },
+        {
+          "label": "C",
+          "text": "The areas are equal"
+        },
+        {
+          "label": "D",
+          "text": "All matching sides are equal"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Both tests must be passed. Size and area may be different."
+    },
+    {
+      "type": "true_false",
+      "question": "All congruent figures are similar.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They have the same shape. The scale factor is 1."
+    },
+    {
+      "type": "true_false",
+      "question": "If a figure is made 3 times as large, its angles also become 3 times as large.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only the lengths are multiplied. The angles stay the same."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Two figures with the same shape, but not always the same size, are called ______.",
+      "correct_answer": [
+        "similar"
+      ],
+      "marks": 1,
+      "explanation": "If the size is the same too, they are congruent."
+    },
+    {
+      "type": "short_answer",
+      "question": "A card is 6 cm high. Its similar shadow is 21 cm high. What is the scale factor from card to shadow?",
+      "correct_answer": [
+        "3.5"
+      ],
+      "marks": 1,
+      "explanation": "21 ÷ 6 = 3.5."
+    },
+    {
+      "type": "short_answer",
+      "question": "A model temple is 20 cm high and 15 cm wide. The real temple is 40 m high. How wide is it, in metres?",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "40 × 15 ÷ 20 = 30."
+    },
+    {
+      "type": "short_answer",
+      "question": "A lamp is 100 cm from a screen. A card stands 25 cm from the lamp, parallel to the screen. How many times as large is the shadow?",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "100 ÷ 25 = 4."
+    }
+  ]
+}

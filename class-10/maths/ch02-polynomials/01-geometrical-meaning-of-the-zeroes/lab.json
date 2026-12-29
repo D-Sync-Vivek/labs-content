@@ -1,0 +1,30 @@
+{
+  "slug": "geometrical-meaning-of-the-zeroes-c10",
+  "title": "Geometrical meaning of the zeroes of a polynomial",
+  "description": "Find the zero of a line with a flag, change a parabola until it has two, one or no zeroes, and fill a landscape with water to see how many zeroes a polynomial can have.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 2,
+    "chapter": "Polynomials",
+    "topicNo": 1,
+    "topic": "Geometrical meaning of the zeroes of a polynomial"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Zero Spotter",
+    "description": "Can find the zeroes of a polynomial on its graph and tell how many there are.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Put a flag on the zero of a linear polynomial",
+    "Change a parabola until it has two, one or no zeroes",
+    "Fill hills with water and count the zeroes",
+    "Solve five missions about graphs and zeroes"
+  ]
+}

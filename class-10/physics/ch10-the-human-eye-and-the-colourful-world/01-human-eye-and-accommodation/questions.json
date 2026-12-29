@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which part of the eye controls the size of the pupil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "optic nerve"
+        },
+        {
+          "label": "B",
+          "text": "iris"
+        },
+        {
+          "label": "C",
+          "text": "cornea"
+        },
+        {
+          "label": "D",
+          "text": "retina"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The iris is the coloured ring around the pupil."
+    },
+    {
+      "type": "single_choice",
+      "question": "You look up from your book to a far hill. What happens in your eye?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ciliary muscles contract and the lens gets thicker"
+        },
+        {
+          "label": "B",
+          "text": "The retina moves back"
+        },
+        {
+          "label": "C",
+          "text": "The ciliary muscles relax and the lens gets thinner"
+        },
+        {
+          "label": "D",
+          "text": "The cornea closes a little"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "For far things the lens needs a longer focal length, so it gets thinner."
+    },
+    {
+      "type": "single_choice",
+      "question": "The pupil opens from 3 mm to 6 mm. How much light gets in now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 times as much"
+        },
+        {
+          "label": "B",
+          "text": "3 times as much"
+        },
+        {
+          "label": "C",
+          "text": "the same amount"
+        },
+        {
+          "label": "D",
+          "text": "4 times as much"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Twice the width means 2 × 2 = 4 times the area."
+    },
+    {
+      "type": "single_choice",
+      "question": "What kind of image does the eye lens make on the retina?",
+      "options": [
+        {
+          "label": "A",
+          "text": "real and upright"
+        },
+        {
+          "label": "B",
+          "text": "real and upside-down"
+        },
+        {
+          "label": "C",
+          "text": "virtual and upright"
+        },
+        {
+          "label": "D",
+          "text": "virtual and upside-down"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The light really meets on the retina. The brain turns the picture around."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Reema reads a message on her phone. What is true for her eyes now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ciliary muscles are contracted"
+        },
+        {
+          "label": "B",
+          "text": "The retina has moved forwards"
+        },
+        {
+          "label": "C",
+          "text": "The eye lens is thick"
+        },
+        {
+          "label": "D",
+          "text": "The focal length is as long as possible"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Near things need a thick lens with a short focal length."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about a normal young adult eye are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It cannot see stars clearly"
+        },
+        {
+          "label": "B",
+          "text": "It sees best at 2 cm"
+        },
+        {
+          "label": "C",
+          "text": "Its far point is at infinity"
+        },
+        {
+          "label": "D",
+          "text": "Its near point is at about 25 cm"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A normal eye sees clearly from about 25 cm to infinity."
+    },
+    {
+      "type": "true_false",
+      "question": "The distance between the eye lens and the retina changes when we look at near things.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "This distance stays the same. The focal length of the lens changes."
+    },
+    {
+      "type": "true_false",
+      "question": "In bright sunshine the pupil becomes small.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The iris closes a little, so less light gets in."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The ability of the eye lens to adjust its focal length is called power of ______.",
+      "correct_answer": [
+        "accommodation"
+      ],
+      "marks": 1,
+      "explanation": "The ciliary muscles do this work."
+    },
+    {
+      "type": "short_answer",
+      "question": "An eye sees far things clearly when it is relaxed. It can add at most 2 D. How far away is its near point, in cm?",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "u = 1/2 m = 0.5 m = 50 cm."
+    }
+  ]
+}

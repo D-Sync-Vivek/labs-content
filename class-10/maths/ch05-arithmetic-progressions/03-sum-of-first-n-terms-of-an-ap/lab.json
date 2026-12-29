@@ -1,0 +1,30 @@
+{
+  "slug": "sum-of-first-n-terms-of-an-ap-c10",
+  "title": "Sum of the first n terms of an AP",
+  "description": "Turn two stairs of blocks into a rectangle, stack exactly 200 logs and plan a potato race of 300 m with the sum of an AP.",
+  "subject": "Maths",
+  "class": 10,
+  "curriculum": {
+    "book": "Mathematics",
+    "chapterNo": 5,
+    "chapter": "Arithmetic Progressions",
+    "topicNo": 3,
+    "topic": "Sum of the first n terms of an AP"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sum Builder",
+    "description": "Can add a long arithmetic progression in one step.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Turn two equal stairs into a rectangle",
+    "Stack exactly 200 logs",
+    "Plan a potato race of 300 m",
+    "Solve five problems about sums of APs"
+  ]
+}

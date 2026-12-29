@@ -1,0 +1,26 @@
+[
+  {
+    "title": "One formula for all lenses",
+    "content": "Where is the image? You do not have to try. You can calculate it. 🧮\n\n**1/v − 1/u = 1/f**\n\n- **u** = object distance (candle to lens)\n- **v** = image distance (image to lens)\n- **f** = focal length\n\nIt works for convex and for concave lenses, for real and for virtual images. But only if you put in every number **with its sign**.\n\n⚠️ For mirrors the formula has a plus: 1/v + 1/u = 1/f. For lenses it has a **minus**."
+  },
+  {
+    "title": "The signs",
+    "content": "All distances start at the optical centre O. The light runs to the right.\n\n| Quantity | Plus | Minus |\n|---|---|---|\n| u | – | always, the object is on the left |\n| v | real image, on the right | virtual image, on the left |\n| f | convex lens | concave lens |\n| h′ | upright image | upside-down image |\n\n💡 Write the signs down **first**. Most mistakes happen here."
+  },
+  {
+    "title": "Example: a convex lens",
+    "content": "f = +10 cm, candle at u = −15 cm. Where is the image?\n\n1/v = 1/f + 1/u\n1/v = 1/10 − 1/15\n1/v = 3/30 − 2/30 = 1/30\n\n**v = +30 cm** ✅\n\nv is plus: the image is **real** and stands on the right side. A sheet of paper at 30 cm catches it."
+  },
+  {
+    "title": "Example: a concave lens",
+    "content": "f = −15 cm, and the image is at v = −10 cm. Where is the object?\n\n1/u = 1/v − 1/f\n1/u = −1/10 + 1/15\n1/u = −3/30 + 2/30 = −1/30\n\n**u = −30 cm**\n\nThe object stands 30 cm before the lens. The image is on the same side, at 10 cm. It is **virtual**: no paper can catch it. 👻"
+  },
+  {
+    "title": "How large is the image?",
+    "content": "**Magnification: m = h′ / h = v / u**\n\n(For mirrors it was m = −v/u. For lenses there is **no** minus.)\n\n- m minus → real, upside down\n- m plus → virtual, upright\n- number larger than 1 → taller, smaller than 1 → shorter\n\n**Example 1:** v = +30, u = −15. m = 30 / (−15) = **−2**. Twice as tall, upside down.\n\n**Example 2:** v = −10, u = −30. m = (−10) / (−30) = **+0.33**. One third as tall, upright."
+  },
+  {
+    "title": "The projector",
+    "content": "📽️ A projector has a small slide just outside the focus of a convex lens.\n\nf = +10 cm, wall at v = +300 cm:\n\n1/u = 1/300 − 1/10 = −29/300, so **u = −10.34 cm**\n\nm = 300 / (−10.34) = **−29**\n\nA slide 4.5 cm high becomes a picture 130 cm high! But m is minus. So the slide must go in **upside down**.\n\n**In the lab:** catch sharp images, find three secret focal lengths with a straight line and focus a projector."
+  }
+]

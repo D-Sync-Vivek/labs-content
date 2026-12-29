@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which pair is the solution of x + y = 10 and x − y = 4?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x = 3, y = 7"
+        },
+        {
+          "label": "B",
+          "text": "x = 8, y = 4"
+        },
+        {
+          "label": "C",
+          "text": "x = 6, y = 4"
+        },
+        {
+          "label": "D",
+          "text": "x = 7, y = 3"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "7 + 3 = 10 and 7 − 3 = 4."
+    },
+    {
+      "type": "single_choice",
+      "question": "4 pencils and 3 erasers cost ₹41. A pencil costs ₹x, an eraser ₹y. Which equation is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x + y = 41"
+        },
+        {
+          "label": "B",
+          "text": "3x + 4y = 41"
+        },
+        {
+          "label": "C",
+          "text": "7(x + y) = 41"
+        },
+        {
+          "label": "D",
+          "text": "4x + 3y = 41"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "4 pencils cost 4x and 3 erasers cost 3y."
+    },
+    {
+      "type": "single_choice",
+      "question": "There are 3 times as many girls (x) as boys (y) in a club. Which equation is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x = 3y"
+        },
+        {
+          "label": "B",
+          "text": "y = 3x"
+        },
+        {
+          "label": "C",
+          "text": "x = y + 3"
+        },
+        {
+          "label": "D",
+          "text": "x + y = 3"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "With 5 boys there are 15 girls: 15 = 3 × 5."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs are solutions of 2x + y = 12?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(6, 1)"
+        },
+        {
+          "label": "B",
+          "text": "(5, 2)"
+        },
+        {
+          "label": "C",
+          "text": "(3, 6)"
+        },
+        {
+          "label": "D",
+          "text": "(2, 5)"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "10 + 2 = 12 and 6 + 6 = 12."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which equations are linear in x and y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3x − 2y = 7"
+        },
+        {
+          "label": "B",
+          "text": "y = 5x"
+        },
+        {
+          "label": "C",
+          "text": "x² + y = 4"
+        },
+        {
+          "label": "D",
+          "text": "xy = 8"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "In a linear equation x and y have power 1 and are not multiplied by each other."
+    },
+    {
+      "type": "true_false",
+      "question": "A pair (x, y) that fits only one of the two equations is a solution of the pair of equations.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It must fit both equations."
+    },
+    {
+      "type": "true_false",
+      "question": "One linear equation in two variables can have very many solutions.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "x + y = 10 has (1, 9), (2, 8), (2.5, 7.5) and many more."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A yard has x hens and y goats. The number of legs is 2x + ______y.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "Each goat has 4 legs."
+    },
+    {
+      "type": "short_answer",
+      "question": "A parking place has 7 vehicles: cycles with 2 wheels and autos with 3 wheels. There are 17 wheels. How many autos are there?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "4 cycles and 3 autos: 8 + 9 = 17 wheels."
+    },
+    {
+      "type": "short_answer",
+      "question": "x = 4 and y = k fit the equation 3x + 2y = 22. What is k?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "12 + 2k = 22, so k = 5."
+    }
+  ]
+}

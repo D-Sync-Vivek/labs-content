@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A coil keeps its resistance. The voltage is made 3 times as large. The power becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 times as large"
+        },
+        {
+          "label": "B",
+          "text": "3 times as large"
+        },
+        {
+          "label": "C",
+          "text": "9 times as large"
+        },
+        {
+          "label": "D",
+          "text": "one third"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "P = V² ÷ R, and 3² = 9."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which quantity is measured in kilowatt-hours?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Current"
+        },
+        {
+          "label": "B",
+          "text": "Voltage"
+        },
+        {
+          "label": "C",
+          "text": "Power"
+        },
+        {
+          "label": "D",
+          "text": "Energy"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Kilowatt × hour is power × time, and that is energy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two 12 V lamps, 5 W and 10 W, are joined in series to 12 V. Which is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The 5 W lamp is brighter"
+        },
+        {
+          "label": "B",
+          "text": "Both are equally bright"
+        },
+        {
+          "label": "C",
+          "text": "The 10 W lamp is brighter"
+        },
+        {
+          "label": "D",
+          "text": "Both take the power on their label"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Same current. The 5 W lamp has the larger resistance, so I² R is larger."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which formulas give the electric power?",
+      "options": [
+        {
+          "label": "A",
+          "text": "I × R"
+        },
+        {
+          "label": "B",
+          "text": "I² × R"
+        },
+        {
+          "label": "C",
+          "text": "V × I"
+        },
+        {
+          "label": "D",
+          "text": "V ÷ I"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "V ÷ I is the resistance and I × R is the voltage."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which devices use 1 kWh of energy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "100 W for 10 hours"
+        },
+        {
+          "label": "B",
+          "text": "10 W for 10 hours"
+        },
+        {
+          "label": "C",
+          "text": "1000 W for 1 minute"
+        },
+        {
+          "label": "D",
+          "text": "1000 W for 1 hour"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Multiply the power in kW by the time in hours."
+    },
+    {
+      "type": "true_false",
+      "question": "A device with fewer watts always uses less energy in a month.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The time counts too: E = P × t."
+    },
+    {
+      "type": "true_false",
+      "question": "A lamp made for 220 V takes less power when the voltage falls to 200 V.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "A lower voltage also gives a smaller current."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The energy used in one second is called electric ______.",
+      "correct_answer": [
+        "power"
+      ],
+      "marks": 1,
+      "explanation": "Its unit is the watt."
+    },
+    {
+      "type": "short_answer",
+      "question": "A device of 660 W works at 220 V. Find the current in ampere.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "I = P ÷ V = 660 ÷ 220 = 3 A."
+    },
+    {
+      "type": "short_answer",
+      "question": "A TV of 100 W runs 5 hours a day. How many units (kWh) does it use in 30 days?",
+      "correct_answer": [
+        "15"
+      ],
+      "marks": 1,
+      "explanation": "0.1 kW × 5 h × 30 = 15 kWh."
+    }
+  ]
+}
