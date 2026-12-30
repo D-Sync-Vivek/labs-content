@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which element is a non-metal, but still conducts electricity well?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sulfur"
+        },
+        {
+          "label": "B",
+          "text": "Copper"
+        },
+        {
+          "label": "C",
+          "text": "Carbon as graphite"
+        },
+        {
+          "label": "D",
+          "text": "Aluminium"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Graphite is a form of carbon. It breaks like other non-metals, but it lets a current flow."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which element makes up the largest part of the mass of the human body?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen"
+        },
+        {
+          "label": "B",
+          "text": "Carbon"
+        },
+        {
+          "label": "C",
+          "text": "Iron"
+        },
+        {
+          "label": "D",
+          "text": "Calcium"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "About 65 % of the body is oxygen. Most of it is joined with hydrogen in water."
+    },
+    {
+      "type": "single_choice",
+      "question": "Sodium and chlorine join. What do you get?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A shiny metal"
+        },
+        {
+          "label": "B",
+          "text": "A poisonous gas"
+        },
+        {
+          "label": "C",
+          "text": "Sugar"
+        },
+        {
+          "label": "D",
+          "text": "Table salt"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The compound sodium chloride is table salt. It is nothing like the two elements it is made of."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is the glowing thread in a bulb made of tungsten and not of copper?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper does not conduct"
+        },
+        {
+          "label": "B",
+          "text": "Tungsten melts only at a very high temperature"
+        },
+        {
+          "label": "C",
+          "text": "Tungsten is lighter than air"
+        },
+        {
+          "label": "D",
+          "text": "Copper is a non-metal"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The thread glows at about 2500 °C. Copper would melt at 1085 °C, tungsten only at 3422 °C."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for most metals?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They get flat under a hammer"
+        },
+        {
+          "label": "B",
+          "text": "They conduct electricity"
+        },
+        {
+          "label": "C",
+          "text": "They break like chalk"
+        },
+        {
+          "label": "D",
+          "text": "They shine when they are clean"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Metals shine, can be beaten into sheets and conduct. Breaking like chalk is typical for non-metals."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which substances are good for their job?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen to put out a fire"
+        },
+        {
+          "label": "B",
+          "text": "Helium to fill a party balloon"
+        },
+        {
+          "label": "C",
+          "text": "Copper for electric wires"
+        },
+        {
+          "label": "D",
+          "text": "Sulfur to wrap food"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Helium is light and does not burn, and copper conducts very well. Oxygen makes a fire stronger, and sulfur crumbles."
+    },
+    {
+      "type": "true_false",
+      "question": "A compound looks and behaves like the elements it is made of.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A compound is a new substance with new properties. Water, for example, is nothing like hydrogen or oxygen."
+    },
+    {
+      "type": "true_false",
+      "question": "White sugar contains the element carbon.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Strong heat splits sugar into water and black carbon. About 42 % of its mass is carbon."
+    },
+    {
+      "type": "fill_blank",
+      "question": "When 3 g of magnesium burn, they join with 2 g of oxygen. The white powder has a mass of ______ g.",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "Nothing is lost: 3 g + 2 g = 5 g."
+    },
+    {
+      "type": "short_answer",
+      "question": "A fire extinguisher contains carbon dioxide. Why does this gas put out a small fire?",
+      "correct_answer": [
+        "Carbon dioxide does not burn and does not help things burn. It is heavier than air, so it covers the fire and keeps the air with its oxygen away. Without oxygen the fire goes out."
+      ],
+      "marks": 1,
+      "explanation": "Think about what a fire needs, and about how heavy the gas is compared with air."
+    }
+  ]
+}

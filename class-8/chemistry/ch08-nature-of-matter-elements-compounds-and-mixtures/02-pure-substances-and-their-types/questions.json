@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A drop of clear water dries on black glass. A white ring is left. What does this show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The water was a compound"
+        },
+        {
+          "label": "B",
+          "text": "The glass has melted a little"
+        },
+        {
+          "label": "C",
+          "text": "The water was very cold"
+        },
+        {
+          "label": "D",
+          "text": "Something was dissolved in the water"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only the water goes into the air. The ring is minerals that were dissolved, so it was a mixture."
+    },
+    {
+      "type": "single_choice",
+      "question": "Electricity splits some water into two gases. One tube holds 24 mL of oxygen. How much hydrogen is in the other tube?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 mL"
+        },
+        {
+          "label": "B",
+          "text": "48 mL"
+        },
+        {
+          "label": "C",
+          "text": "24 mL"
+        },
+        {
+          "label": "D",
+          "text": "72 mL"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Water gives twice as much hydrogen as oxygen: 2 × 24 mL = 48 mL."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these is an element?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper"
+        },
+        {
+          "label": "B",
+          "text": "Water"
+        },
+        {
+          "label": "C",
+          "text": "Air"
+        },
+        {
+          "label": "D",
+          "text": "Table salt"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Copper has only one kind of atom. Water and table salt are compounds, and air is a mixture."
+    },
+    {
+      "type": "single_choice",
+      "question": "Iron and sulfur are heated together: 7 g of iron with 4 g of sulfur. What is true for the black substance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A magnet pulls all the iron out again"
+        },
+        {
+          "label": "B",
+          "text": "It has a mass of 3 g"
+        },
+        {
+          "label": "C",
+          "text": "It is a compound with a mass of 11 g"
+        },
+        {
+          "label": "D",
+          "text": "It is a mixture of iron and sulfur"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The two elements have joined to iron sulfide. Nothing is lost: 7 g + 4 g = 11 g."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are pure substances in science?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Distilled water"
+        },
+        {
+          "label": "B",
+          "text": "Honey"
+        },
+        {
+          "label": "C",
+          "text": "Oxygen"
+        },
+        {
+          "label": "D",
+          "text": "Milk"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Distilled water is a compound and oxygen is an element. Honey and milk hold many substances."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for every compound?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It looks like the elements it is made of"
+        },
+        {
+          "label": "B",
+          "text": "It has at least two kinds of atoms"
+        },
+        {
+          "label": "C",
+          "text": "A magnet can part it"
+        },
+        {
+          "label": "D",
+          "text": "Its atoms are joined in a fixed share"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In a compound two or more kinds of atoms are joined, always in the same share. Its properties are new."
+    },
+    {
+      "type": "true_false",
+      "question": "When water boils, it splits into hydrogen and oxygen.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Steam is still water. Its particles only move far apart. An electric current can split water."
+    },
+    {
+      "type": "true_false",
+      "question": "A bottle labelled “100 % pure water” from a shop can still be a mixture in science.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is clean and safe to drink, but it holds a small amount of dissolved minerals."
+    },
+    {
+      "type": "fill_blank",
+      "question": "At sea level, pure water boils at ______ °C, and the temperature stays the same until it has all boiled away.",
+      "correct_answer": [
+        "100"
+      ],
+      "marks": 1,
+      "explanation": "A pure substance boils at one fixed temperature. Salt water starts higher and gets hotter as it boils."
+    },
+    {
+      "type": "short_answer",
+      "question": "Jar A holds hydrogen and oxygen gas, not joined. Jar B holds steam. How do their particles differ?",
+      "correct_answer": [
+        "Jar A has two kinds of particles: hydrogen pairs and oxygen pairs, side by side. It is a mixture. Jar B has only one kind of particle: water, with 2 hydrogen atoms and 1 oxygen atom joined. It is a compound."
+      ],
+      "marks": 1,
+      "explanation": "Ask: which atoms are joined to each other? Is there only one kind of particle in the jar?"
+    }
+  ]
+}

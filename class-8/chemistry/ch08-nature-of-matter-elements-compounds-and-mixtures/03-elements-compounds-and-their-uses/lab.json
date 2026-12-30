@@ -1,0 +1,32 @@
+{
+  "slug": "03-elements-compounds-and-their-uses-c8",
+  "title": "Elements, compounds and their uses",
+  "description": "Hammer, rub and wire up six elements, scan things to see which elements are in them, watch elements turn into compounds, and choose the right substance for a lamp, a balloon, a fire and a cake.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "Nature of Matter: Elements, Compounds, and Mixtures",
+    "topicNo": 3,
+    "topic": "Elements, compounds and their uses"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Element Expert",
+    "description": "Can tell metals from non-metals, knows which elements are in everyday things, and picks the right element or compound for a job.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Metal or not?",
+    "Element scanner",
+    "New from old",
+    "Pick for the job",
+    "Challenge"
+  ]
+}
