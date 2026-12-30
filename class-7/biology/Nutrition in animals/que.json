@@ -1,0 +1,44 @@
+{
+"questions": [
+{
+"type": "single_choice",
+"question": "Which organ secretes bile juice to help digest fats, and where is this bile temporarily stored?",
+"options": [
+{ "label": "A", "text": "Pancreas; stored in the stomach" },
+{ "label": "B", "text": "Liver; stored in the gallbladder" },
+{ "label": "C", "text": "Salivary glands; stored in the esophagus" },
+{ "label": "D", "text": "Large intestine; stored in the villi" }
+],
+"correct_answer": ["B"]
+},
+{
+"type": "single_choice",
+"question": "Fill in the blanks: Inside the human small intestine, thousands of finger-like projections called ______ increase the surface area for ______ of digested nutrients into the blood.",
+"options": [
+{ "label": "A", "text": "villi, absorption" },
+{ "label": "B", "text": "alveoli, respiration" },
+{ "label": "C", "text": "pseudopodia, egestion" },
+{ "label": "D", "text": "spiracles, rumination" }
+],
+"correct_answer": ["A"]
+},
+{
+"type": "single_choice",
+"question": "True or False: Ruminants like cows swallow grass quickly into the rumen, where bacteria partially digest cellulose into cud that is later brought back to the mouth for re-chewing.",
+"options": [
+{ "label": "A", "text": "True" },
+{ "label": "B", "text": "False" }
+],
+"correct_answer": ["A"]
+},
+{
+"type": "single_choice",
+"question": "True or False: An Amoeba uses a permanent mouth and stomach to digest food particles.",
+"options": [
+{ "label": "A", "text": "True" },
+{ "label": "B", "text": "False" }
+],
+"correct_answer": ["B"]
+}
+]
+}
