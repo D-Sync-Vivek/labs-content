@@ -1,0 +1,32 @@
+{
+  "slug": "07-cascading-changes-c8",
+  "title": "Cascading changes",
+  "description": "Count from fish to flowers at two ponds, predict what follows when frogs are sold from the rice fields, find out why the vultures of India vanished, and stop a floating plant that takes over a lake.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "How Nature Works in Harmony",
+    "topicNo": 7,
+    "topic": "Cascading changes"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Chain Tracker",
+    "description": "Can follow a change step by step through a community, predict up or down two steps away, and tell measured facts from model steps.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fish to flowers",
+    "Frogs sold away",
+    "Vultures",
+    "New arrival",
+    "Challenge"
+  ]
+}

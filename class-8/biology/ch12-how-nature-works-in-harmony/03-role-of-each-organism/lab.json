@@ -1,0 +1,32 @@
+{
+  "slug": "03-role-of-each-organism-c8",
+  "title": "Role of each organism",
+  "description": "Count the oxygen bubbles of a water plant to see when it makes food, find out what six animals eat from their teeth, beaks and feet, zoom into a fallen log to meet fungi and bacteria, and measure what bees, birds and earthworms do for a place.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "How Nature Works in Harmony",
+    "topicNo": 3,
+    "topic": "Role of each organism"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Role Finder",
+    "description": "Can explain what producers, consumers and decomposers do, read clues about food from teeth and beaks, and measure how one species helps a whole place.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Food makers",
+    "What does it eat",
+    "Hidden cleaners",
+    "Helpers at work",
+    "Challenge"
+  ]
+}

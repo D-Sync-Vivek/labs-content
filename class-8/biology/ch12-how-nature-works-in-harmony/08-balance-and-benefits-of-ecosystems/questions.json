@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The same rain falls on three equal slopes. From which one does most water run off?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Grass"
+        },
+        {
+          "label": "B",
+          "text": "Old forest"
+        },
+        {
+          "label": "C",
+          "text": "Bare soil"
+        },
+        {
+          "label": "D",
+          "text": "Bare soil with a cover of dry leaves"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Nothing breaks the fall of the drops on bare soil, and no roots keep it open. Less water soaks in, so more runs off and takes soil along."
+    },
+    {
+      "type": "single_choice",
+      "question": "Waves of 60 cm run into a mangrove forest. The first 100 m of forest take away half of their height. How high are they then?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30 cm"
+        },
+        {
+          "label": "B",
+          "text": "50 cm"
+        },
+        {
+          "label": "C",
+          "text": "10 cm"
+        },
+        {
+          "label": "D",
+          "text": "60 cm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Half of 60 cm is 30 cm. The waves go on through the forest with this lower height."
+    },
+    {
+      "type": "single_choice",
+      "question": "A pond holds 700 kg of fish. In one year 126 kg grow back and 200 kg are taken. How much is left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "826 kg"
+        },
+        {
+          "label": "B",
+          "text": "500 kg"
+        },
+        {
+          "label": "C",
+          "text": "574 kg"
+        },
+        {
+          "label": "D",
+          "text": "626 kg"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "700 kg + 126 kg − 200 kg = 626 kg. More was taken than grew back, so the store became smaller."
+    },
+    {
+      "type": "single_choice",
+      "question": "A forest is cut into two parts by a road. What helps deer most to reach the water on the other side?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Food beside the road"
+        },
+        {
+          "label": "B",
+          "text": "A strip of forest with a safe way under the road"
+        },
+        {
+          "label": "C",
+          "text": "A high fence without a gap"
+        },
+        {
+          "label": "D",
+          "text": "Bright lamps along the road"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The strip joins both parts, and the deer do not meet cars. Food beside the road brings them close to the cars."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these help a farmer against pests or with pollination?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ladybirds"
+        },
+        {
+          "label": "B",
+          "text": "Spiders"
+        },
+        {
+          "label": "C",
+          "text": "Bees"
+        },
+        {
+          "label": "D",
+          "text": "Poison sprayed every week on all flowers"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Ladybirds and spiders eat pests, bees carry pollen. Frequent poison kills these helpers as well."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can a wetland with reeds do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Turn salt water into fresh water in one hour"
+        },
+        {
+          "label": "B",
+          "text": "Clean dirty water in some weeks"
+        },
+        {
+          "label": "C",
+          "text": "Take up water in a flood"
+        },
+        {
+          "label": "D",
+          "text": "Give fish and birds a home"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Tiny living things between the reeds need days and weeks to clean the water. A wetland also stores flood water and is a home for many animals. It cannot take salt out in an hour."
+    },
+    {
+      "type": "true_false",
+      "question": "If all fish of a closed pond have been taken, a rest of ten years brings the fish back by itself.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Without parent fish there are no young ones. A rest helps only while some fish are left, or if people bring new fish."
+    },
+    {
+      "type": "true_false",
+      "question": "In a healthy ecosystem the numbers of plants and animals go up and down from year to year.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Weather, food and enemies change all the time. Balance means that the numbers change within limits, not that they stand still."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Using fish, wood or water in such a way that it lasts for later years is called ______ use.",
+      "correct_answer": [
+        "sustainable"
+      ],
+      "marks": 1,
+      "explanation": "Sustainable use means: take no more than nature can bring back."
+    },
+    {
+      "type": "short_answer",
+      "question": "A village wants to cut all trees on the hill above its spring and sell the wood. Give two reasons why this could harm the village.",
+      "correct_answer": [
+        "Without trees more rain runs off and less soaks in, so the spring can dry up in the hot months. Bare soil is washed away by the rain, and the village has no wood for later years."
+      ],
+      "marks": 1,
+      "explanation": "Good answers name two of these: less water in the spring, soil washed away, faster floods below the hill, no wood later, loss of the home of animals and plants."
+    }
+  ]
+}

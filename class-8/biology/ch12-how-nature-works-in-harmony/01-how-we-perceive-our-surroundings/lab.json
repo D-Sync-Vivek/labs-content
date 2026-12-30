@@ -1,0 +1,32 @@
+{
+  "slug": "01-how-we-perceive-our-surroundings-c8",
+  "title": "How we perceive our surroundings",
+  "description": "Look at a pond through binoculars and sort living and non-living things, measure heat, light and water in the soil, find a fitting home for four animals, and follow a pond through 24 hours.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "How Nature Works in Harmony",
+    "topicNo": 1,
+    "topic": "How we perceive our surroundings"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Nature Observer",
+    "description": "Can tell living from non-living parts of a place, use tools to measure what the senses only feel, and explain why an animal lives where it does.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Look closely",
+    "Measure it",
+    "Find its home",
+    "Night and day",
+    "Challenge"
+  ]
+}
