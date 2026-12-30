@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acidic, Basic and Neutral Substances | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 5;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    /* Reserve space on the right for Reset view so the hint wraps cleanly and never overlaps it */
+    #cl-hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+
+    /* Classify dock anchored neatly at the bottom of the 3D stage */
+    .classify-dock {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 4;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--line-2);
+      border-radius: 16px;
+      padding: 10px 12px 12px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 10px 24px -14px rgba(0, 33, 71, 0.45);
+    }
+    .classify-dock-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--oxford);
+    }
+    .classify-dock-head .badge-fb {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .classify-dock-head .badge-fb.ok { color: #0f7b4b; }
+    .classify-dock-head .badge-fb.err { color: var(--crimson); }
+
+    .classify-btns {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .classify-btns button {
+      width: 100%;
+      padding: 10px 10px;
+      border-radius: 11px;
+      border: 1.5px solid var(--line-2);
+      background: #fff;
+      color: var(--oxford);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      transition: background .15s, border-color .15s, color .15s, transform .12s, opacity .15s;
+    }
+    .classify-btns button:not(:disabled):hover {
+      transform: translateY(-1px);
+    }
+    .classify-btns button:disabled {
+      opacity: 0.48;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .classify-btns button[data-choice="acid"]:not(:disabled):hover,
+    .classify-btns button[data-choice="acid"].picked-ok {
+      background: #fff1f3; border-color: var(--crimson); color: var(--crimson);
+    }
+    .classify-btns button[data-choice="base"]:not(:disabled):hover,
+    .classify-btns button[data-choice="base"].picked-ok {
+      background: #eff6ff; border-color: var(--neg); color: var(--neg);
+    }
+    .classify-btns button[data-choice="neutral"]:not(:disabled):hover,
+    .classify-btns button[data-choice="neutral"].picked-ok {
+      background: #f1f5f9; border-color: var(--oxford); color: var(--oxford);
+    }
+    .classify-btns button.picked-wrong {
+      background: #fef2f2; border-color: #ef4444; color: #b91c1c;
+    }
+
+    /* Right panel button layout: Test with litmus full-width; Next + Start over side-by-side below */
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btn-full {
+      width: 100%;
+      padding: 11px 14px;
+      justify-content: center;
+      text-align: center;
+    }
+    .btns-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btns-row.single {
+      grid-template-columns: 1fr;
+    }
+    .btns-row button {
+      width: 100%;
+      padding: 10px 12px;
+      justify-content: center;
+      text-align: center;
+    }
+    .btns-row button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-row button.secondary:hover:not(:disabled) {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+
+    @media (max-width: 560px) {
+      .stage-tools { top: 10px; right: 10px; }
+      #cl-hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+        border-radius: 14px;
+      }
+      .classify-dock { left: 10px; right: 10px; bottom: 10px; padding: 8px 9px 9px; }
+      .classify-btns { gap: 6px; }
+      .classify-btns button { padding: 9px 6px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <rect x="6" y="6" width="5" height="20" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/>
+        <rect x="7" y="15" width="3" height="10" rx="1.2" fill="#DC143C"/>
+        <rect x="13.5" y="6" width="5" height="20" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/>
+        <rect x="14.5" y="15" width="3" height="10" rx="1.2" fill="#1f74d6"/>
+        <rect x="21" y="6" width="5" height="20" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/>
+        <rect x="22" y="15" width="3" height="10" rx="1.2" fill="#FFC20E"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 2 Exploring Substances</p>
+      <h1>Acidic, Basic and Neutral Substances</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="classify" aria-selected="true"><span class="num">2.3</span>Litmus Test &amp; Classification</button>
+  </nav>
+
+  <main>
+    <section class="act" id="act-classify" role="tabpanel">
+      <div class="stage" id="stage-classify">
+        <canvas id="c-classify" aria-label="Interactive 3D chemistry bench with a glass beaker of the current household solution, a clickable 3D eye dropper, and blue and red litmus strips on a porcelain testing plate."></canvas>
+        <div class="stage-tools">
+          <button type="button" id="cl-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint" id="cl-hint">Click the 3D dropper (or Test with litmus) to drop the sample, then classify below</p>
+
+        <div class="classify-dock" id="cl-choices" aria-label="Classify substance">
+          <div class="classify-dock-head">
+            <span>Classify this substance:</span>
+            <span class="badge-fb" id="cl-feedback">Test with litmus first</span>
+          </div>
+          <div class="classify-btns">
+            <button type="button" id="cl-acid" data-choice="acid" disabled>Group A: Acidic</button>
+            <button type="button" id="cl-base" data-choice="base" disabled>Group B: Basic</button>
+            <button type="button" id="cl-neutral" data-choice="neutral" disabled>Group C: Neutral</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="card">
+          <h2>Activity 2.3: Classify substances</h2>
+          <ol class="steps" id="cl-steps">
+            <li><span>Press <b>Test with litmus</b> (or click the <b>3D eye dropper</b>) to drop the sample on both strips</span></li>
+            <li><span>Use the <b>Classify buttons</b> below the scene to pick <b>Acidic</b>, <b>Basic</b>, or <b>Neutral</b></span></li>
+            <li><span>Press <b>Next substance</b> to test and sort all <b>9 substances</b></span></li>
+          </ol>
+
+          <div class="btns-stack">
+            <div class="btns" style="margin:0">
+              <button type="button" id="cl-test" class="primary btn-full">Test with litmus</button>
+            </div>
+            <div class="btns btns-row" id="cl-nav-row" style="margin:0">
+              <button type="button" id="cl-next" class="secondary">Next substance</button>
+              <button type="button" id="cl-reset" class="secondary">Start over</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Classification table</h2>
+          <div class="row"><span>Current sample</span><b id="cl-cur">Lemon juice (1 / 9)</b></div>
+          <div class="row total"><span>Correct classifications</span><b id="cl-score">0 / 0</b></div>
+          <div class="formula" id="cl-table"><span class="sub">No substances classified yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="classify-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/classify.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

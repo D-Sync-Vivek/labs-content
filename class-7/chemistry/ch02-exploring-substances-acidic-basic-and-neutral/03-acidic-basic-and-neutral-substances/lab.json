@@ -1,0 +1,24 @@
+{
+  "slug": "acidic-basic-and-neutral-substances-c7",
+  "title": "Acidic, Basic and Neutral Substances",
+  "description": "Activity 2.3 (Classify Everyday Substances): test 9 household solutions in 3D using an eye dropper on blue and red litmus paper strips, observe the colour changes, and classify each substance into Group A (Acidic), Group B (Basic), or Group C (Neutral).",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Exploring Substances: Acidic, Basic, and Neutral",
+    "topicNo": 3,
+    "topic": "Acidic, basic and neutral substances"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Substance Classifier",
+    "description": "Can test everyday substances with blue and red litmus paper and classify them accurately as acidic, basic, or neutral.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 2.3: Test 9 household samples in 3D with blue and red litmus paper and sort them into Group A (Acidic), Group B (Basic), and Group C (Neutral)"
+  ]
+}
