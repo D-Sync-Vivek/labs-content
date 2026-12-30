@@ -1,0 +1,32 @@
+{
+  "slug": "05-food-chains-c8",
+  "title": "Food chains",
+  "description": "Find out from traces who eats whom, tie the threads of a food web over a pond, pass water through a leaking relay to see why food chains are short, and count and weigh the levels of a grassland and of one big tree.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "How Nature Works in Harmony",
+    "topicNo": 5,
+    "topic": "Food chains"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Food Chain Tracker",
+    "description": "Can read traces of feeding, draw arrows from food to eater, link food chains to a web, and explain why chains are short.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Detective",
+    "Weave a web",
+    "Pass it on",
+    "Count the levels",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "02-organisms-living-together-c8",
+  "title": "Organisms living together",
+  "description": "Estimate how many plants grow in a flower meadow from a few counted squares, build a population, a community and an ecosystem on land and in the sea, find out how animals share one banyan tree, and keep the book of a bird population for a year.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "How Nature Works in Harmony",
+    "topicNo": 2,
+    "topic": "Organisms living together"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Community Builder",
+    "description": "Can estimate a population from a sample, tell population, community and ecosystem apart, and explain how different species share one place.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count a sample",
+    "Who belongs",
+    "Share the tree",
+    "In and out",
+    "Challenge"
+  ]
+}

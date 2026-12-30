@@ -1,0 +1,32 @@
+{
+  "slug": "06-waste-in-nature-c8",
+  "title": "Waste in nature",
+  "description": "Weigh leaf bags at three places, build a compost heap that gets hot, follow marked nitrogen from soil to grass to deer and back, and dig through a dump 100 years deep.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "How Nature Works in Harmony",
+    "topicNo": 6,
+    "topic": "Waste in nature"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Nature Recycler",
+    "description": "Can explain how decomposers turn dead leaves, dung and remains into substances that plants use again, and which human waste does not fit into this circle.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Leaf bags",
+    "Compost heap",
+    "Round and round",
+    "What stays",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "08-balance-and-benefits-of-ecosystems-c8",
+  "title": "Balance and benefits of ecosystems",
+  "description": "Let the same rain fall on forest, grass and bare soil, slow storm waves with a mangrove belt, run a farm with bees, ladybirds and birds as helpers, and find out how much fish and wood a village can take so that it lasts.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "How Nature Works in Harmony",
+    "topicNo": 8,
+    "topic": "Balance and benefits of ecosystems"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Ecosystem Guardian",
+    "description": "Can explain with numbers what forests, mangroves, wetlands and small helpers do for people, and how much can be taken so that it lasts.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Rain on a slope",
+    "Green wall",
+    "Free workers",
+    "Take or leave",
+    "Challenge"
+  ]
+}

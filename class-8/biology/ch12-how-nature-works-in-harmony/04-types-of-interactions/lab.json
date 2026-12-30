@@ -1,0 +1,32 @@
+{
+  "slug": "04-types-of-interactions-c8",
+  "title": "Types of interactions",
+  "description": "Grow chickpea with and without its root bacteria, count for an egret and a buffalo, watch a dodder on a hedge, let wheat and weeds share light, and follow rats and jungle cats for years. Then decide from numbers who gains and who loses.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "How Nature Works in Harmony",
+    "topicNo": 4,
+    "topic": "Types of interactions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Partner Detective",
+    "description": "Can measure both partners before deciding, and tell mutualism, commensalism, parasitism, predation and competition apart.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Both win",
+    "One wins",
+    "At a cost",
+    "Eat or compete",
+    "Challenge"
+  ]
+}
