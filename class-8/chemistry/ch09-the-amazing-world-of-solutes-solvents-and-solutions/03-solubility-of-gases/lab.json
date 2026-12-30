@@ -1,0 +1,32 @@
+{
+  "slug": "03-solubility-of-gases-c8",
+  "title": "Solubility of gases",
+  "description": "Catch the gas from cold and warm soda in a balloon, press gas into water with a soda machine, keep the fish in a pond breathing through the year, and find out what bubbles in water long before it boils.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "The Amazing World of Solutes, Solvents, and Solutions",
+    "topicNo": 3,
+    "topic": "Solubility of gases"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Bubble Expert",
+    "description": "Can explain why cold water and high pressure hold more gas, why fish need cool water with air in it, and what the first bubbles in warm water are.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Cold or warm?",
+    "Under pressure",
+    "Air for fish",
+    "First bubbles",
+    "Challenge"
+  ]
+}

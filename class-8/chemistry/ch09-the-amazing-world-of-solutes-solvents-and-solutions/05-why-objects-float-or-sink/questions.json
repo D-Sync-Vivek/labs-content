@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "An orange floats with its peel and sinks without it. What is the reason?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The peel makes the orange heavier"
+        },
+        {
+          "label": "B",
+          "text": "The water pushes only on the peel"
+        },
+        {
+          "label": "C",
+          "text": "Without the peel the orange gets heavier"
+        },
+        {
+          "label": "D",
+          "text": "The peel holds air, so the mean density with peel is lower"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Peel and orange together have a density below 1 g/cm³. Without the airy peel the density is a little above 1 g/cm³."
+    },
+    {
+      "type": "single_choice",
+      "question": "A ball has a mass of 45 g and a volume of 50 cm³. What does it do in water (1.00 g/cm³)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It floats"
+        },
+        {
+          "label": "B",
+          "text": "It sinks to the ground"
+        },
+        {
+          "label": "C",
+          "text": "It dissolves"
+        },
+        {
+          "label": "D",
+          "text": "It floats only if the water is deep"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "45 g ÷ 50 cm³ = 0.9 g/cm³. That is less than the density of water, so it floats."
+    },
+    {
+      "type": "single_choice",
+      "question": "A lactometer shows 30 in fresh cow milk. Somebody adds water to the milk. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The lactometer floats higher and shows 36"
+        },
+        {
+          "label": "B",
+          "text": "Nothing changes"
+        },
+        {
+          "label": "C",
+          "text": "The lactometer sinks deeper and shows less than 30"
+        },
+        {
+          "label": "D",
+          "text": "The lactometer turns upside down"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Water is less dense than milk. In a less dense liquid the lactometer sinks deeper, and the number gets smaller."
+    },
+    {
+      "type": "single_choice",
+      "question": "You press a closed bottle, and the diver in it sinks. What has changed in the diver?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its mass became bigger"
+        },
+        {
+          "label": "B",
+          "text": "Its air takes up less room, so its mean density is higher"
+        },
+        {
+          "label": "C",
+          "text": "Its glass became denser"
+        },
+        {
+          "label": "D",
+          "text": "Its air has left the bottle"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The pressed air takes up less room. The mass stays the same and the volume gets smaller, so the mean density goes up."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A piece of plastic has a density of 0.95 g/cm³. In which liquids does it float?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water, 1.00 g/cm³"
+        },
+        {
+          "label": "B",
+          "text": "Oil, 0.92 g/cm³"
+        },
+        {
+          "label": "C",
+          "text": "Very salty water, 1.20 g/cm³"
+        },
+        {
+          "label": "D",
+          "text": "Alcohol, 0.79 g/cm³"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It floats in every liquid that is denser than 0.95 g/cm³: water and very salty water."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about floating are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Heavy things always sink"
+        },
+        {
+          "label": "B",
+          "text": "Oil floats on water because it is less dense"
+        },
+        {
+          "label": "C",
+          "text": "A closed empty bottle floats because it is full of air"
+        },
+        {
+          "label": "D",
+          "text": "Every plastic floats in water"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Density decides, not mass. Some plastics, such as that of drink bottles, are denser than water and sink."
+    },
+    {
+      "type": "true_false",
+      "question": "If a lactometer shows 30, the milk is surely pure.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Milk without cream is denser. With some added water it can also show about 30. A second test, for example of the fat, is needed."
+    },
+    {
+      "type": "true_false",
+      "question": "Raisins in soda water rise because gas bubbles stick to them.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Raisin and bubbles together are less dense than the soda water. When the bubbles burst at the top, the raisin sinks again."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A thing sinks in a liquid if its density is ______ than the density of the liquid.",
+      "correct_answer": [
+        "higher"
+      ],
+      "marks": 1,
+      "explanation": "Denser things sink, less dense things float. You can also say: greater."
+    },
+    {
+      "type": "short_answer",
+      "question": "Small pieces of two plastics are mixed: one has 0.90 g/cm³, the other 1.38 g/cm³. How can you separate them with water?",
+      "correct_answer": [
+        "Put the pieces into water. Water has 1.00 g/cm³. The plastic with 0.90 g/cm³ floats and can be taken off the top. The plastic with 1.38 g/cm³ sinks and stays at the bottom."
+      ],
+      "marks": 1,
+      "explanation": "Compare each density with 1.00 g/cm³, the density of water."
+    }
+  ]
+}

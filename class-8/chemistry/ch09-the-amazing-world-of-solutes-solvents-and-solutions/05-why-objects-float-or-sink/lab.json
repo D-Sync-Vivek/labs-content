@@ -1,0 +1,32 @@
+{
+  "slug": "05-why-objects-float-or-sink-c8",
+  "title": "Why objects float or sink",
+  "description": "Peel an orange and watch it sink, drop one ball into four liquids, test milk with a lactometer, and make a diver go up and down in a squeezed bottle.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "The Amazing World of Solutes, Solvents, and Solutions",
+    "topicNo": 5,
+    "topic": "Why Objects Float or Sink"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Float Master",
+    "description": "Can compare densities to tell what floats and what sinks, read a lactometer and explain how a diver in a bottle rises and sinks.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Peel the orange",
+    "Four liquids",
+    "Milk tester",
+    "Bottle diver",
+    "Challenge"
+  ]
+}

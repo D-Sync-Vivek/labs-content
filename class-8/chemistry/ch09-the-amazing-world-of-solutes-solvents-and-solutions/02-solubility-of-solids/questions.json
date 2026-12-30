@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Salt lies at the bottom of a glass of water, even after long stirring. What do we call the solution above it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Unsaturated"
+        },
+        {
+          "label": "B",
+          "text": "Saturated"
+        },
+        {
+          "label": "C",
+          "text": "Pure water"
+        },
+        {
+          "label": "D",
+          "text": "Non-uniform"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "No more salt dissolves at this temperature, so the solution is saturated."
+    },
+    {
+      "type": "single_choice",
+      "question": "At 20 °C, 100 g of water dissolve 36 g of salt. How much salt can 250 g of water dissolve?",
+      "options": [
+        {
+          "label": "A",
+          "text": "36 g"
+        },
+        {
+          "label": "B",
+          "text": "72 g"
+        },
+        {
+          "label": "C",
+          "text": "144 g"
+        },
+        {
+          "label": "D",
+          "text": "90 g"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "250 g is 2.5 times 100 g of water. 2.5 × 36 g = 90 g."
+    },
+    {
+      "type": "single_choice",
+      "question": "100 g of water hold 110 g of potassium nitrate at 60 °C and 32 g at 20 °C. A saturated solution with 100 g of water cools from 60 °C to 20 °C. How many grams of crystals form?",
+      "options": [
+        {
+          "label": "A",
+          "text": "78 g"
+        },
+        {
+          "label": "B",
+          "text": "32 g"
+        },
+        {
+          "label": "C",
+          "text": "110 g"
+        },
+        {
+          "label": "D",
+          "text": "142 g"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "110 g were dissolved. Only 32 g can stay in the water at 20 °C. 110 g − 32 g = 78 g fall out."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a cook stir turmeric into warm oil first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oil makes the turmeric melt"
+        },
+        {
+          "label": "B",
+          "text": "Oil is lighter than water"
+        },
+        {
+          "label": "C",
+          "text": "The yellow dye dissolves in oil, but hardly in water"
+        },
+        {
+          "label": "D",
+          "text": "Turmeric reacts with water"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The dye spreads evenly in the oil, and the oil carries it through the whole dish."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Sugar is left at the bottom of a glass of cold lemonade. What helps to dissolve it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Add more water"
+        },
+        {
+          "label": "B",
+          "text": "Add more sugar"
+        },
+        {
+          "label": "C",
+          "text": "Warm the lemonade"
+        },
+        {
+          "label": "D",
+          "text": "Put in ice cubes and wait"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More water dissolves more sugar, and warm water holds more sugar than cold water. If the solution is not full yet, stirring makes it faster too."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about solubility are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is given for a certain temperature"
+        },
+        {
+          "label": "B",
+          "text": "It is the same for every solid"
+        },
+        {
+          "label": "C",
+          "text": "It is usually given for 100 g of water"
+        },
+        {
+          "label": "D",
+          "text": "For common salt it hardly changes with temperature"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Solubility differs a lot: at 20 °C about 202 g for sugar, but only about 10 g for baking soda."
+    },
+    {
+      "type": "true_false",
+      "question": "A solution of 30 g of salt in 100 g of water at 20 °C is saturated.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "About 36 g of salt fit into 100 g of water at 20 °C. So more salt would still dissolve."
+    },
+    {
+      "type": "true_false",
+      "question": "When a warm, saturated sugar solution cools, sugar crystals can fall out.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Cold water holds less sugar than warm water. What no longer fits can come out as crystals."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The most grams of a solute that dissolve in 100 g of water at one temperature is called its ______.",
+      "correct_answer": [
+        "solubility"
+      ],
+      "marks": 1,
+      "explanation": "We always name the temperature with it, because solubility changes with temperature."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why do salt makers let the sun dry sea water instead of cooling it?",
+      "correct_answer": [
+        "The solubility of common salt is almost the same in cold and in warm water. So cooling gives hardly any crystals. When the sun and the wind take water away, the rest becomes saturated and salt falls out."
+      ],
+      "marks": 1,
+      "explanation": "Compare the solubility of salt at 60 °C (37 g) and at 20 °C (36 g) in 100 g of water."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A stone has a mass of 60 g and a volume of 25 cm³. What is its density?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.42 g/cm³"
+        },
+        {
+          "label": "B",
+          "text": "2.4 g/cm³"
+        },
+        {
+          "label": "C",
+          "text": "35 g/cm³"
+        },
+        {
+          "label": "D",
+          "text": "1500 g/cm³"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Density = mass ÷ volume. 60 g ÷ 25 cm³ = 2.4 g/cm³."
+    },
+    {
+      "type": "single_choice",
+      "question": "A copper wire is cut into two equal pieces. What happens to the density of each piece?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is halved"
+        },
+        {
+          "label": "B",
+          "text": "It is doubled"
+        },
+        {
+          "label": "C",
+          "text": "It becomes zero"
+        },
+        {
+          "label": "D",
+          "text": "It stays the same"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Mass and volume are both halved. So mass ÷ volume stays the same."
+    },
+    {
+      "type": "single_choice",
+      "question": "Water stands at 40 mL. A key is lowered into it, and the water rises to 46 mL. What is the volume of the key?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 cm³"
+        },
+        {
+          "label": "B",
+          "text": "40 cm³"
+        },
+        {
+          "label": "C",
+          "text": "46 cm³"
+        },
+        {
+          "label": "D",
+          "text": "86 cm³"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The rise is the volume of the key: 46 mL − 40 mL = 6 mL, and 1 mL = 1 cm³."
+    },
+    {
+      "type": "single_choice",
+      "question": "Oil (0.91 g/cm³), water (1.00 g/cm³) and honey (1.42 g/cm³) are poured gently into a jar. The oil is poured in first. Where is the oil in the end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At the bottom, because it came first"
+        },
+        {
+          "label": "B",
+          "text": "In the middle"
+        },
+        {
+          "label": "C",
+          "text": "On top, because it is the least dense"
+        },
+        {
+          "label": "D",
+          "text": "It mixes with the honey"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The order of pouring does not matter. The least dense liquid is always on top."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You read a measuring cylinder. What helps you to read it correctly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Eye at the height of the water"
+        },
+        {
+          "label": "B",
+          "text": "Read at the lowest point of the curve"
+        },
+        {
+          "label": "C",
+          "text": "Look down from above"
+        },
+        {
+          "label": "D",
+          "text": "Put the cylinder on a flat table"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "From above you read too much. Eye level, the lowest point and a flat table give the right value."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make a substance denser?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Heating air in an open balloon"
+        },
+        {
+          "label": "B",
+          "text": "Pressing air in a closed syringe"
+        },
+        {
+          "label": "C",
+          "text": "Cooling water from 20 °C to 4 °C"
+        },
+        {
+          "label": "D",
+          "text": "Freezing water to ice"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Pressed air has less room, and water shrinks until 4 °C. Heated air and ice take more room, so they are less dense."
+    },
+    {
+      "type": "true_false",
+      "question": "Water has its highest density at 0 °C.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Water is densest at 4 °C. Between 4 °C and 0 °C it takes a little more room again."
+    },
+    {
+      "type": "true_false",
+      "question": "1 kg of iron takes up less room than 1 kg of wood.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Iron is denser. The same mass needs less volume: about 127 cm³ for iron, but over 1000 cm³ for most woods."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Density is mass divided by ______.",
+      "correct_answer": [
+        "volume"
+      ],
+      "marks": 1,
+      "explanation": "Density = mass ÷ volume. It tells the mass of each cm³."
+    },
+    {
+      "type": "short_answer",
+      "question": "A glass bottle full of water is left in the freezer and breaks. Explain why.",
+      "correct_answer": [
+        "Water takes more room when it freezes. The ice needs about 9 % more volume than the water, but the bottle is already full. So the ice pushes against the glass and breaks it."
+      ],
+      "marks": 1,
+      "explanation": "Compare the volume of the water with the volume of the ice. The mass stays the same."
+    }
+  ]
+}

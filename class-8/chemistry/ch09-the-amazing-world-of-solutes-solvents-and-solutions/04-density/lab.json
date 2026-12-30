@@ -1,0 +1,32 @@
+{
+  "slug": "04-density-c8",
+  "title": "Density",
+  "description": "Weigh cubes of the same size, find the volume of a stone with water, build a tower of liquids, and see how warming, freezing and squeezing change density.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "The Amazing World of Solutes, Solvents, and Solutions",
+    "topicNo": 4,
+    "topic": "Density"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Density Detective",
+    "description": "Can find the density of any solid from mass and volume, order liquids by density and explain why warm air rises and why ice can break a bottle.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Same size",
+    "Measure a stone",
+    "Liquid tower",
+    "Hot, cold, press",
+    "Challenge"
+  ]
+}
