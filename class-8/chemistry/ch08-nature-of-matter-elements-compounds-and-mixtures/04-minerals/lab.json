@@ -1,0 +1,32 @@
+{
+  "slug": "04-minerals-c8",
+  "title": "Minerals",
+  "description": "Break rocks and count the minerals inside, name unknown minerals with scratch, streak, magnet and acid tests, turn Indian ores into useful things, and grow crystals.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "Nature of Matter: Elements, Compounds, and Mixtures",
+    "topicNo": 4,
+    "topic": "Minerals"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Mineral Detective",
+    "description": "Can find minerals in a rock, name a mineral from simple tests, work out how much ore a thing needs and grow large crystals.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Inside a rock",
+    "Detective",
+    "Ore to thing",
+    "Grow crystals",
+    "Challenge"
+  ]
+}

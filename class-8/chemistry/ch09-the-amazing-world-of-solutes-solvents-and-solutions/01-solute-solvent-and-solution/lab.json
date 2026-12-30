@@ -1,0 +1,32 @@
+{
+  "slug": "01-solute-solvent-and-solution-c8",
+  "title": "Solute, solvent and solution",
+  "description": "Mix solids, liquids and gases and find out which part is the solvent, weigh sugar that seems to vanish, make ORS in the right strength, and dissolve sugar faster.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "The Amazing World of Solutes, Solvents, and Solutions",
+    "topicNo": 1,
+    "topic": "Solute, solvent and solution"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Solution Maker",
+    "description": "Can name solute and solvent, explain where a dissolved solid goes, make a solution of the right strength and dissolve a solid faster.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Who dissolves?",
+    "Where does it go?",
+    "Strong or weak",
+    "Faster",
+    "Challenge"
+  ]
+}

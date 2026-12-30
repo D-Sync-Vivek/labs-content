@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which of these is a uniform mixture?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sand in water"
+        },
+        {
+          "label": "B",
+          "text": "Sprout salad"
+        },
+        {
+          "label": "C",
+          "text": "Sugar well stirred in water"
+        },
+        {
+          "label": "D",
+          "text": "Oil and water"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The sugar is spread evenly, so every spoon has the same amount. In the others the parts differ from place to place."
+    },
+    {
+      "type": "single_choice",
+      "question": "Damp steel wool rusts in a closed tube that stands in water. The water in the tube rises by about one fifth. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The iron used up the oxygen in the tube"
+        },
+        {
+          "label": "B",
+          "text": "The nitrogen dissolved in the water"
+        },
+        {
+          "label": "C",
+          "text": "The steel wool pulled the water up"
+        },
+        {
+          "label": "D",
+          "text": "The air became heavier"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Rusting uses up oxygen, and about 21 of 100 parts of air are oxygen. Water moves into the free space."
+    },
+    {
+      "type": "single_choice",
+      "question": "Sand, salt and iron filings are mixed. Which order gives back all three, with dry iron?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Heat, filter, magnet, water"
+        },
+        {
+          "label": "B",
+          "text": "Water, heat, magnet, filter"
+        },
+        {
+          "label": "C",
+          "text": "Filter, magnet, heat, water"
+        },
+        {
+          "label": "D",
+          "text": "Magnet, water, filter, heat"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The magnet takes the dry iron first. Water dissolves the salt, the filter holds the sand, and heat drives off the water."
+    },
+    {
+      "type": "single_choice",
+      "question": "A stirred, uniform salt solution has a mass of 200 g. A spoon of 10 g leaves 0.5 g of salt. How much salt is in the whole solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 g"
+        },
+        {
+          "label": "B",
+          "text": "10 g"
+        },
+        {
+          "label": "C",
+          "text": "20 g"
+        },
+        {
+          "label": "D",
+          "text": "100 g"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "200 g is 20 times 10 g. The solution is uniform, so it holds 20 × 0.5 g = 10 g of salt."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are alloys?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Brass"
+        },
+        {
+          "label": "B",
+          "text": "Pure copper"
+        },
+        {
+          "label": "C",
+          "text": "Bronze"
+        },
+        {
+          "label": "D",
+          "text": "Stainless steel"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Brass is copper with zinc, bronze is copper with tin, and stainless steel is iron with chromium and nickel. Pure copper has only one metal."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for every mixture?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is always a liquid"
+        },
+        {
+          "label": "B",
+          "text": "Its parts keep their own properties"
+        },
+        {
+          "label": "C",
+          "text": "It looks the same everywhere"
+        },
+        {
+          "label": "D",
+          "text": "The shares of its parts can vary"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Mixtures can be solid, liquid or gas, and they can be uniform or non-uniform. The parts do not change into something new."
+    },
+    {
+      "type": "true_false",
+      "question": "Air is a mixture, and most of it is oxygen.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Air is a mixture, but about 78 % of dry air is nitrogen. Only about 21 % is oxygen."
+    },
+    {
+      "type": "true_false",
+      "question": "A bar of brass is a solid mixture that is the same everywhere.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Copper and zinc mix evenly while they are liquid. The solid bar has the same shares at both ends."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Lime water turns milky when ______ dioxide passes through it.",
+      "correct_answer": [
+        "carbon"
+      ],
+      "marks": 1,
+      "explanation": "Lime water is the test for carbon dioxide. Breathed-out air turns it milky quickly."
+    },
+    {
+      "type": "short_answer",
+      "question": "Water drops form on the outside of an ice-cold steel tumbler. Where does this water come from?",
+      "correct_answer": [
+        "It comes from the air. Air has water vapour in it. On the cold steel the vapour turns into drops of liquid water. It cannot come through the steel."
+      ],
+      "marks": 1,
+      "explanation": "Think about which part of air is a gas that you cannot see, and what happens to it when it gets cold."
+    }
+  ]
+}

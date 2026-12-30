@@ -1,0 +1,32 @@
+{
+  "slug": "02-pure-substances-and-their-types-c8",
+  "title": "Pure substances and their types",
+  "description": "Test which water is really pure, split water into two gases with electricity, heat iron with sulfur to make a new substance, and sort elements, compounds and mixtures by their particles.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "Nature of Matter: Elements, Compounds, and Mixtures",
+    "topicNo": 2,
+    "topic": "Pure substances and their types"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Purity Detective",
+    "description": "Can tell a pure substance from a mixture, split water into its elements, and explain why a compound is not just a mixture.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pure or not?",
+    "Split water",
+    "Iron and sulfur",
+    "Particle sorter",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "01-mixtures-c8",
+  "title": "Mixtures",
+  "description": "Take spoonfuls from a jar to see if a mixture is the same everywhere, find the parts of air with four tests, take sand, salt and iron apart, and melt metals into alloys.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "Nature of Matter: Elements, Compounds, and Mixtures",
+    "topicNo": 1,
+    "topic": "Mixtures"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Mix Master",
+    "description": "Can tell uniform from non-uniform mixtures, name the parts of air, separate a mixture step by step and choose the right alloy.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Same everywhere?",
+    "What is in air?",
+    "Take it apart",
+    "Solid mixtures",
+    "Challenge"
+  ]
+}

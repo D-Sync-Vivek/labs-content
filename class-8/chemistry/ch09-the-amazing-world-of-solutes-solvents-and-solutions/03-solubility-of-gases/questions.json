@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In which glass of water can the most oxygen dissolve?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water at 40 °C"
+        },
+        {
+          "label": "B",
+          "text": "Water at 25 °C"
+        },
+        {
+          "label": "C",
+          "text": "Water at 60 °C"
+        },
+        {
+          "label": "D",
+          "text": "Water at 5 °C"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Gases dissolve better in cold water. The colder the water, the more oxygen it can hold."
+    },
+    {
+      "type": "single_choice",
+      "question": "Tap water is heated. At 50 °C small bubbles sit on the wall of the pot. What is in them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water vapour, because the water boils"
+        },
+        {
+          "label": "B",
+          "text": "Air that was dissolved in the water"
+        },
+        {
+          "label": "C",
+          "text": "Oxygen made from water"
+        },
+        {
+          "label": "D",
+          "text": "Nothing, they are empty"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Warm water holds less air, so the air comes out as small bubbles. The water boils only at 100 °C at sea level."
+    },
+    {
+      "type": "single_choice",
+      "question": "At normal air pressure 2.8 g of carbon dioxide dissolve in 1 L of cold water. About how much dissolves at 3 times this pressure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8.4 g"
+        },
+        {
+          "label": "B",
+          "text": "2.8 g"
+        },
+        {
+          "label": "C",
+          "text": "5.6 g"
+        },
+        {
+          "label": "D",
+          "text": "0.9 g"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Three times the pressure dissolves three times the gas: 3 × 2.8 g = 8.4 g."
+    },
+    {
+      "type": "single_choice",
+      "question": "Before sunrise in summer, fish gasp at the surface of a pond. What helps them quickly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Give them more food"
+        },
+        {
+          "label": "B",
+          "text": "Cover the pond"
+        },
+        {
+          "label": "C",
+          "text": "Switch on a paddle wheel or an air pump"
+        },
+        {
+          "label": "D",
+          "text": "Add warm water"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Mixing air into the water brings new oxygen. Leftover food and warm water make the lack of oxygen worse."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens when you open a bottle of soda?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The pressure in the bottle drops"
+        },
+        {
+          "label": "B",
+          "text": "New carbon dioxide is made in the bottle"
+        },
+        {
+          "label": "C",
+          "text": "Dissolved gas comes out as bubbles"
+        },
+        {
+          "label": "D",
+          "text": "The water turns into gas"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Under lower pressure the water cannot hold all the gas. The extra carbon dioxide leaves as bubbles."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A factory lets clean but warm water flow into a river. Why can this harm fish?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Warm water holds less oxygen"
+        },
+        {
+          "label": "B",
+          "text": "Warm water is always salty"
+        },
+        {
+          "label": "C",
+          "text": "Warm water has a higher pressure"
+        },
+        {
+          "label": "D",
+          "text": "Fish need more oxygen in warm water"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "There is less oxygen in the water, while the fish use more of it. Water should cool down before it goes back."
+    },
+    {
+      "type": "true_false",
+      "question": "Gases and most solids behave alike: both dissolve better in warm water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Most solids dissolve better in warm water, but gases dissolve better in cold water."
+    },
+    {
+      "type": "true_false",
+      "question": "Fish breathe oxygen that is dissolved in the water.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The gills take up the dissolved oxygen gas. Fish cannot use the oxygen that is part of the water itself."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The gas that makes soda fizzy is carbon ______.",
+      "correct_answer": [
+        "dioxide"
+      ],
+      "marks": 1,
+      "explanation": "It is pressed into cold water under high pressure."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does cold soda stay fizzy longer than warm soda?",
+      "correct_answer": [
+        "Carbon dioxide dissolves better in cold water than in warm water. So more gas stays in the cold drink, and it leaves more slowly. Warm soda loses its gas fast and tastes flat."
+      ],
+      "marks": 1,
+      "explanation": "Compare how much gas cold and warm water can hold."
+    }
+  ]
+}

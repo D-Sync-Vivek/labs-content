@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Heavy or dense?",
+    "content": "Which is heavier: iron or wood? Careful! A big log of wood is much heavier than an iron nail. The question is only fair if both pieces have the **same size**.\n\nTake cubes with sides of 6 cm. The wooden cube has about 130 g. The iron cube has 1700 g, which is 13 times as much.\n\nIron packs more mass into the same space. We say: iron is **denser** than wood. This lab shows how to measure that. 🧱"
+  },
+  {
+    "title": "Mass divided by volume",
+    "content": "**Density** tells how much mass there is in each cubic centimetre.\n\n**Density = mass ÷ volume**\n\n*Example:* an aluminium cube has 540 g and 200 cm³. 540 g ÷ 200 cm³ = **2.7 g/cm³**. So every 1 cm³ of aluminium has 2.7 g.\n\n| Substance | g/cm³ |\n|---|---|\n| Ice | 0.917 |\n| Water | 1.00 |\n| Aluminium | 2.70 |\n| Iron | 7.87 |\n| Copper | 8.96 |\n\n1 g/cm³ is the same as 1000 kg/m³. Half a piece has the same density as the whole piece."
+  },
+  {
+    "title": "The volume of a stone",
+    "content": "A stone has no straight sides. Water can help.\n\n1. Weigh the dry stone: 31.8 g.\n2. Fill water into a measuring cylinder and read: 50 mL.\n3. Lower the stone on a thread and read again: 62 mL.\n4. Subtract: 62 mL − 50 mL = 12 mL, and 1 mL = 1 cm³.\n\n31.8 g ÷ 12 cm³ = **2.65 g/cm³**\n\nThis works for things that sink, do not dissolve and do not soak up water. For sugar or a sponge you need another way. 🪨"
+  },
+  {
+    "title": "Read it like a scientist",
+    "content": "In a glass cylinder the water surface is not flat. It creeps up a little at the glass and forms a curve.\n\n- Read at the **lowest point** of the curve.\n- Bring your eye to the **same height** as the water.\n- Put the cylinder on a flat table.\n\nIf you look from above, you read too much. If you look from below, you read too little. The mistake may be only 1 to 3 mL. But for a small key of 3 mL that changes everything! Several small things together give a better result."
+  },
+  {
+    "title": "Liquids in layers",
+    "content": "Pour honey, water and mustard oil gently into one jar. They form layers, always in the same order:\n\n| Place | Liquid | g/cm³ |\n|---|---|---|\n| Top | Mustard oil | 0.91 |\n| Middle | Water | 1.00 |\n| Bottom | Honey | 1.42 |\n\nThe order of pouring does not matter, and the amount does not matter. Only density decides.\n\nSome liquids mix with each other, for example glycerine and water. Pour them gently and you see layers for a while. Stir them, and there is only one liquid left. 🍯"
+  },
+  {
+    "title": "Density can change",
+    "content": "The mass stays the same, but the volume can change.\n\n- **Warming:** most things need more room when they get warm. Warm air is less dense than cold air, so it rises. That lifts a hot-air balloon.\n- **Pressing:** a gas can be pressed into less room. It gets denser.\n- **Freezing:** most liquids shrink when they freeze. Water does not! 500 mL of water become about 545 mL of ice.\n\nWater is densest at **4 °C**. So fish can live deep under the ice of a cold lake. 🐟"
+  },
+  {
+    "title": "Density around you",
+    "content": "1. Why do air conditioners hang high on the wall?\n2. Why should you not put a full glass bottle into the freezer?\n3. How could a goldsmith find out if a ring is made of real gold?\n\n*Answers: 1. Cold air is denser, sinks and cools the whole room. 2. Ice takes 9 % more room than the water, so the glass breaks. 3. Measure mass and volume: gold has 19.3 g/cm³, brass only about 8.5 g/cm³.*\n\nNow try the **Challenge**! In the next lab, density decides what floats."
+  }
+]

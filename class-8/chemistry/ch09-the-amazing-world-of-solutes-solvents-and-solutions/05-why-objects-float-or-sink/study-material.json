@@ -1,0 +1,30 @@
+[
+  {
+    "title": "The orange puzzle",
+    "content": "An orange with its peel has 200 g. Peel it, and only 150 g are left. Surely it floats better now? No! The heavier orange floats, and the lighter one **sinks**.\n\nMass alone does not decide:\n\n| Orange | Mass | Volume | Density |\n|---|---|---|---|\n| with peel | 200 g | 222 cm³ | 0.90 g/cm³ |\n| peeled | 150 g | 144 cm³ | 1.04 g/cm³ |\n\nThe peel is full of tiny air spaces. It works like a life jacket. 🍊 Every orange is a little different."
+  },
+  {
+    "title": "The rule",
+    "content": "Compare two densities: that of the thing and that of the liquid.\n\n- Thing **less dense** than the liquid: it floats.\n- Thing **denser** than the liquid: it sinks.\n\nThe liquid pushes up on everything in it. If this push can carry the weight, the thing floats.\n\nA wooden log of 500 kg floats, and an iron nail of 5 g sinks. The log is heavy, but it is less dense than water."
+  },
+  {
+    "title": "One thing, many liquids",
+    "content": "A ball of bucket plastic has 0.95 g/cm³. Does it float? That depends on the liquid!\n\n| Liquid | g/cm³ | The ball |\n|---|---|---|\n| Alcohol | 0.79 | sinks |\n| Oil | 0.92 | sinks |\n| Water | 1.00 | floats |\n| Very salty water | 1.20 | floats |\n\nIn water almost all of the ball is under the surface. In very salty water more of it looks out. The denser the liquid, the higher a thing floats."
+  },
+  {
+    "title": "The milk tester",
+    "content": "A **lactometer** is a glass float with lead at the bottom and a scale in its thin stem. In dense milk it floats high. In milk with water it sinks deeper.\n\n- Fresh cow milk: 28 to 32, that means 1.028 to 1.032 g/cm³\n- With 30 % water: about 21\n- Only water: 0\n\nBut be careful! Milk without cream is denser, about 36. If somebody adds water to it, the lactometer may show 29 again. So dairies also measure the fat. 🥛"
+  },
+  {
+    "title": "The diver in the bottle",
+    "content": "Take a plastic bottle full of water. Put in a pen cap with some clay on it, so that an air bubble stays inside and the cap just floats. Close the bottle and press it.\n\n1. The pressed air takes up less room.\n2. Mass stays the same, volume gets smaller.\n3. The **mean density** gets higher than that of water: the diver sinks.\n\nLet go, and it rises again. Many fish have a swim bladder with gas. More gas makes them less dense, less gas makes them denser. 🐟"
+  },
+  {
+    "title": "Mean density: count the air",
+    "content": "Many things have air inside: a closed bottle, a ball, a lunch box. Then use all the mass and all the volume together.\n\n*Example:* a closed bottle has 515 cm³.\n\n| Inside | Mass | Mean density |\n|---|---|---|\n| air | 21 g | 0.04 g/cm³ |\n| half water | 270 g | 0.52 g/cm³ |\n| all water | 520 g | 1.01 g/cm³ |\n\nRaisins in soda show it too. Gas bubbles stick to them and carry them up. At the top the bubbles burst, and the raisins sink again."
+  },
+  {
+    "title": "Floating helps people",
+    "content": "Where do people use this?\n\n- **Recycling:** in water, bottle caps float and bottle flakes sink.\n- **Oil on the sea:** oil floats, so a floating barrier can stop it.\n- **Safety:** a life jacket has a big volume and little mass.\n\nQuestions for you:\n\n1. Why does cream collect on top of milk?\n2. Does a plastic toy of 0.95 g/cm³ float in cooking oil?\n\n*Answers: 1. Cream is less dense than the rest. 2. No, oil has only 0.92 g/cm³.*\n\nNow try the **Challenge**!"
+  }
+]

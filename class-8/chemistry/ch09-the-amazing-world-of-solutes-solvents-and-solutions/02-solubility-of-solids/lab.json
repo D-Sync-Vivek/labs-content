@@ -1,0 +1,32 @@
+{
+  "slug": "02-solubility-of-solids-c8",
+  "title": "Solubility of solids",
+  "description": "Add salt spoon by spoon until no more dissolves, draw solubility curves with warmer water, grow crystals by cooling, and find out which solids dissolve in water and which in oil.",
+  "subject": "Chemistry",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "The Amazing World of Solutes, Solvents, and Solutions",
+    "topicNo": 2,
+    "topic": "Solubility of solids"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Saturation Star",
+    "description": "Can tell a saturated from an unsaturated solution, read a solubility curve, work out the mass of crystals and choose the right solvent.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "How much fits?",
+    "Warm it up",
+    "Cool it down",
+    "Water or oil?",
+    "Challenge"
+  ]
+}
