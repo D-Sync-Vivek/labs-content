@@ -1,0 +1,26 @@
+{
+  "slug": "indicators-litmus-red-rose-turmeric-c7",
+  "title": "Indicators — Litmus, Red Rose, Turmeric",
+  "description": "Activity 2.2 (Natural Indicators): explore three 3D chemistry bench activities testing acidic, basic, and neutral samples with litmus paper, red rose extract, and turmeric paper by pressing the 3D dropper bottle to release drops.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Exploring Substances: Acidic, Basic, and Neutral",
+    "topicNo": 2,
+    "topic": "Indicators — litmus, red rose, turmeric"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Indicator Explorer",
+    "description": "Can compare how litmus paper, red rose extract, and turmeric paper respond to acidic, basic, and neutral substances.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Litmus Paper — press the 3D sample dropper bottle to test blue and red litmus strips",
+    "Activity 2: Red Rose Extract — press the 3D red rose indicator bottle to drop extract into test samples",
+    "Activity 3: Turmeric Paper — press the 3D sample dropper bottle to test yellow turmeric paper"
+  ]
+}

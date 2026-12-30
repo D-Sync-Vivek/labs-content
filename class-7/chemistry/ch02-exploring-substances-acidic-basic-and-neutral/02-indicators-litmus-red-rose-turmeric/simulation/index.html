@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indicators — Litmus, Red Rose, Turmeric | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .bottle-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.84);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .seg.seg-samples {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
+      padding: 5px;
+    }
+    .seg.seg-samples button {
+      padding: 8px 6px;
+      font-size: 12.5px;
+    }
+
+    .btns-ind {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-ind button {
+      width: 100%;
+      padding: 10px 12px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-ind button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-ind button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <rect x="6" y="7" width="6" height="18" rx="2" fill="#1f74d6"/>
+        <rect x="13" y="7" width="6" height="18" rx="2" fill="#DC143C"/>
+        <rect x="20" y="7" width="6" height="18" rx="2" fill="#FFC20E"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 2 Exploring Substances</p>
+      <h1>Indicators — Litmus, Red Rose, Turmeric</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Natural Indicators">
+    <button role="tab" data-tab="litmus" aria-selected="true"><span class="num">1</span>Litmus Paper</button>
+    <button role="tab" data-tab="rose"><span class="num">2</span>Red Rose Extract</button>
+    <button role="tab" data-tab="turmeric"><span class="num">3</span>Turmeric Paper</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Litmus Paper -->
+    <section class="act" id="act-litmus" role="tabpanel">
+      <div class="stage" id="stage-litmus">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry workbench showing natural indicators on a wooden table. Click anywhere on the 3D dropper bottle to release drops, and drag empty space to orbit the camera."></canvas>
+        <div class="bottle-chip" id="lab3d-chip">Click dropper to release drops</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Click anywhere on the 3D dropper to release drops · Drag empty space to rotate 3D view</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Litmus Paper (from Lichens)</h2>
+          <ol class="steps" id="lit-steps">
+            <li><span>Pick a <b>test sample</b> below to fill the 3D eye dropper</span></li>
+            <li><span>Click anywhere on the <b>3D eye dropper</b> to release drops onto both litmus strips</span></li>
+            <li><span>Test an <b>acid</b>, a <b>base</b>, and a <b>neutral</b> sample to compare blue &amp; red litmus</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Sample in dropper:</p>
+          <div class="seg seg-samples" id="lit-sample">
+            <button data-v="lemon" aria-pressed="true">Lemon juice</button>
+            <button data-v="vinegar">Vinegar</button>
+            <button data-v="soap">Soap solution</button>
+            <button data-v="baking">Baking soda</button>
+            <button data-v="water">Tap water</button>
+            <button data-v="sugar">Sugar solution</button>
+          </div>
+
+          <div class="btns btns-ind">
+            <button id="lit-drop" class="primary">Release drops</button>
+            <button id="lit-reset" class="secondary">Reset</button>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Litmus observation</h2>
+          <div class="row"><span>Sample in dropper</span><b id="lit-cur-sample">Lemon juice — ready</b></div>
+          <div class="row"><span>Blue litmus strip</span><b id="lit-blue">Unchanged (Blue)</b></div>
+          <div class="row"><span>Red litmus strip</span><b id="lit-red">Unchanged (Red)</b></div>
+          <div class="row total"><span>Result</span><b id="lit-result">Click the dropper to test</b></div>
+          <div class="formula" id="lit-table"><span class="sub">No litmus tests recorded yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="lit-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Red Rose Extract -->
+    <section class="act" id="act-rose" role="tabpanel" hidden>
+      <div class="stage" id="stage-rose">
+        <p class="hint">Click anywhere on the 3D Red Rose Extract dropper to add drops into the beaker · Drag to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Red Rose Extract Indicator</h2>
+          <ol class="steps" id="rose-steps">
+            <li><span>Choose a <b>test sample</b> below to fill the glass beaker on the table</span></li>
+            <li><span>Click anywhere on the <b>3D Red Rose Extract dropper</b> to drip extract into the beaker</span></li>
+            <li><span>Compare how the beaker turns <b>red</b> in acids, <b>green</b> in bases, or stays pale rose in neutral samples</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Test sample in beaker:</p>
+          <div class="seg seg-samples" id="rose-sample">
+            <button data-v="lemon" aria-pressed="true">Lemon juice</button>
+            <button data-v="vinegar">Vinegar</button>
+            <button data-v="soap">Soap solution</button>
+            <button data-v="baking">Baking soda</button>
+            <button data-v="water">Tap water</button>
+            <button data-v="sugar">Sugar solution</button>
+          </div>
+
+          <div class="btns btns-ind">
+            <button id="rose-drop" class="primary">Release rose drops</button>
+            <button id="rose-reset" class="secondary">Reset</button>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Red rose observation</h2>
+          <div class="row"><span>Indicator dropper</span><b>Red rose petal extract</b></div>
+          <div class="row"><span>Sample in beaker</span><b id="rose-cur-sample">Lemon juice — ready</b></div>
+          <div class="row total"><span>Beaker colour</span><b id="rose-result">Click the dropper to test</b></div>
+          <div class="formula" id="rose-table"><span class="sub">No red rose tests recorded yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="rose-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 3: Turmeric Paper -->
+    <section class="act" id="act-turmeric" role="tabpanel" hidden>
+      <div class="stage" id="stage-turmeric">
+        <p class="hint">Click anywhere on the 3D dropper to release drops onto the turmeric strip · Drag to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Turmeric Paper (Haldi)</h2>
+          <ol class="steps" id="tur-steps">
+            <li><span>Pick a <b>test sample</b> below to fill the 3D eye dropper</span></li>
+            <li><span>Click anywhere on the <b>3D eye dropper</b> to drop liquid onto the yellow turmeric strip</span></li>
+            <li><span>Notice turmeric turns <b>reddish-brown</b> only in bases and stays <b>yellow</b> in acids &amp; neutral solutions</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Sample in dropper:</p>
+          <div class="seg seg-samples" id="tur-sample">
+            <button data-v="lemon" aria-pressed="true">Lemon juice</button>
+            <button data-v="vinegar">Vinegar</button>
+            <button data-v="soap">Soap solution</button>
+            <button data-v="baking">Baking soda</button>
+            <button data-v="water">Tap water</button>
+            <button data-v="sugar">Sugar solution</button>
+          </div>
+
+          <div class="btns btns-ind">
+            <button id="tur-drop" class="primary">Release drops</button>
+            <button id="tur-reset" class="secondary">Reset</button>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Turmeric observation</h2>
+          <div class="row"><span>Indicator strip</span><b>Turmeric paper (Haldi)</b></div>
+          <div class="row"><span>Sample in dropper</span><b id="tur-cur-sample">Lemon juice — ready</b></div>
+          <div class="row total"><span>Turmeric colour</span><b id="tur-result">Click the dropper to test</b></div>
+          <div class="formula" id="tur-table"><span class="sub">No turmeric tests recorded yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="tur-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/indicators.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
