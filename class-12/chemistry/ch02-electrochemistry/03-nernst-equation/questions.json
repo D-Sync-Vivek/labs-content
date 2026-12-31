@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In the Daniell cell, the number of electrons n in the Nernst equation is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Zn gives 2 electrons to Cu²⁺."
+    },
+    {
+      "type": "single_choice",
+      "question": "The Cu²⁺ concentration is increased. The Daniell cell voltage",
+      "options": [
+        {
+          "label": "A",
+          "text": "increases"
+        },
+        {
+          "label": "B",
+          "text": "decreases"
+        },
+        {
+          "label": "C",
+          "text": "becomes zero"
+        },
+        {
+          "label": "D",
+          "text": "stays the same"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "More reactant makes Q smaller, so E rises."
+    },
+    {
+      "type": "single_choice",
+      "question": "E = E° when",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q = 1"
+        },
+        {
+          "label": "B",
+          "text": "Q = 0"
+        },
+        {
+          "label": "C",
+          "text": "the cell is dead"
+        },
+        {
+          "label": "D",
+          "text": "Q = 10"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "log 1 = 0, so the correction vanishes."
+    },
+    {
+      "type": "single_choice",
+      "question": "For a Daniell cell with [Zn²⁺] = 1 M and [Cu²⁺] = 0.01 M, E is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.04 V"
+        },
+        {
+          "label": "B",
+          "text": "0.98 V"
+        },
+        {
+          "label": "C",
+          "text": "1.10 V"
+        },
+        {
+          "label": "D",
+          "text": "1.16 V"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "E = 1.10 − (0.059/2) × log 100 = 1.10 − 0.059 ≈ 1.04 V."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes raise the voltage of a Daniell cell?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Decreasing [Zn²⁺]"
+        },
+        {
+          "label": "B",
+          "text": "Increasing [Cu²⁺]"
+        },
+        {
+          "label": "C",
+          "text": "Decreasing [Cu²⁺]"
+        },
+        {
+          "label": "D",
+          "text": "Increasing [Zn²⁺]"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Both make Q = [Zn²⁺]/[Cu²⁺] smaller."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true when the cell reaches equilibrium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "E° is zero"
+        },
+        {
+          "label": "B",
+          "text": "E is zero"
+        },
+        {
+          "label": "C",
+          "text": "Q equals the equilibrium constant"
+        },
+        {
+          "label": "D",
+          "text": "The voltage is at its maximum"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "No net reaction means no voltage. E° does not change."
+    },
+    {
+      "type": "true_false",
+      "question": "A tenfold change in one ion changes the Daniell cell voltage by about 0.03 V.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "0.059/2 ≈ 0.03 V."
+    },
+    {
+      "type": "true_false",
+      "question": "The concentration of solid zinc appears in Q.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Pure solids are taken as 1."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A dead battery has a voltage of ______ volt. (number)",
+      "correct_answer": [
+        "0"
+      ],
+      "marks": 1,
+      "explanation": "The reaction has reached equilibrium."
+    },
+    {
+      "type": "short_answer",
+      "question": "What is log Q when [Zn²⁺] = 0.1 M and [Cu²⁺] = 1 M? (number)",
+      "correct_answer": [
+        "-1"
+      ],
+      "marks": 1,
+      "explanation": "Q = 0.1, and log 0.1 = −1."
+    }
+  ]
+}

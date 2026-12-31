@@ -1,0 +1,30 @@
+{
+  "slug": "07-pseudo-first-order-reactions-c12",
+  "title": "Pseudo first-order reactions",
+  "description": "See why a reaction with a large excess of water behaves like first order, and find its true rate constant.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 3,
+    "chapter": "Chemical Kinetics",
+    "topicNo": 7,
+    "topic": "Pseudo first-order reactions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Pseudo First Order",
+    "description": "Explains why a reactant in large excess hides in the rate constant.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Change the excess of water",
+    "Follow the inversion of cane sugar",
+    "Find the true rate constant"
+  ]
+}

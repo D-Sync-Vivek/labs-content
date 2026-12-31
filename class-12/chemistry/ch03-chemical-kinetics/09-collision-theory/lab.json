@@ -1,0 +1,30 @@
+{
+  "slug": "09-collision-theory-c12",
+  "title": "Collision theory of chemical reactions",
+  "description": "See why only a few molecular collisions lead to a reaction, by changing their energy, direction and number.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 3,
+    "chapter": "Chemical Kinetics",
+    "topicNo": 9,
+    "topic": "Collision theory of chemical reactions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Collision Theory",
+    "description": "Explains reaction rates with collision frequency, threshold energy, and proper orientation.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find collisions with enough energy",
+    "Aim a molecule at the right angle",
+    "Count effective collisions"
+  ]
+}

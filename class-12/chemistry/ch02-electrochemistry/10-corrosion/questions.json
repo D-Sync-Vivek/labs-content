@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Rusting of iron needs",
+      "options": [
+        {
+          "label": "A",
+          "text": "both water and oxygen"
+        },
+        {
+          "label": "B",
+          "text": "only oxygen"
+        },
+        {
+          "label": "C",
+          "text": "only water"
+        },
+        {
+          "label": "D",
+          "text": "only carbon dioxide"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "If either is missing, iron does not rust."
+    },
+    {
+      "type": "single_choice",
+      "question": "At the anode spot on rusting iron,",
+      "options": [
+        {
+          "label": "A",
+          "text": "O₂ gains electrons"
+        },
+        {
+          "label": "B",
+          "text": "water turns into hydrogen peroxide"
+        },
+        {
+          "label": "C",
+          "text": "Fe → Fe²⁺ + 2e⁻"
+        },
+        {
+          "label": "D",
+          "text": "Fe²⁺ → Fe"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Iron is oxidised there."
+    },
+    {
+      "type": "single_choice",
+      "question": "Coating iron with zinc is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "alloying"
+        },
+        {
+          "label": "B",
+          "text": "electrolysis"
+        },
+        {
+          "label": "C",
+          "text": "galvanisation"
+        },
+        {
+          "label": "D",
+          "text": "polymerisation"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It protects iron even when the coating is scratched."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does zinc protect scratched iron?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zinc is oxidised more easily than iron"
+        },
+        {
+          "label": "B",
+          "text": "Zinc turns into iron"
+        },
+        {
+          "label": "C",
+          "text": "Zinc is a better insulator"
+        },
+        {
+          "label": "D",
+          "text": "Zinc is heavier than iron"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Zinc loses electrons first and saves the iron."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which help to prevent rusting?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Painting"
+        },
+        {
+          "label": "B",
+          "text": "Spraying with salt water"
+        },
+        {
+          "label": "C",
+          "text": "Greasing"
+        },
+        {
+          "label": "D",
+          "text": "Joining to magnesium"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Salt water conducts better and speeds up rusting."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which metals can act as a sacrificial anode for iron?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zinc"
+        },
+        {
+          "label": "B",
+          "text": "Silver"
+        },
+        {
+          "label": "C",
+          "text": "Magnesium"
+        },
+        {
+          "label": "D",
+          "text": "Copper"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They have more negative E° values than iron."
+    },
+    {
+      "type": "true_false",
+      "question": "Aluminium crumbles away quickly because its oxide is flaky.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Its oxide layer sticks tightly and protects the metal."
+    },
+    {
+      "type": "true_false",
+      "question": "Iron nails rust faster in salty water than in pure water.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Salt makes the water a better conductor."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Rust is hydrated iron(III) ______.",
+      "correct_answer": [
+        "oxide"
+      ],
+      "marks": 1,
+      "explanation": "Its formula is Fe₂O₃·xH₂O."
+    },
+    {
+      "type": "short_answer",
+      "question": "Tin-plated iron is scratched. Does the tin still protect the iron? (yes or no)",
+      "correct_answer": [
+        "no"
+      ],
+      "marks": 1,
+      "explanation": "Tin is less reactive than iron, so the iron rusts first."
+    }
+  ]
+}

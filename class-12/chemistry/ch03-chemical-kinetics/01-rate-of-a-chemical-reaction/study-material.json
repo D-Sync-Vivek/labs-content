@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Flash or forever?",
+    "content": "A firework is over in a blink. A bicycle takes months to rust. Milk turns sour in a day. 🎆\n\n**Chemical kinetics** asks: **how fast?**\n\nThe **rate** tells how quickly a reactant disappears or a product appears. Think of a car's speed, but for molecules!"
+  },
+  {
+    "title": "Average or instantaneous?",
+    "content": "$$\\text{average rate} = -\\frac{\\Delta[R]}{\\Delta t} = +\\frac{\\Delta[P]}{\\Delta t}$$\n\nThe **minus sign** keeps the rate positive, because reactants are going down. Unit: **mol L⁻¹ s⁻¹**\n\n- **Average** rate → over a time gap, like a whole trip's average speed\n- **Instantaneous** rate → at one moment, like your speedometer. It is the **slope of the tangent**.\n\n**With coefficients**, for $2HI \\to H_2 + I_2$:\n\n$$\\text{rate} = -\\frac{1}{2}\\frac{\\Delta[HI]}{\\Delta t} = \\frac{\\Delta[H_2]}{\\Delta t}$$"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Track the concentration.** The reactant falls and the product rises.\n2. **Pick two times** and find the average rate between them.\n3. **Slide the tangent** along the curve. Where is it steepest?\n\n**What you'll discover:** most reactions start **fast** and then slow down, because fewer reactant molecules are left to meet each other.\n\n> 💡 The closer your two times, the nearer the average rate gets to the instantaneous rate."
+  }
+]

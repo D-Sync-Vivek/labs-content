@@ -1,0 +1,11 @@
+{
+  "slug": "10-corrosion-c12",
+  "title": "Corrosion",
+  "description": "Investigate rusting conditions, coating damage and sacrificial protection of iron.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {"book":"Chemistry Part I & II","chapterNo":2,"chapter":"Electrochemistry","topicNo":10,"topic":"Corrosion"},
+  "simulation": {"folder":"simulation","entry":"index.html","framework":"lab3d"},
+  "badge": {"name":"Corrosion and Protection","description":"Explains rusting and compares barrier and sacrificial protection.","viewerFolder":"badge","entry":"index.html"},
+  "activities": ["Find the conditions for rusting","Test coatings and scratches","Connect a sacrificial anode"]
+}

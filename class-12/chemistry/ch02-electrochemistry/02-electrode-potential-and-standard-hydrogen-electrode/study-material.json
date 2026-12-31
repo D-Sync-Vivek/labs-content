@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Measuring one end of a see-saw",
+    "content": "How high is a mountain? We need a **zero** first: sea level. 🏔️\n\nElectrodes have the same problem. You can't measure **one** electrode alone, only the **difference** between two. So chemists chose a \"sea level\": the **standard hydrogen electrode (SHE)**, fixed at exactly **0 V**."
+  },
+  {
+    "title": "Zero volts, and the league table",
+    "content": "**SHE:** H₂ gas at 1 bar, 1 M H⁺ and a platinum plate.\n\nJoin another electrode to it and read the voltmeter:\n\n| Electrode | $E^\\circ$ (V) | |\n|---|---|---|\n| Li⁺/Li | −3.05 | Loves to **give** electrons |\n| Zn²⁺/Zn | −0.76 | |\n| **H⁺/H₂** | **0.00** | **Reference** |\n| Cu²⁺/Cu | +0.34 | |\n| F₂/F⁻ | +2.87 | Loves to **take** electrons |\n\n$$E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$$"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Build the SHE.** What is each part for?\n2. **Connect copper**, then **zinc**. Look at the sign!\n3. **Swap the voltmeter leads.** The reading changes sign, but the chemistry does not.\n4. **Predict** which metal will be the cathode, then test it.\n\n**Tip:** the electrode with the **higher** $E^\\circ$ is the **cathode**.\n\n> A positive $E^\\circ_{cell}$ means the reaction can run by itself. ⚡"
+  }
+]

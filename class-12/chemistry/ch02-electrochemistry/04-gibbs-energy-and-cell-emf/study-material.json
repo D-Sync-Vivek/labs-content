@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Voltage meets energy",
+    "content": "A battery's label tells you its voltage. But how much **work** can its reaction really do? The answer is **Gibbs energy**, $\\Delta G$, the \"usable\" energy of a reaction. ⚡\n\nThink of a waterfall: voltage is the **height**, charge is the **amount of water**. Work = height × water."
+  },
+  {
+    "title": "One small, powerful formula",
+    "content": "$$\\Delta G^\\circ = -nFE^\\circ_{cell}$$\n\n$n$ = moles of electrons, $F = 96500$ C/mol.\n\n| $E_{cell}$ | $\\Delta G$ | Reaction |\n|---|---|---|\n| **Positive** | **Negative** | Runs by itself |\n| Zero | Zero | Equilibrium |\n| Negative | Positive | Needs a push |\n\n**Daniell cell:** $-2 \\times 96500 \\times 1.10 \\approx -212$ kJ/mol\n\nThe **maximum work** a cell can do equals the fall in Gibbs energy."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Measure the emf** and calculate $\\Delta G^\\circ$.\n2. **Reverse the reaction.** Both signs flip.\n3. **Double the equation.** $\\Delta G$ doubles, but what about the emf?\n4. **Let it run down** to equilibrium and see both reach zero.\n\n> 🧠 Two AA cells hold more energy than one, but each is still 1.5 V. In the same way, **emf doesn't depend on the amount**, while $\\Delta G$ does."
+  }
+]

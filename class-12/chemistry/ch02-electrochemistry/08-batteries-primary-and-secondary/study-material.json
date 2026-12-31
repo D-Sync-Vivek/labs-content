@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Battery family reunion",
+    "content": "TV remote, car, phone: three batteries, three very different lives. 🔋\n\n- **Primary** cells: use once, then recycle. The reaction can't be reversed easily.\n- **Secondary** cells: **recharge** again and again. Current pushed backwards undoes the reaction."
+  },
+  {
+    "title": "Who powers what?",
+    "content": "| Cell | Type | Voltage | Used in |\n|---|---|---|---|\n| Dry cell (Leclanché) | Primary | 1.5 V | Remotes, clocks |\n| Mercury cell | Primary | 1.35 V | Watches, hearing aids |\n| Lead–acid | Secondary | 2 V | Cars, inverters |\n| Nickel–cadmium | Secondary | about 1.2 V | Power tools |\n\n**Lead–acid, discharging:**\n\n$$Pb + PbO_2 + 2H_2SO_4 \\to 2PbSO_4 + 2H_2O$$\n\nAcid is **used up**, so its density falls. A mechanic can check the charge just by testing the acid!"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Drain a primary cell** and watch the zinc case get eaten.\n2. **Discharge and recharge** a lead–acid cell. Watch the acid density go down and up.\n3. **Connect cells in series.** Voltages add: six 2 V cells make a **12 V** car battery!\n\n> ⌚ A mercury cell keeps an almost **constant** voltage all its life, because no ions in its overall reaction change in concentration.\n\n**Never** try to recharge a primary cell. It can leak or burst."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "08-temperature-dependence-of-rate-arrhenius-equation-c12",
+  "title": "Temperature dependence of rate: Arrhenius equation",
+  "description": "Measure how temperature changes the rate constant, find activation energy from a graph, and lower the energy hill with a catalyst.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 3,
+    "chapter": "Chemical Kinetics",
+    "topicNo": 8,
+    "topic": "Temperature dependence of rate: Arrhenius equation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Arrhenius Equation",
+    "description": "Finds activation energy from the Arrhenius equation and explains how a catalyst lowers it.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare rates ten degrees apart",
+    "Draw the Arrhenius line",
+    "Lower the activation energy with a catalyst"
+  ]
+}

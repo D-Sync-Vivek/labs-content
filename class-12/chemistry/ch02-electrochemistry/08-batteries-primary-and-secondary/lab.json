@@ -1,0 +1,11 @@
+{
+  "slug": "08-batteries-primary-and-secondary-c12",
+  "title": "Batteries — primary and secondary",
+  "description": "Discharge a primary cell, explore the lead–acid cycle, and measure how series cells change pack voltage.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {"book":"Chemistry Part I & II","chapterNo":2,"chapter":"Electrochemistry","topicNo":8,"topic":"Batteries — primary and secondary"},
+  "simulation": {"folder":"simulation","entry":"index.html","framework":"lab3d"},
+  "badge": {"name":"Primary and Secondary Batteries","description":"Explains discharge, recharge, and series voltage.","viewerFolder":"badge","entry":"index.html"},
+  "activities": ["Discharge a primary cell","Cycle a lead–acid cell","Connect cells in series"]
+}

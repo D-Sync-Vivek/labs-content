@@ -1,0 +1,11 @@
+{
+  "slug":"02-factors-influencing-rate-c12",
+  "title":"Factors influencing rate",
+  "description":"Compare reaction rates as concentration, temperature, surface area, and catalysis change.",
+  "subject":"Chemistry",
+  "class":12,
+  "curriculum":{"book":"Chemistry Part I & II","chapterNo":3,"chapter":"Chemical Kinetics","topicNo":2,"topic":"Factors influencing rate"},
+  "simulation":{"folder":"simulation","entry":"index.html","framework":"lab3d"},
+  "badge":{"name":"Factors Influencing Rate","description":"Explains how concentration, temperature, surface area, and catalysis affect reaction rates.","viewerFolder":"badge","entry":"index.html"},
+  "activities":["Change reactant concentration","Change reaction temperature","Compare surface area and catalysis"]
+}

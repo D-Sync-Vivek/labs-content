@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Why batteries fade",
+    "content": "A fresh cell reads 1.10 V. Use it for a while and the voltage slips lower and lower until it is **dead**. What changed? The metals look almost the same… 🔋\n\nThe **concentrations** changed! Reactants got used up and products piled up. The **Nernst equation** tells us the voltage at any moment."
+  },
+  {
+    "title": "The equation",
+    "content": "At 298 K:\n\n$$E = E^\\circ - \\frac{0.059}{n}\\log Q$$\n\nFor the Daniell cell, $n = 2$ and\n\n$$Q = \\frac{[Zn^{2+}]}{[Cu^{2+}]}$$\n\n- **More Cu²⁺** (reactant) → voltage goes **up**\n- **More Zn²⁺** (product) → voltage goes **down**\n- **Equal** concentrations → $\\log 1 = 0$, so $E = E^\\circ$\n\n**At equilibrium** $E = 0$. The cell is dead, and\n\n$$E^\\circ = \\frac{0.059}{n}\\log K_c$$"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Set both to 1 M.** You should read 1.10 V.\n2. **Dilute the Cu²⁺** ten times. The voltage drops by only about **0.03 V**.\n3. **Now dilute the Zn²⁺.** Guess first: up or down?\n\n**Why so small a change?** It depends on the **log**. Ten times more gives just one step.\n\n> 🧠 Solids like Zn and Cu never appear in $Q$. Only the ions do."
+  }
+]

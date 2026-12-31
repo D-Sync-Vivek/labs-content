@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Billions of crashes, few winners",
+    "content": "In the air around you, each molecule crashes into others **billions of times every second**. If every crash made a reaction, everything would be over in a flash! 💥\n\nSo most crashes do nothing. The molecules simply **bounce off**. A crash that makes something new is called an **effective collision**."
+  },
+  {
+    "title": "Two tests to pass",
+    "content": "A collision works only if it passes **both** tests:\n\n| Test | What it means |\n|---|---|\n| **Enough energy** | At least the **threshold energy** |\n| **Proper orientation** | The right parts must meet |\n\n**Rate = P × Z × e^(−Eₐ/RT)**\n\n- **Z** is the collision frequency: how many crashes happen\n- **e^(−Eₐ/RT)** is the share that is hard enough\n- **P** is the steric factor: the share that hits the right way\n\n**Threshold energy = activation energy + energy the molecules already have**"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Heat the gas** and see how many more crashes are hard enough.\n2. **Aim the OH⁻ ion** at CH₃Br. Find the only side that works!\n3. **Count the useful hits.** Change the crowd, the heat and the shape.\n\n> 🔑 Think of a key and a lock. Push as hard as you like: if the key is the wrong way round, the door stays shut."
+  }
+]

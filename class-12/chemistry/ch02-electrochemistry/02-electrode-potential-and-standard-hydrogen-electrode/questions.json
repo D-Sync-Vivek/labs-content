@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The standard electrode potential of the SHE is",
+      "options": [
+        {
+          "label": "A",
+          "text": "−0.76 V"
+        },
+        {
+          "label": "B",
+          "text": "1 V"
+        },
+        {
+          "label": "C",
+          "text": "0 V"
+        },
+        {
+          "label": "D",
+          "text": "0.34 V"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is zero by agreement, at all temperatures."
+    },
+    {
+      "type": "single_choice",
+      "question": "E°(Cu²⁺/Cu) = +0.34 V and E°(Ag⁺/Ag) = +0.80 V. The cell emf is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.14 V"
+        },
+        {
+          "label": "B",
+          "text": "0.27 V"
+        },
+        {
+          "label": "C",
+          "text": "−0.46 V"
+        },
+        {
+          "label": "D",
+          "text": "0.46 V"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "E°cell = 0.80 − 0.34 = 0.46 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which metal in the SHE holds the hydrogen and carries electrons?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Platinum"
+        },
+        {
+          "label": "B",
+          "text": "Iron"
+        },
+        {
+          "label": "C",
+          "text": "Zinc"
+        },
+        {
+          "label": "D",
+          "text": "Copper"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Platinum is inert and gives a surface for the reaction."
+    },
+    {
+      "type": "single_choice",
+      "question": "A very negative E° means that the metal is a strong",
+      "options": [
+        {
+          "label": "A",
+          "text": "oxidising agent"
+        },
+        {
+          "label": "B",
+          "text": "insulator"
+        },
+        {
+          "label": "C",
+          "text": "reducing agent"
+        },
+        {
+          "label": "D",
+          "text": "catalyst"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It gives away electrons easily."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are standard conditions for the SHE?",
+      "options": [
+        {
+          "label": "A",
+          "text": "pH of 7"
+        },
+        {
+          "label": "B",
+          "text": "H₂ gas at 1 bar"
+        },
+        {
+          "label": "C",
+          "text": "H⁺ concentration of 1 M"
+        },
+        {
+          "label": "D",
+          "text": "Zinc plate"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "1 M H⁺ means a pH of 0."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Zn (−0.76 V) is joined to Cu (+0.34 V). Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper is the cathode"
+        },
+        {
+          "label": "B",
+          "text": "Zinc is the anode"
+        },
+        {
+          "label": "C",
+          "text": "Zinc is reduced"
+        },
+        {
+          "label": "D",
+          "text": "E°cell is 1.10 V"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The higher E° is the cathode."
+    },
+    {
+      "type": "true_false",
+      "question": "Fluorine is a very strong oxidising agent.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It has the highest E° (+2.87 V), so it takes electrons strongly."
+    },
+    {
+      "type": "true_false",
+      "question": "The potential of a single electrode can be measured alone.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only a difference between two electrodes can be measured."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The electrode with the higher reduction potential acts as the ______.",
+      "correct_answer": [
+        "cathode"
+      ],
+      "marks": 1,
+      "explanation": "Reduction happens there."
+    },
+    {
+      "type": "short_answer",
+      "question": "What gas is bubbled in the SHE? (one word)",
+      "correct_answer": [
+        "hydrogen"
+      ],
+      "marks": 1,
+      "explanation": "Hydrogen gas at 1 bar."
+    }
+  ]
+}

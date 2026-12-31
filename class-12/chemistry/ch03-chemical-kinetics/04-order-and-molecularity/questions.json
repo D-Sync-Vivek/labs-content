@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The order of a reaction is found from",
+      "options": [
+        {
+          "label": "A",
+          "text": "the balanced equation"
+        },
+        {
+          "label": "B",
+          "text": "an experiment"
+        },
+        {
+          "label": "C",
+          "text": "the colour of the products"
+        },
+        {
+          "label": "D",
+          "text": "the mass of the catalyst"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The balanced equation does not tell you the powers in the rate law."
+    },
+    {
+      "type": "single_choice",
+      "question": "For the elementary step 2HI → H₂ + I₂, the molecularity is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Two HI molecules must collide."
+    },
+    {
+      "type": "single_choice",
+      "question": "A graph of ln [R] against time is a straight line. The reaction is",
+      "options": [
+        {
+          "label": "A",
+          "text": "first order"
+        },
+        {
+          "label": "B",
+          "text": "zero order"
+        },
+        {
+          "label": "C",
+          "text": "second order"
+        },
+        {
+          "label": "D",
+          "text": "third order"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "ln [R] = ln [R]₀ − kt is the equation of a straight line."
+    },
+    {
+      "type": "single_choice",
+      "question": "A reaction has a slow step and then a fast step. The overall rate depends on",
+      "options": [
+        {
+          "label": "A",
+          "text": "the fast step"
+        },
+        {
+          "label": "B",
+          "text": "both steps equally"
+        },
+        {
+          "label": "C",
+          "text": "the slow step"
+        },
+        {
+          "label": "D",
+          "text": "neither step"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The slowest step is the rate determining step."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which can be true for order but never for molecularity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It can be zero"
+        },
+        {
+          "label": "B",
+          "text": "It can be a whole number"
+        },
+        {
+          "label": "C",
+          "text": "It can be 2"
+        },
+        {
+          "label": "D",
+          "text": "It can be a fraction"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Molecularity counts molecules, so it is always 1, 2 or 3."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For rate = k [H₂O₂] [I⁻], which are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The reaction is zero order"
+        },
+        {
+          "label": "B",
+          "text": "The overall order is 2"
+        },
+        {
+          "label": "C",
+          "text": "It is first order in I⁻"
+        },
+        {
+          "label": "D",
+          "text": "Doubling both makes it 2 times as fast"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "1 + 1 = 2. Doubling both makes it 2 × 2 = 4 times as fast."
+    },
+    {
+      "type": "true_false",
+      "question": "Steps in which four molecules collide at the same moment are very common.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Even three molecules rarely meet at the same moment."
+    },
+    {
+      "type": "true_false",
+      "question": "For a reaction in many steps, molecularity has a meaning only for each single step.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The overall reaction does not happen in one collision."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The slowest step of a reaction is called the rate ______ step.",
+      "correct_answer": [
+        "determining"
+      ],
+      "marks": 1,
+      "explanation": "It decides how fast the whole reaction goes."
+    },
+    {
+      "type": "short_answer",
+      "question": "A step needs only one molecule to break apart. What is its molecularity? (number)",
+      "correct_answer": [
+        "1"
+      ],
+      "marks": 1,
+      "explanation": "It is a unimolecular step."
+    }
+  ]
+}

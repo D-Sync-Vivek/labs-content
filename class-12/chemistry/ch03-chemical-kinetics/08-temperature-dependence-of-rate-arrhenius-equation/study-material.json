@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Why a little heat does so much",
+    "content": "Raise the temperature from 25 °C to 35 °C and many reactions go about **twice as fast**. Yet the molecules are only a tiny bit hotter! 🔥\n\nMolecules must climb an **energy hill** before they can react. The height of this hill is the **activation energy, Eₐ**. A little more heat gives **many more** molecules enough energy to get over the top."
+  },
+  {
+    "title": "The Arrhenius equation",
+    "content": "**k = A e^(−Eₐ/RT)**\n\n| Letter | Meaning |\n|---|---|\n| **k** | Rate constant |\n| **A** | Arrhenius factor, linked to how often molecules collide |\n| **Eₐ** | Activation energy, in J/mol |\n| **R** | 8.314 J K⁻¹ mol⁻¹ |\n| **T** | Temperature in **kelvin** |\n\nPlot **ln k** against **1/T** and you get a **straight line**. Its slope is **−Eₐ/R**.\n\nFor two temperatures use:\n\n**log (k₂/k₁) = (Eₐ / 2.303R) × (T₂ − T₁) / (T₁T₂)**"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Find the doubling.** Which activation energy makes the rate double from 298 K to 308 K?\n2. **Draw the line.** Measure k at three temperatures and read the energy hill from the slope.\n3. **Lower the hill.** Add gold, then platinum, and watch the start and the finish stay where they are.\n\n> 🍳 In a pressure cooker, water boils near 120 °C instead of 100 °C. Just 20 °C more, and the dal is ready in a fraction of the time!"
+  }
+]

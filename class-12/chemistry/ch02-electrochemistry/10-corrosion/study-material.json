@@ -1,0 +1,14 @@
+[
+  {
+    "title": "The thief that eats iron",
+    "content": "Rust eats away a huge amount of steel every year: bridges, ships, your bicycle chain. 🚲\n\n**Corrosion** is a metal slowly turning into its oxide or another compound. Rusting is really a **tiny battery** working on the surface of the iron. No wires needed!"
+  },
+  {
+    "title": "The tiny battery inside rust",
+    "content": "Rusting needs **both**: 💧 **water** and 🌬️ **oxygen**. Salt speeds it up.\n\n| Spot | Reaction |\n|---|---|\n| **Anode** | $Fe \\to Fe^{2+} + 2e^-$ |\n| **Cathode** | $O_2 + 4H^+ + 4e^- \\to 2H_2O$ |\n\nThen Fe²⁺ is oxidised further to form **rust**: $Fe_2O_3 \\cdot xH_2O$. It is flaky, so fresh iron keeps getting exposed.\n\n**Aluminium** also reacts, but its oxide layer sticks tightly and **protects** it."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Find what rust needs.** Try dry air, boiled water and salty water.\n2. **Scratch the coating.** Paint fails, but **zinc** still protects!\n3. **Attach a magnesium block** and watch it dissolve instead of the iron.\n\n**Why does zinc work when scratched?** It gives up electrons **more easily** than iron, so it corrodes first. This is **sacrificial protection**.\n\n> 🚢 Ships carry zinc blocks on their hulls for exactly this reason."
+  }
+]

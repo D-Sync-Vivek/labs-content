@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Collision theory · Class 12 Chemistry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><small>Class 12 · Ch 3 Chemical Kinetics</small><h1>Collision theory</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button><button class="btn" id="manual" type="button">Manual</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+      <div class="stage" id="stage">
+        <div class="air" aria-hidden="true"><b></b><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="caption" id="hint" aria-live="polite"></p>
+        <div class="view-tools" role="group" aria-label="3D view"><button type="button" id="labels" aria-pressed="true">Labels</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="home">Reset view</button></div>
+        <button type="button" id="full" aria-pressed="false">Full screen</button>
+        <div class="float" id="float" hidden><div class="fnav" role="group" aria-label="Experiments"><button type="button" id="prev"></button><button type="button" id="exp" aria-expanded="true" aria-controls="dock">Hide controls</button><button type="button" id="next"></button></div><div id="dock"></div></div>
+        <div class="msg" id="msg" hidden></div>
+      </div>
+      <div class="actions" role="group" aria-label="Lab actions"></div>
+      <section class="readout panel" id="read" aria-label="Readings"><div class="cards"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div><div class="card banner"></div></section>
+    </div>
+    <aside class="side">
+      <nav class="secs" aria-label="Lab panel"><button type="button" data-sec="setup">Set up</button><button type="button" data-sec="read">Readings</button><button type="button" data-sec="data">Results</button><button type="button" data-sec="quests">Quests</button></nav>
+      <section class="card panel" id="setup"><p id="aim"></p><div id="controls"></div></section>
+      <section class="card panel" id="data"></section>
+      <section class="card panel" id="quests"><h2>Quests · <span id="count"></span></h2><ul class="quests"></ul></section>
+    </aside>
+  </main>
+  <p class="sr" id="say" aria-live="polite"></p>
+  <dialog aria-label="Lab manual"><h2>Lab manual</h2>
+    <h3>1 · Hard enough?</h3><ol><li>Choose the energy that is needed and a temperature, then watch the crashes.</li><li>Yellow flashes are crashes that were hard enough. See how heating moves the energy curve.</li></ol>
+    <h3>2 · The right angle</h3><ol><li>Choose the angle and the speed of the hydroxide ion, then fire it.</li><li>Find the side of the molecule where a hard crash really makes a new bond.</li></ol>
+    <h3>3 · Count the useful hits</h3><ol><li>Set the crowd, the temperature and the shape of the molecule, then count.</li><li>Follow the numbers from all crashes to hard ones, and to the useful ones.</li></ol>
+    <h3>What is simplified</h3><ul><li>The share of hard crashes is worked out from e^(−Eₐ ÷ RT), as in your textbook. The flashes on screen show more or fewer, not the true share.</li><li>In the second experiment a hit within about 30° works and every other hit fails. Real molecules have no sharp limit.</li><li>One million crashes, Eₐ = 20 kJ/mol and the three values of P are chosen to show the idea. Z would also rise a little with temperature.</li><li>Molecules are drawn far too big, and only a few of them.</li></ul>
+    <p class="note">Safety: this lab is a model on a screen. Real bromomethane is a poisonous gas and is never used in school.</p>
+    <button class="btn main" type="button">Start working</button></dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/kit3d.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/bench.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/real.js"></script>
+  <script src="js/gear.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

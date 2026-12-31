@@ -1,0 +1,31 @@
+{
+  "slug": "05-conductance-and-molar-conductivity-c12",
+  "title": "Conductance of electrolytic solutions and molar conductivity",
+  "description": "Measure electrolyte conductance, calibrate a conductivity cell, and compare how dilution changes conductivity and molar conductivity.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 2,
+    "chapter": "Electrochemistry",
+    "topicNo": 5,
+    "topic": "Conductance of electrolytic solutions, molar conductivity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Electrolyte Conductivity",
+    "description": "Calibrates a conductivity cell and distinguishes conductance, conductivity, and molar conductivity.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Change the electrode geometry",
+    "Calibrate the conductivity cell",
+    "Find molar conductivity",
+    "Compare strong and weak electrolytes on dilution"
+  ]
+}

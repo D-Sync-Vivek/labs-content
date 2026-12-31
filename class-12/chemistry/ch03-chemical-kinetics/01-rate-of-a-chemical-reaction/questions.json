@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A reactant falls from 0.8 M to 0.6 M in 20 s. The average rate is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.1 mol L⁻¹ s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "0.03 mol L⁻¹ s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "0.01 mol L⁻¹ s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "0.04 mol L⁻¹ s⁻¹"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "0.2 ÷ 20 = 0.01 mol L⁻¹ s⁻¹."
+    },
+    {
+      "type": "single_choice",
+      "question": "The instantaneous rate is found from the",
+      "options": [
+        {
+          "label": "A",
+          "text": "starting concentration only"
+        },
+        {
+          "label": "B",
+          "text": "height of the curve"
+        },
+        {
+          "label": "C",
+          "text": "slope of the tangent to the curve"
+        },
+        {
+          "label": "D",
+          "text": "area under the curve"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The tangent gives the slope at one moment."
+    },
+    {
+      "type": "single_choice",
+      "question": "The minus sign in −Δ[R]/Δt is used because",
+      "options": [
+        {
+          "label": "A",
+          "text": "rates are negative"
+        },
+        {
+          "label": "B",
+          "text": "the reactant concentration decreases"
+        },
+        {
+          "label": "C",
+          "text": "time is negative"
+        },
+        {
+          "label": "D",
+          "text": "products disappear"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It makes the rate a positive number."
+    },
+    {
+      "type": "single_choice",
+      "question": "For N₂ + 3H₂ → 2NH₃, the rate equals",
+      "options": [
+        {
+          "label": "A",
+          "text": "Δ[NH₃]/Δt × 2"
+        },
+        {
+          "label": "B",
+          "text": "−(1/3) Δ[H₂]/Δt"
+        },
+        {
+          "label": "C",
+          "text": "−3 Δ[H₂]/Δt"
+        },
+        {
+          "label": "D",
+          "text": "−Δ[NH₃]/Δt"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Divide each change by its coefficient."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for most reactions as time passes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The reactant concentration decreases"
+        },
+        {
+          "label": "B",
+          "text": "The product concentration decreases"
+        },
+        {
+          "label": "C",
+          "text": "The rate decreases"
+        },
+        {
+          "label": "D",
+          "text": "The rate increases steadily"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Fewer reactant molecules means fewer collisions."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which can be used to follow the rate of a reaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Change in colour"
+        },
+        {
+          "label": "B",
+          "text": "Volume of gas given out"
+        },
+        {
+          "label": "C",
+          "text": "Loss of mass as gas escapes"
+        },
+        {
+          "label": "D",
+          "text": "Shape of the flask"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Any property that changes as the reaction goes on can be used."
+    },
+    {
+      "type": "true_false",
+      "question": "The average rate and the instantaneous rate are always equal.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They differ when the rate changes with time."
+    },
+    {
+      "type": "true_false",
+      "question": "Rusting is a slow reaction.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It can take days to months."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The unit of rate is mol L⁻¹ ______⁻¹. (one letter)",
+      "correct_answer": [
+        "s"
+      ],
+      "marks": 1,
+      "explanation": "Concentration divided by time in seconds."
+    },
+    {
+      "type": "short_answer",
+      "question": "In 2HI → H₂ + I₂, HI is used up at 0.04 M/s. At what rate does H₂ form, in M/s? (decimal)",
+      "correct_answer": [
+        "0.02"
+      ],
+      "marks": 1,
+      "explanation": "Half as fast, because 2 HI give 1 H₂."
+    }
+  ]
+}

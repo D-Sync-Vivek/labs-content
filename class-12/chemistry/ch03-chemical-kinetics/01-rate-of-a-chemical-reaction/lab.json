@@ -1,0 +1,11 @@
+{
+  "slug": "01-rate-of-a-chemical-reaction-c12",
+  "title": "Rate of a chemical reaction",
+  "description": "Measure concentration changes and compare average and instantaneous rates in a model reaction.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {"book":"Chemistry Part I & II","chapterNo":3,"chapter":"Chemical Kinetics","topicNo":1,"topic":"Rate of a chemical reaction"},
+  "simulation": {"folder":"simulation","entry":"index.html","framework":"lab3d"},
+  "badge": {"name":"Reaction Rate","description":"Determines reaction rate from concentration–time curves.","viewerFolder":"badge","entry":"index.html"},
+  "activities": ["Track concentration","Measure an average rate","Find an instantaneous rate"]
+}

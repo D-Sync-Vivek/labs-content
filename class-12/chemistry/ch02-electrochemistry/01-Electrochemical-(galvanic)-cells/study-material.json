@@ -1,0 +1,14 @@
+[
+  {
+    "title": "A battery from two metals",
+    "content": "Dip zinc in blue copper sulphate and something odd happens: the zinc **dissolves**, copper **coats** it and the blue **fades**. Zinc is handing electrons to copper! 🔵\n\nNow the clever trick: keep the two metals in **separate beakers**, and the electrons must travel through a **wire**. That is an electric current!\n\nA **galvanic cell** turns **chemical energy into electrical energy**."
+  },
+  {
+    "title": "Inside the Daniell cell",
+    "content": "| | Anode (Zn) | Cathode (Cu) |\n|---|---|---|\n| Reaction | $Zn \\to Zn^{2+} + 2e^-$ | $Cu^{2+} + 2e^- \\to Cu$ |\n| Type | **Oxidation** | **Reduction** |\n| Sign | − | + |\n| Plate | Gets thinner | Gets thicker |\n\n**Electrons** flow in the wire from **Zn to Cu**. The **salt bridge** completes the circuit and keeps both beakers electrically neutral.\n\n$$Zn\\,|\\,Zn^{2+}\\,||\\,Cu^{2+}\\,|\\,Cu \\qquad E^\\circ = 1.10\\ \\text{V}$$"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Close the circuit** and follow the electrons.\n2. **Watch both plates.** Which one loses mass?\n3. **Remove the salt bridge.** The current stops at once!\n\n> 🧠 Memory trick: **AN OX** and a **RED CAT**. **An**ode = **Ox**idation, **Red**uction = **Cat**hode.\n\n**In cell notation**, the anode is written on the left and the cathode on the right."
+  }
+]

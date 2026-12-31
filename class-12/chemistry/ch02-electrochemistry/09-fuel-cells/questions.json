@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The only product of a hydrogen–oxygen fuel cell is",
+      "options": [
+        {
+          "label": "A",
+          "text": "ozone"
+        },
+        {
+          "label": "B",
+          "text": "water"
+        },
+        {
+          "label": "C",
+          "text": "carbon dioxide"
+        },
+        {
+          "label": "D",
+          "text": "hydrogen peroxide"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "2H₂ + O₂ → 2H₂O."
+    },
+    {
+      "type": "single_choice",
+      "question": "At the anode of a hydrogen fuel cell,",
+      "options": [
+        {
+          "label": "A",
+          "text": "hydrogen is oxidised"
+        },
+        {
+          "label": "B",
+          "text": "water is split"
+        },
+        {
+          "label": "C",
+          "text": "platinum dissolves"
+        },
+        {
+          "label": "D",
+          "text": "oxygen is reduced"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "H₂ → 2H⁺ + 2e⁻."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a PEM fuel cell, what passes through the membrane?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen gas"
+        },
+        {
+          "label": "B",
+          "text": "Electrons"
+        },
+        {
+          "label": "C",
+          "text": "H⁺ ions"
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen gas"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Electrons are blocked and must use the outer wire."
+    },
+    {
+      "type": "single_choice",
+      "question": "How is a fuel cell different from an ordinary battery?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It gives alternating current"
+        },
+        {
+          "label": "B",
+          "text": "It stores all its chemicals inside"
+        },
+        {
+          "label": "C",
+          "text": "It has no electrodes"
+        },
+        {
+          "label": "D",
+          "text": "Its fuel is supplied from outside"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It keeps running while fuel is supplied."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are advantages of hydrogen fuel cells?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They give out only water"
+        },
+        {
+          "label": "B",
+          "text": "Platinum is cheap"
+        },
+        {
+          "label": "C",
+          "text": "They have high efficiency"
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen is very easy to store"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Storage and cost are the real challenges."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which stop the current in a hydrogen fuel cell?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cutting off oxygen"
+        },
+        {
+          "label": "B",
+          "text": "Removing the water formed"
+        },
+        {
+          "label": "C",
+          "text": "Cutting off hydrogen"
+        },
+        {
+          "label": "D",
+          "text": "Opening the circuit"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both gases and a complete circuit are needed."
+    },
+    {
+      "type": "true_false",
+      "question": "A fuel cell works as long as fuel and oxygen are supplied.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It does not go flat like a battery."
+    },
+    {
+      "type": "true_false",
+      "question": "A fuel cell burns hydrogen in a flame to make electricity.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It converts chemical energy directly, with no flame."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The costly metal used as a catalyst in many fuel cells is ______.",
+      "correct_answer": [
+        "platinum"
+      ],
+      "marks": 1,
+      "explanation": "It speeds up the electrode reactions."
+    },
+    {
+      "type": "short_answer",
+      "question": "What gas is supplied at the cathode? (one word)",
+      "correct_answer": [
+        "oxygen"
+      ],
+      "marks": 1,
+      "explanation": "It is reduced to water."
+    }
+  ]
+}

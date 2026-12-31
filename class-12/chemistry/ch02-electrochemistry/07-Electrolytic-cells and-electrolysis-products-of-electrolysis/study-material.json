@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Running a battery backwards",
+    "content": "Gold-plated jewellery, shiny taps, aluminium cans: all made using electricity to **force** a reaction that would never happen alone. ✨\n\nIn an **electrolytic cell**, a battery pushes the reaction. **Electrical energy → chemical energy**, the exact opposite of a galvanic cell."
+  },
+  {
+    "title": "Who goes where?",
+    "content": "- **Cathode (−):** positive ions gain electrons → **reduction**\n- **Anode (+):** negative ions lose electrons → **oxidation**\n\n**Products depend on the competition!**\n\n| Electrolyte | Cathode | Anode |\n|---|---|---|\n| Molten NaCl | Na | Cl₂ |\n| Salt water (brine) | **H₂** | Cl₂ |\n| CuSO₄ (inert plates) | Cu | O₂ |\n\n**Faraday's first law:** more charge, more product.\n\n$$m = \\frac{M}{nF}\\,I\\,t, \\qquad F = 96500\\ \\text{C/mol}$$"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Switch on** and follow the ions to the plates.\n2. **Raise the current** or the time. The product grows in step.\n3. **Compare electrolytes.** Why does salt water give hydrogen and not sodium?\n\n**Answer hint:** water is much easier to reduce than Na⁺.\n\n> 🧠 AN OX and RED CAT still work! Only the **signs** swap: in electrolysis, the anode is **positive**."
+  }
+]

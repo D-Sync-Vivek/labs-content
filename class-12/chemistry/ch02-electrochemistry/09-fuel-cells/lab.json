@@ -1,0 +1,11 @@
+{
+  "slug": "09-fuel-cells-c12",
+  "title": "Fuel cells",
+  "description": "Trace a hydrogen PEM fuel cell and investigate gas supply, electrical load, and water production.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {"book":"Chemistry Part I & II","chapterNo":2,"chapter":"Electrochemistry","topicNo":9,"topic":"Fuel cells"},
+  "simulation": {"folder":"simulation","entry":"index.html","framework":"lab3d"},
+  "badge": {"name":"Hydrogen Fuel Cells","description":"Explains the separate charge paths and the role of a continuous reactant supply.","viewerFolder":"badge","entry":"index.html"},
+  "activities": ["Trace the PEM fuel cell","Test the gas feeds","Change the electrical load"]
+}

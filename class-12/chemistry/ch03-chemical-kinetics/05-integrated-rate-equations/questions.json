@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "For a zero order reaction, which graph is a straight line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "log [R] against time"
+        },
+        {
+          "label": "B",
+          "text": "1/[R] against time"
+        },
+        {
+          "label": "C",
+          "text": "rate against time squared"
+        },
+        {
+          "label": "D",
+          "text": "[R] against time"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "[R] = [R]₀ − kt is the equation of a straight line."
+    },
+    {
+      "type": "single_choice",
+      "question": "The units of k for a first order reaction are",
+      "options": [
+        {
+          "label": "A",
+          "text": "mol L⁻¹ s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "L mol⁻¹ s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "mol L⁻¹"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The units of concentration cancel out."
+    },
+    {
+      "type": "single_choice",
+      "question": "A zero order reaction starts at 0.10 mol/L with k = 0.0010 mol L⁻¹ s⁻¹. What is left after 60 s?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.04 mol/L"
+        },
+        {
+          "label": "B",
+          "text": "0.06 mol/L"
+        },
+        {
+          "label": "C",
+          "text": "0.09 mol/L"
+        },
+        {
+          "label": "D",
+          "text": "0.01 mol/L"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "0.10 − 0.0010 × 60 = 0.04 mol/L."
+    },
+    {
+      "type": "single_choice",
+      "question": "For a first order reaction, the slope of log [R] against time is",
+      "options": [
+        {
+          "label": "A",
+          "text": "−k"
+        },
+        {
+          "label": "B",
+          "text": "−k ÷ 2.303"
+        },
+        {
+          "label": "C",
+          "text": "k × 2.303"
+        },
+        {
+          "label": "D",
+          "text": "k"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "log [R] = log [R]₀ − kt ÷ 2.303."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for a zero order reaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The rate stays the same"
+        },
+        {
+          "label": "B",
+          "text": "The reaction can finish completely"
+        },
+        {
+          "label": "C",
+          "text": "k has the units s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "The rate doubles if [R] doubles"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The rate does not depend on the concentration, so it stays the same until the reactant is gone."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for a first order reaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The same amount reacts every minute"
+        },
+        {
+          "label": "B",
+          "text": "The rate falls as time passes"
+        },
+        {
+          "label": "C",
+          "text": "log [R] against time is a straight line"
+        },
+        {
+          "label": "D",
+          "text": "k changes with concentration"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The same share reacts every minute, so the amount gets smaller."
+    },
+    {
+      "type": "true_false",
+      "question": "Ammonia breaking up on hot platinum at high pressure is a zero order reaction.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The surface is full, so more gas cannot make it faster."
+    },
+    {
+      "type": "true_false",
+      "question": "In a first order reaction, [R] against time is a straight line.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is a curve. The log of [R] gives the straight line."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In log form, k = (______ ÷ t) × log ([R]₀ ÷ [R]) for a first order reaction.",
+      "correct_answer": [
+        "2.303"
+      ],
+      "marks": 1,
+      "explanation": "ln x = 2.303 × log x."
+    },
+    {
+      "type": "short_answer",
+      "question": "A first order reaction has k = 0.693 per hour. What percentage is left after 1 hour? (number)",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "0.693 × 1 = ln 2, so half is left."
+    }
+  ]
+}

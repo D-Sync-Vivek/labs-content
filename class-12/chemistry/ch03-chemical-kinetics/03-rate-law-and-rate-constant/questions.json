@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The powers in a rate law are found from",
+      "options": [
+        {
+          "label": "A",
+          "text": "the balanced equation"
+        },
+        {
+          "label": "B",
+          "text": "the colour of the reactants"
+        },
+        {
+          "label": "C",
+          "text": "experiments"
+        },
+        {
+          "label": "D",
+          "text": "the amount of product"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The equation alone cannot tell you the powers."
+    },
+    {
+      "type": "single_choice",
+      "question": "For rate = k[NO]²[O₂], doubling only NO makes the rate",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 times"
+        },
+        {
+          "label": "B",
+          "text": "4 times"
+        },
+        {
+          "label": "C",
+          "text": "8 times"
+        },
+        {
+          "label": "D",
+          "text": "the same"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "2² = 4."
+    },
+    {
+      "type": "single_choice",
+      "question": "The units of k for a first order reaction are",
+      "options": [
+        {
+          "label": "A",
+          "text": "mol L⁻¹ s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "L mol⁻¹ s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "mol L⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "s⁻¹"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "mol L⁻¹ s⁻¹ divided by mol L⁻¹ leaves s⁻¹."
+    },
+    {
+      "type": "single_choice",
+      "question": "A reaction has rate = k[A][B]². Its overall order is",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Add the powers: 1 + 2 = 3."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which can change the rate constant k of a reaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adding more reactant"
+        },
+        {
+          "label": "B",
+          "text": "Raising the temperature"
+        },
+        {
+          "label": "C",
+          "text": "Adding a catalyst"
+        },
+        {
+          "label": "D",
+          "text": "Using a bigger flask"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "k does not depend on how much reactant you use."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Doubling the concentration of A does not change the rate. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The power of A is 0"
+        },
+        {
+          "label": "B",
+          "text": "The power of A is 1"
+        },
+        {
+          "label": "C",
+          "text": "A must be a catalyst"
+        },
+        {
+          "label": "D",
+          "text": "The rate does not depend on [A]"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Anything to the power 0 is 1, so [A] drops out of the rate law."
+    },
+    {
+      "type": "true_false",
+      "question": "The powers in a rate law always match the numbers in the balanced equation.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They match only sometimes, so they must be measured."
+    },
+    {
+      "type": "true_false",
+      "question": "For a zero order reaction, k has the same units as the rate.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "rate = k, because [R]⁰ is 1."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The rate becomes nine times when the concentration of A is made three times. The power of A is ______.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "3² = 9."
+    },
+    {
+      "type": "short_answer",
+      "question": "A first order reaction has rate 0.02 mol L⁻¹ s⁻¹ when [R] is 0.5 mol/L. What is k in s⁻¹? (number only)",
+      "correct_answer": [
+        "0.04"
+      ],
+      "marks": 1,
+      "explanation": "k = 0.02 ÷ 0.5 = 0.04 s⁻¹."
+    }
+  ]
+}
