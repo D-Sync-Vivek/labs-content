@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Transfer of pollen to a flower on a different plant is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "xenogamy"
+        },
+        {
+          "label": "B",
+          "text": "geitonogamy"
+        },
+        {
+          "label": "C",
+          "text": "apomixis"
+        },
+        {
+          "label": "D",
+          "text": "autogamy"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It is the only type that brings genetically different pollen."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which feature suits a wind-pollinated flower?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bright petals"
+        },
+        {
+          "label": "B",
+          "text": "Strong scent"
+        },
+        {
+          "label": "C",
+          "text": "Plenty of nectar"
+        },
+        {
+          "label": "D",
+          "text": "Feathery stigma"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It catches pollen from the air."
+    },
+    {
+      "type": "single_choice",
+      "question": "Vallisneria is pollinated by",
+      "options": [
+        {
+          "label": "A",
+          "text": "bats"
+        },
+        {
+          "label": "B",
+          "text": "birds"
+        },
+        {
+          "label": "C",
+          "text": "wind"
+        },
+        {
+          "label": "D",
+          "text": "water"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It is a freshwater plant with floating male flowers."
+    },
+    {
+      "type": "single_choice",
+      "question": "A pollen tube grows down through the",
+      "options": [
+        {
+          "label": "A",
+          "text": "style"
+        },
+        {
+          "label": "B",
+          "text": "sepal"
+        },
+        {
+          "label": "C",
+          "text": "filament"
+        },
+        {
+          "label": "D",
+          "text": "petal"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It travels from the stigma to the ovary."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are outbreeding devices?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Separate male and female plants"
+        },
+        {
+          "label": "B",
+          "text": "Flowers that never open"
+        },
+        {
+          "label": "C",
+          "text": "Pollen and stigma maturing at different times"
+        },
+        {
+          "label": "D",
+          "text": "Self-incompatibility"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Closed flowers are always self-pollinated."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which features attract insects?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bright petals"
+        },
+        {
+          "label": "B",
+          "text": "Dry, dusty, light pollen"
+        },
+        {
+          "label": "C",
+          "text": "Nectar"
+        },
+        {
+          "label": "D",
+          "text": "Scent"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Light dry pollen is typical of wind pollination."
+    },
+    {
+      "type": "true_false",
+      "question": "A stigma accepts pollen from every species.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The pistil recognises and rejects the wrong pollen."
+    },
+    {
+      "type": "true_false",
+      "question": "Geitonogamy is genetically similar to self-pollination.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The pollen comes from the same plant."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Transfer of pollen from anther to stigma is called ______.",
+      "correct_answer": [
+        "pollination"
+      ],
+      "marks": 1,
+      "explanation": "It comes before fertilisation."
+    },
+    {
+      "type": "short_answer",
+      "question": "Name the agent that pollinates maize. (one word)",
+      "correct_answer": [
+        "wind"
+      ],
+      "marks": 1,
+      "explanation": "Maize has light pollen and long silky stigmas."
+    }
+  ]
+}

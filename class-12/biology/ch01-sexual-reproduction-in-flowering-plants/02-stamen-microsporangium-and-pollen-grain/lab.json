@@ -1,0 +1,11 @@
+{
+  "slug":"02-stamen-microsporangium-and-pollen-grain-c12",
+  "title":"Stamen, microsporangium and pollen grain",
+  "description":"Examine anther structure, pollen-sac wall layers, and pollen grain anatomy in 3D.",
+  "subject":"Biology",
+  "class":12,
+  "curriculum":{"book":"Biology","chapterNo":1,"chapter":"Sexual Reproduction in Flowering Plants","topicNo":2,"topic":"Stamen, microsporangium and pollen grain"},
+  "simulation":{"folder":"simulation","entry":"index.html","framework":"lab3d"},
+  "badge":{"name":"Anther and Pollen","description":"Identifies anther lobes, microsporangia and pollen wall layers.","viewerFolder":"badge","entry":"index.html"},
+  "activities":["Inspect the stamen","Section a microsporangium","Examine a pollen grain"]
+}

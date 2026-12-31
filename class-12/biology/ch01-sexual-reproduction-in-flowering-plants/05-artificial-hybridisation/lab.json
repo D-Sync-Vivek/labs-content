@@ -1,0 +1,30 @@
+{
+  "slug": "05-artificial-hybridisation-c12",
+  "title": "Artificial hybridisation",
+  "description": "Explore emasculation, bagging and controlled pollination in flowering plants.",
+  "subject": "Biology",
+  "class": 12,
+  "curriculum": {
+    "book": "Biology",
+    "chapterNo": 1,
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "topicNo": 5,
+    "topic": "Artificial hybridisation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Artificial Hybridisation",
+    "description": "Recognizes controlled pollination and flower bagging.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Emasculation",
+    "Bagging",
+    "Controlled pollination"
+  ]
+}

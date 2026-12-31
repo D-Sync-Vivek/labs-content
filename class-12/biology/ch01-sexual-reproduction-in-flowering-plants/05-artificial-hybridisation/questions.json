@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is removed during emasculation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Stigma"
+        },
+        {
+          "label": "B",
+          "text": "Ovules"
+        },
+        {
+          "label": "C",
+          "text": "Anthers"
+        },
+        {
+          "label": "D",
+          "text": "Petals only"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "This stops the flower from pollinating itself."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is an emasculated flower bagged?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To keep it warm"
+        },
+        {
+          "label": "B",
+          "text": "To make it bigger"
+        },
+        {
+          "label": "C",
+          "text": "To keep out unwanted pollen"
+        },
+        {
+          "label": "D",
+          "text": "To collect nectar"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Only the chosen pollen should reach the stigma."
+    },
+    {
+      "type": "single_choice",
+      "question": "When should emasculation be done?",
+      "options": [
+        {
+          "label": "A",
+          "text": "When the petals fall"
+        },
+        {
+          "label": "B",
+          "text": "After the fruit forms"
+        },
+        {
+          "label": "C",
+          "text": "Before the anthers burst"
+        },
+        {
+          "label": "D",
+          "text": "After fertilisation"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Once anthers burst, self-pollination may already have happened."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which bags are commonly used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Butter paper"
+        },
+        {
+          "label": "B",
+          "text": "Thick black plastic"
+        },
+        {
+          "label": "C",
+          "text": "Metal foil"
+        },
+        {
+          "label": "D",
+          "text": "Glass jars"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Paper keeps out pollen but still lets the flower breathe."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Emasculation is NOT needed when the female parent has",
+      "options": [
+        {
+          "label": "A",
+          "text": "bisexual flowers"
+        },
+        {
+          "label": "B",
+          "text": "no anthers in its flowers"
+        },
+        {
+          "label": "C",
+          "text": "pistillate flowers"
+        },
+        {
+          "label": "D",
+          "text": "anthers ready to burst"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "There are no anthers to remove from a female flower."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which happen after the chosen pollen is dusted on the stigma?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The flower is bagged again"
+        },
+        {
+          "label": "B",
+          "text": "The fruit is allowed to develop"
+        },
+        {
+          "label": "C",
+          "text": "The ovary is removed"
+        },
+        {
+          "label": "D",
+          "text": "The anthers are put back"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Re-bagging keeps other pollen out."
+    },
+    {
+      "type": "true_false",
+      "question": "The stigma should be dusted with any pollen that is available.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only pollen from the chosen male parent is used."
+    },
+    {
+      "type": "true_false",
+      "question": "The aim of artificial hybridisation is to combine useful features of two plants.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "For example, high yield with disease resistance."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Covering a flower to stop unwanted pollination is called ______.",
+      "correct_answer": [
+        "bagging"
+      ],
+      "marks": 1,
+      "explanation": "It is the second step."
+    },
+    {
+      "type": "short_answer",
+      "question": "Removing anthers from a flower bud is called what? (one word)",
+      "correct_answer": [
+        "emasculation"
+      ],
+      "marks": 1,
+      "explanation": "It is done before the anthers release pollen."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which whorl makes pollen grains?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Androecium"
+        },
+        {
+          "label": "B",
+          "text": "Gynoecium"
+        },
+        {
+          "label": "C",
+          "text": "Calyx"
+        },
+        {
+          "label": "D",
+          "text": "Corolla"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The androecium is made of stamens, the male parts."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the main job of the calyx?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Making pollen"
+        },
+        {
+          "label": "B",
+          "text": "Holding ovules"
+        },
+        {
+          "label": "C",
+          "text": "Protecting the bud"
+        },
+        {
+          "label": "D",
+          "text": "Making nectar"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Sepals cover and protect the young flower."
+    },
+    {
+      "type": "single_choice",
+      "question": "A flower with only stamens is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "bisexual"
+        },
+        {
+          "label": "B",
+          "text": "sterile"
+        },
+        {
+          "label": "C",
+          "text": "pistillate"
+        },
+        {
+          "label": "D",
+          "text": "staminate"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It is a male flower."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which plant is dioecious?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hibiscus"
+        },
+        {
+          "label": "B",
+          "text": "Maize"
+        },
+        {
+          "label": "C",
+          "text": "Papaya"
+        },
+        {
+          "label": "D",
+          "text": "Coconut"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Male and female flowers grow on separate papaya plants."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which whorls take a direct part in reproduction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Calyx"
+        },
+        {
+          "label": "B",
+          "text": "Gynoecium"
+        },
+        {
+          "label": "C",
+          "text": "Corolla"
+        },
+        {
+          "label": "D",
+          "text": "Androecium"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They hold the male and female parts."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for a bisexual flower?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has stamens"
+        },
+        {
+          "label": "B",
+          "text": "It cannot make seeds"
+        },
+        {
+          "label": "C",
+          "text": "It grows only on dioecious plants"
+        },
+        {
+          "label": "D",
+          "text": "It has a pistil"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both male and female parts are in the same flower."
+    },
+    {
+      "type": "true_false",
+      "question": "A sunflower head is made of many small flowers.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is an inflorescence of many tiny florets."
+    },
+    {
+      "type": "true_false",
+      "question": "Petals together form the calyx.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Petals form the corolla. Sepals form the calyx."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The female whorl of a flower is called the ______.",
+      "correct_answer": [
+        "gynoecium"
+      ],
+      "marks": 1,
+      "explanation": "It is made of one or more pistils."
+    },
+    {
+      "type": "short_answer",
+      "question": "What are flowering plants called? (one word, plural)",
+      "correct_answer": [
+        "angiosperms"
+      ],
+      "marks": 1,
+      "explanation": "Their seeds are enclosed in fruits."
+    }
+  ]
+}

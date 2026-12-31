@@ -1,0 +1,30 @@
+{
+  "slug": "03-pistil-ovule-and-embryo-sac-c12",
+  "title": "Pistil, ovule and embryo sac",
+  "description": "Explore pistil anatomy, an anatropous ovule and the mature embryo sac.",
+  "subject": "Biology",
+  "class": 12,
+  "curriculum": {
+    "book": "Biology",
+    "chapterNo": 1,
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "topicNo": 3,
+    "topic": "Pistil, ovule and embryo sac"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Pistil and Ovule",
+    "description": "Identifies the parts of the pistil, ovule and embryo sac.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Inspect the pistil",
+    "Section an ovule",
+    "Examine the embryo sac"
+  ]
+}

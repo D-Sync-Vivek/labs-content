@@ -1,0 +1,44 @@
+.lab .visual {
+  background: radial-gradient(ellipse at 50% 32%, #718a72, #425b4b 64%, #283e35);
+}
+.hero { background: linear-gradient(120deg,#183c32,#355f49); border-bottom-color:#d9ba77; }
+.hero .eyebrow { color:#f3d8a2; }
+.tabs [aria-selected="true"] { background:#214f40; }
+.lbls line { stroke: #d0e4f0; }
+.lbls line[stroke="#dc143c"] { stroke: #ff9da9; }
+.hero > p:not(.eyebrow) {
+  max-width: 850px;
+  margin: 0;
+  color: #dce7f4;
+}
+.hero .sound-button {
+  margin-top: 12px;
+  min-height: 38px;
+  background: #ffffff16;
+  border-color: #a0bdd2;
+  color: #eef8ff;
+}
+.hero .sound-button:hover { background: #ffffff29; }
+@media (min-width: 1050px) {
+  .hero { position: relative; padding-right: 155px; }
+  .hero .sound-button { position: absolute; top: 8px; right: 32px; }
+}
+
+/* full screen: the picture fills the page and the controls float over it, in a panel that can be hidden */
+.float{position:absolute;z-index:6;left:0;right:0;bottom:8px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 10px;pointer-events:none}.float>*{pointer-events:auto}.fdock[hidden],.fdock:empty{display:none}
+.fnav{display:flex;justify-content:center;gap:8px;max-width:100%}.fnav .btn{min-height:44px;box-shadow:0 4px 14px #0005}.fnav .btn:disabled{opacity:.6}.fnav .exp,.fnav .exp:hover{background:var(--navy);border-color:#ffffff70;color:#fff}
+.fdock{width:100%;max-width:1100px;max-height:50vh;overflow:auto;padding:10px 13px;border:1px solid var(--line);border-radius:13px;background:#fffffff5;box-shadow:0 6px 24px #0005}
+.full{overflow:hidden}.full .hero,.full .tabs,.full .credit,.full .panel{display:none}.full .lab:not([hidden]){display:block;position:fixed;inset:0;z-index:50}.full .lab>.visual{position:relative;top:0;height:100%;max-height:none;border:0;border-radius:0}
+.full .viewbar{right:calc(var(--side,0px) + 10px)}.full .viewbar [data-a=full]{margin-left:auto}.full .stagepill{right:calc(var(--side,0px) + 10px)}
+.fdock .transport{position:static;padding:0;border:0;border-radius:0;background:none}.fdock .card{padding:0;border:0;box-shadow:none;background:none;margin-top:8px}.fdock .card h2,.fdock .objective{display:none}
+.fdock .card>p{margin:0!important;font-size:13px}.fdock .selrow{margin-top:5px}.fdock .c-ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:6px 20px}.fdock .control,.fdock .switch{margin:0}.fdock input[type=range]{height:28px}
+/* phones: smaller buttons that still take a finger (the invisible ::before keeps the touch area 44 px high) */
+@media(max-width:640px),(max-height:520px){
+  .visual .btn{position:relative;min-height:36px}.visual .btn::before{content:"";position:absolute;inset:-4px 0}.visual .viewbar .seg .btn{min-height:36px}
+  .fnav{gap:6px}.fnav .btn{min-height:38px;padding:4px 10px;font-size:12.5px}.fnav span{display:none}.fdock{padding:8px 10px}.fdock .btn{font-size:12.5px;padding:4px 8px}.fdock .prog{display:none}.fdock .transport .btn{flex:1 1 auto}
+  .fdock .c-ctl{gap:4px 14px}.fdock .control:has(input){display:grid;grid-template-columns:40% minmax(0,1fr);align-items:center;gap:8px}.fdock .control-head{font-size:12.5px;line-height:1.25;gap:1px 5px;flex-wrap:wrap}.fdock .switch{font-size:12.5px}
+  .full .viewbar{gap:5px}.full .viewbar .btn{padding:4px 8px;font-size:12px}
+}
+@media(max-width:640px){.hero{position:relative;padding:11px 14px}.hero .eyebrow,.hero h1{padding-right:96px}.hero .eyebrow{font-size:.64rem;letter-spacing:.04em}.hero h1{font-size:1.15rem;margin:3px 0}.hero>p:not(.eyebrow){font-size:.8rem;line-height:1.35}.hero .sound-button{position:absolute;top:11px;right:12px;margin:0;font-size:12.5px;padding:4px 10px}.tabs{padding:8px 12px;gap:6px}.tabs button{min-height:42px;padding:6px 12px;font-size:13px}main{padding:10px}}
+/* phone held sideways: the panel stands beside the picture */
+@media(max-height:520px) and (min-width:641px){.split .float{left:auto;right:6px;top:8px;bottom:6px;width:46%;padding:0}.split .fdock{max-height:none;flex:0 1 auto}.split .fdock .c-ctl{grid-template-columns:1fr}}

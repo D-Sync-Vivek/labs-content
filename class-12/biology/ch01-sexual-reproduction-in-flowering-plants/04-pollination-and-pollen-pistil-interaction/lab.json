@@ -1,0 +1,30 @@
+{
+  "slug": "04-pollination-and-pollen-pistil-interaction-c12",
+  "title": "Pollination and pollen–pistil interaction",
+  "description": "Explore pollen transfer, pollinating agents and pollen tube growth.",
+  "subject": "Biology",
+  "class": 12,
+  "curriculum": {
+    "book": "Biology",
+    "chapterNo": 1,
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "topicNo": 4,
+    "topic": "Pollination and pollen–pistil interaction"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Pollination",
+    "description": "Recognizes pollen transfer and pollen tube growth.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare pollination types",
+    "Explore pollinating agents",
+    "Observe pollen–pistil interaction"
+  ]
+}

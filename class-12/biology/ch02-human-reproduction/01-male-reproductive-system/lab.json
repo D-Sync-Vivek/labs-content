@@ -1,0 +1,29 @@
+{
+  "slug": "01-male-reproductive-system-c12",
+  "title": "Male reproductive system",
+  "description": "Explore the organs and sperm pathway in a labelled 3D teaching model.",
+  "subject": "Biology",
+  "class": 12,
+  "curriculum": {
+    "book": "Biology",
+    "chapterNo": 2,
+    "chapter": "Human Reproduction",
+    "topicNo": 1,
+    "topic": "Male reproductive system"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Male reproductive system",
+    "description": "Explore the organs and sperm pathway in a labelled 3D teaching model.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Anatomy",
+    "Sperm pathway"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "07-post-fertilisation-events-c12",
+  "title": "Post-fertilisation events",
+  "description": "Explore development of the endosperm, embryo, seed and fruit.",
+  "subject": "Biology",
+  "class": 12,
+  "curriculum": {
+    "book": "Biology",
+    "chapterNo": 1,
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "topicNo": 7,
+    "topic": "Post-fertilisation events"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Seed and Fruit",
+    "description": "Recognises the major developmental changes after fertilisation.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Endosperm development",
+    "Embryo development",
+    "Seed and fruit development"
+  ]
+}

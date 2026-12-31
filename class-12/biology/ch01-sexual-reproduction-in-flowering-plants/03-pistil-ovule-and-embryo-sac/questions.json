@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A mature, typical embryo sac has",
+      "options": [
+        {
+          "label": "A",
+          "text": "8 cells and 7 nuclei"
+        },
+        {
+          "label": "B",
+          "text": "7 cells and 7 nuclei"
+        },
+        {
+          "label": "C",
+          "text": "7 cells and 8 nuclei"
+        },
+        {
+          "label": "D",
+          "text": "8 cells and 8 nuclei"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The central cell has two nuclei."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which part of the pistil receives pollen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Style"
+        },
+        {
+          "label": "B",
+          "text": "Ovary"
+        },
+        {
+          "label": "C",
+          "text": "Stigma"
+        },
+        {
+          "label": "D",
+          "text": "Ovule"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is the landing pad for pollen."
+    },
+    {
+      "type": "single_choice",
+      "question": "The small opening of an ovule is the",
+      "options": [
+        {
+          "label": "A",
+          "text": "nucellus"
+        },
+        {
+          "label": "B",
+          "text": "micropyle"
+        },
+        {
+          "label": "C",
+          "text": "funicle"
+        },
+        {
+          "label": "D",
+          "text": "chalaza"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The pollen tube usually enters through it."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many of the four megaspores usually survive?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "One is functional and the other three break down."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which make up the egg apparatus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two synergids"
+        },
+        {
+          "label": "B",
+          "text": "Polar nuclei"
+        },
+        {
+          "label": "C",
+          "text": "Antipodal cells"
+        },
+        {
+          "label": "D",
+          "text": "Egg cell"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They sit together at the micropylar end."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are parts of an ovule?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anther"
+        },
+        {
+          "label": "B",
+          "text": "Nucellus"
+        },
+        {
+          "label": "C",
+          "text": "Integuments"
+        },
+        {
+          "label": "D",
+          "text": "Funicle"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The anther is part of the stamen."
+    },
+    {
+      "type": "true_false",
+      "question": "The synergids help to guide the pollen tube.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Their filiform apparatus does this job."
+    },
+    {
+      "type": "true_false",
+      "question": "The antipodal cells lie at the micropylar end.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They lie at the opposite, chalazal end."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The stalk that joins an ovule to the placenta is the ______.",
+      "correct_answer": [
+        "funicle"
+      ],
+      "marks": 1,
+      "explanation": "It attaches the ovule to the ovary."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many polar nuclei are in the central cell? (number)",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "They later join with one male gamete."
+    }
+  ]
+}
