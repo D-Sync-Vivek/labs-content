@@ -1,0 +1,30 @@
+{
+  "slug": "factors-affecting-evaporation-c6",
+  "title": "Factors affecting evaporation",
+  "description": "Hang a wet shirt in the sun, wind or shade and pull it open before the bell rings. Repair a test on the roof until it is fair. Open windows, move the fan and spread the clothes to dry the washing in damp air.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "A Journey through States of Water",
+    "topicNo": 4,
+    "topic": "Factors affecting evaporation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Drying Detective",
+    "description": "Finds out what makes water dry up fast or slowly.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Hang a wet shirt, pull it open and dry it before the bell rings",
+    "Repair a test with two dishes of water until only one thing is different",
+    "Dry the washing in a room with damp monsoon air",
+    "Solve five problems about evaporation"
+  ]
+}

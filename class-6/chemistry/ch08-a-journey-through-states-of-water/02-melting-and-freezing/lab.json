@@ -1,0 +1,30 @@
+{
+  "slug": "melting-and-freezing-c6",
+  "title": "Melting and freezing",
+  "description": "Put ice cubes into water with your own hand, stir and read the thermometer. Mark the top of the water on a jar, freeze it, weigh it and let it thaw. Make kulfi with ice and salt and find the least salt that is enough.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "A Journey through States of Water",
+    "topicNo": 2,
+    "topic": "Melting and freezing"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Freeze Master",
+    "description": "Knows what happens to ice and water at 0 °C.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Put ice into a glass of water, stir and find the lowest temperature",
+    "Freeze and thaw water in a jar, mark its top and weigh it",
+    "Freeze kulfi with ice and salt",
+    "Solve five problems about melting and freezing"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "At which temperature does ice melt?",
+      "options": [
+        {
+          "label": "A",
+          "text": "37 °C"
+        },
+        {
+          "label": "B",
+          "text": "10 °C"
+        },
+        {
+          "label": "C",
+          "text": "0 °C"
+        },
+        {
+          "label": "D",
+          "text": "100 °C"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Ice melts at 0 °C. Water freezes at the same temperature."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is it called when liquid water becomes ice?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Boiling"
+        },
+        {
+          "label": "B",
+          "text": "Stirring"
+        },
+        {
+          "label": "C",
+          "text": "Melting"
+        },
+        {
+          "label": "D",
+          "text": "Freezing"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Liquid to solid is freezing. Solid to liquid is melting."
+    },
+    {
+      "type": "single_choice",
+      "question": "Stirred ice water is at 0 °C. You add more ice cubes. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It stays at 0 °C for a longer time"
+        },
+        {
+          "label": "B",
+          "text": "It gets much colder than 0 °C"
+        },
+        {
+          "label": "C",
+          "text": "It gets warmer at once"
+        },
+        {
+          "label": "D",
+          "text": "It starts to boil"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "More ice does not make it colder. The ice only lasts longer."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a kulfi seller put salt on the ice?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ice becomes warm"
+        },
+        {
+          "label": "B",
+          "text": "The ice gets much colder than 0 °C"
+        },
+        {
+          "label": "C",
+          "text": "The ice melts more slowly"
+        },
+        {
+          "label": "D",
+          "text": "The kulfi gets a salty taste"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Sweet milk freezes only below 0 °C. Ice alone is not cold enough."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You freeze water in a closed plastic jar. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ice weighs more than the water"
+        },
+        {
+          "label": "B",
+          "text": "The weight stays the same"
+        },
+        {
+          "label": "C",
+          "text": "The ice needs less space than the water"
+        },
+        {
+          "label": "D",
+          "text": "The ice needs more space than the water"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The weight stays the same, but the ice needs about one tenth more space."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are examples of melting?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Snow becomes water in the spring Sun"
+        },
+        {
+          "label": "B",
+          "text": "A puddle becomes ice on a cold night"
+        },
+        {
+          "label": "C",
+          "text": "An ice cube becomes water on a plate"
+        },
+        {
+          "label": "D",
+          "text": "Water becomes ice in the freezer"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "In melting something solid becomes liquid."
+    },
+    {
+      "type": "true_false",
+      "question": "A full glass bottle of water is safe in the freezer.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The ice needs more space. The glass can break."
+    },
+    {
+      "type": "true_false",
+      "question": "Ice in a thick wool blanket melts more slowly than open ice.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Wool holds the warmth of the air back."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Solid ice becomes liquid water. This change is called ______.",
+      "correct_answer": [
+        "melting"
+      ],
+      "marks": 1,
+      "explanation": "Warming melts the ice."
+    },
+    {
+      "type": "short_answer",
+      "question": "250 g of water freezes in a closed jar. How many grams does the ice weigh? Write only the number.",
+      "correct_answer": [
+        "250"
+      ],
+      "marks": 1,
+      "explanation": "The weight does not change: 250 g."
+    }
+  ]
+}

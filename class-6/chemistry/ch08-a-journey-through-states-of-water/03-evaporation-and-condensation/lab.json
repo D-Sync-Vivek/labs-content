@@ -1,0 +1,30 @@
+{
+  "slug": "evaporation-and-condensation-c6",
+  "title": "Evaporation and condensation",
+  "description": "Follow a drying puddle with chalk rings and find the rule. Test three glasses, wipe off the drops and weigh them to find out where they come from. Put cup, cover and stone in the right places and catch clear water from muddy water.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "A Journey through States of Water",
+    "topicNo": 3,
+    "topic": "Evaporation and condensation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Vapour Catcher",
+    "description": "Sees how water goes into the air and brings it back as clear drops.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Draw chalk rings around a drying puddle and find out when it is dry",
+    "Test three glasses and find out where the drops on a cold glass come from",
+    "Build a vapour catcher and get clear water from muddy water",
+    "Solve five problems about evaporation and condensation"
+  ]
+}

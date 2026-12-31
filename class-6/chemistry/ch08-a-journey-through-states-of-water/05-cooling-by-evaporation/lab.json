@@ -1,0 +1,30 @@
+{
+  "slug": "cooling-by-evaporation-c6",
+  "title": "Cooling by evaporation",
+  "description": "Fill three water pots yourself, wait one hot afternoon and measure which one has the coolest water. Turn a fan to a dry and a wet thermometer and guess what they will show. Build a clay pot fridge layer by layer and keep ten tomatoes fresh for five days.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "A Journey through States of Water",
+    "topicNo": 5,
+    "topic": "Cooling by evaporation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Matka Master",
+    "description": "Knows how evaporating water keeps things cool.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill a plain matka, a steel pot and a painted matka and measure the water after five hours on a dry and on a damp day",
+    "Turn a fan to a dry or a wet thermometer and guess what it will show",
+    "Build a fridge from two clay pots, sand and water and keep ten tomatoes fresh for five days",
+    "Solve five problems about cooling by evaporation"
+  ]
+}

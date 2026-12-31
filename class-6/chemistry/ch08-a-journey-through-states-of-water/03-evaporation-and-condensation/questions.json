@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A puddle on a hard stone floor dries. Where does its water go?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Into the Sun"
+        },
+        {
+          "label": "B",
+          "text": "Into the air"
+        },
+        {
+          "label": "C",
+          "text": "It becomes stone"
+        },
+        {
+          "label": "D",
+          "text": "It stops being water"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It becomes water vapour and goes into the air."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where do the drops on the outside of a cold, closed bottle come from?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Through the bottle"
+        },
+        {
+          "label": "B",
+          "text": "From the table"
+        },
+        {
+          "label": "C",
+          "text": "From the cap"
+        },
+        {
+          "label": "D",
+          "text": "From the air"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Vapour in the air touches the cold bottle and becomes liquid."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is it called when water vapour becomes liquid water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Condensation"
+        },
+        {
+          "label": "B",
+          "text": "Evaporation"
+        },
+        {
+          "label": "C",
+          "text": "Melting"
+        },
+        {
+          "label": "D",
+          "text": "Freezing"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Vapour to liquid is condensation. Liquid to vapour is evaporation."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a vapour catcher a small stone lies on the cover. What does it do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It keeps the Sun away"
+        },
+        {
+          "label": "B",
+          "text": "It cleans the mud"
+        },
+        {
+          "label": "C",
+          "text": "It lets the drops run to one place"
+        },
+        {
+          "label": "D",
+          "text": "It makes the water warmer"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The stone pulls the cover down. The drops run to the lowest place and fall into the cup."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which two cases does water evaporate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A wet shirt dries"
+        },
+        {
+          "label": "B",
+          "text": "Dew comes on the grass"
+        },
+        {
+          "label": "C",
+          "text": "A cold mirror gets wet"
+        },
+        {
+          "label": "D",
+          "text": "A puddle gets smaller in the Sun"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Dew and the drops on a mirror are made by condensation."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cold red water stands in a closed glass in warm, damp air. What will you find after 20 minutes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The glass is a little lighter"
+        },
+        {
+          "label": "B",
+          "text": "Red drops on the outside"
+        },
+        {
+          "label": "C",
+          "text": "Clear drops on the outside"
+        },
+        {
+          "label": "D",
+          "text": "The glass is a little heavier"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The drops come from the air. They are clear, and they add weight."
+    },
+    {
+      "type": "true_false",
+      "question": "When a puddle dries, its water is lost for ever.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The water is in the air as vapour. It can become liquid again."
+    },
+    {
+      "type": "true_false",
+      "question": "Water can evaporate at 25 °C.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Water evaporates at every temperature. It does not need to boil."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Liquid water slowly becomes water vapour. This change is called ______.",
+      "correct_answer": [
+        "evaporation"
+      ],
+      "marks": 1,
+      "explanation": "A puddle dries by evaporation."
+    },
+    {
+      "type": "short_answer",
+      "question": "A dry cold glass with a lid weighs 400 g. Later it is wet outside and weighs 402 g. How many grams of water came from the air? Write only the number.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "402 - 400 = 2 g."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which of these keeps its shape in every vessel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air"
+        },
+        {
+          "label": "B",
+          "text": "Oil"
+        },
+        {
+          "label": "C",
+          "text": "A stone"
+        },
+        {
+          "label": "D",
+          "text": "Milk"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A stone is a solid. Solids keep their shape."
+    },
+    {
+      "type": "single_choice",
+      "question": "You pour 200 mL of water from a tall glass into a wide bowl. How much water is in the bowl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nothing at all"
+        },
+        {
+          "label": "B",
+          "text": "Less than 200 mL"
+        },
+        {
+          "label": "C",
+          "text": "More than 200 mL"
+        },
+        {
+          "label": "D",
+          "text": "200 mL"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only the shape is new. A liquid keeps its volume."
+    },
+    {
+      "type": "single_choice",
+      "question": "What can you press into a much smaller space?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air in a closed syringe"
+        },
+        {
+          "label": "B",
+          "text": "A wooden stick"
+        },
+        {
+          "label": "C",
+          "text": "Water in a closed syringe"
+        },
+        {
+          "label": "D",
+          "text": "A stone"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Air is a gas. Gases can be pressed together. Liquids and solids like these cannot."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are liquids?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Honey"
+        },
+        {
+          "label": "B",
+          "text": "Sugar"
+        },
+        {
+          "label": "C",
+          "text": "Mustard oil"
+        },
+        {
+          "label": "D",
+          "text": "Air"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Honey and oil flow and get flat on top. Sugar is made of small solid grains. Air is a gas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It always makes a heap"
+        },
+        {
+          "label": "B",
+          "text": "It fills the whole vessel"
+        },
+        {
+          "label": "C",
+          "text": "It keeps its shape"
+        },
+        {
+          "label": "D",
+          "text": "It can be pressed together"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A gas has no shape and no volume of its own."
+    },
+    {
+      "type": "true_false",
+      "question": "Sand is a liquid because you can pour it.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Every grain of sand keeps its shape. Sand is many small solids."
+    },
+    {
+      "type": "true_false",
+      "question": "A liquid takes the shape of its vessel.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Water in a round bowl is round, in a square box it is square."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The space that a thing takes up is called its ______. Write one word.",
+      "correct_answer": [
+        "volume"
+      ],
+      "marks": 1,
+      "explanation": "We measure the volume of liquids in litres and millilitres."
+    },
+    {
+      "type": "short_answer",
+      "question": "You pour 150 mL of juice into a glass and then into a cup. No drop is lost. How many mL are in the cup? Write only the number.",
+      "correct_answer": [
+        "150"
+      ],
+      "marks": 1,
+      "explanation": "A liquid keeps its volume when you pour it."
+    },
+    {
+      "type": "short_answer",
+      "question": "A closed syringe holds 5 mL of water and 15 mL of air. You push hard, and only the air gets smaller. How many mL of water are in it now? Write only the number.",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "The water keeps its volume. Only the air gives way."
+    }
+  ]
+}

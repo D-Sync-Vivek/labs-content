@@ -1,0 +1,30 @@
+{
+  "slug": "properties-of-solids-liquids-and-gases-c6",
+  "title": "Properties of solids, liquids and gases",
+  "description": "Pour water by hand from vessel to vessel and guess its level, press closed syringes with a solid, a liquid and a gas, and test sand, honey, sponge, balloon and other tricky things before sorting them.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "A Journey through States of Water",
+    "topicNo": 6,
+    "topic": "Properties of solids, liquids and gases"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Shape Shifter",
+    "description": "Tells solids, liquids and gases apart by shape and volume.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pour the same water from vessel to vessel and guess its level with a mark",
+    "Press closed syringes and find out what gives way",
+    "Test tricky things in a box, in a press and under a lens, then sort them",
+    "Solve five problems about solids, liquids and gases"
+  ]
+}
