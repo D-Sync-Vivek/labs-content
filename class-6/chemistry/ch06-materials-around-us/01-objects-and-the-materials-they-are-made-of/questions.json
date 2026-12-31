@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which of these is a material?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chair"
+        },
+        {
+          "label": "B",
+          "text": "Window"
+        },
+        {
+          "label": "C",
+          "text": "Bottle"
+        },
+        {
+          "label": "D",
+          "text": "Glass"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Bottles, windows and chairs are objects. Glass is what some objects are made of."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the grey core of a pencil made of?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rubber"
+        },
+        {
+          "label": "B",
+          "text": "Graphite"
+        },
+        {
+          "label": "C",
+          "text": "Cloth"
+        },
+        {
+          "label": "D",
+          "text": "Wood"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The core that writes is graphite. The body around it is wood."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which object is usually made of only one material?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A pressure cooker"
+        },
+        {
+          "label": "B",
+          "text": "A clay diya"
+        },
+        {
+          "label": "C",
+          "text": "A bicycle"
+        },
+        {
+          "label": "D",
+          "text": "An umbrella"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A diya is clay all through. The other objects need several materials."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which objects are usually made of cloth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diya"
+        },
+        {
+          "label": "B",
+          "text": "Key"
+        },
+        {
+          "label": "C",
+          "text": "Sari"
+        },
+        {
+          "label": "D",
+          "text": "Towel"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A key is made of metal and a diya is made of clay."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Every object has only one material"
+        },
+        {
+          "label": "B",
+          "text": "One material can make many objects"
+        },
+        {
+          "label": "C",
+          "text": "A cup can only be made of steel"
+        },
+        {
+          "label": "D",
+          "text": "One object can have many materials"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A bicycle has metal, rubber and plastic. Metal is used for keys, spoons and pots."
+    },
+    {
+      "type": "true_false",
+      "question": "When a potter shapes soft clay into a cup, the material is still clay.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Only the shape has changed."
+    },
+    {
+      "type": "true_false",
+      "question": "A large object always has more materials than a small object.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A small pencil with a soft end can have 4 materials. A big clay pot has only 1."
+    },
+    {
+      "type": "fill_blank",
+      "question": "What an object is made of is called its ______.",
+      "correct_answer": [
+        "material"
+      ],
+      "marks": 1,
+      "explanation": "For example, wood is the material of a cricket bat."
+    },
+    {
+      "type": "short_answer",
+      "question": "A hammer has a wooden handle and a metal head. How many materials does it have?",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "Wood and metal: 2 materials."
+    },
+    {
+      "type": "short_answer",
+      "question": "One cup needs 150 g of clay. How many grams of clay do 2 cups need?",
+      "correct_answer": [
+        "300"
+      ],
+      "marks": 1,
+      "explanation": "150 + 150 = 300 g."
+    }
+  ]
+}

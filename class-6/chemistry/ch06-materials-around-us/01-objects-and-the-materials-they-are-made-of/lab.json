@@ -1,0 +1,30 @@
+{
+  "slug": "objects-and-the-materials-they-are-made-of-c6",
+  "title": "Objects and the materials they are made of",
+  "description": "Take a pressure cooker, a bicycle and a pencil apart and sort the parts by material, make many objects from 1 kg of clay, and weigh the same cup made of four materials.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Materials Around Us",
+    "topicNo": 1,
+    "topic": "Objects and the materials they are made of"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Material Spotter",
+    "description": "Sees at once what the things around us are made of.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Take three objects apart and name the material of each part",
+    "Shape one lump of clay into many different objects",
+    "Compare the weight of the same cup made of four materials",
+    "Solve five problems about objects and materials"
+  ]
+}

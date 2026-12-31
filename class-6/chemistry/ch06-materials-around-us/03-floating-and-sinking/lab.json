@@ -1,0 +1,30 @@
+{
+  "slug": "floating-and-sinking-c6",
+  "title": "Floating and sinking",
+  "description": "Drop a log, a coin, an apple and more into a tank and compare them with water of the same size, shape a lump of clay into a boat and load it with marbles, and add salt to water until an egg comes up.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Materials Around Us",
+    "topicNo": 3,
+    "topic": "Floating and sinking"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Boat Builder",
+    "description": "Knows why a log floats, a coin sinks and clay can do both.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Drop six things into water and compare them with water of the same size",
+    "Shape clay into a boat and load it with marbles",
+    "Add salt until an egg floats and see how much of an ice block is under water",
+    "Solve five problems about floating and sinking"
+  ]
+}

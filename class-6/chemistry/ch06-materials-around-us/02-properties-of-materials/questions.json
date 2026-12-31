@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "You see only a blur through butter paper. What is butter paper?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Soluble"
+        },
+        {
+          "label": "B",
+          "text": "Transparent"
+        },
+        {
+          "label": "C",
+          "text": "Opaque"
+        },
+        {
+          "label": "D",
+          "text": "Translucent"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Some light comes through, but the picture is not clear."
+    },
+    {
+      "type": "single_choice",
+      "question": "An old copper pot is dull. After rubbing it shines. What do we call this shine?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hardness"
+        },
+        {
+          "label": "B",
+          "text": "Blur"
+        },
+        {
+          "label": "C",
+          "text": "Shadow"
+        },
+        {
+          "label": "D",
+          "text": "Lustre"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Lustre is the shine of a clean surface, for example of a metal."
+    },
+    {
+      "type": "single_choice",
+      "question": "Iron scratches copper. What does this tell you?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper is harder than iron"
+        },
+        {
+          "label": "B",
+          "text": "Iron is harder than copper"
+        },
+        {
+          "label": "C",
+          "text": "Copper is soluble"
+        },
+        {
+          "label": "D",
+          "text": "Both are equally hard"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The harder material scratches the softer one."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things dissolve in water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sand"
+        },
+        {
+          "label": "B",
+          "text": "Chalk powder"
+        },
+        {
+          "label": "C",
+          "text": "Salt"
+        },
+        {
+          "label": "D",
+          "text": "Sugar"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Sand and chalk powder sink to the bottom after some time."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which materials are opaque?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clear glass"
+        },
+        {
+          "label": "B",
+          "text": "Wood"
+        },
+        {
+          "label": "C",
+          "text": "Clean water"
+        },
+        {
+          "label": "D",
+          "text": "Iron"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "You cannot see anything through wood or iron."
+    },
+    {
+      "type": "true_false",
+      "question": "An opaque thing makes a dark shadow.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "No light goes through it, so the place behind it stays dark."
+    },
+    {
+      "type": "true_false",
+      "question": "You can dissolve as much salt as you like in one glass of water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "There is a limit. Then the salt stays at the bottom."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A material that you can see through clearly is called ______.",
+      "correct_answer": [
+        "transparent"
+      ],
+      "marks": 1,
+      "explanation": "Glass, clean water and air are examples."
+    },
+    {
+      "type": "short_answer",
+      "question": "100 mL of water dissolves 7 spoons of salt. How many spoons can 300 mL dissolve?",
+      "correct_answer": [
+        "21"
+      ],
+      "marks": 1,
+      "explanation": "Three times the water takes three times the salt: 7 + 7 + 7 = 21."
+    },
+    {
+      "type": "short_answer",
+      "question": "Copper scratches wax. Stone scratches copper. Which of the three is the hardest? (one word)",
+      "correct_answer": [
+        "stone"
+      ],
+      "marks": 1,
+      "explanation": "Stone is harder than copper, and copper is harder than wax."
+    }
+  ]
+}
