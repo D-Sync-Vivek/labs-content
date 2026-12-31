@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "One hand was in warm water, the other in cold water. Both go into the same tap water. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both hands feel warm"
+        },
+        {
+          "label": "B",
+          "text": "Both hands feel cold"
+        },
+        {
+          "label": "C",
+          "text": "The tap water gets two temperatures"
+        },
+        {
+          "label": "D",
+          "text": "The hands feel different things"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Each hand compares the water with its own skin."
+    },
+    {
+      "type": "single_choice",
+      "question": "Your hand was in cold water for a minute. How does tap water of 25 °C feel to it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Very cold"
+        },
+        {
+          "label": "B",
+          "text": "Warm"
+        },
+        {
+          "label": "C",
+          "text": "Like ice"
+        },
+        {
+          "label": "D",
+          "text": "Colder than before"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The tap water is warmer than the cold skin, so it feels warm."
+    },
+    {
+      "type": "single_choice",
+      "question": "A steel spoon and a wooden spoon lay in the same room all night. The room has 24 °C. What does a thermometer strip show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "24 °C on both"
+        },
+        {
+          "label": "B",
+          "text": "24 °C on wood, 10 °C on steel"
+        },
+        {
+          "label": "C",
+          "text": "0 °C on both"
+        },
+        {
+          "label": "D",
+          "text": "24 °C on steel, 10 °C on wood"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Things that lie in one room for a long time get as warm as the room."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a steel spoon feel colder than a wooden spoon in the same room?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is shiny"
+        },
+        {
+          "label": "B",
+          "text": "It is heavier"
+        },
+        {
+          "label": "C",
+          "text": "It takes warmth from the finger faster"
+        },
+        {
+          "label": "D",
+          "text": "It is always colder than the room"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The skin cools quickly on steel and says “cold”."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things feel cold because they take warmth from the finger fast?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A stone tile"
+        },
+        {
+          "label": "B",
+          "text": "A wool cap"
+        },
+        {
+          "label": "C",
+          "text": "A wooden stick"
+        },
+        {
+          "label": "D",
+          "text": "A steel plate"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Steel and stone take warmth fast. Wool and wood take it slowly."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a thermometer in a cup of water, when you wait until it stands still?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It shows a different number to each person"
+        },
+        {
+          "label": "B",
+          "text": "It shows a number"
+        },
+        {
+          "label": "C",
+          "text": "It gets used to cold water like the skin"
+        },
+        {
+          "label": "D",
+          "text": "It does not remember the cup before"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "That is why we can trust it more than a hand."
+    },
+    {
+      "type": "true_false",
+      "question": "One cup of water can feel cold at first and warm later, even if the water stays the same.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It depends on what the finger touched before."
+    },
+    {
+      "type": "true_false",
+      "question": "With your finger you can tell exactly how many °C a cup of water has.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A finger only compares. A thermometer shows the number."
+    },
+    {
+      "type": "fill_blank",
+      "question": "To know exactly how hot or cold something is, we use a ______.",
+      "correct_answer": [
+        "thermometer"
+      ],
+      "marks": 1,
+      "explanation": "It shows the temperature as a number."
+    },
+    {
+      "type": "short_answer",
+      "question": "A thermometer shows 34 °C in cup A and 27 °C in cup B. How many degrees colder is cup B? Write only the number.",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "34 − 27 = 7."
+    }
+  ]
+}

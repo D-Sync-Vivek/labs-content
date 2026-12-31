@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Where is the heat sensor of a digital thermometer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the display"
+        },
+        {
+          "label": "B",
+          "text": "In the button"
+        },
+        {
+          "label": "C",
+          "text": "In the metal tip"
+        },
+        {
+          "label": "D",
+          "text": "In the battery"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "So the tip must touch the skin."
+    },
+    {
+      "type": "single_choice",
+      "question": "You take the thermometer out of the armpit before the beep. What is wrong with the number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is the temperature of the room"
+        },
+        {
+          "label": "B",
+          "text": "It is too low"
+        },
+        {
+          "label": "C",
+          "text": "It has no unit"
+        },
+        {
+          "label": "D",
+          "text": "It is too high"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The tip was not yet as warm as the body."
+    },
+    {
+      "type": "single_choice",
+      "question": "The display shows Hi. What does it mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "You are healthy"
+        },
+        {
+          "label": "B",
+          "text": "The battery is empty"
+        },
+        {
+          "label": "C",
+          "text": "Colder than it can show"
+        },
+        {
+          "label": "D",
+          "text": "Hotter than it can show"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Hi is short for high: more than about 42 °C."
+    },
+    {
+      "type": "single_choice",
+      "question": "How far from the forehead do you hold an infrared thermometer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 to 5 cm"
+        },
+        {
+          "label": "B",
+          "text": "3 to 5 m"
+        },
+        {
+          "label": "C",
+          "text": "30 to 50 cm"
+        },
+        {
+          "label": "D",
+          "text": "0 cm, it must touch"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Close enough to see only the forehead, but without touching."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do you do with a digital thermometer when somebody else has used it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wash the tip"
+        },
+        {
+          "label": "B",
+          "text": "Keep the display dry"
+        },
+        {
+          "label": "C",
+          "text": "Put it into boiling water"
+        },
+        {
+          "label": "D",
+          "text": "Take out the heat sensor"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Clean the tip with soap and cool water. Water can spoil the display."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can make the number of an infrared thermometer wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A blue shirt"
+        },
+        {
+          "label": "B",
+          "text": "Skin that is hot from the sun"
+        },
+        {
+          "label": "C",
+          "text": "A cap over the forehead"
+        },
+        {
+          "label": "D",
+          "text": "A long queue"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It measures the thing that it looks at: the cap, or skin heated by the sun."
+    },
+    {
+      "type": "true_false",
+      "question": "A digital thermometer contains no mercury.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It has a heat sensor and a battery, but no liquid."
+    },
+    {
+      "type": "true_false",
+      "question": "A digital thermometer for people is the right one for water that is heated to 80 °C.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It ends at about 42 °C. Take a laboratory thermometer."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Old electric things, such as an empty battery, are called e-______. Write only the missing word.",
+      "correct_answer": [
+        "waste"
+      ],
+      "marks": 1,
+      "explanation": "E-waste means old electric things. Their materials can be used again."
+    },
+    {
+      "type": "short_answer",
+      "question": "One check with an infrared thermometer takes 6 seconds. How many seconds do 20 children take? Write only the number.",
+      "correct_answer": [
+        "120"
+      ],
+      "marks": 1,
+      "explanation": "20 × 6 = 120 seconds, that is 2 minutes."
+    }
+  ]
+}

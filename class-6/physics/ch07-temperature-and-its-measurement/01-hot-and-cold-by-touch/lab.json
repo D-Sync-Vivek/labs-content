@@ -1,0 +1,30 @@
+{
+  "slug": "hot-and-cold-by-touch-c6",
+  "title": "Hot and cold: why touch is unreliable",
+  "description": "Drag two hands into three bowls of water and find out that one water can feel cold and warm. Touch steel, wood, stone and wool and test them with thermometer strips. Sort four cups of water by touch and check the order with thermometers.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Temperature and its Measurement",
+    "topicNo": 1,
+    "topic": "Hot and cold — why touch is unreliable"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Touch Detective",
+    "description": "Knows when a hand cheats and lets the thermometer decide.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Let two hands rest in warm and cold water and compare what they say about one bowl",
+    "Touch things from one room and test them with thermometer strips",
+    "Sort ever new cups of water by touch and check the order",
+    "Solve five missions about touch and temperature"
+  ]
+}

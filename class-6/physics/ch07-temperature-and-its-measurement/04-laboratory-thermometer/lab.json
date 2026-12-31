@@ -1,0 +1,30 @@
+{
+  "slug": "laboratory-thermometer-c6",
+  "title": "Laboratory thermometer",
+  "description": "Drag a laboratory thermometer into a beaker of warm water: not on the bottom, not at the wall, not in the air. Find the right place for the eye. Lift it out and see the liquid fall. Tap to measure cooling water and draw its curve.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Temperature and its Measurement",
+    "topicNo": 4,
+    "topic": "Laboratory thermometer"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Thermometer Pro",
+    "description": "Hangs the bulb in the right place, waits, and reads at eye level.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Hang a thermometer in warm water yourself and find the right place for the bulb",
+    "Bring the eye level with the liquid and compare the reading inside and outside the water",
+    "Measure cooling water again and again and find out where the cooling stops",
+    "Solve five missions about the laboratory thermometer"
+  ]
+}

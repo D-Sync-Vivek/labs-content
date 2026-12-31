@@ -1,0 +1,30 @@
+{
+  "slug": "temperature-and-the-celsius-scale-c6",
+  "title": "Temperature and the Celsius scale",
+  "description": "Set the marks 0 and 100 on a bare thermometer, divide the space between them and measure with your own scale. Find out what one small mark is worth. Put ice, a warm body, a summer day and tea at the right height on a giant thermometer.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Temperature and its Measurement",
+    "topicNo": 2,
+    "topic": "Temperature and the Celsius scale"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Celsius Champ",
+    "description": "Makes, reads and understands the Celsius scale.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Set the marks 0 and 100 yourself, divide the space and test your scale against a bought thermometer",
+    "Find out what one small mark is worth and set or read ever new temperatures",
+    "Drag picture cards to the right height on a giant thermometer",
+    "Solve five missions about temperature"
+  ]
+}

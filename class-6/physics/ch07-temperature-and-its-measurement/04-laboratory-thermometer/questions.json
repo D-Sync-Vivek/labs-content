@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the range of a usual laboratory thermometer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 °C to 50 °C"
+        },
+        {
+          "label": "B",
+          "text": "94 °C to 108 °C"
+        },
+        {
+          "label": "C",
+          "text": "−10 °C to 110 °C"
+        },
+        {
+          "label": "D",
+          "text": "35 °C to 42 °C"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It reaches from a little below melting ice to a little above boiling water."
+    },
+    {
+      "type": "single_choice",
+      "question": "A beaker stands on a warm plate. Where must the bulb be when you measure the water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the water, touching no glass"
+        },
+        {
+          "label": "B",
+          "text": "On the bottom of the beaker"
+        },
+        {
+          "label": "C",
+          "text": "Just above the water"
+        },
+        {
+          "label": "D",
+          "text": "Against the wall of the beaker"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The glass is hotter than the water, and the air is cooler."
+    },
+    {
+      "type": "single_choice",
+      "question": "When do you read a laboratory thermometer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "After you shake it"
+        },
+        {
+          "label": "B",
+          "text": "While the bulb is in the water"
+        },
+        {
+          "label": "C",
+          "text": "After you dry the bulb"
+        },
+        {
+          "label": "D",
+          "text": "At the window, outside the water"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It has no kink. Outside the water the liquid moves at once."
+    },
+    {
+      "type": "single_choice",
+      "question": "Water of 55 °C stands all day in a room of 22 °C. What is its temperature in the evening?",
+      "options": [
+        {
+          "label": "A",
+          "text": "55 °C"
+        },
+        {
+          "label": "B",
+          "text": "10 °C"
+        },
+        {
+          "label": "C",
+          "text": "0 °C"
+        },
+        {
+          "label": "D",
+          "text": "22 °C"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The cooling stops at the temperature of the room."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What must be right before you read the thermometer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The bulb stands on the bottom"
+        },
+        {
+          "label": "B",
+          "text": "The liquid stands still"
+        },
+        {
+          "label": "C",
+          "text": "The thermometer leans on the wall"
+        },
+        {
+          "label": "D",
+          "text": "The eye is level with the top of the liquid"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Wait first. Then look from the right height."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a laboratory thermometer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It ends at 42 °C"
+        },
+        {
+          "label": "B",
+          "text": "It is made for the human body"
+        },
+        {
+          "label": "C",
+          "text": "Its smallest mark is 1 °C"
+        },
+        {
+          "label": "D",
+          "text": "It has no kink"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A kink and an end at 42 °C belong to the clinical thermometer."
+    },
+    {
+      "type": "true_false",
+      "question": "Hot water cools by the same number of degrees in every 10 minutes.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It cools fast at first, then more and more slowly."
+    },
+    {
+      "type": "true_false",
+      "question": "If half of the bulb is in cool air, the reading for warm water is too low.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The bulb feels the cool air too."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The lower end of the thermometer, which must be in the water, is called the ______.",
+      "correct_answer": [
+        "bulb"
+      ],
+      "marks": 1,
+      "explanation": "The bulb is filled with the liquid and feels the temperature."
+    },
+    {
+      "type": "short_answer",
+      "question": "The liquid stands 7 small marks above the number 50. How many °C is it? Write only the number.",
+      "correct_answer": [
+        "57"
+      ],
+      "marks": 1,
+      "explanation": "Each small mark is 1 °C: 50 + 7 = 57."
+    }
+  ]
+}

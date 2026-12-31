@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the normal temperature of the human body?",
+      "options": [
+        {
+          "label": "A",
+          "text": "About 45 °C"
+        },
+        {
+          "label": "B",
+          "text": "About 98 °C"
+        },
+        {
+          "label": "C",
+          "text": "About 25 °C"
+        },
+        {
+          "label": "D",
+          "text": "About 37 °C"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It is about 37.0 °C. In healthy people it is a little different from person to person."
+    },
+    {
+      "type": "single_choice",
+      "question": "When is the temperature of a healthy child usually lowest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the evening"
+        },
+        {
+          "label": "B",
+          "text": "Early in the morning"
+        },
+        {
+          "label": "C",
+          "text": "In the late afternoon"
+        },
+        {
+          "label": "D",
+          "text": "At noon"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It is lowest early in the morning and highest in the late afternoon and evening."
+    },
+    {
+      "type": "single_choice",
+      "question": "Meera ran a race a minute ago. She feels fine and has 37.7 °C. What should she do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Run another race"
+        },
+        {
+          "label": "B",
+          "text": "Take a medicine"
+        },
+        {
+          "label": "C",
+          "text": "Rest and measure again later"
+        },
+        {
+          "label": "D",
+          "text": "Stay in bed for a week"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Running makes the body warmer for a while. After a rest the temperature is normal again."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which temperature is a fever in a child?",
+      "options": [
+        {
+          "label": "A",
+          "text": "38.8 °C"
+        },
+        {
+          "label": "B",
+          "text": "36.8 °C"
+        },
+        {
+          "label": "C",
+          "text": "37.0 °C"
+        },
+        {
+          "label": "D",
+          "text": "36.4 °C"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "38 °C or more is a fever. Tell a grown-up, who can ask a doctor."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two children should tell a grown-up?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ravi: 36.6 °C and feels fine"
+        },
+        {
+          "label": "B",
+          "text": "Zoya: 37.0 °C and feels fine"
+        },
+        {
+          "label": "C",
+          "text": "Kabir: 38.7 °C and tired"
+        },
+        {
+          "label": "D",
+          "text": "Anu: 36.9 °C and a strong tummy ache"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Kabir has a fever. Anu has no fever, but she feels ill. That counts too."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The air gets warmer from 10 °C to 35 °C. What happens in the shade?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A stone stays at 10 °C"
+        },
+        {
+          "label": "B",
+          "text": "A stone gets warmer"
+        },
+        {
+          "label": "C",
+          "text": "A healthy child stays near 37 °C"
+        },
+        {
+          "label": "D",
+          "text": "A healthy child warms up to 60 °C"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The stone follows the air. The living body keeps its temperature."
+    },
+    {
+      "type": "true_false",
+      "question": "Every healthy person has exactly 37.0 °C.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "37.0 °C is an average. Healthy people differ a little."
+    },
+    {
+      "type": "true_false",
+      "question": "37.0 °C and 98.6 °F are the same temperature.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They are two scales for the same thing. So always read the unit too."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A body temperature of 38 °C or more is called a ______.",
+      "correct_answer": [
+        "fever"
+      ],
+      "marks": 1,
+      "explanation": "With a fever you tell a grown-up, who can ask a doctor."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ravi has 38.5 °C. Normally he has 37.0 °C. How many °C higher is it now? Write only the number.",
+      "correct_answer": [
+        "1.5"
+      ],
+      "marks": 1,
+      "explanation": "38.5 − 37.0 = 1.5 °C."
+    }
+  ]
+}
