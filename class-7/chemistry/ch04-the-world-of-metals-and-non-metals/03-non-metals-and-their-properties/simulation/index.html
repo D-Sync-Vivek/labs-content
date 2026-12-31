@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Non-Metals and Their Properties | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    /* Mobile-safe hint: reserves top-right space for Reset view and wraps cleanly */
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+    }
+
+    .bench-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      max-width: calc(100% - 24px);
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.86);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .seg.seg-samples {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
+      padding: 5px;
+    }
+    .seg.seg-samples button {
+      padding: 8px 6px;
+      font-size: 12.5px;
+    }
+    .seg.seg-samples button:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack > button.primary {
+      width: 100%;
+      padding: 11px 14px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+    .btns-pair button {
+      width: 100%;
+      padding: 10px 10px;
+      text-align: center;
+      justify-content: center;
+      font-size: 13.5px;
+    }
+    .btns-stack button.secondary,
+    .btns-pair button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-stack button.secondary:hover,
+    .btns-pair button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <rect x="7" y="9" width="12" height="17" rx="2.5" fill="none" stroke="#FFC20E" stroke-width="2.2"/>
+        <line x1="6" y1="9" x2="20" y2="9" stroke="#FFC20E" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="13" cy="20" r="3" fill="#FFC20E"/>
+        <rect x="22" y="10" width="4.5" height="8" rx="1.2" fill="#1f74d6"/>
+        <rect x="22" y="18" width="4.5" height="8" rx="1.2" fill="#DC143C"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 4 The World of Metals and Non-metals</p>
+      <h1>Non-Metals and Their Properties</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Non-Metal Activities">
+    <button role="tab" data-tab="physical" aria-selected="true"><span class="num">1</span>Physical Properties</button>
+    <button role="tab" data-tab="oxide"><span class="num">2</span>Non-Metal Oxide Test</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Physical Properties of Non-Metals -->
+    <section class="act" id="act-physical" role="tabpanel">
+      <div class="stage" id="stage-physical">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry bench for testing non-metals with a 3D claw hammer and electrical circuit. Click the hammer or circuit to test, and drag empty space to rotate the 3D view."></canvas>
+        <div class="bench-chip" id="lab3d-chip">Click the 3D hammer or test circuit</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Click the 3D hammer or circuit to test · Drag empty space to rotate 3D view</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Physical Properties of Non-Metals</h2>
+          <ol class="steps" id="phy-steps">
+            <li><span>Pick a <b>non-metal sample</b> below to place it on the bench</span></li>
+            <li><span>Click the <b>3D hammer</b> or press <b>Hammer test</b> to see brittleness</span></li>
+            <li><span>Run <b>Circuit test</b> across samples to spot the <b>Graphite</b> conduction exception</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Non-metal sample on bench:</p>
+          <div class="seg seg-samples" id="phy-sample">
+            <button data-v="sulfur" aria-pressed="true">Sulfur</button>
+            <button data-v="coal">Coal (Carbon)</button>
+            <button data-v="iodine">Iodine crystals</button>
+            <button data-v="phosphorus">Red Phosphorus</button>
+            <button data-v="graphite">Graphite (Carbon)</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="phy-hammer" class="primary">Hammer test (Brittle)</button>
+            <div class="btns-pair">
+              <button id="phy-circuit" class="secondary">Circuit test (Conduction)</button>
+              <button id="phy-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Property readout</h2>
+          <div class="row"><span>Sample</span><b id="phy-cur-sample">Sulfur</b></div>
+          <div class="row"><span>Appearance</span><b id="phy-appear">Dull yellow solid</b></div>
+          <div class="row"><span>Malleability</span><b id="phy-malleable">Not hammered yet</b></div>
+          <div class="row"><span>Conduction</span><b id="phy-conduct">Not tested yet</b></div>
+          <div class="row total"><span>Summary</span><b id="phy-result">Run Hammer or Circuit test</b></div>
+          <div class="formula" id="phy-table"><span class="sub">No non-metal tests recorded yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="phy-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Non-Metal Oxide Acidic Test -->
+    <section class="act" id="act-oxide" role="tabpanel" hidden>
+      <div class="stage" id="stage-oxide">
+        <p class="hint">Burn sulfur in the gas jar, then click the 3D eye dropper · Drag to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Non-Metal Oxide Acidic Test</h2>
+          <ol class="steps" id="ox-steps">
+            <li><span>Press <b>Burn sulfur in jar</b> to ignite yellow sulfur in the deflagrating spoon</span></li>
+            <li><span>Watch hazy <b>sulfur dioxide (SO₂)</b> gas collect inside the glass gas jar</span></li>
+            <li><span>Press <b>Dissolve &amp; test litmus</b> (or click the 3D dropper) to test blue &amp; red litmus</span></li>
+          </ol>
+
+          <div class="btns btns-stack">
+            <button id="ox-burn" class="primary">Burn sulfur in jar</button>
+            <div class="btns-pair">
+              <button id="ox-test" class="secondary" disabled>Dissolve &amp; test litmus</button>
+              <button id="ox-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Oxide test observation</h2>
+          <div class="row"><span>Gas jar contents</span><b id="ox-gas">Air + sulfur in spoon</b></div>
+          <div class="row"><span>Aqueous solution</span><b id="ox-sol">Not dissolved yet</b></div>
+          <div class="row"><span>Blue litmus strip</span><b id="ox-blue">Unchanged (Blue)</b></div>
+          <div class="row"><span>Red litmus strip</span><b id="ox-red">Unchanged (Red)</b></div>
+          <div class="row total"><span>Nature of oxide</span><b id="ox-result">Burn sulfur first</b></div>
+          <div class="formula" id="ox-eq"><span class="sub">Burn sulfur to form sulfur dioxide gas (SO₂).</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="ox-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/nonmetals.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reactions of Metals with Air and Water | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .bench-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.86);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack .primary {
+      width: 100%;
+      padding: 11px 14px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      gap: 8px;
+      width: 100%;
+    }
+    .btns-row button {
+      width: 100%;
+      padding: 9px 10px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-stack button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-stack button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+      .stage-tools {
+        top: 10px;
+        right: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M11 6c4 5 5 8 5 12a5 5 0 1 1-10 0c0-4 1-7 5-12z" fill="#FFC20E"/>
+        <rect x="20" y="7" width="6" height="19" rx="3" fill="none" stroke="#ffffff" stroke-width="2.2"/>
+        <rect x="21" y="16" width="4" height="9" rx="2" fill="#DC143C"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 4 The World of Metals and Non-metals</p>
+      <h1>Reactions of Metals with Air and Water</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Reactions of Metals">
+    <button role="tab" data-tab="air" aria-selected="true"><span class="num">1</span>Burning in Air</button>
+    <button role="tab" data-tab="water"><span class="num">2</span>Rusting with Air &amp; Water</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Burning in Air (Magnesium) -->
+    <section class="act" id="act-air" role="tabpanel">
+      <div class="stage" id="stage-air">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry bench showing magnesium burning in air and iron nails rusting in test tubes. Drag empty space to orbit the 3D view."></canvas>
+        <div class="bench-chip" id="lab3d-chip">Press Burn Mg ribbon to start</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Burn Mg ribbon in the Bunsen flame, then click the 3D eye dropper to test litmus · Drag to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Burning Magnesium in Air</h2>
+          <ol class="steps" id="air-steps">
+            <li><span>Press <b>Burn Mg ribbon</b> to hold shiny magnesium in the Bunsen burner flame</span></li>
+            <li><span>Watch the dazzling white flash form white <b>magnesium oxide (MgO)</b> ash in the dish</span></li>
+            <li><span>Click the <b>3D eye dropper</b> (or Dissolve &amp; test) to test the dissolved ash on litmus paper</span></li>
+          </ol>
+
+          <div class="btns btns-stack">
+            <button id="air-burn" class="primary">Burn Mg ribbon</button>
+            <div class="btns-row">
+              <button id="air-test" class="secondary" disabled>Dissolve &amp; test litmus</button>
+              <button id="air-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Magnesium oxide test</h2>
+          <div class="row"><span>Magnesium ribbon</span><b id="air-mg">Shiny silver strip</b></div>
+          <div class="row"><span>Ash in porcelain dish</span><b id="air-ash">None yet</b></div>
+          <div class="row"><span>Blue litmus strip</span><b id="air-blue">Unchanged (Blue)</b></div>
+          <div class="row"><span>Red litmus strip</span><b id="air-red">Unchanged (Red)</b></div>
+          <div class="row total"><span>Nature of MgO</span><b id="air-nature">Burn &amp; test to conclude</b></div>
+          <div class="formula" id="air-eq">
+            <span class="eq">2Mg + O<sub>2</sub> → 2MgO</span><br>
+            <span class="sub">Burn magnesium to observe the reaction.</span>
+          </div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="air-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Rusting (Air & Water) -->
+    <section class="act" id="act-water" role="tabpanel" hidden>
+      <div class="stage" id="stage-water">
+        <p class="hint">Slide the Day control or press Fast-forward 7 days to compare rusting in the 3 test tubes · Drag to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Rusting of Iron (3-Tube Experiment)</h2>
+          <ol class="steps" id="rust-steps">
+            <li><span>Inspect all <b>3 test tubes</b>: Air + Water (A), Boiled Water + Oil (B), Dry Air + CaCl<sub>2</sub> (C)</span></li>
+            <li><span>Slide the <b>Elapsed time</b> control or press <b>Fast-forward 7 days</b></span></li>
+            <li><span>See why <b>only Tube A</b> develops reddish-brown rust on the iron nail</span></li>
+          </ol>
+
+          <label class="field" for="rust-day" style="margin-top:12px;">
+            <span>Elapsed time</span>
+            <output id="rust-day-out">Day 0</output>
+            <input type="range" id="rust-day" min="0" max="7" step="0.1" value="0">
+          </label>
+
+          <div class="btns btns-stack">
+            <button id="rust-ff" class="primary">Fast-forward 7 days</button>
+            <div class="btns-row">
+              <button id="rust-reset" class="secondary">Reset to Day 0</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Test tube observations</h2>
+          <div class="row"><span>Elapsed time</span><b id="rust-time">Day 0</b></div>
+          <div class="row"><span>Tube A (Air + Water)</span><b id="rust-a">Bright metallic</b></div>
+          <div class="row"><span>Tube B (Boiled + Oil)</span><b id="rust-b">Bright metallic</b></div>
+          <div class="row"><span>Tube C (Dry + CaCl<sub>2</sub>)</span><b id="rust-c">Bright metallic</b></div>
+          <div class="row total"><span>Condition for rusting</span><b id="rust-result">Advance days to observe</b></div>
+          <div class="formula" id="rust-eq">
+            <span class="eq">Iron + Oxygen (Air) + Water → Rust</span><br>
+            <span class="sub">Both air and moisture are essential for rusting.</span>
+          </div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="rust-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/reactions.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

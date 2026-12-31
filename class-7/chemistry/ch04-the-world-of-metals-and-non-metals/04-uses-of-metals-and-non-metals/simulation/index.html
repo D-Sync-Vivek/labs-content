@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uses of Metals and Non-Metals | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 5;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    /* Mobile-safe hint: reserves right space for Reset view and wraps cleanly */
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+    }
+
+    /* Subtle floating clue capsule revealed when Inspect property clue is active */
+    .clue-pill {
+      position: absolute;
+      left: 50%;
+      top: 58px;
+      transform: translateX(-50%);
+      z-index: 4;
+      max-width: calc(100% - 28px);
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 250, 232, 0.95);
+      border: 1.5px solid #f0c441;
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-align: center;
+      pointer-events: none;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 6px 18px -8px rgba(0, 33, 71, 0.35);
+    }
+
+    /* Bottom frosted classify dock inside .stage (Ch 2 Lab 3 style) */
+    .classify-dock {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 12px;
+      z-index: 5;
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 10px 12px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(0, 33, 71, 0.14);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 10px 28px -12px rgba(0, 33, 71, 0.38);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .dock-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--oxford);
+    }
+    .dock-head .dock-step {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--oxford);
+      white-space: nowrap;
+    }
+    .dock-choices {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .dock-btn {
+      padding: 9px 12px;
+      border-radius: 11px;
+      border: 1.5px solid var(--line-2);
+      background: #fff;
+      color: var(--oxford);
+      font-size: 13.5px;
+      font-weight: 750;
+      cursor: pointer;
+      transition: background .15s, border-color .15s, transform .12s, box-shadow .15s;
+    }
+    .dock-btn:hover:not(:disabled) {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+      transform: translateY(-1px);
+    }
+    .dock-btn:active:not(:disabled) { transform: scale(.97); }
+    .dock-btn.chosen-ok {
+      background: #eaf8f1;
+      border-color: var(--ok);
+      color: var(--ok);
+    }
+    .dock-btn.chosen-bad {
+      background: #fdecef;
+      border-color: var(--crimson);
+      color: #a00f2d;
+    }
+    .dock-btn.reveal-ok {
+      border-color: var(--ok);
+      color: var(--ok);
+    }
+    .dock-btn:disabled { cursor: default; opacity: .88; }
+
+    .dock-feedback {
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    .dock-feedback.ok {
+      background: #eaf8f1;
+      border: 1px solid #8fd3b2;
+      color: #0e633f;
+    }
+    .dock-feedback.bad {
+      background: #fdecef;
+      border: 1px solid #ef9aab;
+      color: #9b102d;
+    }
+
+    @media (max-width: 560px) {
+      .clue-pill { top: 44px; font-size: 11.5px; padding: 5px 11px; }
+      .classify-dock { left: 10px; right: 10px; bottom: 10px; padding: 8px 10px; gap: 6px; }
+      .dock-btn { padding: 8px 8px; font-size: 13px; }
+    }
+
+    /* Right-panel button hierarchy: full-width primary + side-by-side secondary below */
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack > button.primary {
+      width: 100%;
+      padding: 11px 14px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+    .btns-pair.only-reset {
+      grid-template-columns: 1fr;
+    }
+    .btns-pair button {
+      width: 100%;
+      padding: 10px 10px;
+      text-align: center;
+      justify-content: center;
+      font-size: 13.5px;
+    }
+    .btns-pair button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-pair button.secondary:hover:not(:disabled) {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <circle cx="11.5" cy="16" r="6" fill="none" stroke="#FFC20E" stroke-width="2.4"/>
+        <circle cx="11.5" cy="16" r="2.2" fill="#FFC20E"/>
+        <circle cx="22.5" cy="12" r="3.4" fill="#1f74d6"/>
+        <circle cx="22.5" cy="20" r="3.4" fill="#DC143C"/>
+        <line x1="22.5" y1="15.4" x2="22.5" y2="16.6" stroke="#fff" stroke-width="2"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 4 The World of Metals and Non-metals</p>
+      <h1>Uses of Metals and Non-Metals</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Everyday Material Applications">
+    <button role="tab" data-tab="uses" aria-selected="true"><span class="num">4.4</span>Everyday Uses Showcase</button>
+  </nav>
+
+  <main>
+    <section class="act" id="act-uses" role="tabpanel">
+      <div class="stage" id="stage-uses">
+        <canvas id="c-uses-3d" aria-label="Interactive 3D showcase on a wooden lab bench with a rotating display pedestal holding everyday objects made of metals and non-metals. Drag to rotate the 3D view and classify the object using the bottom dock."></canvas>
+        <div class="stage-tools" id="u-stage-tools">
+          <button type="button" id="u-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint" id="u-hint">Inspect the 3D object &amp; classify below · Drag to rotate 3D view</p>
+        <div class="clue-pill" id="u-clue-pill" hidden></div>
+
+        <div class="classify-dock" id="u-dock" aria-label="Classify current everyday application">
+          <div class="dock-head">
+            <span id="u-dock-title">Electrical Wire</span>
+            <span class="dock-step" id="u-dock-step">1 of 8</span>
+          </div>
+          <div class="dock-choices">
+            <button type="button" class="dock-btn" id="u-btn-metal" data-choice="metal">Metal</button>
+            <button type="button" class="dock-btn" id="u-btn-nonmetal" data-choice="nonmetal">Non-metal</button>
+          </div>
+          <div class="dock-feedback" id="u-feedback" hidden></div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="card">
+          <h2>Everyday Uses of Materials</h2>
+          <ol class="steps" id="u-steps">
+            <li><span>Examine the <b>3D everyday object</b> rotating on the display pedestal</span></li>
+            <li><span>Press <b>Inspect property clue</b> (or click the 3D object) to highlight its key property</span></li>
+            <li><span>Classify it as <b>Metal</b> or <b>Non-metal</b> in the bottom dock and complete all <b>8 objects</b></span></li>
+          </ol>
+
+          <div class="btns btns-stack">
+            <button id="u-inspect" class="primary">Inspect property clue</button>
+            <div class="btns-pair" id="u-nav-pair">
+              <button id="u-next" class="secondary">Next application</button>
+              <button id="u-reset" class="secondary">Start over</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Material log</h2>
+          <div class="row"><span>Application</span><b id="u-cur-obj">1 / 8 · Electrical Wire</b></div>
+          <div class="row"><span>Property clue</span><b id="u-clue-val">Press Inspect to reveal</b></div>
+          <div class="row total"><span>Score</span><b id="u-score">0 / 0</b></div>
+          <div class="formula" id="u-table"><span class="sub">No applications classified yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="u-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/uses.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

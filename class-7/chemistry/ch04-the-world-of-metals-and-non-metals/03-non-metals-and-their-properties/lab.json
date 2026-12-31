@@ -1,0 +1,25 @@
+{
+  "slug": "non-metals-and-their-properties-c7",
+  "title": "Non-Metals and Their Properties",
+  "description": "Explore the physical properties of non-metals (brittleness, dull appearance, poor electrical conduction, plus iodine lustre and graphite conduction exceptions) and prove that non-metal oxides form acidic solutions by burning sulfur in a 3D gas jar and testing with litmus paper.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "The World of Metals and Non-metals",
+    "topicNo": 3,
+    "topic": "Non-metals and their properties"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Non-Metal Sleuth",
+    "description": "Can test physical properties of non-metals (including iodine lustre and graphite conductivity exceptions) and show that non-metal oxides dissolve in water to form acids.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Physical Properties of Non-Metals — strike 5 non-metals with a 3D hammer and test electrical conduction in a 3D bulb circuit",
+    "Activity 2: Non-Metal Oxide Acidic Test — burn sulfur in a 3D gas jar, dissolve sulfur dioxide in water, and test with blue and red litmus strips"
+  ]
+}

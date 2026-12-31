@@ -1,0 +1,24 @@
+{
+  "slug": "uses-of-metals-and-non-metals-c7",
+  "title": "Uses of Metals and Non-Metals",
+  "description": "Inspect 8 everyday applications of metals and non-metals on a rotating 3D display pedestal—from copper electrical wires and aluminium food foil to oxygen cylinders and farm fertilizers—reveal key property clues, and classify each material.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "The World of Metals and Non-metals",
+    "topicNo": 4,
+    "topic": "Uses of metals and non-metals"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Material Engineer",
+    "description": "Can connect everyday applications of metals and non-metals—including copper wires, aluminium foil, brass bells, cooking pans, oxygen cylinders, water purification, fertilizers, and pencils—to their properties.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Uses of Metals and Non-Metals — inspect 8 3D everyday objects on the turntable pedestal and classify each as Metal or Non-metal"
+  ]
+}

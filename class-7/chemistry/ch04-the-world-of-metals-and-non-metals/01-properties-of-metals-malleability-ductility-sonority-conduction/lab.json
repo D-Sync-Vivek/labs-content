@@ -1,0 +1,27 @@
+{
+  "slug": "properties-of-metals-malleability-ductility-sonority-conduction-c7",
+  "title": "Properties of Metals",
+  "description": "Explore the four hallmark physical properties of metals in an interactive 3D chemistry workbench: beat metals into thin sheets (malleability), draw them into wires (ductility), strike them for ringing tones (sonority), and test them in an electric circuit (conduction).",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "The World of Metals and Non-metals",
+    "topicNo": 1,
+    "topic": "Properties of metals — malleability, ductility, sonority, conduction"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Metal Master",
+    "description": "Can distinguish metals from non-metals by testing malleability, ductility, sonority, and electrical conduction.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Malleability — strike metals and non-metals on a 3D anvil with a claw hammer to compare flattening vs crumbling",
+    "Activity 2: Ductility — pull specimens in a 3D wire-drawing clamp rig to see metals stretch into wires while non-metals snap",
+    "Activity 3: Sonority — strike suspended samples with a 3D wooden mallet to compare ringing bell tones vs dull thuds",
+    "Activity 4: Conduction — close a 3D battery-and-bulb circuit across metals, insulators, and graphite"
+  ]
+}

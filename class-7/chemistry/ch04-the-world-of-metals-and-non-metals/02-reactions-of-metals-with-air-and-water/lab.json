@@ -1,0 +1,25 @@
+{
+  "slug": "reactions-of-metals-with-air-and-water-c7",
+  "title": "Reactions of Metals with Air and Water",
+  "description": "Investigate how metals react with air and water in an interactive 3D chemistry bench: burn magnesium ribbon in a Bunsen flame and test the dissolved magnesium oxide ash with litmus paper, then compare three test tubes over 7 days to prove both air and water are needed for rusting.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "The World of Metals and Non-metals",
+    "topicNo": 2,
+    "topic": "Reactions of metals with air and water"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Oxide Observer",
+    "description": "Can show that burning magnesium forms basic magnesium oxide and that iron requires both air and water to rust.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Burning in Air (Magnesium) — burn Mg ribbon in a 3D Bunsen flame, collect white MgO ash, dissolve it, and test blue & red litmus strips with a 3D eye dropper",
+    "Activity 2: Rusting (Air & Water) — compare iron nails in Air + Water, Boiled Water + Oil, and Dry Air + CaCl2 across 7 days"
+  ]
+}
