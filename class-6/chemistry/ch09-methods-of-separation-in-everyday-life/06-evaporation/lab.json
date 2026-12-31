@@ -1,0 +1,30 @@
+{
+  "slug": "evaporation-c6",
+  "title": "Evaporation",
+  "description": "Lift the gate, let sea water into a salt pan and rake the salt before the rain comes. Dissolve salt, say stop at the right moment and weigh what is left. Take sand and salt apart with water, a stick, filter paper and the Sun.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "Methods of Separation in Everyday Life",
+    "topicNo": 6,
+    "topic": "Evaporation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Salt Finder",
+    "description": "Brings dissolved salt back from water.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Run a salt pan by the sea: gate, Sun, rain and rake",
+    "Dissolve salt, let the water go into the air and weigh the salt that is left",
+    "Take a mixture of sand and salt apart, step by step",
+    "Solve five problems about evaporation"
+  ]
+}

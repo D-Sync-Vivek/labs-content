@@ -1,0 +1,30 @@
+{
+  "slug": "filtration-c6",
+  "title": "Filtration",
+  "description": "Fold a filter paper, put it into a funnel and pour without going over the edge. Choose the right filter for tea, paneer and muddy water, and find out what no filter can hold. Build a filter of cotton, sand and gravel in the right order.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "Methods of Separation in Everyday Life",
+    "topicNo": 5,
+    "topic": "Filtration"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Filter Master",
+    "description": "Folds, pours and finds the right filter.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fold a filter paper, put it into a funnel and pour muddy water without going over the edge",
+    "Choose strainer, cloth, paper or no filter for ten different mixtures",
+    "Fill a bottle with cotton, sand and stones in the right order and clear muddy pond water",
+    "Solve five problems about filtration"
+  ]
+}

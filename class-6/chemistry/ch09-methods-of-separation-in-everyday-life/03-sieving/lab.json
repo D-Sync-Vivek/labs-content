@@ -1,0 +1,30 @@
+{
+  "slug": "sieving-c6",
+  "title": "Sieving",
+  "description": "Shake a chalni by hand: how much bran stays, and what happens to the lumps in besan? Drop single grains on four sieves and find the holes that let only one kind through. Stack sieves in the right order and sort a heap into stones, gravel, chips and sand.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "Methods of Separation in Everyday Life",
+    "topicNo": 3,
+    "topic": "Sieving"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sieve Star",
+    "description": "Finds the right holes for every mixture.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Shake atta and besan through a sieve with your own hand and guess how much stays",
+    "Try single grains in the holes of four sieves and choose the one that separates a mixture",
+    "Stack sieves in the right order and sort a heap at a building site into four clean heaps",
+    "Solve five problems about sieving"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Salt water stands in the Sun until it is dry. What is left in the dish?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The water"
+        },
+        {
+          "label": "B",
+          "text": "Salt water"
+        },
+        {
+          "label": "C",
+          "text": "Nothing at all"
+        },
+        {
+          "label": "D",
+          "text": "The salt"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only the water goes into the air."
+    },
+    {
+      "type": "single_choice",
+      "question": "How do workers in a salt pan get the water out of the sea water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They pour it through a sieve"
+        },
+        {
+          "label": "B",
+          "text": "The Sun and the wind take it away"
+        },
+        {
+          "label": "C",
+          "text": "They pick it out by hand"
+        },
+        {
+          "label": "D",
+          "text": "They pour it through filter paper"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Dissolved salt goes through every sieve and filter. The water must evaporate."
+    },
+    {
+      "type": "single_choice",
+      "question": "Sand and salt are mixed. What do you do first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Add water and stir"
+        },
+        {
+          "label": "B",
+          "text": "Pour it dry into filter paper"
+        },
+        {
+          "label": "C",
+          "text": "Put the mixture in the Sun"
+        },
+        {
+          "label": "D",
+          "text": "Shake it in a sieve"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The salt dissolves, the sand does not. Then you can filter."
+    },
+    {
+      "type": "single_choice",
+      "question": "Rain falls on dry salt in a salt pan. What happens to the salt?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It goes into the air"
+        },
+        {
+          "label": "B",
+          "text": "It turns into sand"
+        },
+        {
+          "label": "C",
+          "text": "It dissolves again"
+        },
+        {
+          "label": "D",
+          "text": "It stays dry"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Rain is water, and salt dissolves in it. The workers must wait for the Sun again."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For which mixtures do you need evaporation to get the solid back?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sand in water"
+        },
+        {
+          "label": "B",
+          "text": "Sugar in water"
+        },
+        {
+          "label": "C",
+          "text": "Stones in rice"
+        },
+        {
+          "label": "D",
+          "text": "Salt in water"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Salt and sugar dissolve. Sand and stones do not."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A grown-up heats salt water in a dish. What is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wear safety glasses"
+        },
+        {
+          "label": "B",
+          "text": "Touch the dish to feel if it is dry"
+        },
+        {
+          "label": "C",
+          "text": "Taste the salt at the end"
+        },
+        {
+          "label": "D",
+          "text": "Take the flame away just before the dish is dry"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Hot dry salt can jump out of the dish. Never taste or touch hot things in a lab."
+    },
+    {
+      "type": "true_false",
+      "question": "Half the water of a glass of salt water has evaporated. Now half of the salt is gone, too.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only water goes into the air. All the salt is still in the glass."
+    },
+    {
+      "type": "true_false",
+      "question": "Dissolved salt runs through filter paper together with the water.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its pieces are far too tiny for the paper to hold them back."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Water goes into the air as vapour and leaves the salt behind. This is called ______.",
+      "correct_answer": [
+        "evaporation"
+      ],
+      "marks": 1,
+      "explanation": "Evaporation separates a dissolved solid from water."
+    },
+    {
+      "type": "short_answer",
+      "question": "A dish weighs 80 g. With the dry salt in it, it weighs 98 g. How many grams of salt are in it? Write only the number.",
+      "correct_answer": [
+        "18"
+      ],
+      "marks": 1,
+      "explanation": "98 g − 80 g = 18 g."
+    }
+  ]
+}

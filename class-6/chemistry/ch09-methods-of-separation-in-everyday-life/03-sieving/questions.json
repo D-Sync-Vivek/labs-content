@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which difference between the pieces does a sieve use?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Their colour"
+        },
+        {
+          "label": "B",
+          "text": "Their size"
+        },
+        {
+          "label": "C",
+          "text": "Their smell"
+        },
+        {
+          "label": "D",
+          "text": "Their taste"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Small pieces fall through the holes, large ones stay."
+    },
+    {
+      "type": "single_choice",
+      "question": "You sieve atta. What stays in the sieve?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The plate"
+        },
+        {
+          "label": "B",
+          "text": "The fine flour"
+        },
+        {
+          "label": "C",
+          "text": "The bran"
+        },
+        {
+          "label": "D",
+          "text": "Nothing at all"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Bran flakes are wider than the holes."
+    },
+    {
+      "type": "single_choice",
+      "question": "Pepper (5 mm) and mustard (2 mm) are mixed. Which holes separate them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 mm"
+        },
+        {
+          "label": "B",
+          "text": "1 mm"
+        },
+        {
+          "label": "C",
+          "text": "6 mm"
+        },
+        {
+          "label": "D",
+          "text": "10 mm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "3 mm is between 2 mm and 5 mm."
+    },
+    {
+      "type": "single_choice",
+      "question": "Everything fell through your sieve. What was wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The frame was too heavy"
+        },
+        {
+          "label": "B",
+          "text": "The holes were too narrow"
+        },
+        {
+          "label": "C",
+          "text": "You shook too gently"
+        },
+        {
+          "label": "D",
+          "text": "The holes were too wide"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Take a sieve with narrower holes."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which mixtures can you separate with a sieve?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Flour and bran"
+        },
+        {
+          "label": "B",
+          "text": "Salt in water"
+        },
+        {
+          "label": "C",
+          "text": "Two kinds of beans of the same size"
+        },
+        {
+          "label": "D",
+          "text": "Sand and stones"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The pieces must have different sizes, and nothing may be dissolved."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is right for a tower of sieves?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The widest holes are on top"
+        },
+        {
+          "label": "B",
+          "text": "All sieves need the same holes"
+        },
+        {
+          "label": "C",
+          "text": "The finest pieces fall down to the ground"
+        },
+        {
+          "label": "D",
+          "text": "The narrowest holes are on top"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Each sieve holds back one kind of piece."
+    },
+    {
+      "type": "true_false",
+      "question": "If you do not shake the sieve, only a little flour falls through.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Shaking brings each grain to a hole."
+    },
+    {
+      "type": "true_false",
+      "question": "A sieve takes the salt out of salt water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The salt is dissolved. It goes through the holes with the water."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The thin flakes of wheat skin that stay in the sieve are called ______.",
+      "correct_answer": [
+        "bran"
+      ],
+      "marks": 1,
+      "explanation": "Bran is healthy food."
+    },
+    {
+      "type": "short_answer",
+      "question": "You sieve 200 g of atta. 20 g of bran stays in the sieve, and nothing is spilled. How many grams of flour fall through? Write only the number.",
+      "correct_answer": [
+        "180"
+      ],
+      "marks": 1,
+      "explanation": "200 g − 20 g = 180 g."
+    }
+  ]
+}
