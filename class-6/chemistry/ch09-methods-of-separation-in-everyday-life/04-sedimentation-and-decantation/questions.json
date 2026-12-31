@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What happens in sedimentation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Small grains fall through a sieve"
+        },
+        {
+          "label": "B",
+          "text": "Heavy grains sink to the bottom"
+        },
+        {
+          "label": "C",
+          "text": "Salt dissolves in water"
+        },
+        {
+          "label": "D",
+          "text": "Water goes into the air"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Grains that do not dissolve and are heavier than water sink to the bottom."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is decantation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pouring off the clear liquid slowly"
+        },
+        {
+          "label": "B",
+          "text": "Stirring the mud up again"
+        },
+        {
+          "label": "C",
+          "text": "Picking stones out by hand"
+        },
+        {
+          "label": "D",
+          "text": "Heating the water in a pot"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The clear liquid is poured off, and the sediment stays behind."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these sinks most slowly in water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fine clay"
+        },
+        {
+          "label": "B",
+          "text": "Coarse sand"
+        },
+        {
+          "label": "C",
+          "text": "Gravel"
+        },
+        {
+          "label": "D",
+          "text": "A pebble"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The finer the grain, the slower it sinks. Clay can take many hours."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps you to get clear water from a jug with mud at the bottom?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Shaking the jug before you pour"
+        },
+        {
+          "label": "B",
+          "text": "Tipping the jug slowly"
+        },
+        {
+          "label": "C",
+          "text": "Pouring out everything in one go"
+        },
+        {
+          "label": "D",
+          "text": "Leaving a little water with the mud"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A slow stream does not stir up the mud. The last bit of water stays with it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things settle at the bottom of a glass of water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sand"
+        },
+        {
+          "label": "B",
+          "text": "Cooking oil"
+        },
+        {
+          "label": "C",
+          "text": "Rice grains"
+        },
+        {
+          "label": "D",
+          "text": "Dissolved sugar"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Sand and rice are heavier than water and do not dissolve. Oil floats. Dissolved sugar stays in the water."
+    },
+    {
+      "type": "true_false",
+      "question": "Dissolved salt sinks to the bottom if you wait long enough.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Dissolved salt stays in the water. Waiting does not bring it down."
+    },
+    {
+      "type": "true_false",
+      "question": "Settled water that looks clear may still hold germs.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Germs are too small to see. Clear water is not always safe to drink."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The layer of mud that lies on the bottom is called the ______. Write one word.",
+      "correct_answer": [
+        "sediment"
+      ],
+      "marks": 1,
+      "explanation": "What has sunk to the bottom is the sediment."
+    },
+    {
+      "type": "short_answer",
+      "question": "A jug holds 600 mL of water above the mud. You leave 50 mL of water with the mud. How many mL of clear water do you pour off? Write only the number.",
+      "correct_answer": [
+        "550"
+      ],
+      "marks": 1,
+      "explanation": "600 − 50 = 550 mL."
+    },
+    {
+      "type": "short_answer",
+      "question": "The slowest grains sink 3 cm in one minute. The water is 15 cm deep. After how many minutes have all grains reached the bottom? Write only the number.",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "15 ÷ 3 = 5 minutes."
+    }
+  ]
+}

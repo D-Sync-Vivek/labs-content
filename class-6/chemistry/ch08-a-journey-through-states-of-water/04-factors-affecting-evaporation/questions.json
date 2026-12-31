@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What happens to water when it evaporates?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It becomes heavier"
+        },
+        {
+          "label": "B",
+          "text": "It goes into the air as vapour"
+        },
+        {
+          "label": "C",
+          "text": "It gets hard like ice"
+        },
+        {
+          "label": "D",
+          "text": "It turns into salt"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The water leaves the wet thing and goes into the air. We cannot see the vapour."
+    },
+    {
+      "type": "single_choice",
+      "question": "Three dishes hold the same water at the same place. From which one does the water evaporate fastest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A wide flat plate"
+        },
+        {
+          "label": "B",
+          "text": "A narrow glass"
+        },
+        {
+          "label": "C",
+          "text": "A bottle with a narrow neck"
+        },
+        {
+          "label": "D",
+          "text": "It is the same for all three"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The wide plate has the largest open surface. More water touches the air."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do clothes dry slowly in the monsoon, even under a roof?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The clothes are too clean"
+        },
+        {
+          "label": "B",
+          "text": "The air is too dry"
+        },
+        {
+          "label": "C",
+          "text": "The clothes are heavier"
+        },
+        {
+          "label": "D",
+          "text": "The air is already damp"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Damp air already holds much water. It takes more water only slowly."
+    },
+    {
+      "type": "single_choice",
+      "question": "Wet clothes hang in a small room. All windows are closed. A fan is on. Why do they stay wet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The fan is too loud"
+        },
+        {
+          "label": "B",
+          "text": "Clothes dry only in the sun"
+        },
+        {
+          "label": "C",
+          "text": "The air in the room gets full"
+        },
+        {
+          "label": "D",
+          "text": "The fan makes them wet again"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The fan only stirs the full air. Open windows let the damp air out."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes a wet shirt dry faster?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Deep folds"
+        },
+        {
+          "label": "B",
+          "text": "Damp air"
+        },
+        {
+          "label": "C",
+          "text": "Wind"
+        },
+        {
+          "label": "D",
+          "text": "Pulling it wide open"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Wind and a large open surface speed up evaporation."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Anu wants to find out if wind helps. What must be the same for both dishes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The size of the dish"
+        },
+        {
+          "label": "B",
+          "text": "The water that is gone at the end"
+        },
+        {
+          "label": "C",
+          "text": "The amount of water"
+        },
+        {
+          "label": "D",
+          "text": "The wind"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Only the wind may be different. All the rest stays the same."
+    },
+    {
+      "type": "true_false",
+      "question": "A test is fair when you change three things at the same time.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Then you do not know which change made the difference. Change only one thing."
+    },
+    {
+      "type": "true_false",
+      "question": "Clothes can dry in the shade, too.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "If the air moves and is not too damp, the water also leaves without sunshine."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Water leaves a wet cloth and goes into the air. This is called ______.",
+      "correct_answer": [
+        "evaporation"
+      ],
+      "marks": 1,
+      "explanation": "Evaporation happens at every temperature, not only when water boils."
+    },
+    {
+      "type": "short_answer",
+      "question": "A cloth dries in 40 minutes when it is spread out. Folded once, it has half the open surface and needs double the time. How many minutes is this? Write only the number.",
+      "correct_answer": [
+        "80"
+      ],
+      "marks": 1,
+      "explanation": "2 × 40 = 80 minutes."
+    }
+  ]
+}

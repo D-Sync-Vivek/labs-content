@@ -1,0 +1,30 @@
+{
+  "slug": "sedimentation-and-decantation-c6",
+  "title": "Sedimentation and decantation",
+  "description": "Put scoops of sand, chalk, clay or salt into a jar, stir it by hand and guess how long the water needs to become clear. Tip a jug slowly and pour off clear water or oil. Set the gate and the outlet of a settling tank beside a river.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "Methods of Separation in Everyday Life",
+    "topicNo": 4,
+    "topic": "Sedimentation and decantation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Steady Pourer",
+    "description": "Waits until the mud has settled and pours off the clear water slowly.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Stir sand, chalk, clay or salt into water and guess how long it takes to become clear",
+    "Tip a jug by hand and pour off clear water or oil without the part below",
+    "Set the gate and the outlet of a settling tank so that a village gets clear water",
+    "Solve five problems about sedimentation and decantation"
+  ]
+}

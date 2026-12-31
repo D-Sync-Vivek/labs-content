@@ -1,0 +1,30 @@
+{
+  "slug": "why-we-separate-substances-c6",
+  "title": "Why we separate substances",
+  "description": "Drag the parts of everyday mixtures to three trays: we use it, not useful, harmful. Test two mixed things with your eyes, a ruler, wind and water and find the difference that helps. Then use a hand, a sieve, wind, water and the Sun on mixtures of three things.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "Methods of Separation in Everyday Life",
+    "topicNo": 1,
+    "topic": "Why we separate substances"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mixture Detective",
+    "description": "Knows why we separate things and finds the difference that helps.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sort the parts of everyday mixtures and find three reasons to separate",
+    "Test two mixed things four ways and find the difference that helps",
+    "Separate mixtures of three things with as few tools as possible",
+    "Solve five puzzles about separating"
+  ]
+}

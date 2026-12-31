@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the white cloud over a kettle made of?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hot air only"
+        },
+        {
+          "label": "B",
+          "text": "Smoke"
+        },
+        {
+          "label": "C",
+          "text": "Water vapour"
+        },
+        {
+          "label": "D",
+          "text": "Tiny drops of liquid water"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Nobody can see water vapour. The white cloud is made of tiny drops."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these is water in the solid state?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rain"
+        },
+        {
+          "label": "B",
+          "text": "Hail"
+        },
+        {
+          "label": "C",
+          "text": "Fog"
+        },
+        {
+          "label": "D",
+          "text": "Dew"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Hail is ice. Dew, rain and fog are liquid drops."
+    },
+    {
+      "type": "single_choice",
+      "question": "What do you get when you warm ice?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hail"
+        },
+        {
+          "label": "B",
+          "text": "Frost"
+        },
+        {
+          "label": "C",
+          "text": "Liquid water"
+        },
+        {
+          "label": "D",
+          "text": "Snow"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Ice melts when it gets warm. It turns into liquid water."
+    },
+    {
+      "type": "single_choice",
+      "question": "A drop of water is in the sea. What must happen first, before it can rise up to a cloud?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It must turn into vapour"
+        },
+        {
+          "label": "B",
+          "text": "It must fall as rain"
+        },
+        {
+          "label": "C",
+          "text": "It must turn into snow"
+        },
+        {
+          "label": "D",
+          "text": "It must turn into ice"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The Sun warms the water. Only as vapour can it rise."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are liquid water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Snow on a peak"
+        },
+        {
+          "label": "B",
+          "text": "Dew on the grass"
+        },
+        {
+          "label": "C",
+          "text": "Frost in the freezer"
+        },
+        {
+          "label": "D",
+          "text": "Fog"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Dew and fog are made of drops. Frost and snow are ice."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ice and water vapour are both water"
+        },
+        {
+          "label": "B",
+          "text": "Water vapour is a gas"
+        },
+        {
+          "label": "C",
+          "text": "Crushed ice is a liquid"
+        },
+        {
+          "label": "D",
+          "text": "You can see water vapour"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Nobody can see vapour. Every bit of crushed ice is still solid."
+    },
+    {
+      "type": "true_false",
+      "question": "There is some water vapour in the air of an “empty” jar.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Air holds some water vapour. You cannot see it."
+    },
+    {
+      "type": "true_false",
+      "question": "Ice is a different thing from water: it is not made of water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Ice is water in the solid state."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Water in the gas state is called water ______.",
+      "correct_answer": [
+        "vapour"
+      ],
+      "marks": 1,
+      "explanation": "Water vapour is in the air around us."
+    },
+    {
+      "type": "short_answer",
+      "question": "A drop rises from the sea as vapour, turns into a drop in a cloud and falls as rain into the sea. How many changes of state are these? Write only the number.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "Liquid to gas is one change, gas to liquid is the second. The rain is still liquid."
+    }
+  ]
+}

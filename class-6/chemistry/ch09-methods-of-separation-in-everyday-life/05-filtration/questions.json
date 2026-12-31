@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What happens in filtration?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The liquid stays, the solid pieces run through"
+        },
+        {
+          "label": "B",
+          "text": "The wind carries the light pieces away"
+        },
+        {
+          "label": "C",
+          "text": "The water goes into the air"
+        },
+        {
+          "label": "D",
+          "text": "The liquid runs through, the solid pieces stay behind"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The holes of the filter let the liquid through and hold the pieces."
+    },
+    {
+      "type": "single_choice",
+      "question": "Mud pieces are 0.1 mm wide. Which filter holds them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A basket with 5 mm holes"
+        },
+        {
+          "label": "B",
+          "text": "Filter paper with 0.01 mm holes"
+        },
+        {
+          "label": "C",
+          "text": "A cloth with 0.3 mm holes"
+        },
+        {
+          "label": "D",
+          "text": "A strainer with 1 mm holes"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Only the holes of the paper are smaller than the mud."
+    },
+    {
+      "type": "single_choice",
+      "question": "How far may you fill the paper cone?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only below the edge of the paper"
+        },
+        {
+          "label": "B",
+          "text": "Until it runs over"
+        },
+        {
+          "label": "C",
+          "text": "Over the edge of the paper"
+        },
+        {
+          "label": "D",
+          "text": "Exactly to the rim of the funnel"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Above the edge there is no paper, so the mud runs past it."
+    },
+    {
+      "type": "single_choice",
+      "question": "A bottle filter: which layer goes into the neck first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Leaves"
+        },
+        {
+          "label": "B",
+          "text": "Fine sand"
+        },
+        {
+          "label": "C",
+          "text": "Cotton"
+        },
+        {
+          "label": "D",
+          "text": "Gravel"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Cotton stays in the neck and holds the grains above it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can you take out of water with filter paper?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chalk dust"
+        },
+        {
+          "label": "B",
+          "text": "Dissolved salt"
+        },
+        {
+          "label": "C",
+          "text": "Sand"
+        },
+        {
+          "label": "D",
+          "text": "Dissolved sugar"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Dissolved things go through the paper with the water."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is right when you filter with paper?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Use a paper without a hole"
+        },
+        {
+          "label": "B",
+          "text": "Pour a little at a time"
+        },
+        {
+          "label": "C",
+          "text": "Poke a hole so that it goes faster"
+        },
+        {
+          "label": "D",
+          "text": "Pour everything at once"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Then all the water must go through the paper."
+    },
+    {
+      "type": "true_false",
+      "question": "A filter with finer holes is slower than a filter with wide holes.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The water has to squeeze through very narrow holes."
+    },
+    {
+      "type": "true_false",
+      "question": "Filtered pond water that looks clear is always safe to drink.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Tiny germs go through the filter. Clear is not the same as clean."
+    },
+    {
+      "type": "fill_blank",
+      "question": "You put the folded filter paper into a glass or plastic cone with a pipe. This cone is called a ______.",
+      "correct_answer": [
+        "funnel"
+      ],
+      "marks": 1,
+      "explanation": "The funnel holds the paper and leads the water into the glass."
+    },
+    {
+      "type": "short_answer",
+      "question": "You fold a round filter paper in the middle, and then in the middle again. How many layers of paper lie on top of each other now? Write only the number.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "2 layers after the first fold, 4 layers after the second."
+    }
+  ]
+}

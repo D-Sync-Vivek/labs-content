@@ -1,0 +1,30 @@
+{
+  "slug": "water-as-solid-liquid-and-gas-c6",
+  "title": "Water as solid, liquid and gas",
+  "description": "Drag tags to six places in a kitchen: solid, liquid or gas. Lead a drop of water with your own hand through Sun, cloud, rain, snow and river and count its changes. Give three jobs ice, liquid water or water vapour and see what happens.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 8,
+    "chapter": "A Journey through States of Water",
+    "topicNo": 1,
+    "topic": "Water as solid, liquid and gas"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Three-State Tracker",
+    "description": "Finds water as ice, as liquid and as vapour that nobody can see.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Tag solid, liquid and gas water in a kitchen and check it",
+    "Lead a drop through the water cycle and count its changes of state",
+    "Drop ice, pour water and send vapour to jobs in the kitchen",
+    "Solve five puzzles about the three states of water"
+  ]
+}

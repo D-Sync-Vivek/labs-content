@@ -1,0 +1,30 @@
+{
+  "slug": "handpicking-threshing-and-winnowing-c6",
+  "title": "Handpicking, threshing and winnowing",
+  "description": "Spread rice on a thali with your finger and pick out the stones before the time is over. Swing dry, wet and green wheat against a log and count the beats. Lift the winnowing tray, move the mat and find the right place in the wind: the husk flies away, the grain falls down.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "Methods of Separation in Everyday Life",
+    "topicNo": 2,
+    "topic": "Handpicking, threshing and winnowing"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Winnowing Wizard",
+    "description": "Separates stones, grain and husk with hand, log and wind.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Spread rice on a thali and pick out the stones by hand before the time is over",
+    "Beat dry, wet and green wheat on a log and see how many grains come out",
+    "Choose the height of the tray, the place of the mat and your own place in the wind",
+    "Solve five problems about handpicking, threshing and winnowing"
+  ]
+}

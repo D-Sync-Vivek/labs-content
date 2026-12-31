@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Why do we take small stones out of rice?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They make the rice sweet"
+        },
+        {
+          "label": "B",
+          "text": "They can break a tooth"
+        },
+        {
+          "label": "C",
+          "text": "They are good for a cow"
+        },
+        {
+          "label": "D",
+          "text": "They dissolve in water"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Stones are harmful: they can break a tooth."
+    },
+    {
+      "type": "single_choice",
+      "question": "Husk and wheat grain have nearly the same size. What separates them well?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wind"
+        },
+        {
+          "label": "B",
+          "text": "A ruler"
+        },
+        {
+          "label": "C",
+          "text": "A sieve"
+        },
+        {
+          "label": "D",
+          "text": "A magnifying glass"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Husk is light. The wind carries it farther than the heavy grain."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does the water do with a mixture of sand and salt?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both of them dissolve"
+        },
+        {
+          "label": "B",
+          "text": "Both of them float"
+        },
+        {
+          "label": "C",
+          "text": "The sand dissolves, the salt does not"
+        },
+        {
+          "label": "D",
+          "text": "The salt dissolves, the sand does not"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Only the salt dissolves. This difference helps to separate them."
+    },
+    {
+      "type": "single_choice",
+      "question": "What brings dissolved salt back from clear salt water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A sieve with small holes"
+        },
+        {
+          "label": "B",
+          "text": "Your fingers"
+        },
+        {
+          "label": "C",
+          "text": "The Sun: the water goes into the air"
+        },
+        {
+          "label": "D",
+          "text": "A clean cloth"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Dissolved salt runs through every sieve and cloth. When the water has gone into the air, the salt is left."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which mixtures are both parts useful?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Butter and buttermilk"
+        },
+        {
+          "label": "B",
+          "text": "Rice and stones"
+        },
+        {
+          "label": "C",
+          "text": "Grain and straw"
+        },
+        {
+          "label": "D",
+          "text": "Atta and beetles"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "We eat the grain and the cow eats the straw. We use butter and drink buttermilk. Stones and beetles are harmful."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You have fine atta and larger pieces of bran. Which sentences are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "You can pick out the atta with your fingers"
+        },
+        {
+          "label": "B",
+          "text": "Water separates them well"
+        },
+        {
+          "label": "C",
+          "text": "A sieve with small holes helps"
+        },
+        {
+          "label": "D",
+          "text": "Wind takes both of them away"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The difference is the size. Both are light, so wind takes both. With water you get dough."
+    },
+    {
+      "type": "true_false",
+      "question": "You can separate two things only if they are different in some way.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Every tool uses a difference: look, size, weight, or what water does."
+    },
+    {
+      "type": "true_false",
+      "question": "We only separate a mixture when one part is harmful.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "We also do it when a part is not useful, or when both parts are useful."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Salt breaks up in water into pieces too tiny to see, but it is still there. We say: the salt has ______ in the water.",
+      "correct_answer": [
+        "dissolved"
+      ],
+      "marks": 1,
+      "explanation": "The salt is still there, in tiny pieces that nobody can see."
+    },
+    {
+      "type": "short_answer",
+      "question": "Shells, sand and salt are mixed. You take out the shells, then you use water and a cloth, then the Sun. How many steps are these? Write only the number.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Take out the shells, use water and a cloth, use the Sun: three steps."
+    }
+  ]
+}

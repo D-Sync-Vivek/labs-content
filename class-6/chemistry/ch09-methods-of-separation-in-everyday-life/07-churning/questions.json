@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What do we get when we churn curd?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Paneer and sugar"
+        },
+        {
+          "label": "B",
+          "text": "Cream and tea"
+        },
+        {
+          "label": "C",
+          "text": "Salt and water"
+        },
+        {
+          "label": "D",
+          "text": "Butter and buttermilk"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The butter gathers on top, the buttermilk is left below."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where do you find the butter after churning?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Inside the mathani"
+        },
+        {
+          "label": "B",
+          "text": "Under the pot"
+        },
+        {
+          "label": "C",
+          "text": "On top of the buttermilk"
+        },
+        {
+          "label": "D",
+          "text": "At the bottom of the pot"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Butter is light for its size. It floats."
+    },
+    {
+      "type": "single_choice",
+      "question": "At which temperature of the curd does firm butter gather well?",
+      "options": [
+        {
+          "label": "A",
+          "text": "About 15 °C"
+        },
+        {
+          "label": "B",
+          "text": "About 0 °C"
+        },
+        {
+          "label": "C",
+          "text": "About 35 °C"
+        },
+        {
+          "label": "D",
+          "text": "About 60 °C"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "About 12 to 18 °C is good. Too cold takes very long, too warm makes the butter soft."
+    },
+    {
+      "type": "single_choice",
+      "question": "You churn 1000 g of each. Which one gives the most butter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Curd from skimmed milk"
+        },
+        {
+          "label": "B",
+          "text": "Cream"
+        },
+        {
+          "label": "C",
+          "text": "Curd from full cream milk"
+        },
+        {
+          "label": "D",
+          "text": "Curd from toned milk"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Cream is the fat part of milk. Butter is mostly fat."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps you to get butter from curd?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Churning long enough"
+        },
+        {
+          "label": "B",
+          "text": "Heating the curd until it is hot"
+        },
+        {
+          "label": "C",
+          "text": "Turning the mathani in a steady rhythm"
+        },
+        {
+          "label": "D",
+          "text": "Pouring the curd through a sieve"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The drops of fat need steady turning and time. A sieve cannot hold them, and heat makes the fat soft."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about buttermilk are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is also called chhachh"
+        },
+        {
+          "label": "B",
+          "text": "It is mostly made of fat"
+        },
+        {
+          "label": "C",
+          "text": "It floats on the butter"
+        },
+        {
+          "label": "D",
+          "text": "It is left when the butter is taken out"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Buttermilk is thin and mostly water. The butter floats on it."
+    },
+    {
+      "type": "true_false",
+      "question": "When you see foam in the pot, the butter is ready.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "After the foam come small grains, and only then lumps of butter. So churn on."
+    },
+    {
+      "type": "true_false",
+      "question": "Butter and buttermilk together weigh as much as the curd before churning.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Churning only separates. If nothing splashes out, nothing gets lost."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Butter floats on buttermilk because it is ______ for its size. Write the opposite of “heavy”.",
+      "correct_answer": [
+        "light"
+      ],
+      "marks": 1,
+      "explanation": "A cup of butter weighs less than a cup of buttermilk."
+    },
+    {
+      "type": "short_answer",
+      "question": "Meera churns 800 g of curd. She takes out 50 g of butter. How many grams of buttermilk are left? Write only the number.",
+      "correct_answer": [
+        "750"
+      ],
+      "marks": 1,
+      "explanation": "800 − 50 = 750 g."
+    }
+  ]
+}

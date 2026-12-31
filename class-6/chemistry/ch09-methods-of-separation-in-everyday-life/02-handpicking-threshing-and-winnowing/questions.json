@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A thali of rice has four black stones in it. Which way is best to take them out?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Handpicking"
+        },
+        {
+          "label": "B",
+          "text": "Threshing"
+        },
+        {
+          "label": "C",
+          "text": "Waiting for rain"
+        },
+        {
+          "label": "D",
+          "text": "Winnowing"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Only four pieces, and they are easy to see."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does threshing do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It blows the husk away"
+        },
+        {
+          "label": "B",
+          "text": "It takes stones out of rice"
+        },
+        {
+          "label": "C",
+          "text": "It takes grains off the stalks"
+        },
+        {
+          "label": "D",
+          "text": "It dries the field"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The farmer beats the stalks until the grains come off."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does the wind carry husk away, but not the grain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Grain is wet"
+        },
+        {
+          "label": "B",
+          "text": "Husk is yellow"
+        },
+        {
+          "label": "C",
+          "text": "Grain is warmer"
+        },
+        {
+          "label": "D",
+          "text": "Husk is lighter"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Light things fly far in the wind. Heavier things land near."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where should you stand when you winnow?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Under the soop"
+        },
+        {
+          "label": "B",
+          "text": "Where the wind comes from"
+        },
+        {
+          "label": "C",
+          "text": "On the heap of grain"
+        },
+        {
+          "label": "D",
+          "text": "Where the husk lands"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Then husk and dust fly away from your eyes."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "When does handpicking work well?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The pieces are easy to see"
+        },
+        {
+          "label": "B",
+          "text": "There are only a few pieces"
+        },
+        {
+          "label": "C",
+          "text": "There are thousands of tiny pieces"
+        },
+        {
+          "label": "D",
+          "text": "All parts look the same"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Your eyes must find each piece, and each pick takes time."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which bundles of wheat give only a few grains when you beat them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A dry, ripe bundle"
+        },
+        {
+          "label": "B",
+          "text": "A golden bundle dried in the sun"
+        },
+        {
+          "label": "C",
+          "text": "A green bundle, not ripe"
+        },
+        {
+          "label": "D",
+          "text": "A bundle wet from rain"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Grains come off easily only when the wheat is ripe and dry."
+    },
+    {
+      "type": "true_false",
+      "question": "Without any wind, winnowing still makes two separate heaps.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Without wind, grain and husk fall into the same heap."
+    },
+    {
+      "type": "true_false",
+      "question": "First the farmer threshes the wheat, then winnows it.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Threshing takes the grains off the stalks. Then the wind takes the husk away."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The light, dry cover of the grain that flies away when we winnow is called ______.",
+      "correct_answer": [
+        "husk"
+      ],
+      "marks": 1,
+      "explanation": "Husk covers the grain. It is very light."
+    },
+    {
+      "type": "short_answer",
+      "question": "One pick takes 3 seconds. How many seconds do you need to pick out 12 stones? Write only the number.",
+      "correct_answer": [
+        "36"
+      ],
+      "marks": 1,
+      "explanation": "12 × 3 = 36 seconds."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "churning-c6",
+  "title": "Churning",
+  "description": "Pull the rope of the mathani left and right in a good rhythm until butter gathers. Cool or warm the curd with ice cubes and warm water before the machine churns it. Lift butter from cream and curd with a flat spoon and weigh butter and buttermilk: nothing gets lost.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 9,
+    "chapter": "Methods of Separation in Everyday Life",
+    "topicNo": 7,
+    "topic": "Churning"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Butter Maker",
+    "description": "Churns cool curd in a steady rhythm and lifts the butter off the buttermilk.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pull the rope of the mathani to and fro in a good rhythm until butter gathers",
+    "Cool or warm the curd with ice cubes and warm water and find the best temperature for churning",
+    "Lift the butter from cream and three kinds of curd and weigh butter and buttermilk",
+    "Solve five problems about churning"
+  ]
+}

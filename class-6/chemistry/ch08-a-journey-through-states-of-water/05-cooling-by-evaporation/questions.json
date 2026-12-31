@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Why does water in a clay matka get cool?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The matka makes ice"
+        },
+        {
+          "label": "B",
+          "text": "Water evaporates from its outside"
+        },
+        {
+          "label": "C",
+          "text": "Clay is heavier than steel"
+        },
+        {
+          "label": "D",
+          "text": "Clay is always cold"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Water comes through the tiny pores and evaporates. This takes warmth away."
+    },
+    {
+      "type": "single_choice",
+      "question": "On which day does a matka cool the water best?",
+      "options": [
+        {
+          "label": "A",
+          "text": "On a foggy day"
+        },
+        {
+          "label": "B",
+          "text": "On a hot, damp day"
+        },
+        {
+          "label": "C",
+          "text": "On a rainy day"
+        },
+        {
+          "label": "D",
+          "text": "On a hot, dry day"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In dry air much water evaporates. So much warmth is taken away."
+    },
+    {
+      "type": "single_choice",
+      "question": "The air in a room is at 30 °C. A fan blows on a dry thermometer for five minutes. What does the thermometer show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30 °C"
+        },
+        {
+          "label": "B",
+          "text": "35 °C"
+        },
+        {
+          "label": "C",
+          "text": "25 °C"
+        },
+        {
+          "label": "D",
+          "text": "20 °C"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The fan only moves the air. Nothing evaporates from a dry thermometer."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where does evaporation cool something?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sweat on your skin"
+        },
+        {
+          "label": "B",
+          "text": "A wet cloth around a bottle"
+        },
+        {
+          "label": "C",
+          "text": "A dry towel in the cupboard"
+        },
+        {
+          "label": "D",
+          "text": "An empty, dry steel pot"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Something must be wet, so that water can evaporate."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Meena wants a cool clay pot fridge. What helps?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dry sand"
+        },
+        {
+          "label": "B",
+          "text": "A thick coat of paint"
+        },
+        {
+          "label": "C",
+          "text": "Wet sand"
+        },
+        {
+          "label": "D",
+          "text": "A windy place in the shade"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Water must evaporate from the outside. Wet sand and wind help."
+    },
+    {
+      "type": "true_false",
+      "question": "Sweating helps to cool the body.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Sweat evaporates and takes warmth away from the skin."
+    },
+    {
+      "type": "true_false",
+      "question": "A matka that is painted all over cools the water better than a plain one.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Paint closes the pores. No water comes out, so nothing evaporates."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Clay has very tiny holes. The word for them is ______. (It begins with p.)",
+      "correct_answer": [
+        "pores"
+      ],
+      "marks": 1,
+      "explanation": "Water comes through the pores to the outside of the pot."
+    },
+    {
+      "type": "short_answer",
+      "question": "The air is at 38 degrees Celsius. The water in the matka is 9 degrees cooler. What is the temperature of the water in degrees Celsius? Write only the number.",
+      "correct_answer": [
+        "29"
+      ],
+      "marks": 1,
+      "explanation": "38 - 9 = 29 degrees Celsius."
+    },
+    {
+      "type": "short_answer",
+      "question": "Water at 34 degrees Celsius is poured into a matka. After some hours it is at 28 degrees Celsius. By how many degrees did it cool down? Write only the number.",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "34 - 28 = 6 degrees."
+    }
+  ]
+}
