@@ -1,0 +1,31 @@
+{
+  "slug": "07-force-between-two-parallel-currents-c12",
+  "title": "Force between two parallel currents",
+  "description": "Watch two wires pull or push each other, weigh the force between two rods, and find out how the ampere was defined.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Moving Charges and Magnetism",
+    "topicNo": 7,
+    "topic": "Force between two parallel currents, the ampere"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Wire Whisperer",
+    "description": "Can find the size and direction of the force between two parallel currents and explain how the ampere was defined with it.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pull or push",
+    "Change the gap",
+    "One ampere",
+    "Challenge"
+  ]
+}

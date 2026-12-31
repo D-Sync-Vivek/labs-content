@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Two pushes that make a twist",
+    "content": "Hold a rectangular loop with a current between the poles of a magnet. The two upright sides carry current in opposite directions: one up, one down. So the field pushes them in **opposite** directions.\n\nThe pushes are equal in size, so the loop does not move away. But they act on two different lines, so they **twist** the loop. 🔄\n\nSuch a twist is called a **torque**. Every electric motor lives from it: fans, mixers, trains and electric scooters."
+  },
+  {
+    "title": "How large is the torque?",
+    "content": "A side of length $h$ feels the force $F = B I h$. The two sides are a width $w$ apart. If $\\theta$ is the angle between the field and the line at right angles to the loop (its **normal**), then\n\n$$\\tau = F\\,w \\sin\\theta = B I (h w) \\sin\\theta = I A B \\sin\\theta$$\n\n$A = h w$ is the area. With $N$ turns, each turn adds the same torque:\n\n$$\\tau = N I A B \\sin\\theta$$\n\n**Example:** 20 turns, 2.0 A, 20 cm² and 0.10 T at 90°:\n\n$$\\tau = 20 \\times 2.0 \\times 2.0 \\times 10^{-3} \\times 0.10 = 8.0 \\times 10^{-3}\\ \\text{N m}$$"
+  },
+  {
+    "title": "The magnetic moment",
+    "content": "The loop itself decides one part of the torque: $N$, $I$ and $A$. Put them together:\n\n$$m = N I A$$\n\nThis is the **magnetic moment**. Its unit is A m². It is a vector: curl the fingers of your **right hand** along the current, and the thumb shows $\\vec m$. ✋\n\nNow the law is short:\n\n$$\\vec \\tau = \\vec m \\times \\vec B, \\qquad \\tau = m B \\sin\\theta$$\n\nThe shape of the loop does not matter. A round loop and a square loop with the same area feel the same torque."
+  },
+  {
+    "title": "Turning to rest",
+    "content": "The torque always turns $\\vec m$ **towards** $\\vec B$.\n\n| Angle between m and B | Torque | What happens |\n|---|---|---|\n| 0° | zero | rests, stable |\n| 90° | largest | turns quickly |\n| 180° | zero | rests, but tips over at the smallest push |\n\nThe energy is $U = -m B \\cos\\theta$. It is lowest at 0°, so that is where the loop ends up.\n\n**Common mistake:** measuring the angle from the **plane** of the loop. The angle in the formula is between $\\vec B$ and the **normal**. When the plane is along the field, $\\theta = 90°$ and the torque is largest."
+  },
+  {
+    "title": "A loop is a small magnet",
+    "content": "A compass needle turns until it points along the field. A loop with a current does exactly the same! It behaves like a small bar magnet with a north and a south side. 🧭\n\nThat is why it is called a **magnetic dipole**.\n\n| Electric dipole | Magnetic dipole |\n|---|---|\n| $p = q\\,d$ | $m = N I A$ |\n| $\\tau = p E \\sin\\theta$ | $\\tau = m B \\sin\\theta$ |\n| $U = -p E \\cos\\theta$ | $U = -m B \\cos\\theta$ |\n\nThere is one big difference: nobody has ever found a single magnetic pole. The smallest source of a magnetic field is a current loop."
+  },
+  {
+    "title": "From a swing to a spin",
+    "content": "A loop with fixed wires only swings and comes to rest. How can it keep turning?\n\nThe trick is to **reverse the current** at the right moment: just when the loop has reached its resting place. Then the torque pushes it on.\n\nA **commutator** does this by itself. It is a metal ring cut into two halves that turns with the loop. Two fixed carbon **brushes** touch it. After every half turn each brush meets the other half, so the current in the loop reverses.\n\nReal motors use many loops at different angles, so that the torque never drops to zero."
+  },
+  {
+    "title": "Try it yourself",
+    "content": "**1.** A round coil has 50 turns, a radius of 2.0 cm and 0.50 A. Its area is $\\pi r^2 = 1.26 \\times 10^{-3}$ m².\n\n$$m = 50 \\times 0.50 \\times 1.26 \\times 10^{-3} = 3.1 \\times 10^{-2}\\ \\text{A m}^2$$\n\n**2.** In a field of 0.20 T the largest torque is\n\n$$\\tau = m B = 6.3 \\times 10^{-3}\\ \\text{N m}$$\n\n**3.** At 30° it is half as large, because $\\sin 30° = \\frac12$.\n\n**In the lab:** in Best angle, record three angles. The slope of the line is the magnetic moment. Compare it with $N I A$!"
+  }
+]

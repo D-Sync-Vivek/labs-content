@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Two long wires, 5.0 cm apart, carry 10 A each. The force on each metre is",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.0 × 10⁻⁶ N"
+        },
+        {
+          "label": "B",
+          "text": "4.0 × 10⁻⁴ N"
+        },
+        {
+          "label": "C",
+          "text": "2.0 × 10⁻⁵ N"
+        },
+        {
+          "label": "D",
+          "text": "1.0 × 10⁻⁶ N"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "2 × 10⁻⁷ × 10 × 10 ÷ 0.050 = 4.0 × 10⁻⁴ N."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two parallel wires carry currents in the same direction. The wires",
+      "options": [
+        {
+          "label": "A",
+          "text": "attract each other"
+        },
+        {
+          "label": "B",
+          "text": "repel each other"
+        },
+        {
+          "label": "C",
+          "text": "feel no force"
+        },
+        {
+          "label": "D",
+          "text": "turn until they cross"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Each wire is pulled towards the other: currents in the same direction attract."
+    },
+    {
+      "type": "single_choice",
+      "question": "The distance between two parallel wires is made three times as large. The force on each metre becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "nine times as large"
+        },
+        {
+          "label": "B",
+          "text": "three times as large"
+        },
+        {
+          "label": "C",
+          "text": "one ninth"
+        },
+        {
+          "label": "D",
+          "text": "one third"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "F is proportional to 1 ÷ d."
+    },
+    {
+      "type": "single_choice",
+      "question": "Wire 1 carries 6 A and wire 2 carries 2 A. The force on wire 1, compared with the force on wire 2, is",
+      "options": [
+        {
+          "label": "A",
+          "text": "three times as large"
+        },
+        {
+          "label": "B",
+          "text": "one third as large"
+        },
+        {
+          "label": "C",
+          "text": "equally large"
+        },
+        {
+          "label": "D",
+          "text": "nine times as large"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both forces contain the product I₁I₂. They are equal in size and opposite in direction."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes double the force between two parallel wires?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Doubling one of the currents"
+        },
+        {
+          "label": "B",
+          "text": "Doubling both currents"
+        },
+        {
+          "label": "C",
+          "text": "Halving the distance"
+        },
+        {
+          "label": "D",
+          "text": "Reversing both currents"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "F is proportional to I₁I₂ ÷ d. Doubling both currents gives four times the force; reversing them changes nothing."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the ampere are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is still defined by the force between two wires"
+        },
+        {
+          "label": "B",
+          "text": "One ampere is one coulomb per second"
+        },
+        {
+          "label": "C",
+          "text": "It was defined with wires 1 cm apart"
+        },
+        {
+          "label": "D",
+          "text": "Since 2019 it is defined by a fixed value of the charge e"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The old definition used the force between wires 1 m apart. Since 2019 a fixed value of the electron charge defines it. One ampere is one coulomb per second."
+    },
+    {
+      "type": "true_false",
+      "question": "The two wires of a lamp cable carry opposite currents, so they repel each other slightly.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The current flows to the lamp in one wire and back in the other."
+    },
+    {
+      "type": "true_false",
+      "question": "If both currents are reversed, attraction turns into repulsion.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Both currents still run in the same direction as each other, so the wires still attract."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Two rods, 0.50 m long and 2.0 cm apart, carry 20 A each. The force between them is ______ mN.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "2 × 10⁻⁷ × 400 × 0.50 ÷ 0.020 = 2.0 × 10⁻³ N = 2 mN."
+    },
+    {
+      "type": "short_answer",
+      "question": "Explain in two steps why a current in one wire can push a second wire.",
+      "correct_answer": [
+        "The first current makes a magnetic field around itself. The second wire carries a current in this field, so it feels the force F = BIℓ."
+      ],
+      "marks": 1,
+      "explanation": "The field of wire 1 at wire 2 is B = μ₀I₁ ÷ 2πd."
+    }
+  ]
+}

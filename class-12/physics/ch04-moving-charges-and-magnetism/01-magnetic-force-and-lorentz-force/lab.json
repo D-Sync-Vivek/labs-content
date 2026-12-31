@@ -1,0 +1,11 @@
+{
+  "slug": "01-magnetic-force-and-lorentz-force-c12",
+  "title": "Magnetic force and Lorentz force",
+  "description": "Weigh the push on a wire to find an unknown magnetic field, bend beams of charged particles, and balance two forces to measure how fast electrons fly.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": { "book": "Physics Part I", "chapterNo": 4, "chapter": "Moving Charges and Magnetism", "topicNo": 1, "topic": "Magnetic force and Lorentz force" },
+  "simulation": { "folder": "simulation", "entry": "index.html", "framework": "studio" },
+  "badge": { "name": "Force Finder", "description": "Can find the size and direction of the force on a moving charge or a current in a magnetic field, and use crossed fields to measure a speed.", "viewerFolder": "badge", "entry": "index.html" },
+  "activities": ["Push the rod", "Bend the beam", "Go straight", "Right-hand rule", "Challenge"]
+}

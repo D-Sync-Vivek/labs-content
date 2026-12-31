@@ -1,0 +1,31 @@
+{
+  "slug": "05-amperes-circuital-law-c12",
+  "title": "Ampère’s circuital law",
+  "description": "Walk round a wire and add up the magnetic field step by step, choose paths round two wires, and look for the field inside a thick wire.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Moving Charges and Magnetism",
+    "topicNo": 5,
+    "topic": "Ampère's circuital law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Loop Walker",
+    "description": "Can add up B·dl round a closed path, find the enclosed current with its sign, and use Ampère’s law for the field inside and outside a thick wire.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Walk around a wire",
+    "Choose a path",
+    "Inside a thick wire",
+    "Challenge"
+  ]
+}

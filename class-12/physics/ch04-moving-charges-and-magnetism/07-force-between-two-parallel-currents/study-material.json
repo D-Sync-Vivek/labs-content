@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Wires that move by themselves",
+    "content": "In 1820 André-Marie Ampère hung two wires side by side and switched on the current. The wires moved! ⚡\n\nThere was no magnet anywhere. So what pushed them?\n\n1. Each current makes a **magnetic field** around itself.\n2. The other wire lies in this field and carries a current.\n3. A current in a magnetic field feels a **force**.\n\nSo currents act on currents."
+  },
+  {
+    "title": "Same way or opposite ways?",
+    "content": "Use two rules you already know. Let both currents flow up, with wire 2 to the right of wire 1.\n\n- Field of wire 1 at wire 2: thumb up, fingers curl. On the right side they point **away from you**.\n- Force on wire 2: $\\vec F = I_2\\,(\\vec \\ell \\times \\vec B)$ points **to the left**, towards wire 1.\n\n| Currents | The wires |\n|---|---|\n| Same direction | attract |\n| Opposite directions | repel |\n\n**Common mistake:** thinking of electric charges, where like charges repel. For currents it is the other way round."
+  },
+  {
+    "title": "How strong is the force?",
+    "content": "A long wire with the current $I_1$ makes the field $B_1 = \\dfrac{\\mu_0 I_1}{2\\pi d}$ at the distance $d$. A piece of length $\\ell$ of the second wire feels\n\n$$F = I_2\\,\\ell\\,B_1 = \\frac{\\mu_0 I_1 I_2\\,\\ell}{2\\pi d}$$\n\nBecause $\\dfrac{\\mu_0}{2\\pi} = 2 \\times 10^{-7}$ T m/A, the force on each metre is easy to work out:\n\n$$\\frac{F}{\\ell} = 2 \\times 10^{-7} \\times \\frac{I_1 I_2}{d}$$\n\n**Example:** 20 A in both rods, 1.0 cm apart, 50 cm long:\n\n$$F = 2 \\times 10^{-7} \\times \\frac{400}{0.010} \\times 0.50 = 4.0 \\times 10^{-3}\\ \\text{N} = 4.0\\ \\text{mN}$$"
+  },
+  {
+    "title": "Fair for both wires",
+    "content": "Wire 1 carries 10 A and wire 2 only 2 A. Which one feels the larger force?\n\n**Neither!** The formula contains the product $I_1 I_2$, so both feel the same size of force. The directions are opposite.\n\nThis is **Newton's third law**: if wire 1 pulls wire 2, then wire 2 pulls wire 1 just as strongly."
+  },
+  {
+    "title": "What the graph tells you",
+    "content": "On a graph of $F$ against $d$ you see a curve. That is hard to check by eye.\n\nPlot $F$ against $\\frac1d$ instead. If all points lie on a **straight line through zero**, then $F$ is proportional to $\\frac1d$.\n\nThe slope is $\\dfrac{\\mu_0 I_1 I_2 \\ell}{2\\pi}$. You know the currents and the length, so you can work out $\\mu_0$.\n\n**Example:** the slope for 20 A and 50 cm is $4.0 \\times 10^{-5}$ N m. Then $\\mu_0 = \\dfrac{2\\pi \\times 4.0 \\times 10^{-5}}{400 \\times 0.50} = 1.26 \\times 10^{-6}$ T m/A."
+  },
+  {
+    "title": "What is one ampere?",
+    "content": "From 1948 to 2019 the ampere was defined like this:\n\n> Two very long, thin, parallel wires stand 1 m apart in empty space. If the same current in both gives a force of $2 \\times 10^{-7}$ N on each metre, this current is **1 ampere**.\n\nThat force is tiny, about the weight of a grain of dust, so the measurement was hard.\n\nSince 2019 the ampere is defined by the **charge of the electron**: $e = 1.602176634 \\times 10^{-19}$ C exactly. One ampere is one coulomb per second."
+  },
+  {
+    "title": "Where it matters",
+    "content": "Between the two wires of a lamp cable the force is far too small to notice. But it grows with the **product** of the currents.\n\n- In a short circuit in a power station, tens of thousands of amperes can flow for a moment. The forces can bend thick copper bars.\n- The turns of a coil carry the current the same way, so neighbouring turns **attract** each other.\n- In a hot gas of charges, a plasma, a strong current squeezes itself together. This is the **pinch effect**.\n\n**In the lab:** in Change the gap, halve the gap and watch the balance. Then double both currents."
+  }
+]

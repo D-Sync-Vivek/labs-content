@@ -1,0 +1,31 @@
+{
+  "slug": "02-motion-of-a-charge-in-a-magnetic-field-c12",
+  "title": "Motion of a charge in a magnetic field",
+  "description": "Bend a beam into a glowing ring, stretch it into a spiral, and use half circles to weigh atoms one by one.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Moving Charges and Magnetism",
+    "topicNo": 2,
+    "topic": "Motion of a charge in a magnetic field"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Orbit Master",
+    "description": "Can find the radius, period and pitch of a charge moving in a magnetic field, and use a half circle to find the mass of an ion.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Make a circle",
+    "Make a spiral",
+    "Sort the ions",
+    "Challenge"
+  ]
+}

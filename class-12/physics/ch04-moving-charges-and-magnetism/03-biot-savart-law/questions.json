@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The Biot–Savart law gives the magnetic field of",
+      "options": [
+        {
+          "label": "A",
+          "text": "a charge at rest"
+        },
+        {
+          "label": "B",
+          "text": "a small piece of a wire with a current"
+        },
+        {
+          "label": "C",
+          "text": "a bar magnet only"
+        },
+        {
+          "label": "D",
+          "text": "a wire without a current"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It describes the small field dB of one current element I dℓ. The whole field is the sum of all of them."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 1.0 cm piece of wire carries 5.0 A. Its field at 10 cm, at right angles to the piece, is (μ₀/4π = 10⁻⁷ T m/A)",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0 µT"
+        },
+        {
+          "label": "B",
+          "text": "50 µT"
+        },
+        {
+          "label": "C",
+          "text": "0.050 µT"
+        },
+        {
+          "label": "D",
+          "text": "0.50 µT"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "dB = 10⁻⁷ × 5.0 × 0.010 ÷ 0.10² = 5.0 × 10⁻⁷ T = 0.50 µT."
+    },
+    {
+      "type": "single_choice",
+      "question": "A long straight wire carries 12 A. The field 6.0 cm away from it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "40 µT"
+        },
+        {
+          "label": "B",
+          "text": "4.0 µT"
+        },
+        {
+          "label": "C",
+          "text": "400 µT"
+        },
+        {
+          "label": "D",
+          "text": "20 µT"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "B = 2 × 10⁻⁷ × 12 ÷ 0.060 = 4.0 × 10⁻⁵ T = 40 µT."
+    },
+    {
+      "type": "single_choice",
+      "question": "A current flows to the right along this page. Just above the wire the magnetic field points",
+      "options": [
+        {
+          "label": "A",
+          "text": "to the right"
+        },
+        {
+          "label": "B",
+          "text": "into the page"
+        },
+        {
+          "label": "C",
+          "text": "out of the page"
+        },
+        {
+          "label": "D",
+          "text": "up the page"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Right thumb to the right: above the wire the fingers come out of the page, towards you."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the field dB of a small piece of wire four times as large?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Four times the current"
+        },
+        {
+          "label": "B",
+          "text": "Twice the current"
+        },
+        {
+          "label": "C",
+          "text": "A quarter of the distance"
+        },
+        {
+          "label": "D",
+          "text": "Half the distance"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "dB grows with I and falls with r². Four times I, or half the distance, gives four times dB. A quarter of the distance gives sixteen times."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the field of a long straight wire are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It points along the wire"
+        },
+        {
+          "label": "B",
+          "text": "Its field lines are circles"
+        },
+        {
+          "label": "C",
+          "text": "It falls with 1/r"
+        },
+        {
+          "label": "D",
+          "text": "It is the same at every distance"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The field lines are circles round the wire, and B = μ₀I/2πr falls with 1/r. The field is never along the wire."
+    },
+    {
+      "type": "true_false",
+      "question": "A small piece of wire makes no magnetic field at points that lie in line with it.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "In line θ = 0° or 180°, so sin θ = 0 and dB = 0."
+    },
+    {
+      "type": "true_false",
+      "question": "The field of a long wire falls with 1/r², just like the field of one small piece.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "For a long wire all the pieces add up, and the field falls only with 1/r."
+    },
+    {
+      "type": "fill_blank",
+      "question": "At 3.0 cm from a long wire the field is 80 µT. At 12 cm from the same wire it is ______ µT.",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "Four times the distance, one quarter of the field: 80 ÷ 4 = 20 µT."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why do the pieces at the far ends of a long wire add so little to the field near its middle?",
+      "correct_answer": [
+        "They are far away, so 1/r² is very small, and the angle between the current and the line to the point is close to 0° or 180°, so sin θ is small too."
+      ],
+      "marks": 1,
+      "explanation": "Both factors of the Biot–Savart law are small for the far pieces."
+    }
+  ]
+}

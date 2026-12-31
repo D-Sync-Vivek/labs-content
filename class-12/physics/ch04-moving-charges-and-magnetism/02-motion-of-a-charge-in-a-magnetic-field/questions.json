@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A proton and an electron enter the same field at right angles with the same speed. The radius of the proton’s circle is",
+      "options": [
+        {
+          "label": "A",
+          "text": "equal"
+        },
+        {
+          "label": "B",
+          "text": "about 1836 times smaller"
+        },
+        {
+          "label": "C",
+          "text": "about 43 times larger"
+        },
+        {
+          "label": "D",
+          "text": "about 1836 times larger"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "r = mv ÷ (qB). Speed, field and size of the charge are the same, so r goes with the mass."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charge runs in a circle in a magnetic field. Its speed is doubled. The time for one circle",
+      "options": [
+        {
+          "label": "A",
+          "text": "doubles"
+        },
+        {
+          "label": "B",
+          "text": "stays the same"
+        },
+        {
+          "label": "C",
+          "text": "is halved"
+        },
+        {
+          "label": "D",
+          "text": "becomes four times as long"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "T = 2πm ÷ (qB) does not contain the speed."
+    },
+    {
+      "type": "single_choice",
+      "question": "An alpha particle (mass 6.6 × 10⁻²⁷ kg, charge 3.2 × 10⁻¹⁹ C) flies at 2.0 × 10⁶ m/s across a field of 0.50 T. The radius of its path is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "8.3 cm"
+        },
+        {
+          "label": "B",
+          "text": "16.5 cm"
+        },
+        {
+          "label": "C",
+          "text": "4.1 cm"
+        },
+        {
+          "label": "D",
+          "text": "83 cm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "r = mv ÷ (qB) = 6.6 × 10⁻²⁷ × 2.0 × 10⁶ ÷ (3.2 × 10⁻¹⁹ × 0.50) = 0.083 m."
+    },
+    {
+      "type": "single_choice",
+      "question": "A charge enters a field at 60° to the field lines. Its path is",
+      "options": [
+        {
+          "label": "A",
+          "text": "a straight line"
+        },
+        {
+          "label": "B",
+          "text": "a circle"
+        },
+        {
+          "label": "C",
+          "text": "a spiral"
+        },
+        {
+          "label": "D",
+          "text": "a parabola"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The part of v along the field stays, the part across it runs in a circle. Together: a spiral."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the circle of an electron smaller?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Raising the gun voltage"
+        },
+        {
+          "label": "B",
+          "text": "Raising the magnetic field"
+        },
+        {
+          "label": "C",
+          "text": "Lowering the speed"
+        },
+        {
+          "label": "D",
+          "text": "Replacing the electron by a proton of the same speed"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "r = mv ÷ (qB). Less speed or more field gives a smaller circle. A larger gun voltage gives more speed."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A charge moves in a circle in a steady magnetic field. Which quantities stay the same?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its speed"
+        },
+        {
+          "label": "B",
+          "text": "Its kinetic energy"
+        },
+        {
+          "label": "C",
+          "text": "Its velocity"
+        },
+        {
+          "label": "D",
+          "text": "The radius"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The force turns the velocity but does no work. So the direction of v changes, but speed, energy and radius do not."
+    },
+    {
+      "type": "true_false",
+      "question": "A magnetic field alone can speed up a charged particle.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The force is always at right angles to the motion, so it does no work."
+    },
+    {
+      "type": "true_false",
+      "question": "In a mass spectrometer with the same voltage and field, the heavier isotope lands further from the slit.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "r = √(2mV ÷ q) ÷ B grows with the mass."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An electron spirals with 4.0 × 10⁶ m/s along the field. One turn takes 25 ns. The pitch is ______ cm.",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "Pitch = 4.0 × 10⁶ × 25 × 10⁻⁹ = 0.10 m = 10 cm."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does the kinetic energy of a charge stay the same while it runs in a circle in a magnetic field?",
+      "correct_answer": [
+        "The magnetic force is always at right angles to the velocity, so it does no work on the charge."
+      ],
+      "marks": 1,
+      "explanation": "No work means no change of kinetic energy. Only the direction of the velocity changes."
+    }
+  ]
+}

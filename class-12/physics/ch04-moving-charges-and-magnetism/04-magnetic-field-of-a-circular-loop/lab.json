@@ -1,0 +1,31 @@
+{
+  "slug": "04-magnetic-field-of-a-circular-loop-c12",
+  "title": "Magnetic field on the axis of a circular loop",
+  "description": "Slide a probe along the axis of a coil, find the constant μ₀ from a straight line, and build a pair of coils with an even field.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Moving Charges and Magnetism",
+    "topicNo": 4,
+    "topic": "Magnetic field on the axis of a circular current loop"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Coil Captain",
+    "description": "Can find the size and direction of the field at the centre and on the axis of a round coil, and set up two coils that make an even field.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Walk the axis",
+    "More turns",
+    "Two coils",
+    "Challenge"
+  ]
+}

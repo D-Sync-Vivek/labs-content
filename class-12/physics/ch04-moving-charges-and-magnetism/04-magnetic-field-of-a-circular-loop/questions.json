@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A coil of 50 turns has a radius of 5.0 cm and carries 2.0 A. The field at its centre is (μ₀ = 1.26 × 10⁻⁶ T m/A)",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.63 mT"
+        },
+        {
+          "label": "B",
+          "text": "1.26 mT"
+        },
+        {
+          "label": "C",
+          "text": "2.5 mT"
+        },
+        {
+          "label": "D",
+          "text": "0.13 mT"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "B = μ₀NI ÷ 2R = 1.26 × 10⁻⁶ × 50 × 2.0 ÷ 0.10 = 1.26 × 10⁻³ T."
+    },
+    {
+      "type": "single_choice",
+      "question": "You look at a loop from the front and the current runs clockwise. The field at the centre points",
+      "options": [
+        {
+          "label": "A",
+          "text": "towards you"
+        },
+        {
+          "label": "B",
+          "text": "to the left"
+        },
+        {
+          "label": "C",
+          "text": "upwards"
+        },
+        {
+          "label": "D",
+          "text": "away from you"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Curl the fingers of the right hand clockwise: the thumb points away from you."
+    },
+    {
+      "type": "single_choice",
+      "question": "On the axis of a loop of radius R, the field at x = R is what part of the field at the centre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "about 35 %"
+        },
+        {
+          "label": "B",
+          "text": "50 %"
+        },
+        {
+          "label": "C",
+          "text": "25 %"
+        },
+        {
+          "label": "D",
+          "text": "about 71 %"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "R³ ÷ (2R²)³ᐟ² = 1 ÷ 2³ᐟ² = 0.35."
+    },
+    {
+      "type": "single_choice",
+      "question": "The turns of a coil and the current are both doubled. The radius stays the same. The centre field becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "twice as large"
+        },
+        {
+          "label": "B",
+          "text": "eight times as large"
+        },
+        {
+          "label": "C",
+          "text": "four times as large"
+        },
+        {
+          "label": "D",
+          "text": "the same"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "B is proportional to N × I, so 2 × 2 = 4."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the field at the centre of a coil larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More turns"
+        },
+        {
+          "label": "B",
+          "text": "A larger radius"
+        },
+        {
+          "label": "C",
+          "text": "Reversing the current"
+        },
+        {
+          "label": "D",
+          "text": "A larger current"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "B = μ₀NI ÷ 2R grows with N and I and gets smaller with R. Reversing the current only reverses the direction."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about Helmholtz coils are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The currents run in opposite directions"
+        },
+        {
+          "label": "B",
+          "text": "The distance between the coils equals their radius"
+        },
+        {
+          "label": "C",
+          "text": "The field between them is almost the same everywhere"
+        },
+        {
+          "label": "D",
+          "text": "The field in the middle is zero"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The coils are equal, one radius apart, with currents in the same direction. Their fields add to a very even field."
+    },
+    {
+      "type": "true_false",
+      "question": "On the axis of a loop the field is the same at x and at −x.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "x appears only as x² in the formula, so both sides are equal in size and in direction."
+    },
+    {
+      "type": "true_false",
+      "question": "For a round loop, the thumb of the right hand shows the current and the fingers show the field.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "That is the rule for a straight wire. For a loop the fingers follow the current and the thumb shows the field."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A single loop of radius 6.28 cm carries 10 A. The field at its centre is ______ × 10⁻⁴ T. (μ₀ = 4π × 10⁻⁷ T m/A)",
+      "correct_answer": [
+        "1"
+      ],
+      "marks": 1,
+      "explanation": "B = 12.56 × 10⁻⁷ × 10 ÷ (2 × 0.0628) = 1.0 × 10⁻⁴ T."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does the field on the axis of a loop point exactly along the axis?",
+      "correct_answer": [
+        "For every piece of the loop there is a piece on the opposite side. The parts of their fields across the axis are opposite and cancel, so only the parts along the axis remain."
+      ],
+      "marks": 1,
+      "explanation": "The loop looks the same all round, so no sideways direction is special."
+    }
+  ]
+}

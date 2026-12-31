@@ -1,0 +1,31 @@
+{
+  "slug": "06-solenoid-c12",
+  "title": "The solenoid",
+  "description": "Wind a coil turn by turn until its field runs straight, slide a probe through it, and build an electromagnet that lifts and lets go.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Moving Charges and Magnetism",
+    "topicNo": 6,
+    "topic": "The solenoid"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Coil Master",
+    "description": "Can find the field inside a long solenoid and at its end, name its poles, and choose the right core for an electromagnet.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Wind a coil",
+    "Look inside",
+    "Lift with it",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Always sideways",
+    "content": "Tie a stone to a string and whirl it round. The string always pulls towards your hand, never along the path. So the stone keeps turning. 🪨\n\nA magnetic field does the same to a moving charge. The force $q\\,\\vec v \\times \\vec B$ is always at right angles to $\\vec v$. It cannot speed the charge up or slow it down. It can only **turn** it.\n\nWhat happens next depends on the angle between $\\vec v$ and $\\vec B$:\n\n| Angle | Path |\n|---|---|\n| 90° | circle |\n| 0° or 180° | straight line |\n| anything else | spiral (helix) |"
+  },
+  {
+    "title": "The radius of the circle",
+    "content": "The magnetic force is the centripetal force:\n\n$$qvB = \\frac{mv^2}{r} \\quad\\Rightarrow\\quad r = \\frac{mv}{qB}$$\n\n- Faster or heavier: a larger circle.\n- More charge or a stronger field: a smaller circle.\n\n**Example:** an electron at $8.4 \\times 10^6$ m/s in a field of 1.0 mT:\n\n$$r = \\frac{9.1 \\times 10^{-31} \\times 8.4 \\times 10^6}{1.6 \\times 10^{-19} \\times 1.0 \\times 10^{-3}} = 0.048\\ \\text{m} = 4.8\\ \\text{cm}$$"
+  },
+  {
+    "title": "A clock that ignores speed",
+    "content": "How long does one circle take?\n\n$$T = \\frac{2\\pi r}{v} = \\frac{2\\pi m}{qB}$$\n\nThe speed has cancelled! A fast charge runs a long circle, a slow one a short circle, and both need the **same time**. ⏱️\n\nThe number of turns each second is the **cyclotron frequency**:\n\n$$\\nu = \\frac{qB}{2\\pi m}$$\n\nMachines called cyclotrons use this. They push the particles once in every half turn, always with the same beat."
+  },
+  {
+    "title": "Weighing the electron",
+    "content": "In a fine-beam tube, a voltage $V$ gives the electrons their speed:\n\n$$eV = \\tfrac12 mv^2$$\n\nPut this together with $r = mv/(eB)$ and the speed drops out:\n\n$$\\frac{e}{m} = \\frac{2V}{B^2 r^2}$$\n\n**Example:** 200 V, 1.0 mT and a ring of 4.77 cm give $e/m = 1.76 \\times 10^{11}$ C/kg.\n\n**In the lab:** the ring is read to the nearest millimetre, so your values scatter a little around 1.76. That is how real measurements behave."
+  },
+  {
+    "title": "The spiral",
+    "content": "Split the velocity into two parts:\n\n- $v\\cos\\theta$ **along** the field: no force, so it never changes.\n- $v\\sin\\theta$ **across** the field: this part runs in a circle.\n\nTogether they make a spiral with\n\n$$r = \\frac{mv\\sin\\theta}{qB}, \\qquad \\text{pitch} = v\\cos\\theta \\cdot T = \\frac{2\\pi m v\\cos\\theta}{qB}$$\n\n**Example:** $v\\cos\\theta = 5.0 \\times 10^6$ m/s and $T = 36$ ns give a pitch of $0.18$ m.\n\nThe Earth's field guides charged particles from the Sun in spirals towards the poles. There they hit the air and make it glow: the **aurora**. 🌌"
+  },
+  {
+    "title": "Atoms on the scales",
+    "content": "A **mass spectrometer** weighs single ions. A voltage gives each ion the energy $qV$. Then a field bends it into a half circle, and it hits a plate at the distance $2r$ from the slit.\n\n$$m = \\frac{qB^2r^2}{2V}$$\n\nNeon makes two marks, for 20 u and 22 u. Both are neon! Atoms of one element with different masses are called **isotopes**.\n\n**Common mistake:** taking the distance on the plate as the radius. It is the **diameter**, $2r$.\n\n**In the lab:** sample X is a secret. Weigh its ions and name the element."
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A closed path goes once round a wire that carries 5.0 A. What is ∮B·dl? (μ₀ = 4π × 10⁻⁷ T m/A)",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.0 × 10⁻⁶ T m"
+        },
+        {
+          "label": "B",
+          "text": "6.3 × 10⁻⁶ T m"
+        },
+        {
+          "label": "C",
+          "text": "2.5 × 10⁻⁵ T m"
+        },
+        {
+          "label": "D",
+          "text": "It depends on the radius of the path"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "∮B·dl = μ₀I = 4π × 10⁻⁷ × 5.0 = 6.3 × 10⁻⁶ T m."
+    },
+    {
+      "type": "single_choice",
+      "question": "A path encloses three wires: 6 A up, 2 A up and 5 A down. Up counts as positive. The enclosed current is",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 A"
+        },
+        {
+          "label": "B",
+          "text": "13 A"
+        },
+        {
+          "label": "C",
+          "text": "8 A"
+        },
+        {
+          "label": "D",
+          "text": "−3 A"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Add with signs: 6 + 2 − 5 = 3 A."
+    },
+    {
+      "type": "single_choice",
+      "question": "A long solid wire of radius a carries a steady current. Where is its magnetic field largest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "On the axis"
+        },
+        {
+          "label": "B",
+          "text": "At r = a/2"
+        },
+        {
+          "label": "C",
+          "text": "Far away from the wire"
+        },
+        {
+          "label": "D",
+          "text": "At the surface"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Inside, B grows with r. Outside, it falls as 1/r. So it is largest at the surface."
+    },
+    {
+      "type": "single_choice",
+      "question": "A solid wire of radius 2.0 mm has a field of 6.0 mT at its surface. The field 1.0 mm from its axis is",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 mT"
+        },
+        {
+          "label": "B",
+          "text": "6.0 mT"
+        },
+        {
+          "label": "C",
+          "text": "3.0 mT"
+        },
+        {
+          "label": "D",
+          "text": "1.5 mT"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Inside a solid wire B grows evenly with r. At half the radius it is half as large: 3.0 mT."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A closed path does not go round any wire, but there is a wire with a current close to it. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The field on the path is zero everywhere"
+        },
+        {
+          "label": "B",
+          "text": "The sum ∮B·dl is zero"
+        },
+        {
+          "label": "C",
+          "text": "Some steps give positive and some give negative parts"
+        },
+        {
+          "label": "D",
+          "text": "The sum ∮B·dl equals μ₀I"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The wire makes a field on the path, but the parts along and against the walk cancel. So the sum is zero."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For which currents does Ampère’s law give the field in a simple way?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A long straight wire"
+        },
+        {
+          "label": "B",
+          "text": "A short piece of wire"
+        },
+        {
+          "label": "C",
+          "text": "One round loop"
+        },
+        {
+          "label": "D",
+          "text": "A long hollow tube"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "You need a path on which B is even and along the path. A short wire and a single round loop do not have one."
+    },
+    {
+      "type": "true_false",
+      "question": "If ∮B·dl round a path is zero, then B is zero at every point of the path.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only the sum is zero. Forward and backward parts can cancel, or the enclosed currents add up to zero."
+    },
+    {
+      "type": "true_false",
+      "question": "The field in the empty middle of a long hollow tube with a current in its wall is zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "A circle in the middle encloses no current, and B would be the same all round it. So B = 0."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A long wire carries 20 A. The field 10 cm away from it is ______ µT. (μ₀ = 4π × 10⁻⁷ T m/A)",
+      "correct_answer": [
+        "40"
+      ],
+      "marks": 1,
+      "explanation": "B = μ₀I ÷ (2πr) = 2 × 10⁻⁷ × 20 ÷ 0.10 = 4.0 × 10⁻⁵ T = 40 µT."
+    },
+    {
+      "type": "short_answer",
+      "question": "You walk round a wire on a circle, then on a circle twice as large. Why is the sum of B·dl the same?",
+      "correct_answer": [
+        "On the larger circle the field is half as strong, but the path is twice as long, so the product B × 2πr stays the same."
+      ],
+      "marks": 1,
+      "explanation": "B falls as 1/r and the length grows with r. The two changes cancel exactly."
+    }
+  ]
+}

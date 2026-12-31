@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In a moving coil galvanometer the field is made radial. The reason is that",
+      "options": [
+        {
+          "label": "A",
+          "text": "the coil becomes lighter"
+        },
+        {
+          "label": "B",
+          "text": "the scale becomes even"
+        },
+        {
+          "label": "C",
+          "text": "the spring becomes stiffer"
+        },
+        {
+          "label": "D",
+          "text": "no current is needed"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "In a radial field the torque is NIAB at every angle, so the turn is proportional to the current."
+    },
+    {
+      "type": "single_choice",
+      "question": "A galvanometer has G = 60 Ω and shows full scale at 2 mA. Which shunt makes an ammeter for 0 to 242 mA?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0 Ω"
+        },
+        {
+          "label": "B",
+          "text": "120 Ω"
+        },
+        {
+          "label": "C",
+          "text": "0.25 Ω"
+        },
+        {
+          "label": "D",
+          "text": "0.50 Ω"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "S = Ig G ÷ (I − Ig) = 0.002 × 60 ÷ 0.240 = 0.50 Ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "The same galvanometer (60 Ω, 2 mA) should measure up to 12 V. The resistor in series must be",
+      "options": [
+        {
+          "label": "A",
+          "text": "5940 Ω"
+        },
+        {
+          "label": "B",
+          "text": "6060 Ω"
+        },
+        {
+          "label": "C",
+          "text": "6000 Ω"
+        },
+        {
+          "label": "D",
+          "text": "594 Ω"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "R = V ÷ Ig − G = 12 ÷ 0.002 − 60 = 5940 Ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "The number of turns of the coil is doubled, and so its resistance doubles too. Then",
+      "options": [
+        {
+          "label": "A",
+          "text": "both sensitivities double"
+        },
+        {
+          "label": "B",
+          "text": "both stay the same"
+        },
+        {
+          "label": "C",
+          "text": "the current sensitivity doubles, the voltage sensitivity stays"
+        },
+        {
+          "label": "D",
+          "text": "the voltage sensitivity doubles, the current sensitivity stays"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Current sensitivity NAB ÷ k grows with N. Voltage sensitivity NAB ÷ (kR) does not change, because N and R both double."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the needle turn further for the same current?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A stronger magnet"
+        },
+        {
+          "label": "B",
+          "text": "A stiffer spring"
+        },
+        {
+          "label": "C",
+          "text": "A coil with a larger area"
+        },
+        {
+          "label": "D",
+          "text": "More turns"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "φ = NAB I ÷ k. A stiffer spring has a larger k and turns less."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about meters are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An ammeter should have a large resistance"
+        },
+        {
+          "label": "B",
+          "text": "An ammeter is connected in series"
+        },
+        {
+          "label": "C",
+          "text": "A voltmeter should have a large resistance"
+        },
+        {
+          "label": "D",
+          "text": "A voltmeter has a shunt inside"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "An ammeter has a shunt in parallel with the coil and goes in series into the circuit. A voltmeter has a large resistor in series and goes across the part."
+    },
+    {
+      "type": "true_false",
+      "question": "A shunt lowers the resistance of the whole meter.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Two resistors in parallel are always less than the smaller one."
+    },
+    {
+      "type": "true_false",
+      "question": "A perfect ammeter has a very large resistance.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It should not change the current, so its resistance should be zero."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A galvanometer turns by 30° for 0.5 mA. For 0.8 mA it turns by ______ degrees.",
+      "correct_answer": [
+        "48"
+      ],
+      "marks": 1,
+      "explanation": "The turn is proportional to the current: 30 ÷ 0.5 = 60° for each mA, so 60 × 0.8 = 48°."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does a galvanometer have a spring?",
+      "correct_answer": [
+        "The spring gives a restoring torque kφ that balances the magnetic torque, so the needle stops at an angle that depends on the current."
+      ],
+      "marks": 1,
+      "explanation": "Without a spring even a tiny current would turn the coil as far as it can go."
+    }
+  ]
+}

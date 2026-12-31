@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A proton moves at 4.0 × 10⁶ m/s at right angles to a field of 0.50 T. The force on it is (e = 1.6 × 10⁻¹⁹ C)",
+      "options": [
+        {
+          "label": "A",
+          "text": "8.0 × 10⁻¹³ N"
+        },
+        {
+          "label": "B",
+          "text": "1.3 × 10⁻¹² N"
+        },
+        {
+          "label": "C",
+          "text": "3.2 × 10⁻¹³ N"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "F = qvB = 1.6 × 10⁻¹⁹ × 4.0 × 10⁶ × 0.50 = 3.2 × 10⁻¹³ N."
+    },
+    {
+      "type": "single_choice",
+      "question": "An electron moves to the right. The magnetic field points towards you, out of the page. The force on the electron points",
+      "options": [
+        {
+          "label": "A",
+          "text": "up"
+        },
+        {
+          "label": "B",
+          "text": "down"
+        },
+        {
+          "label": "C",
+          "text": "to the right"
+        },
+        {
+          "label": "D",
+          "text": "towards you"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "For a positive charge v × B points down. The electron is negative, so the force points up."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 20 cm long wire carries 3.0 A in a field of 0.40 T. The wire makes 30° with the field. The force on it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.24 N"
+        },
+        {
+          "label": "B",
+          "text": "0.21 N"
+        },
+        {
+          "label": "C",
+          "text": "12 N"
+        },
+        {
+          "label": "D",
+          "text": "0.12 N"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "F = BIℓ sin θ = 0.40 × 3.0 × 0.20 × ½ = 0.12 N."
+    },
+    {
+      "type": "single_choice",
+      "question": "In crossed fields of E = 6.0 kV/m and B = 0.20 mT a beam goes straight. Its speed is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.2 m/s"
+        },
+        {
+          "label": "B",
+          "text": "3.0 × 10⁷ m/s"
+        },
+        {
+          "label": "C",
+          "text": "3.0 × 10⁴ m/s"
+        },
+        {
+          "label": "D",
+          "text": "1.2 × 10⁷ m/s"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "v = E ÷ B = 6000 ÷ (2.0 × 10⁻⁴) = 3.0 × 10⁷ m/s."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which cases is the magnetic force zero?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A neutron flies across a field"
+        },
+        {
+          "label": "B",
+          "text": "A proton is at rest in a field"
+        },
+        {
+          "label": "C",
+          "text": "An electron flies at right angles to a field"
+        },
+        {
+          "label": "D",
+          "text": "A proton flies along the field lines"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "F = qvB sin θ. It is zero if q, v or sin θ is zero. At 90° it is largest."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A charge moves in a magnetic field only. Which quantities can the field change?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The direction of motion"
+        },
+        {
+          "label": "B",
+          "text": "The kinetic energy"
+        },
+        {
+          "label": "C",
+          "text": "The momentum, as a vector"
+        },
+        {
+          "label": "D",
+          "text": "The speed"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The force is always sideways to the motion, so it does no work. It changes the direction, and so the velocity and momentum as vectors, but not the speed or the kinetic energy."
+    },
+    {
+      "type": "true_false",
+      "question": "A velocity selector set for electrons of speed v also lets protons of speed v go straight.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "qE = qvB: the charge cancels, so v = E ÷ B holds for every charged particle."
+    },
+    {
+      "type": "true_false",
+      "question": "The force on a wire with a current is largest when the wire lies along the field.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Along the field sin 0° = 0 and there is no force. It is largest at right angles."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A 6.0 g rod lies across a field of 0.20 T, with 15 cm of it in the field. The current that makes it float is ______ A. (g = 10 m/s²)",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "BIℓ = mg, so I = 0.060 ÷ (0.20 × 0.15) = 2.0 A."
+    },
+    {
+      "type": "short_answer",
+      "question": "An electron and a proton cross the same field with the same speed. Why does the electron bend much more?",
+      "correct_answer": [
+        "The force qvB is equal in size for both, but the electron's mass is about 1836 times smaller, so its acceleration is much larger."
+      ],
+      "marks": 1,
+      "explanation": "The same force gives a lighter particle a larger acceleration. The two also bend in opposite directions."
+    }
+  ]
+}

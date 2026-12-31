@@ -1,0 +1,23 @@
+{
+  "slug": "moving-charges-and-magnetism-c12",
+  "title": "Moving Charges and Magnetism",
+  "description": "Class 12 Physics virtual labs on moving charges and magnetism.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Moving Charges and Magnetism",
+    "topics": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}

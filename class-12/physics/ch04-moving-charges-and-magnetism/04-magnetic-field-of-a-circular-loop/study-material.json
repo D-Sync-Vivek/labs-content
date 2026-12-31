@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A ring that acts like a magnet",
+    "content": "Bend a wire into a ring and send a current through it. The ring now has a magnetic field like a short bar magnet! 🧲\n\nEach small piece of the ring makes a little field. In the centre all these little fields point the **same way**, so they add up.\n\nCoils like this are everywhere: in loudspeakers, wireless chargers, metal detectors and hospital scanners."
+  },
+  {
+    "title": "Field at the centre",
+    "content": "Every piece of the loop is at the same distance $R$ from the centre and at right angles to the line towards it. The Biot–Savart law then gives, for $N$ turns:\n\n$$B = \\frac{\\mu_0 N I}{2R}$$\n\nwith $\\mu_0 = 4\\pi \\times 10^{-7}$ T m/A.\n\n**Example:** 100 turns, $R = 10$ cm, $I = 2.0$ A:\n\n$$B = \\frac{4\\pi \\times 10^{-7} \\times 100 \\times 2.0}{2 \\times 0.10} = 1.26 \\times 10^{-3}\\ \\text{T} = 1.26\\ \\text{mT}$$\n\nThat is about 30 times the field of the Earth."
+  },
+  {
+    "title": "Along the axis",
+    "content": "Move away from the centre by a distance $x$ along the axis. Two things happen:\n\n1. The wire is further away, so each little field is weaker.\n2. The little fields tilt. Their sideways parts **cancel**; only the parts along the axis are left.\n\n$$B = \\frac{\\mu_0 N I R^2}{2\\,(x^2 + R^2)^{3/2}}$$\n\n| Place | Field, compared with the centre |\n|---|---|\n| $x = 0$ | 100 % |\n| $x = \\tfrac12 R$ | 72 % |\n| $x = R$ | 35 % |\n| $x = 2R$ | 9 % |"
+  },
+  {
+    "title": "Which way does it point?",
+    "content": "Use your **right hand**: ✋\n\n- Curl the fingers along the current.\n- The thumb points along the field inside the loop.\n\nLook at the loop from the front. If the current runs **anticlockwise**, the field comes **towards you**. That side is a north pole. If the current runs clockwise, the field goes away from you, and you see a south pole.\n\n**Common mistake:** this rule is not the one for a straight wire. There the thumb is the current and the fingers are the field. Here it is the other way round."
+  },
+  {
+    "title": "Far away: a tiny magnet",
+    "content": "Very far out on the axis, $x$ is much larger than $R$. Then $(x^2 + R^2)^{3/2} \\approx x^3$ and\n\n$$B \\approx \\frac{\\mu_0}{4\\pi}\\,\\frac{2m}{x^3}, \\qquad m = N I A$$\n\nHere $A = \\pi R^2$ is the area of the loop and $m$ is its **magnetic moment**.\n\nThis looks just like the field of an electric dipole on its axis. So a current loop is a **magnetic dipole**. Twice as far away means only one eighth of the field."
+  },
+  {
+    "title": "An even field with two coils",
+    "content": "One coil has its strongest field in the centre, and then it falls. For many experiments you need the **same** field over a wider space.\n\nPut two equal coils on one axis with equal currents in the same direction. The falling field of one coil is filled up by the rising field of the other.\n\nIt works best when the distance between the coils equals their radius: $a = R$. This pair is called **Helmholtz coils**. In the middle\n\n$$B = \\left(\\frac45\\right)^{3/2} \\frac{\\mu_0 N I}{R}$$\n\n**Example:** 50 turns, 10 cm, 2.0 A give 0.90 mT. Within 2 cm of the middle it changes by less than 0.2 %!"
+  },
+  {
+    "title": "Try it in the lab",
+    "content": "**Walk the axis:** record five places and watch the curve appear. Is it the same on both sides?\n\n**More turns:** change $N$, $I$ and $R$ as you like. If you plot $B$ against $\\frac{NI}{2R}$, all points fall on one line. Its slope is $\\mu_0$.\n\n**Two coils:** find the distance with the smallest change. Then reverse one current and explain the zero in the middle."
+  }
+]

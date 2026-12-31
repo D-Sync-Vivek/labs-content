@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A needle that moved",
+    "content": "In 1820 Hans Christian Oersted saw a compass needle turn when he switched on a current nearby. 🧭 A current makes a **magnetic field**!\n\nBut how strong is it, and where does it point? Two French scientists, Jean-Baptiste Biot and Félix Savart, measured it carefully. Their idea: cut the wire into **tiny pieces**, find the field of one piece, and add them all up.\n\nA tiny piece of length $d\\ell$ with the current $I$ is called a **current element**, $I\\,d\\vec\\ell$."
+  },
+  {
+    "title": "The law for one small piece",
+    "content": "The field $dB$ of one current element at a distance $r$ is\n\n$$dB = \\frac{\\mu_0}{4\\pi}\\,\\frac{I\\,d\\ell\\,\\sin\\theta}{r^2}$$\n\n- $\\theta$ is the angle between the current and the line to the point.\n- $\\mu_0$ is the **permeability of free space**. In practice $\\frac{\\mu_0}{4\\pi} = 10^{-7}$ T m/A.\n\n**Example:** 10 A in a 1 cm piece, 5 cm away, at 90°:\n\n$$dB = 10^{-7} \\times \\frac{10 \\times 0.01}{0.05^2} = 4 \\times 10^{-6}\\ \\text{T} = 4\\ \\mu\\text{T}$$"
+  },
+  {
+    "title": "Distance and angle",
+    "content": "| Change | What happens to $dB$ |\n|---|---|\n| Twice the current | twice as large |\n| Twice the distance | **one quarter** |\n| 90° → 30° | one half |\n| 0° or 180° | **zero** |\n\nSo a piece of wire makes no field straight ahead of it or straight behind it.\n\n**Compare with a charge:** the electric field of a small charge also falls with $1/r^2$. But it points along the line from the charge, and it has no $\\sin\\theta$."
+  },
+  {
+    "title": "Which way does it point?",
+    "content": "In vector form:\n\n$$d\\vec B = \\frac{\\mu_0}{4\\pi}\\,\\frac{I\\,d\\vec\\ell \\times \\hat r}{r^2}$$\n\nThe cross product says: $d\\vec B$ is at **right angles** to the piece **and** to the line to the point.\n\nFor a straight wire use your **right hand**: point the thumb along the current. Your fingers curl the way the field goes. The field lines are **circles** round the wire.\n\n**Common mistake:** drawing the field along the wire, or pointing away from it. It goes *round* the wire."
+  },
+  {
+    "title": "Adding the pieces",
+    "content": "At a point beside a straight wire all the pieces make fields in the **same direction**. So their sizes simply add:\n\n$$B = \\int dB$$\n\nThe nearest pieces count most. Pieces far away have a large $r$ and a small $\\sin\\theta$.\n\nFor a very long wire the sum is\n\n$$B = \\frac{\\mu_0 I}{2\\pi R}$$\n\n**Example:** a wire of 32 cm gives about 97 % of this value at a distance of 4 cm. That is already almost “endless”."
+  },
+  {
+    "title": "One piece or a whole wire?",
+    "content": "Here is a surprise. One small piece: $dB \\propto \\dfrac{1}{r^2}$. A long wire: $B \\propto \\dfrac{1}{r}$.\n\nWhy? When you step back from a long wire, each piece gets weaker, but **more** pieces come into a good angle.\n\n**Example:** a long wire with 15 A at 5 cm:\n\n$$B = \\frac{2 \\times 10^{-7} \\times 15}{0.05} = 6 \\times 10^{-5}\\ \\text{T} = 60\\ \\mu\\text{T}$$\n\nThe field of the Earth is about 40 µT. So a compass next to this cable would point the wrong way!"
+  },
+  {
+    "title": "Finding a hidden current",
+    "content": "You cannot see a current, but you can measure its field without touching the wire. Electricians use **clamp meters** that work in this way. ⚡\n\nPlot $B$ against $\\frac1r$. The points lie on a line through zero, and its slope is\n\n$$\\text{slope} = \\frac{\\mu_0 I}{2\\pi} = 2 \\times 10^{-7} \\times I$$\n\n**In the lab:** in Near and far, record three distances for wire C. How many amperes does it carry?"
+  }
+]

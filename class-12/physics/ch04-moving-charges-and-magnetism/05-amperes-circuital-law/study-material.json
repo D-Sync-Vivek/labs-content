@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A walk that always ends the same",
+    "content": "Take a magnetic sensor for a walk around a wire that carries a current. 🚶 At each small step, multiply two numbers:\n\n- the part of the field that points **along** your step, $B_{\\parallel}$\n- the length of the step, $dl$\n\nAdd all the products until you are back at the start.\n\nHere is the surprise. A small circle or a large circle, a square or a crooked path: the sum is **always the same**. It depends only on the current that your path goes around."
+  },
+  {
+    "title": "Ampère’s circuital law",
+    "content": "The sum round a closed path is written with a circle on the integral sign:\n\n$$\\oint \\vec B \\cdot d\\vec l = \\mu_0 I$$\n\n- $I$ is the **total current through the area** inside the path.\n- $\\mu_0 = 4\\pi \\times 10^{-7}$ T m/A is the permeability of free space.\n\n**Example:** the path goes once round a wire with 10 A.\n\n$$\\oint \\vec B \\cdot d\\vec l = 4\\pi \\times 10^{-7} \\times 10 = 1.26 \\times 10^{-5}\\ \\text{T m}$$\n\nThe law is true for steady currents."
+  },
+  {
+    "title": "Plus and minus",
+    "content": "Currents have a sign in this law. Use your **right hand**: curl the fingers along your walk. The thumb shows the **positive** direction.\n\n| Current through the loop | Counts as |\n|---|---|\n| along the thumb | + |\n| against the thumb | − |\n| outside the loop | 0 |\n\n**Example:** a loop goes round two wires. One carries 8 A along the thumb, the other 5 A against it.\n\n$$I = 8 - 5 = 3\\ \\text{A}$$\n\n**Common mistake:** thinking that a wire outside the loop makes no field on the path. It does! But its pushes forward and backward cancel over the full walk."
+  },
+  {
+    "title": "The field of a long straight wire",
+    "content": "Now use the law to find a field. Choose a circle of radius $r$ around the wire. By symmetry, $B$ has the same size everywhere on it and points along it. So the sum is easy:\n\n$$B \\times 2\\pi r = \\mu_0 I \\quad\\Rightarrow\\quad B = \\frac{\\mu_0 I}{2\\pi r}$$\n\n**Example:** 5 cm away from a wire with 10 A:\n\n$$B = \\frac{4\\pi \\times 10^{-7} \\times 10}{2\\pi \\times 0.05} = 4.0 \\times 10^{-5}\\ \\text{T} = 40\\ \\mu\\text{T}$$\n\nThat is about as strong as the field of the Earth."
+  },
+  {
+    "title": "Inside a thick wire",
+    "content": "A wire has a radius $a$ and the current is spread evenly over it. Take a circle of radius $r < a$. It encloses only a part of the current:\n\n$$I_{in} = I\\,\\frac{r^2}{a^2}$$\n\nSo\n\n$$B = \\frac{\\mu_0 I}{2\\pi a^2}\\, r \\quad (r < a), \\qquad B = \\frac{\\mu_0 I}{2\\pi r} \\quad (r > a)$$\n\nThe field starts at **zero** in the middle, rises evenly to the surface, and then falls as $1/r$. It is **largest at the surface**.\n\n**Hollow tube:** a circle in the empty middle encloses no current. So the field there is zero."
+  },
+  {
+    "title": "When does the law help?",
+    "content": "The law is always true for steady currents. But it gives you $B$ **quickly** only when there is enough symmetry. Look for a path on which\n\n1. $B$ is along the path and has the same size, or\n2. $B$ is at right angles to the path, or\n3. $B$ is zero.\n\nGood cases: a long straight wire, a long solenoid, a thick wire, a hollow tube.\n\nFor a short wire or a single round loop there is no such path. Then use the Biot–Savart law."
+  },
+  {
+    "title": "Ampère and Gauss",
+    "content": "You know a law like this already!\n\n| Gauss’s law | Ampère’s law |\n|---|---|\n| closed **surface** | closed **path** |\n| counts the **charge** inside | counts the **current** through |\n| gives $\\vec E$ | gives $\\vec B$ |\n\nBoth turn a hard sum into easy counting.\n\n**Remember:** if the sum is zero, the field does not have to be zero. It only means that the total enclosed current is zero.\n\n**In the lab:** in Choose a path, set 8 A and −8 A and walk round both wires. The sum is zero, but the arrows are not!"
+  }
+]

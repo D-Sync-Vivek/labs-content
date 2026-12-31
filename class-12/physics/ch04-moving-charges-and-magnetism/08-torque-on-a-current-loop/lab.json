@@ -1,0 +1,31 @@
+{
+  "slug": "08-torque-on-a-current-loop-c12",
+  "title": "Torque on a current loop",
+  "description": "Let a loop swing in a magnetic field, weigh its twist to find its magnetic moment, and build a motor that keeps on turning.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Moving Charges and Magnetism",
+    "topicNo": 8,
+    "topic": "Torque on a current loop, magnetic dipole"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Motor Maker",
+    "description": "Can find the magnetic moment of a current loop and the torque on it in a field, and explain how a commutator keeps a motor turning.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Turn the loop",
+    "Best angle",
+    "Make it spin",
+    "Challenge"
+  ]
+}

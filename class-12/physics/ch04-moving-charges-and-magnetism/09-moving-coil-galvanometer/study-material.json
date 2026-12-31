@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A needle moved by a magnet",
+    "content": "How do you see a current of one thousandth of an ampere? Let it push something! 🧲\n\nA **moving coil galvanometer** is a small coil on a pivot between the poles of a magnet. A current makes the coil a magnetic dipole, and the field turns it. The torque is\n\n$$\\tau = NIAB$$\n\nwith $N$ turns of area $A$ in the field $B$. A thin spring pushes back with $k\\phi$. The coil stops where both are equal:\n\n$$k\\phi = NIAB \\quad\\Rightarrow\\quad \\phi = \\left(\\frac{NAB}{k}\\right) I$$\n\nTwice the current, twice the angle."
+  },
+  {
+    "title": "Why the poles are curved",
+    "content": "In a flat field, the torque on a turned coil is $NIAB\\cos\\phi$. It gets weaker as the coil turns, so the marks on the scale would crowd together at the end.\n\nThe makers use two tricks:\n\n- **Curved poles**\n- A **soft iron cylinder** inside the coil\n\nTogether they make a **radial** field. It always points along the plane of the coil, whatever the angle. So the torque is always $NIAB$ and the scale is **even**. The iron also makes the field stronger."
+  },
+  {
+    "title": "How sensitive is it?",
+    "content": "The **current sensitivity** is the turn for each unit of current:\n\n$$\\frac{\\phi}{I} = \\frac{NAB}{k}$$\n\nMore turns, a stronger magnet or a softer spring make it larger.\n\nThe **voltage sensitivity** is the turn for each volt. With $I = V/R$:\n\n$$\\frac{\\phi}{V} = \\frac{NAB}{kR}$$\n\n**Careful:** twice the turns also means twice the wire, so $R$ doubles too. The current sensitivity doubles, but the voltage sensitivity stays the **same**."
+  },
+  {
+    "title": "The shunt: make an ammeter",
+    "content": "Our galvanometer shows its full scale at $I_g = 1$ mA. How can it measure 100 mA? Give the rest another road! 🛣️\n\nA small resistor $S$ **in parallel** with the coil is called a **shunt**. Both have the same voltage:\n\n$$I_g G = (I - I_g)\\,S \\quad\\Rightarrow\\quad S = \\frac{I_g G}{I - I_g}$$\n\n**Example:** $G = 100\\ \\Omega$, $I_g = 1$ mA, range 100 mA:\n\n$$S = \\frac{0.001 \\times 100}{0.099} = 1.01\\ \\Omega$$\n\n99 of 100 parts of the current take the shunt. The meter now has only about 1 Ω, so it hardly disturbs the circuit."
+  },
+  {
+    "title": "The series resistor: make a voltmeter",
+    "content": "The coil alone reaches full scale at $I_gG = 0.1$ V. To measure more, put a large resistor $R$ **in series** with it:\n\n$$V = I_g(R + G) \\quad\\Rightarrow\\quad R = \\frac{V}{I_g} - G$$\n\n**Example:** range 3 V:\n\n$$R = \\frac{3}{0.001} - 100 = 2900\\ \\Omega$$\n\nA voltmeter goes **across** the part you want to measure. Its large resistance lets only a tiny current through, so the circuit stays almost as it was."
+  },
+  {
+    "title": "Which meter goes where?",
+    "content": "| | Ammeter | Voltmeter |\n|---|---|---|\n| Resistor added | small, in parallel | large, in series |\n| Resistance of the meter | very small | very large |\n| Place in the circuit | in series | in parallel |\n| Perfect meter | 0 Ω | endless |\n\n**Common mistake:** an ammeter connected across a battery. Its resistance is almost zero, so a huge current flows and can burn the coil.\n\n**In the lab:** in Make an ammeter, set the shunt for 50 mA. You need about 2 Ω."
+  }
+]

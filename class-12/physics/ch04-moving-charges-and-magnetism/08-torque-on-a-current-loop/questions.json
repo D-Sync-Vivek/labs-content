@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A coil of 100 turns has an area of 5.0 cm² and carries 2.0 A. Its magnetic moment is",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 A m²"
+        },
+        {
+          "label": "B",
+          "text": "1.0 × 10⁻³ A m²"
+        },
+        {
+          "label": "C",
+          "text": "0.10 A m²"
+        },
+        {
+          "label": "D",
+          "text": "1000 A m²"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "m = NIA = 100 × 2.0 × 5.0 × 10⁻⁴ = 0.10 A m²."
+    },
+    {
+      "type": "single_choice",
+      "question": "A loop with m = 0.20 A m² lies in a field of 0.50 T. The angle between m and B is 30°. The torque is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.050 N m"
+        },
+        {
+          "label": "B",
+          "text": "0.10 N m"
+        },
+        {
+          "label": "C",
+          "text": "0.087 N m"
+        },
+        {
+          "label": "D",
+          "text": "0.40 N m"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "τ = mB sin θ = 0.20 × 0.50 × ½ = 0.050 N m."
+    },
+    {
+      "type": "single_choice",
+      "question": "The plane of a current loop is parallel to the magnetic field. The torque on it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "half of its largest value"
+        },
+        {
+          "label": "C",
+          "text": "against the current"
+        },
+        {
+          "label": "D",
+          "text": "at its largest value"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "If the plane is along B, its normal is at 90° to B. sin 90° = 1, so the torque is largest."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does the split-ring commutator of a simple motor do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It makes the field stronger"
+        },
+        {
+          "label": "B",
+          "text": "It reverses the current in the coil every half turn"
+        },
+        {
+          "label": "C",
+          "text": "It holds the coil still"
+        },
+        {
+          "label": "D",
+          "text": "It turns the magnet"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It swaps the contacts every half turn. So the current in the coil reverses and the torque keeps its direction."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes double the largest torque on a coil in a field?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Twice as many turns"
+        },
+        {
+          "label": "B",
+          "text": "Twice the width and twice the height"
+        },
+        {
+          "label": "C",
+          "text": "Twice the area"
+        },
+        {
+          "label": "D",
+          "text": "Twice the current"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "τ = NIAB. Turns, area and current each count once. Doubling both the width and the height makes the area four times as large."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A current loop is free to turn in an even magnetic field. In which positions is the torque zero?",
+      "options": [
+        {
+          "label": "A",
+          "text": "m at right angles to B"
+        },
+        {
+          "label": "B",
+          "text": "m along B"
+        },
+        {
+          "label": "C",
+          "text": "the plane of the loop along B"
+        },
+        {
+          "label": "D",
+          "text": "m opposite to B"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "sin 0° = sin 180° = 0. At 0° the loop is stable, at 180° it is not."
+    },
+    {
+      "type": "true_false",
+      "question": "In an even magnetic field, the total force on a closed current loop is zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The forces on opposite sides are equal and opposite. They can turn the loop, but not push it away."
+    },
+    {
+      "type": "true_false",
+      "question": "A round loop feels a larger torque than a square loop with the same area, current and turns.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only m = NIA counts. The shape does not matter."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A coil with m = 0.40 A m² is at right angles to a field of 0.25 T, so θ = 90°. The torque is ______ mN m.",
+      "correct_answer": [
+        "100"
+      ],
+      "marks": 1,
+      "explanation": "τ = mB = 0.40 × 0.25 = 0.10 N m = 100 mN m."
+    },
+    {
+      "type": "short_answer",
+      "question": "A loop with a current swings and comes to rest in a magnetic field. In which position does it stop, and why?",
+      "correct_answer": [
+        "It stops with its magnetic moment along the field (its plane at right angles to the field), because there the torque is zero and the energy is lowest."
+      ],
+      "marks": 1,
+      "explanation": "The torque mB sin θ always turns m towards B. At θ = 0 it is zero and U = −mB is the smallest energy."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A push without a touch",
+    "content": "Hold a magnet near a copper wire. Nothing happens: copper is not magnetic. Now send a current through the wire, and it jumps! 🧲\n\nThe magnet does not act on the copper. It acts on the **moving charges** inside.\n\n- An electric field pushes every charge, moving or still.\n- A magnetic field pushes only charges that **move**.\n\nThis push is called the **magnetic force**. Electric motors, loudspeakers and particle machines all work with it."
+  },
+  {
+    "title": "The force on one charge",
+    "content": "A charge $q$ moves with velocity $\\vec v$ through a magnetic field $\\vec B$. The force on it is\n\n$$\\vec F = q\\,(\\vec v \\times \\vec B), \\qquad F = |q|\\,v B \\sin\\theta$$\n\nHere $\\theta$ is the angle between $\\vec v$ and $\\vec B$.\n\n| Angle | sin θ | Force |\n|---|---|---|\n| 90° | 1 | largest, $qvB$ |\n| 30° | ½ | half as large |\n| 0° or 180° | 0 | none |\n\n**Example:** an electron at $3.0 \\times 10^7$ m/s crosses a field of 0.30 mT at 90°.\n\n$$F = 1.6 \\times 10^{-19} \\times 3.0 \\times 10^7 \\times 3.0 \\times 10^{-4} = 1.4 \\times 10^{-15}\\ \\text{N}$$\n\nThat is tiny, but an electron is so light that it bends sharply."
+  },
+  {
+    "title": "What is one tesla?",
+    "content": "The unit of $B$ is the **tesla (T)**. A charge of 1 C that crosses a field of 1 T at right angles with 1 m/s feels a force of 1 N.\n\n$$1\\ \\text{T} = 1\\ \\frac{\\text{N}}{\\text{A m}}$$\n\nAn older, smaller unit is the gauss: $1\\ \\text{G} = 10^{-4}\\ \\text{T}$.\n\n| Where | Field |\n|---|---|\n| Earth's surface | about $4 \\times 10^{-5}$ T |\n| Small bar magnet, near a pole | about 0.01 T |\n| Hospital MRI machine | 1.5 to 3 T |"
+  },
+  {
+    "title": "Which way does it point?",
+    "content": "The force is at right angles to **both** $\\vec v$ and $\\vec B$. Use your **right hand**: ✋\n\n1. Forefinger along $\\vec v$\n2. Middle finger along $\\vec B$\n3. The thumb shows $\\vec v \\times \\vec B$\n\nA **positive** charge is pushed along the thumb. A **negative** charge, like an electron, is pushed the **opposite** way.\n\n**Example:** an electron moves right and the field points away from you. The thumb points up, so the electron is pushed **down**.\n\nIn drawings, ⊙ is an arrow coming towards you and ⊗ is an arrow going away.\n\n**Common mistake:** forgetting the sign of the charge."
+  },
+  {
+    "title": "A force that does no work",
+    "content": "The magnetic force always points sideways to the motion. So it can turn a charge, but it can never speed it up or slow it down.\n\n$$W = \\vec F \\cdot \\vec d = 0$$\n\nThe **speed** and the **kinetic energy** stay the same. Only the **direction** changes.\n\nThis is a big difference from the electric force, which can speed charges up.\n\n**Think:** a proton and an electron with the same speed feel the same size of force in the same field. But the proton is 1836 times as heavy, so its path hardly bends."
+  },
+  {
+    "title": "The Lorentz force",
+    "content": "What if there is an electric field **and** a magnetic field? The two forces simply add:\n\n$$\\vec F = q\\,(\\vec E + \\vec v \\times \\vec B)$$\n\nThis is the **Lorentz force**, named after the Dutch physicist H. A. Lorentz.\n\nPut $\\vec E$ and $\\vec B$ at right angles to each other and to the beam. Then the forces can be opposite. When they are equal, the beam goes straight:\n\n$$qE = qvB \\quad\\Rightarrow\\quad v = \\frac{E}{B}$$\n\nThe charge cancels! Only particles with exactly this speed go straight on. This is a **velocity selector**.\n\n**Example:** $E = 10$ kV/m and $B = 0.50$ mT give $v = 10^4 \\div (5.0 \\times 10^{-4}) = 2.0 \\times 10^7$ m/s."
+  },
+  {
+    "title": "From one charge to a whole wire",
+    "content": "A wire with a current is full of moving charges. Add up the forces on all of them, and you get the force on a straight wire of length $\\ell$:\n\n$$\\vec F = I\\,(\\vec \\ell \\times \\vec B), \\qquad F = B I \\ell \\sin\\theta$$\n\nThe vector $\\vec \\ell$ points along the current.\n\n**Example:** 5.0 A in a 6.0 cm wire across a field of 0.10 T:\n\n$$F = 0.10 \\times 5.0 \\times 0.060 = 0.030\\ \\text{N} = 30\\ \\text{mN}$$\n\n**Can a wire float?** Yes, if the push equals the weight: $B I \\ell = mg$.\n\n**In the lab:** in Push the rod, record three forces for magnet B. The slope of the line is its hidden field!"
+  }
+]

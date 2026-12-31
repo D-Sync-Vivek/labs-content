@@ -1,0 +1,31 @@
+{
+  "slug": "03-biot-savart-law-c12",
+  "title": "Biot–Savart law",
+  "description": "Test the field of one tiny piece of wire, add up many pieces to a whole wire, and find a hidden current with a field probe.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Moving Charges and Magnetism",
+    "topicNo": 3,
+    "topic": "Biot–Savart law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Field Builder",
+    "description": "Can use the Biot–Savart law for a small piece of current, add the pieces of a straight wire, and find a current from the field around it.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "One small piece",
+    "Add the pieces",
+    "Near and far",
+    "Challenge"
+  ]
+}

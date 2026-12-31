@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The magnetic field inside a long solenoid is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "strongest at the ends"
+        },
+        {
+          "label": "C",
+          "text": "even and parallel to the axis"
+        },
+        {
+          "label": "D",
+          "text": "in circles round the axis"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All the turns add up, so the field inside is strong and the same everywhere, parallel to the axis."
+    },
+    {
+      "type": "single_choice",
+      "question": "A solenoid has 800 turns on a length of 40 cm and carries 3.0 A. The field inside is about (μ₀ = 4π × 10⁻⁷ T m/A)",
+      "options": [
+        {
+          "label": "A",
+          "text": "7.5 mT"
+        },
+        {
+          "label": "B",
+          "text": "3.0 mT"
+        },
+        {
+          "label": "C",
+          "text": "7.5 T"
+        },
+        {
+          "label": "D",
+          "text": "0.75 mT"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "n = 800 ÷ 0.40 = 2000 per metre. B = 4π × 10⁻⁷ × 2000 × 3.0 = 7.5 × 10⁻³ T."
+    },
+    {
+      "type": "single_choice",
+      "question": "A long solenoid has a field of 6 mT in the middle. On the axis, exactly at its end, the field is",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 mT"
+        },
+        {
+          "label": "B",
+          "text": "0"
+        },
+        {
+          "label": "C",
+          "text": "12 mT"
+        },
+        {
+          "label": "D",
+          "text": "3 mT"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "At the end only one side of the coil helps: half of 6 mT."
+    },
+    {
+      "type": "single_choice",
+      "question": "You double the radius of a long solenoid. Turns per metre and current stay the same. The field inside",
+      "options": [
+        {
+          "label": "A",
+          "text": "doubles"
+        },
+        {
+          "label": "B",
+          "text": "stays the same"
+        },
+        {
+          "label": "C",
+          "text": "is halved"
+        },
+        {
+          "label": "D",
+          "text": "falls to one quarter"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "B = μ₀nI. The radius is not in the formula, as long as the coil is long."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the field inside a long solenoid stronger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More current"
+        },
+        {
+          "label": "B",
+          "text": "Stretching the coil"
+        },
+        {
+          "label": "C",
+          "text": "An iron core"
+        },
+        {
+          "label": "D",
+          "text": "A larger radius"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "B = μ₀nI grows with the current and with the turns per metre, and an iron core makes it many times larger. Stretching lowers n."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why is soft iron used for the core of a crane magnet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It stays magnetic for ever"
+        },
+        {
+          "label": "B",
+          "text": "It makes the field much stronger"
+        },
+        {
+          "label": "C",
+          "text": "It conducts the current of the coil"
+        },
+        {
+          "label": "D",
+          "text": "It loses its magnetism when the current stops"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Soft iron makes the field much stronger, and it loses its magnetism when the current stops. So the crane can let go."
+    },
+    {
+      "type": "true_false",
+      "question": "Seen from one end the current of a solenoid runs clockwise. This end is its south pole.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Clockwise: S. Anticlockwise: N. The right-hand rule gives the same answer."
+    },
+    {
+      "type": "true_false",
+      "question": "The number n in B = μ₀nI is the total number of turns.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "n is the number of turns per metre, N ÷ L."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A long solenoid has 1000 turns per metre. For a field of 5.0 mT it needs a current of about ______ A. (Give a whole number.)",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "I = B ÷ (μ₀n) = 0.0050 ÷ (4π × 10⁻⁷ × 1000) = 3.98 A, about 4 A."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is the field outside a long solenoid, beside its middle, almost zero?",
+      "correct_answer": [
+        "The field lines that leave one end spread out over the huge space outside before they return to the other end, so they are very far apart there; the fields of the near and far sides of the turns nearly cancel."
+      ],
+      "marks": 1,
+      "explanation": "Lines far apart mean a weak field. Inside, all the lines are squeezed into the narrow coil."
+    }
+  ]
+}

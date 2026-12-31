@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Many loops, one field",
+    "content": "One loop of wire makes a weak field that spreads out quickly. What if you put many loops side by side? 🌀\n\nA long coil of many turns is called a **solenoid**. Inside, the fields of all the turns point the **same way** and add up. Between the turns and outside, they mostly cancel.\n\nThe result:\n\n- **inside:** strong, straight and **even**\n- **outside, beside the coil:** almost zero\n\nDoorbells, car starters and MRI scanners all have solenoids in them."
+  },
+  {
+    "title": "The formula",
+    "content": "For a **long** solenoid Ampère's law gives\n\n$$B = \\mu_0\\, n\\, I$$\n\n- $n$ = number of turns **per metre**, $n = N \\div L$\n- $I$ = current in the wire\n- $\\mu_0 = 4\\pi \\times 10^{-7}$ T m/A\n\n**Example:** 500 turns on 25 cm, 2.0 A. First $n = 500 \\div 0.25 = 2000$ per metre. Then\n\n$$B = 4\\pi \\times 10^{-7} \\times 2000 \\times 2.0 = 5.0 \\times 10^{-3}\\ \\text{T}$$\n\n**Common mistake:** using the number of turns $N$ in place of $n$."
+  },
+  {
+    "title": "What does not matter",
+    "content": "Look at $B = \\mu_0 n I$ again. The **radius** is not in it. The **length** is not in it. A thick and a thin solenoid with the same $n$ and $I$ have the same field inside!\n\nThis works only if the coil is **long**: much longer than it is wide.\n\n| Change | Field inside |\n|---|---|\n| Twice the current | double |\n| Twice as many turns per metre | double |\n| Longer coil, same $n$ | the same |\n| Pulled to twice the length, same turns | **half** |"
+  },
+  {
+    "title": "What happens at the end?",
+    "content": "In the middle there are turns on both sides. At the end, only one side helps. So on the axis at the end of a long solenoid\n\n$$B_{end} = \\tfrac12\\,\\mu_0 n I$$\n\nAt any place on the axis:\n\n$$B = \\frac{\\mu_0 n I}{2}\\,(\\cos\\theta_1 - \\cos\\theta_2)$$\n\nHere $\\theta_1$ and $\\theta_2$ are the angles between the axis and the lines from that place to the two ends of the coil.\n\nVery long coil: $\\theta_1 = 0°$ and $\\theta_2 = 180°$, so $B = \\mu_0 n I$."
+  },
+  {
+    "title": "A magnet you can switch",
+    "content": "From outside, a solenoid looks just like a **bar magnet**. It has a north pole and a south pole.\n\nWhich end is north? Use your **right hand**: curl your fingers along the current. The thumb points to the **N pole**. 👍\n\nOr look at one end:\n\n- current **anticlockwise** → N pole\n- current **clockwise** → S pole\n\nReverse the current, and the poles change places. You cannot do that with a normal bar magnet!"
+  },
+  {
+    "title": "Put iron inside",
+    "content": "Push an iron rod into the coil. The iron becomes a magnet too, and the field gets **many times** stronger. This is an **electromagnet**.\n\n| Core | When the current stops | Good for |\n|---|---|---|\n| Soft iron | the magnetism goes | cranes, bells, relays |\n| Steel | it stays magnetic | permanent magnets |\n\nIron has a limit. When all of it is magnetised, more current gives almost nothing. The iron is **saturated**, at about 2 T.\n\nThat is why the strongest magnets use coils without iron: superconducting solenoids."
+  },
+  {
+    "title": "Design your own",
+    "content": "You need a field of 10 mT inside a coil. The wire can carry 4.0 A. How many turns per metre?\n\n$$n = \\frac{B}{\\mu_0 I} = \\frac{0.010}{4\\pi \\times 10^{-7} \\times 4.0} \\approx 2000\\ \\text{per metre}$$\n\nThat is 20 turns on each centimetre, so the wire must be thinner than 0.5 mm, or you wind several layers.\n\n**In the lab:** in Look inside, set the 30 cm coil and move the probe to exactly 15 cm. Is it really one half?"
+  }
+]

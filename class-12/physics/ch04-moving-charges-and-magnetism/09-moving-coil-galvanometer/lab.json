@@ -1,0 +1,31 @@
+{
+  "slug": "09-moving-coil-galvanometer-c12",
+  "title": "Moving coil galvanometer",
+  "description": "Turn a coil with a tiny current, then change the same meter into an ammeter and a voltmeter with one resistor.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 4,
+    "chapter": "Moving Charges and Magnetism",
+    "topicNo": 9,
+    "topic": "Moving coil galvanometer"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Meter Maker",
+    "description": "Can explain how a moving coil galvanometer works and choose the resistor that turns it into an ammeter or a voltmeter.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Read the needle",
+    "Make an ammeter",
+    "Make a voltmeter",
+    "Challenge"
+  ]
+}
