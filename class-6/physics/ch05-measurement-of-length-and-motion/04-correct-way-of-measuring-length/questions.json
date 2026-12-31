@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "You measure a pencil with a scale that is not broken. Which mark is best at the start of the pencil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The edge of the scale"
+        },
+        {
+          "label": "B",
+          "text": "Always the 1 mark"
+        },
+        {
+          "label": "C",
+          "text": "The 15 mark"
+        },
+        {
+          "label": "D",
+          "text": "The 0 mark"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "With the 0 mark at the start, the mark at the end is the length."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where must your eye be when you read the mark at the end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Exactly above the mark"
+        },
+        {
+          "label": "B",
+          "text": "Far on the right"
+        },
+        {
+          "label": "C",
+          "text": "Far on the left"
+        },
+        {
+          "label": "D",
+          "text": "Behind the start"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "From the side you see another mark, so the number is wrong."
+    },
+    {
+      "type": "single_choice",
+      "question": "A leaf starts at the mark 3 and ends at the mark 9. How long is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9 cm"
+        },
+        {
+          "label": "B",
+          "text": "12 cm"
+        },
+        {
+          "label": "C",
+          "text": "6 cm"
+        },
+        {
+          "label": "D",
+          "text": "7 cm"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "9 − 3 = 6. The leaf is 6 cm long."
+    },
+    {
+      "type": "single_choice",
+      "question": "Into how many small parts is one centimetre of a school scale cut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "100"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Between two long marks there are 10 small parts."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What must be right when you lay the scale?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It touches the thing"
+        },
+        {
+          "label": "B",
+          "text": "It lies along the length"
+        },
+        {
+          "label": "C",
+          "text": "It lies slanted"
+        },
+        {
+          "label": "D",
+          "text": "It lies far away"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Then the marks are close to the end that you want to read."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about a broken scale are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number at the end is always the length"
+        },
+        {
+          "label": "B",
+          "text": "You take the start number away from the end number"
+        },
+        {
+          "label": "C",
+          "text": "You can start at another full mark"
+        },
+        {
+          "label": "D",
+          "text": "It can never measure again"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "End number minus start number gives the length."
+    },
+    {
+      "type": "true_false",
+      "question": "The mistake from looking from the side is larger for a flat paper than for a thick toy.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The paper lies on the marks. For a thick thing the tip is high above them."
+    },
+    {
+      "type": "true_false",
+      "question": "You put the edge of the scale at the start, but the 0 mark is a little further in. Then your reading is too small.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The part before the 0 mark was left out."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The part of a scale from one number to the next is one ______. Write the full word, not the short form.",
+      "correct_answer": [
+        "centimetre"
+      ],
+      "marks": 1,
+      "explanation": "We write cm for short."
+    },
+    {
+      "type": "short_answer",
+      "question": "With a broken scale a stick starts at 2 and ends at 10. How long is it in cm? Write only the number.",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "10 − 2 = 8. The stick is 8 cm long."
+    }
+  ]
+}

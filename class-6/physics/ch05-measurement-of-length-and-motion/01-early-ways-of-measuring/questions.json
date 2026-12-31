@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does it mean to measure a length?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To make it longer"
+        },
+        {
+          "label": "B",
+          "text": "To paint it"
+        },
+        {
+          "label": "C",
+          "text": "To guess it"
+        },
+        {
+          "label": "D",
+          "text": "To compare it with a known length"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The known length is called the unit."
+    },
+    {
+      "type": "single_choice",
+      "question": "A handspan goes from the tip of the thumb to the tip of the ...",
+      "options": [
+        {
+          "label": "A",
+          "text": "middle finger"
+        },
+        {
+          "label": "B",
+          "text": "little finger"
+        },
+        {
+          "label": "C",
+          "text": "other thumb"
+        },
+        {
+          "label": "D",
+          "text": "elbow"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The hand is stretched as wide as it goes."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where does a cubit begin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At the shoulder"
+        },
+        {
+          "label": "B",
+          "text": "At the knee"
+        },
+        {
+          "label": "C",
+          "text": "At the elbow"
+        },
+        {
+          "label": "D",
+          "text": "At the wrist"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A cubit goes from the elbow to the tip of the middle finger."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which unit suits the length of a playground?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pace"
+        },
+        {
+          "label": "B",
+          "text": "Angul"
+        },
+        {
+          "label": "C",
+          "text": "Width of the thumb"
+        },
+        {
+          "label": "D",
+          "text": "Handspan"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A long distance needs a long unit. You can walk and count."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What must you do when you measure with handspans?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lay the hands so that they touch"
+        },
+        {
+          "label": "B",
+          "text": "Lay one hand half over the other"
+        },
+        {
+          "label": "C",
+          "text": "Leave a gap after each hand"
+        },
+        {
+          "label": "D",
+          "text": "Start exactly at one end"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "With gaps you count too few, with overlaps too many."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are body units?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chair"
+        },
+        {
+          "label": "B",
+          "text": "Cubit"
+        },
+        {
+          "label": "C",
+          "text": "Angul"
+        },
+        {
+          "label": "D",
+          "text": "Bottle"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A cubit is a part of the arm, an angul is the width of a finger."
+    },
+    {
+      "type": "true_false",
+      "question": "If you leave gaps between your hands, you count too few handspans.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The gaps are never measured."
+    },
+    {
+      "type": "true_false",
+      "question": "You measure the same table again with a longer unit. Then you get a larger number.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A longer unit fits fewer times, so the number is smaller."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The width of one finger is called an ______.",
+      "correct_answer": [
+        "angul"
+      ],
+      "marks": 1,
+      "explanation": "The angul is a small unit for short things."
+    },
+    {
+      "type": "short_answer",
+      "question": "One handspan is 12 angul. A book is 1 handspan and 5 angul long. How many angul is this? Write only the number.",
+      "correct_answer": [
+        "17"
+      ],
+      "marks": 1,
+      "explanation": "12 + 5 = 17 angul."
+    }
+  ]
+}

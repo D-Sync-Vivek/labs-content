@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the best helper to measure a winding river on a map?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only a scale"
+        },
+        {
+          "label": "B",
+          "text": "A clock"
+        },
+        {
+          "label": "C",
+          "text": "A magnet"
+        },
+        {
+          "label": "D",
+          "text": "A thread and a scale"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The thread follows the bends. Then you pull it straight and measure it with the scale."
+    },
+    {
+      "type": "single_choice",
+      "question": "The thread jumps over some bends. The result is ...",
+      "options": [
+        {
+          "label": "A",
+          "text": "too long"
+        },
+        {
+          "label": "B",
+          "text": "always 0 cm"
+        },
+        {
+          "label": "C",
+          "text": "too short"
+        },
+        {
+          "label": "D",
+          "text": "exactly right"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The bends that were jumped over are not measured."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which straws come closest to the true length of a snail trail?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Straws of 2 cm"
+        },
+        {
+          "label": "B",
+          "text": "Straws of 12 cm"
+        },
+        {
+          "label": "C",
+          "text": "Straws of 4 cm"
+        },
+        {
+          "label": "D",
+          "text": "Straws of 8 cm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Short straws follow the bends better."
+    },
+    {
+      "type": "single_choice",
+      "question": "A bangle rolls one full turn. How far does it roll?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Exactly 2 widths"
+        },
+        {
+          "label": "B",
+          "text": "A little more than 3 widths"
+        },
+        {
+          "label": "C",
+          "text": "More than 10 widths"
+        },
+        {
+          "label": "D",
+          "text": "Exactly 1 width"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "One turn is as long as the way around, and this is a little more than 3 widths."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are curved lines?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The rim of a bangle"
+        },
+        {
+          "label": "B",
+          "text": "A winding river"
+        },
+        {
+          "label": "C",
+          "text": "The edge of a scale"
+        },
+        {
+          "label": "D",
+          "text": "A tightly pulled thread"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The scale and the pulled thread are straight."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What must you do to measure a curve well with a thread?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lay the thread into every bend"
+        },
+        {
+          "label": "B",
+          "text": "Cut across the bends"
+        },
+        {
+          "label": "C",
+          "text": "Mark the place where the line ends"
+        },
+        {
+          "label": "D",
+          "text": "Leave the thread loose with extra waves"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Extra waves make the result too long, cuts make it too short."
+    },
+    {
+      "type": "true_false",
+      "question": "A curved line is longer than the straight way between its two ends.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The bends make the way longer."
+    },
+    {
+      "type": "true_false",
+      "question": "On a straight line, short straws are much better than long straws.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "There is no bend to cut across, so long straws are just as good."
+    },
+    {
+      "type": "fill_blank",
+      "question": "With a scale alone you can measure a ______ line well, but not a curved line.",
+      "correct_answer": [
+        "straight"
+      ],
+      "marks": 1,
+      "explanation": "A scale cannot bend. For a curved line you need a helper, for example a thread."
+    },
+    {
+      "type": "short_answer",
+      "question": "6 straws fit along a curved line. Each straw is 4 cm long. About how many cm long is the line? Write only the number.",
+      "correct_answer": [
+        "24"
+      ],
+      "marks": 1,
+      "explanation": "6 × 4 = 24, so about 24 cm. The real line is a little longer, because straws cut across the bends."
+    }
+  ]
+}

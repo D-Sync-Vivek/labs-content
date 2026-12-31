@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the SI unit of length?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Metre"
+        },
+        {
+          "label": "B",
+          "text": "Cubit"
+        },
+        {
+          "label": "C",
+          "text": "Handspan"
+        },
+        {
+          "label": "D",
+          "text": "Pace"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Many countries agreed on the metre."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many centimetres make 1 metre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1000"
+        },
+        {
+          "label": "B",
+          "text": "50"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "100"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "1 m = 100 cm."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which unit suits the distance between two towns?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Millimetre"
+        },
+        {
+          "label": "B",
+          "text": "Kilometre"
+        },
+        {
+          "label": "C",
+          "text": "Centimetre"
+        },
+        {
+          "label": "D",
+          "text": "Metre"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Long ways are given in kilometres."
+    },
+    {
+      "type": "single_choice",
+      "question": "How do you write twelve centimetres in the right way?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12cm"
+        },
+        {
+          "label": "B",
+          "text": "12 CM"
+        },
+        {
+          "label": "C",
+          "text": "12 cm"
+        },
+        {
+          "label": "D",
+          "text": "12 cms"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Leave a space, use small letters and no “s”."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these can be true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An ant is 4 mm long"
+        },
+        {
+          "label": "B",
+          "text": "A door is 2 m high"
+        },
+        {
+          "label": "C",
+          "text": "A bus is 10 cm long"
+        },
+        {
+          "label": "D",
+          "text": "A pencil is 17 m long"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A pencil of 17 m is longer than a bus, and a bus of 10 cm is a toy."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are the same length as 1 m?",
+      "options": [
+        {
+          "label": "A",
+          "text": "100 cm"
+        },
+        {
+          "label": "B",
+          "text": "100 mm"
+        },
+        {
+          "label": "C",
+          "text": "10 cm"
+        },
+        {
+          "label": "D",
+          "text": "1000 mm"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "1 m = 100 cm, and each cm has 10 mm. So 1 m = 1000 mm."
+    },
+    {
+      "type": "true_false",
+      "question": "1 cm is the same as 10 mm.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "One centimetre is divided into 10 equal parts."
+    },
+    {
+      "type": "true_false",
+      "question": "A metre in India is longer than a metre in Japan.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The metre is the same in all countries."
+    },
+    {
+      "type": "fill_blank",
+      "question": "1 kilometre is the same as ______ metres.",
+      "correct_answer": [
+        "1000"
+      ],
+      "marks": 1,
+      "explanation": "1 km = 1000 m."
+    },
+    {
+      "type": "short_answer",
+      "question": "A ribbon is 64 cm long. How many centimetres are missing up to 1 metre? Write only the number.",
+      "correct_answer": [
+        "36"
+      ],
+      "marks": 1,
+      "explanation": "1 m = 100 cm and 100 − 64 = 36, so 36 cm are missing."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "types-of-motion-c6",
+  "title": "Types of motion",
+  "description": "Push, turn and pull things on a playground and see the path they make. Count how long one swing takes with a small and a big pull. Sort moving things of a village fair into linear, circular and periodic motion.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Measurement of Length and Motion",
+    "topicNo": 6,
+    "topic": "Types of motion — linear, circular, periodic"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Motion Detective",
+    "description": "Finds out how things move: straight, round, or again and again.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Move a ball, a merry-go-round and a swing yourself and find the shape of each path",
+    "Let a swing go, count each time it comes back and compare the times",
+    "Sort ever new moving things into linear, circular and periodic motion",
+    "Solve five problems about motion"
+  ]
+}
