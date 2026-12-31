@@ -1,0 +1,30 @@
+{
+  "slug": "06-half-life-c12",
+  "title": "Half-life",
+  "description": "Measure half-lives, see when the starting amount matters, and date old finds with carbon-14.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 3,
+    "chapter": "Chemical Kinetics",
+    "topicNo": 6,
+    "topic": "Half-life"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Half-Life",
+    "description": "Uses half-lives to follow first order reactions and radioactive decay.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find a half-life",
+    "Compare half-lives of three orders",
+    "Date an old find"
+  ]
+}

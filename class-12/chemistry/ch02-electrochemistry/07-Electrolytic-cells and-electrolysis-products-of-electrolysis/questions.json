@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "An electrolytic cell converts",
+      "options": [
+        {
+          "label": "A",
+          "text": "light to heat"
+        },
+        {
+          "label": "B",
+          "text": "electrical energy to chemical energy"
+        },
+        {
+          "label": "C",
+          "text": "heat to chemical energy"
+        },
+        {
+          "label": "D",
+          "text": "chemical energy to electrical energy"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "An outside source drives a non-spontaneous reaction."
+    },
+    {
+      "type": "single_choice",
+      "question": "What forms at the cathode when molten NaCl is electrolysed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrogen"
+        },
+        {
+          "label": "B",
+          "text": "Oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Chlorine"
+        },
+        {
+          "label": "D",
+          "text": "Sodium"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Na⁺ + e⁻ → Na. There is no water to compete."
+    },
+    {
+      "type": "single_choice",
+      "question": "What forms at the cathode when brine (salt water) is electrolysed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chlorine"
+        },
+        {
+          "label": "B",
+          "text": "Sodium"
+        },
+        {
+          "label": "C",
+          "text": "Oxygen"
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Water is reduced more easily than Na⁺."
+    },
+    {
+      "type": "single_choice",
+      "question": "How much charge deposits 1 mol of copper from Cu²⁺?",
+      "options": [
+        {
+          "label": "A",
+          "text": "63.5 C"
+        },
+        {
+          "label": "B",
+          "text": "2 × 96500 C"
+        },
+        {
+          "label": "C",
+          "text": "96500 C"
+        },
+        {
+          "label": "D",
+          "text": "96500 ÷ 2 C"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Each Cu²⁺ needs 2 electrons."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which increase the mass of metal deposited?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A larger number of electrons per ion"
+        },
+        {
+          "label": "B",
+          "text": "A smaller current"
+        },
+        {
+          "label": "C",
+          "text": "A larger current"
+        },
+        {
+          "label": "D",
+          "text": "A longer time"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "m = MIt/(nF)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are uses of electrolysis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electroplating"
+        },
+        {
+          "label": "B",
+          "text": "Extracting aluminium"
+        },
+        {
+          "label": "C",
+          "text": "Refining copper"
+        },
+        {
+          "label": "D",
+          "text": "Running a torch from a dry cell"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A dry cell in use is a galvanic cell."
+    },
+    {
+      "type": "true_false",
+      "question": "Oxidation takes place at the cathode in electrolysis.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Reduction always takes place at the cathode."
+    },
+    {
+      "type": "true_false",
+      "question": "In an electrolytic cell, the anode is positive.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is joined to the positive terminal of the battery."
+    },
+    {
+      "type": "fill_blank",
+      "question": "One faraday is the charge on one ______ of electrons.",
+      "correct_answer": [
+        "mole"
+      ],
+      "marks": 1,
+      "explanation": "It is about 96500 C."
+    },
+    {
+      "type": "short_answer",
+      "question": "A current of 2 A flows for 100 s. How much charge passes, in coulomb? (number)",
+      "correct_answer": [
+        "200"
+      ],
+      "marks": 1,
+      "explanation": "Q = It = 2 × 100 = 200 C."
+    }
+  ]
+}

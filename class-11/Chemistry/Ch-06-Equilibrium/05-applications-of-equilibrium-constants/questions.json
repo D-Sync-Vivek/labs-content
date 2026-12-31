@@ -156,7 +156,7 @@
     },
     {
       "type": "multiple_choice",
-      "question": "PCl₅ ⇌ PCl₃ + Cl₂. You start with x reacted. What is right at the end?",
+      "question": "PCl₅ ⇌ PCl₃ + Cl₂. You start with only PCl₅, and x mol/L of it reacts. What is right at the end? (start = concentration of PCl₅ at the start)",
       "options": [
         {
           "label": "A",
@@ -180,7 +180,7 @@
         "D"
       ],
       "marks": 1,
-      "explanation": "Start minus x, products plus x."
+      "explanation": "PCl₅ loses x. PCl₃ and Cl₂ start at 0, so each is x at the end."
     }
   ]
 }

@@ -1,0 +1,14 @@
+[
+  {
+    "title": "How much will be left?",
+    "content": "A doctor says, \"Take one tablet every six hours.\" How do they know it is six? The medicine leaves your blood by a **rate equation**. 💊\n\nA rate law tells you how fast a reaction goes **now**. An **integrated rate equation** tells you how much is left at **any time**."
+  },
+  {
+    "title": "Two equations to know",
+    "content": "| | Zero order | First order |\n|---|---|---|\n| **Equation** | [R] = [R]₀ − kt | k = (2.303 ÷ t) × log ([R]₀ ÷ [R]) |\n| **Straight line** | [R] against time | log [R] against time |\n| **Slope** | −k | −k ÷ 2.303 |\n| **Units of k** | mol L⁻¹ s⁻¹ | s⁻¹ |\n| **In each second** | The same **amount** goes | The same **share** goes |\n\n**Example:** first order, 40 mL falls to 20 mL in 17.3 min. k = (2.303 ÷ 17.3) × log 2 = **0.040 min⁻¹**."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Heat the wire.** Ammonia breaks up on hot platinum. Does its line bend?\n2. **Titrate the peroxide.** Draw the log of the volume and read k from the line.\n3. **Be the chemist.** Work out how much medicine is left, then test the blood.\n\n> 🌡️ Zero order is rare. It happens when a surface is **completely full**, like a shop with one cashier: a longer queue does not make the line move faster."
+  }
+]

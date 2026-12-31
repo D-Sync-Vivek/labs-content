@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The half-life of a first order reaction with rate constant k is",
+      "options": [
+        {
+          "label": "A",
+          "text": "[R]₀ ÷ 2k"
+        },
+        {
+          "label": "B",
+          "text": "0.693 ÷ k"
+        },
+        {
+          "label": "C",
+          "text": "1 ÷ (k [R]₀)"
+        },
+        {
+          "label": "D",
+          "text": "0.693 × k"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It depends only on k, not on the starting amount."
+    },
+    {
+      "type": "single_choice",
+      "question": "What share of a first order reactant is left after 3 half-lives?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One third"
+        },
+        {
+          "label": "B",
+          "text": "One sixth"
+        },
+        {
+          "label": "C",
+          "text": "One ninth"
+        },
+        {
+          "label": "D",
+          "text": "One eighth"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "½ × ½ × ½ = 1/8."
+    },
+    {
+      "type": "single_choice",
+      "question": "A first order reaction has k = 0.0693 per minute. Its half-life is",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 min"
+        },
+        {
+          "label": "B",
+          "text": "1 min"
+        },
+        {
+          "label": "C",
+          "text": "6.93 min"
+        },
+        {
+          "label": "D",
+          "text": "100 min"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "0.693 ÷ 0.0693 = 10 minutes."
+    },
+    {
+      "type": "single_choice",
+      "question": "You double the starting concentration of a zero order reaction. Its half-life",
+      "options": [
+        {
+          "label": "A",
+          "text": "becomes half"
+        },
+        {
+          "label": "B",
+          "text": "stays the same"
+        },
+        {
+          "label": "C",
+          "text": "doubles"
+        },
+        {
+          "label": "D",
+          "text": "becomes four times as long"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "For zero order, half-life = [R]₀ ÷ 2k."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for a first order reaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its half-life is the same at any starting concentration"
+        },
+        {
+          "label": "B",
+          "text": "All of it is gone after two half-lives"
+        },
+        {
+          "label": "C",
+          "text": "After two half-lives, 25 % is left"
+        },
+        {
+          "label": "D",
+          "text": "Its half-life gets longer as the reaction goes on"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Each half-life removes half of what is still there."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which follow first order kinetics?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Decay of carbon-14"
+        },
+        {
+          "label": "B",
+          "text": "Ammonia on a hot platinum wire at high pressure"
+        },
+        {
+          "label": "C",
+          "text": "Decay of iodine-131"
+        },
+        {
+          "label": "D",
+          "text": "Decay of technetium-99m"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "All radioactive decay is first order. The ammonia reaction is zero order."
+    },
+    {
+      "type": "true_false",
+      "question": "If you start with more of a radioactive sample, its half-life becomes longer.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The half-life of a radioactive sample never changes."
+    },
+    {
+      "type": "true_false",
+      "question": "The half-life of carbon-14 is about 5730 years.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is why it can date finds that are thousands of years old."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The time in which the concentration of a reactant falls to half its value is called the ______.",
+      "correct_answer": [
+        "half-life"
+      ],
+      "marks": 1,
+      "explanation": "Its symbol is t½."
+    },
+    {
+      "type": "short_answer",
+      "question": "A sample has a half-life of 8 days. How many days until only 25 % is left? (number)",
+      "correct_answer": [
+        "16"
+      ],
+      "marks": 1,
+      "explanation": "25 % means two half-lives: 2 × 8 = 16."
+    }
+  ]
+}

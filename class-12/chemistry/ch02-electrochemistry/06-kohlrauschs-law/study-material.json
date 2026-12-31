@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Every ion pays its own share",
+    "content": "Friends share a restaurant bill: each pays for what they ate, no matter who else is at the table. 🍕\n\nIn a **very** dilute solution, ions are so far apart that they ignore each other. Each ion adds its **own fixed share** to the molar conductivity, whoever its partner is.\n\nThat is **Kohlrausch's law of independent migration of ions**."
+  },
+  {
+    "title": "The law and its best trick",
+    "content": "$$\\Lambda_m^\\circ = \\nu_+\\lambda_+^\\circ + \\nu_-\\lambda_-^\\circ$$\n\n$\\Lambda_m^\\circ$ is the **limiting** molar conductivity (at infinite dilution).\n\n**Problem:** for a weak acid you can't read it from a graph. The curve shoots up too steeply.\n\n**Trick:** use three strong electrolytes!\n\n$$\\Lambda^\\circ_{CH_3COOH} = \\Lambda^\\circ_{CH_3COONa} + \\Lambda^\\circ_{HCl} - \\Lambda^\\circ_{NaCl}$$\n\nNa⁺ and Cl⁻ cancel out. Neat!"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Add the shares** of two ions to get $\\Lambda_m^\\circ$ of a salt.\n2. **Find acetic acid's** limiting value with the trick.\n3. **Find how much it splits:**\n\n$$\\alpha = \\frac{\\Lambda_m}{\\Lambda_m^\\circ}, \\qquad K_a = \\frac{c\\alpha^2}{1-\\alpha}$$\n\n> 🏃 H⁺ is the champion: about 350 S cm²/mol, while Na⁺ has only about 50. It doesn't swim, it is **passed along** from one water molecule to the next!"
+  }
+]

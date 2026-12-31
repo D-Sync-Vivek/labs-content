@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A slit is made narrower. The central bright band becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "wider"
+        },
+        {
+          "label": "B",
+          "text": "dark"
+        },
+        {
+          "label": "C",
+          "text": "narrower"
+        },
+        {
+          "label": "D",
+          "text": "unchanged in width"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "W = 2λD/a, so a smaller a gives a larger W."
+    },
+    {
+      "type": "single_choice",
+      "question": "The first dark band is found where",
+      "options": [
+        {
+          "label": "A",
+          "text": "a sin θ = λ/2"
+        },
+        {
+          "label": "B",
+          "text": "a sin θ = 2λ"
+        },
+        {
+          "label": "C",
+          "text": "a sin θ = 0"
+        },
+        {
+          "label": "D",
+          "text": "a sin θ = λ"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Put n = 1 in a sin θ = nλ."
+    },
+    {
+      "type": "single_choice",
+      "question": "λ = 600 nm, D = 1 m and a = 0.3 mm. The central band is how wide?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 mm"
+        },
+        {
+          "label": "B",
+          "text": "8 mm"
+        },
+        {
+          "label": "C",
+          "text": "2 mm"
+        },
+        {
+          "label": "D",
+          "text": "1 mm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "W = 2 × 600 × 10⁻⁹ × 1 ÷ 0.3 × 10⁻³ = 4 × 10⁻³ m."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which colour gives the widest pattern with the same slit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Red"
+        },
+        {
+          "label": "B",
+          "text": "Blue"
+        },
+        {
+          "label": "C",
+          "text": "Green"
+        },
+        {
+          "label": "D",
+          "text": "Violet"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Red has the longest wavelength of these."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the pattern wider?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Moving the screen farther away"
+        },
+        {
+          "label": "B",
+          "text": "A narrower slit"
+        },
+        {
+          "label": "C",
+          "text": "A wider slit"
+        },
+        {
+          "label": "D",
+          "text": "A longer wavelength"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "W = 2λD/a."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for single-slit diffraction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The central band is the narrowest"
+        },
+        {
+          "label": "B",
+          "text": "The central band is the brightest"
+        },
+        {
+          "label": "C",
+          "text": "All bands are equally bright"
+        },
+        {
+          "label": "D",
+          "text": "Side bands get weaker outward"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Most of the light goes into the wide central band."
+    },
+    {
+      "type": "true_false",
+      "question": "The central bright band is twice as wide as the other bright bands.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It stretches from the first dark band on one side to the first on the other."
+    },
+    {
+      "type": "true_false",
+      "question": "Diffraction happens only with light, not with sound.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "All waves diffract. Sound does it easily."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The spreading of a wave after it passes a narrow opening is called ______.",
+      "correct_answer": [
+        "diffraction"
+      ],
+      "marks": 1,
+      "explanation": "It is a property of all waves."
+    },
+    {
+      "type": "short_answer",
+      "question": "The slit width is doubled. The central band becomes what fraction of its old width? (write like 1/3)",
+      "correct_answer": [
+        "1/2"
+      ],
+      "marks": 1,
+      "explanation": "W ∝ 1/a."
+    }
+  ]
+}

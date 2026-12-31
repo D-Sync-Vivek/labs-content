@@ -107,7 +107,7 @@
         "C"
       ],
       "marks": 1,
-      "explanation": "Nothing may be left out, and nothing may be in both. The third pair forgets 5. In the last pair 6 and 8 are in both."
+      "explanation": "Nothing may be left out, and nothing may be in both. “More than 5 / less than 5” leaves out 5. In “Even / more than 4” the numbers 6 and 8 are in both."
     },
     {
       "type": "true_false",

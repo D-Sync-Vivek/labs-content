@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What do you pay for?",
+    "content": "Look at the electricity bill at home. 💡 It does not count amperes or volts. It counts **units**. One unit is one kilowatt hour (kWh), and it is an amount of **energy**.\n\n**Power** tells how fast energy is used:\n\n$$P = \\frac{E}{t} \\qquad E = Pt$$\n\n1 watt means 1 joule each second. A 1000 W rod running for one hour uses\n\n$$1000 \\times 3600 = 3.6 \\times 10^6 \\text{ J} = 1 \\text{ kWh}$$\n\n**Example:** a 40 W fan runs for 10 hours. It uses $0.040 \\times 10 = 0.40$ unit. At ₹8 a unit you pay ₹3.20.\n\n**Common mistake:** the kWh is not a unit of power. It is kilowatt *times* hour, so it is energy."
+  },
+  {
+    "title": "Where does the power come from?",
+    "content": "A charge $Q$ that moves through a potential difference $V$ loses energy $QV$. Each second the charge $I$ passes, so\n\n$$P = VI$$\n\nIn a wire, the electrons hit the ions again and again. The energy becomes heat. With $V = IR$ we get two more forms:\n\n$$P = I^2R = \\frac{V^2}{R}$$\n\n**Example:** an immersion rod is marked 1000 W, 230 V.\n\n- Current: $I = \\frac{1000}{230} = 4.35$ A\n- Resistance: $R = \\frac{230^2}{1000} = 52.9$ Ω\n\n**Common mistake:** $V$ must be the voltage across that part alone, not the voltage of the whole battery."
+  },
+  {
+    "title": "How long until it boils?",
+    "content": "The rod gives energy $Pt$. The water needs $mc\\Delta T$, where $c = 4186$ J/(kg·K). If no heat escapes, the two are equal:\n\n$$Pt = mc\\Delta T$$\n\n**Example:** 2 litres of water (2 kg) from 25 °C to 100 °C with 1000 W:\n\n$$t = \\frac{2 \\times 4186 \\times 75}{1000} = 628 \\text{ s} \\approx 10.5 \\text{ min}$$\n\nThe energy is 628 kJ, or 0.174 unit. That costs about ₹1.40.\n\n**Common mistake:** \"A stronger rod costs more.\" It uses energy faster, but for a shorter time. The water needs the same energy, so the bill is the same."
+  },
+  {
+    "title": "Which bulb wins?",
+    "content": "A bulb marked 60 W, 230 V gives 60 W **only at 230 V**. What stays with the bulb is its resistance, $R = \\frac{V^2}{P}$.\n\n| | 60 W bulb | 100 W bulb |\n|---|---|---|\n| Resistance | 882 Ω | 529 Ω |\n| In parallel | 60 W | 100 W |\n| In series | 23.4 W | 14.1 W |\n\n- **In parallel** the voltage is the same. Use $P = \\frac{V^2}{R}$: less resistance wins.\n- **In series** the current is the same. Use $P = I^2R$: more resistance wins!\n\n**Common mistake:** people say \"$P$ grows with $R$\" or \"$P$ falls with $R$\". First ask what is the same, $I$ or $V$.\n\nWe took $R$ as fixed. A cooler filament really has less."
+  },
+  {
+    "title": "The long way to the village",
+    "content": "A power station sends power $P$ at voltage $V$. The line carries $I = \\frac{P}{V}$ and wastes\n\n$$P_{lost} = I^2R = \\frac{P^2R}{V^2}$$\n\nThe voltage is squared, at the bottom. **Twice the voltage, a quarter of the loss.**\n\n**Example:** 10 kW through a line of 5.6 Ω:\n\n| Voltage | Current | Lost |\n|---|---|---|\n| 400 V | 25 A | 3500 W |\n| 800 V | 12.5 A | 875 W |\n| 11 000 V | 0.909 A | 4.63 W |\n\n**Common mistake:** using $\\frac{V^2}{R}$ with the full line voltage for the loss. Most of that voltage is across the village, not across the wire."
+  },
+  {
+    "title": "Stay safe, then try it",
+    "content": "Too much current makes house wires hot. A **fuse** or a circuit breaker cuts the current before a fire can start. Every appliance adds its own current, because they are all in parallel.\n\n**Example:** a 1500 W rod takes 6.52 A and a 1000 W iron takes 4.35 A. Together that is 10.9 A. A 10 A fuse will blow!\n\n- Never put your hand in the water while an immersion rod is on.\n- Never switch the rod on when it is dry. Without water it gets red hot.\n- Stay far from fallen power lines.\n\n**In the lab:** find the lowest voltage that loses less than 1 % with the thinnest cable. Work it out before you press the button!"
+  }
+]

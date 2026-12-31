@@ -1,0 +1,30 @@
+{
+  "slug": "06-cells-emf-and-internal-resistance-c12",
+  "title": "Cells, emf and internal resistance",
+  "description": "Test an AA cell, a lemon and a car battery under load, find the emf and internal resistance of sealed cells from your own graph, and hunt for the heater that takes the most power.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 6,
+    "topic": "Cells, emf and internal resistance"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Cell Doctor",
+    "description": "Can find the emf and internal resistance of a cell, explain why its voltage falls under load, and find the load that takes the most power.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Lemon or cell?",
+    "Find ε and r",
+    "Most power"
+  ]
+}

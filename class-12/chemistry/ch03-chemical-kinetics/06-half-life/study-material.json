@@ -1,0 +1,14 @@
+[
+  {
+    "title": "The clock inside a reaction",
+    "content": "Hospitals use a radioactive medicine called **technetium-99m**. Every **6 hours**, half of it is gone. After a day, very little is left. ⏱️\n\nThe time in which **half** of a reactant is used up is its **half-life**, written **t½**.\n\nFor a first order reaction, each half-life leaves half of what was **still there**: 100 % → 50 % → 25 % → 12.5 %."
+  },
+  {
+    "title": "Does the start matter?",
+    "content": "| Order | Half-life | Start with twice as much |\n|---|---|---|\n| **Zero** | [R]₀ ÷ 2k | Twice as long |\n| **First** | 0.693 ÷ k | **No change** |\n| **Second** | 1 ÷ (k [R]₀) | Half as long |\n\n**Handy rule:** after **n** half-lives of a first order reaction, **(½)ⁿ** is left.\n\n**Example:** k = 0.0693 per minute, so t½ = 0.693 ÷ 0.0693 = **10 minutes**."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Halve it again.** Find the moment when exactly half is left, then wait the same time once more.\n2. **Change the start.** Which order has a half-life that never changes?\n3. **Date an old bone.** Count its carbon-14 and work out its age.\n\n> 🦴 All living things take in **carbon-14**. After death it only decays, with a half-life of about **5730 years**. If 80 % is left, the find is about **1845 years** old."
+  }
+]

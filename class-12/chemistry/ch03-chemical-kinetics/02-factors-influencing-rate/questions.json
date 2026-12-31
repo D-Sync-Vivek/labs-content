@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A catalyst speeds up a reaction by",
+      "options": [
+        {
+          "label": "A",
+          "text": "raising the temperature"
+        },
+        {
+          "label": "B",
+          "text": "being used up"
+        },
+        {
+          "label": "C",
+          "text": "increasing the energy of the products"
+        },
+        {
+          "label": "D",
+          "text": "lowering the activation energy"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It gives an easier path."
+    },
+    {
+      "type": "single_choice",
+      "question": "Powdered chalk reacts faster than a lump because it has",
+      "options": [
+        {
+          "label": "A",
+          "text": "more surface area"
+        },
+        {
+          "label": "B",
+          "text": "more mass"
+        },
+        {
+          "label": "C",
+          "text": "a different formula"
+        },
+        {
+          "label": "D",
+          "text": "higher temperature"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "More particles are open to the acid."
+    },
+    {
+      "type": "single_choice",
+      "question": "A reaction rate doubles for every 10 °C rise. From 20 °C to 40 °C the rate becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 times"
+        },
+        {
+          "label": "B",
+          "text": "20 times"
+        },
+        {
+          "label": "C",
+          "text": "4 times"
+        },
+        {
+          "label": "D",
+          "text": "8 times"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Two steps of 10 °C give 2 × 2 = 4."
+    },
+    {
+      "type": "single_choice",
+      "question": "Food lasts longer in a fridge because",
+      "options": [
+        {
+          "label": "A",
+          "text": "reactions are slower at low temperature"
+        },
+        {
+          "label": "B",
+          "text": "cold food has no molecules"
+        },
+        {
+          "label": "C",
+          "text": "light is absent"
+        },
+        {
+          "label": "D",
+          "text": "there is no air in a fridge"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Fewer molecules have enough energy to react."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which usually make a reaction faster?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Higher concentration"
+        },
+        {
+          "label": "B",
+          "text": "Adding a catalyst"
+        },
+        {
+          "label": "C",
+          "text": "Higher temperature"
+        },
+        {
+          "label": "D",
+          "text": "Using bigger lumps of solid"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Bigger lumps have less surface area."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true about a catalyst?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It does not change the final amount of product"
+        },
+        {
+          "label": "B",
+          "text": "It raises the activation energy"
+        },
+        {
+          "label": "C",
+          "text": "It is not used up"
+        },
+        {
+          "label": "D",
+          "text": "It makes an impossible reaction possible"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It only helps the reaction finish sooner."
+    },
+    {
+      "type": "true_false",
+      "question": "Every collision between molecules leads to a reaction.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They need enough energy and the right direction."
+    },
+    {
+      "type": "true_false",
+      "question": "Enzymes are natural catalysts.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They speed up reactions in living things."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The minimum extra energy that molecules need to react is called ______ energy.",
+      "correct_answer": [
+        "activation"
+      ],
+      "marks": 1,
+      "explanation": "It is like a hill that must be crossed."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which burns faster: a log or sawdust of the same mass? (one word)",
+      "correct_answer": [
+        "sawdust"
+      ],
+      "marks": 1,
+      "explanation": "It has a much larger surface area."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A collision that leads to a reaction is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "an elastic collision"
+        },
+        {
+          "label": "B",
+          "text": "a slow collision"
+        },
+        {
+          "label": "C",
+          "text": "an effective collision"
+        },
+        {
+          "label": "D",
+          "text": "a double collision"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Most other collisions just bounce."
+    },
+    {
+      "type": "single_choice",
+      "question": "For an effective collision, molecules need enough energy and",
+      "options": [
+        {
+          "label": "A",
+          "text": "proper orientation"
+        },
+        {
+          "label": "B",
+          "text": "the same mass"
+        },
+        {
+          "label": "C",
+          "text": "the same colour"
+        },
+        {
+          "label": "D",
+          "text": "a low temperature"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The right parts must meet."
+    },
+    {
+      "type": "single_choice",
+      "question": "In Rate = P Z e^(−Eₐ/RT), Z stands for the",
+      "options": [
+        {
+          "label": "A",
+          "text": "activation energy"
+        },
+        {
+          "label": "B",
+          "text": "steric factor"
+        },
+        {
+          "label": "C",
+          "text": "gas constant"
+        },
+        {
+          "label": "D",
+          "text": "collision frequency"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It counts the collisions in each second and unit volume."
+    },
+    {
+      "type": "single_choice",
+      "question": "When OH⁻ reacts with CH₃Br in one step, it must hit carbon from",
+      "options": [
+        {
+          "label": "A",
+          "text": "the bromine side"
+        },
+        {
+          "label": "B",
+          "text": "the side opposite bromine"
+        },
+        {
+          "label": "C",
+          "text": "above the bromine"
+        },
+        {
+          "label": "D",
+          "text": "any side"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Bromine blocks its own side."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which give more effective collisions each second?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Higher temperature"
+        },
+        {
+          "label": "B",
+          "text": "Higher concentration"
+        },
+        {
+          "label": "C",
+          "text": "A larger activation energy"
+        },
+        {
+          "label": "D",
+          "text": "A catalyst"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A higher hill lets fewer molecules through."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true about the factor e^(−Eₐ/RT)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is the number of collisions"
+        },
+        {
+          "label": "B",
+          "text": "It is the share of molecules with energy Eₐ or more"
+        },
+        {
+          "label": "C",
+          "text": "It falls when the gas is heated"
+        },
+        {
+          "label": "D",
+          "text": "It rises when the gas is heated"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Hotter gas has more fast molecules."
+    },
+    {
+      "type": "true_false",
+      "question": "A very hard collision always leads to a reaction.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The orientation must be right too."
+    },
+    {
+      "type": "true_false",
+      "question": "Threshold energy is the activation energy plus the energy the molecules already have.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "So the activation energy is only the extra part."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The factor P, which takes care of the direction of a collision, is called the ______ factor.",
+      "correct_answer": [
+        "steric"
+      ],
+      "marks": 1,
+      "explanation": "It is also called the probability factor."
+    },
+    {
+      "type": "short_answer",
+      "question": "There are 1,000,000 collisions. 400 are hard enough, and 1 in 10 of these hits the right way. How many are effective? (number)",
+      "correct_answer": [
+        "40"
+      ],
+      "marks": 1,
+      "explanation": "400 × 0.1 = 40."
+    }
+  ]
+}

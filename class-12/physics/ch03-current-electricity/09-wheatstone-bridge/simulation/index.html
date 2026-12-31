@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wheatstone bridge · Class 12 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 12 Physics · Chapter 3 · Topic 9</p><h1>Wheatstone bridge</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+      <button class="btn" id="full" type="button" aria-pressed="false">Full screen</button>
+      <div class="float" id="float" hidden><div class="fnav" role="group" aria-label="Experiments"><button class="btn" id="prev" type="button"></button><button class="btn" id="exp" type="button" aria-expanded="true" aria-controls="fdock">Hide controls</button><button class="btn" id="next" type="button"></button></div><div id="fdock"></div></div>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Balance it</h3>
+    <ol><li>Change R until the needle reads zero. Then S = QR ÷ P.</li><li>Change the battery at balance. Then measure all three coils.</li></ol>
+    <h3>2 · Metre bridge</h3>
+    <ol><li>Tap the wire near both ends, then hunt for the zero point.</li><li>Swap the two gaps, find zero again and use the mean.</li></ol>
+    <h3>3 · Weighing scale</h3>
+    <ol><li>With an empty pan, turn the knob until the meter reads zero.</li><li>Put on known weights, then weigh a mystery object.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>The yellow beads and arrows show conventional current through the galvanometer, not electrons. Beads are drawn only on that wire.</li><li>The battery and the connecting wires have no resistance, and the coils do not get warm.</li><li>The galvanometer has a resistance of 100 Ω. At full scale it takes 50 µA in the first experiment and 300 µA in the second.</li><li>The copper strips of the metre bridge are not perfect: one end acts like a little extra wire. That is a real fault, and you can remove it by swapping.</li><li>The metal bar is drawn bending about 8 times more than it really does, and the magnified gauge stretches far more than a real one.</li><li>Two equal gauges sit side by side on the bar: one is wired to the ohmmeter, the other to the bridge.</li></ul>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

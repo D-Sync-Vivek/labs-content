@@ -42,6 +42,9 @@
       const a = x / R, g = new THREE.Group(), s = new THREE.Shape(); s.moveTo(-.04 * q, 0); s.lineTo(-.12 * q, .24 * q); s.lineTo(-.01 * q, q); s.lineTo(.03 * q, q); s.lineTo(.05 * q, 0); const geo = new THREE.ShapeGeometry(s); for (let j = 0; j < 3; j++) { const b = new THREE.Mesh(geo, white); b.rotation.z = j * 2.0944; g.add(b); } g.add(new THREE.Mesh(new THREE.CircleGeometry(.1 * q, 20), white)); g.rotation.z = i * .7;
       const hold = new THREE.Group(); hold.position.set(Math.sin(a) * (R - .12), y, -Math.cos(a) * (R - .12)); hold.rotation.y = -a; hold.add(g); st.root.add(hold); return g;
     }); let last = 0; drum.onBeforeRender = () => { const n = performance.now(), dt = Math.min(.05, (n - last) / 1000); last = n; rotors.forEach((g, i) => { g.rotation.z -= dt * (1.1 + i * .35); }); };
+    /* wall above the picture and cupboards under the bench, seen on tall phone screens */
+    const up = new THREE.Mesh(new THREE.CylinderGeometry(R, R, 12, 96, 1, true, Math.PI, Math.PI * 2), drum.material), uv = up.geometry.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setY(i, .997); up.position.y = Y1 + 5.98; st.root.add(up);
+    const door = L.canvasTex(256, 384, (c, W, H) => { c.fillStyle = '#f1edfa'; c.fillRect(0, 0, W, H); c.strokeStyle = '#b7a9dc'; c.lineWidth = 6; c.strokeRect(3, 3, W - 6, H - 6); c.lineWidth = 3; c.strokeRect(34, 36, W - 68, H - 72); c.fillStyle = '#7f74a8'; c.fillRect(W - 24, H * .16, 9, 58); }); door.wrapS = THREE.RepeatWrapping; door.repeat.set(6, 1); const plain = new THREE.MeshBasicMaterial({ color: 0xdcd4f0, toneMapped: false }), front = new THREE.MeshBasicMaterial({ map: door, toneMapped: false }), cup = new THREE.Mesh(new THREE.BoxGeometry(10.6, 3, 4), [plain, plain, plain, plain, front, front]); cup.position.set(0, -1.67, -.1); st.root.add(cup);
     return {};
   };
 })();

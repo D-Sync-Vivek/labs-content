@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ohm's law and its limitations · Class 12 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 12 Physics · Chapter 3 · Topic 3</p><h1>Ohm's law and its limitations</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+      <button class="btn" id="full" type="button" aria-pressed="false">Full screen</button>
+      <div class="float" id="float" hidden><div class="fnav" role="group" aria-label="Experiments"><button class="btn" id="prev" type="button"></button><button class="btn" id="exp" type="button" aria-expanded="true" aria-controls="fdock">Hide controls</button><button class="btn" id="next" type="button"></button></div><div id="fdock"></div></div>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Test a wire</h3>
+    <ol><li>Close the key, set a voltage and record a dot. Do this for three voltages or more.</li><li>Change the thickness or the length, then find the new resistance from the slope.</li></ol>
+    <h3>2 · Bend the line</h3>
+    <ol><li>Set 6 V or less. Guess the current at double that voltage, then double it.</li><li>Do it for the resistor and for the lamp. Record dots to draw the lamp's graph.</li></ol>
+    <h3>3 · Mystery boxes</h3>
+    <ol><li>Put a box in the circuit. Record dots at positive and negative voltages, or turn the box round.</li><li>Choose what you think is inside, then check. "Start again" brings new boxes.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>The yellow beads show conventional current, from + to −. Electrons move the other way.</li><li>Nichrome: ρ = 1.10 × 10⁻⁶ Ω·m. The wire is drawn thicker than it is, and its small warming is left out.</li><li>Lamp: all its power leaves as radiation, which grows as T⁴, and its resistance grows as T to the power 1.2. This is close to real tungsten. The voltage is changed slowly, so the filament is always at its steady temperature.</li><li>The diode is a common silicon one (type 1N4007). The supply never lets more than 300 mA flow, to protect the boxes.</li><li>The meters are perfect: the ammeter has no resistance and the voltmeter takes no current.</li></ul>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

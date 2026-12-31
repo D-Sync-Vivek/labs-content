@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Twice as much, how much faster?",
+    "content": "Two cooks chop twice as many onions. But is a reaction with **twice the reactant** also twice as fast? 🧅\n\nSometimes yes. Sometimes it becomes **four times** as fast. And sometimes **nothing changes** at all!\n\nYou cannot tell from the balanced equation. You have to **measure**."
+  },
+  {
+    "title": "The rate law",
+    "content": "$$\\text{rate} = k[A]^x[B]^y$$\n\n- **x** and **y** are the **powers**. They come from experiments.\n- **k** is the **rate constant**. It is the rate when every concentration is 1 mol/L.\n\n| Double one reactant | Its power |\n|---|---|\n| Rate stays the same | **0** |\n| Rate becomes 2 times | **1** |\n| Rate becomes 4 times | **2** |\n\nThe **overall order** is x + y. It also fixes the units of k:\n\n| Order | Units of k |\n|---|---|\n| 0 | mol L⁻¹ s⁻¹ |\n| 1 | s⁻¹ |\n| 2 | L mol⁻¹ s⁻¹ |"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Double one gas at a time.** Which one matters more, NO or O₂?\n2. **Find the powers** of three reactions. One reactant does not matter at all!\n3. **Work out k** at different concentrations and look at its units.\n\n**What you'll discover:** the rate changes when you change the concentration, but **k stays the same**. Only the temperature or a catalyst can change it.\n\n> 💡 See s⁻¹ after a rate constant? Then you know at once that the reaction is first order."
+  }
+]

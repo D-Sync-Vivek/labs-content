@@ -1,0 +1,30 @@
+{
+  "slug": "02-drift-velocity-and-mobility-c12",
+  "title": "Drift velocity and mobility",
+  "description": "Follow electrons through a copper crystal, race one against a snail along a 3 m wire, and find out why electrons rush through a thin part.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 2,
+    "topic": "Currents in conductors, drift velocity and mobility"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Drift Racer",
+    "description": "Can explain why a lamp lights at once although its electrons creep, and can work out drift speed and mobility.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Inside copper",
+    "Snail or lightning",
+    "Thick and thin"
+  ]
+}

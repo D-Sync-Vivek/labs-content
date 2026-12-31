@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which relation is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ΔG° = nFE°"
+        },
+        {
+          "label": "B",
+          "text": "ΔG° = −nFE°"
+        },
+        {
+          "label": "C",
+          "text": "ΔG° = E°/nF"
+        },
+        {
+          "label": "D",
+          "text": "ΔG° = −nF/E°"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The minus sign links a positive emf to a spontaneous reaction."
+    },
+    {
+      "type": "single_choice",
+      "question": "A cell has n = 2 and E° = 1.0 V. ΔG° is",
+      "options": [
+        {
+          "label": "A",
+          "text": "−386 kJ/mol"
+        },
+        {
+          "label": "B",
+          "text": "−193 kJ/mol"
+        },
+        {
+          "label": "C",
+          "text": "−96.5 kJ/mol"
+        },
+        {
+          "label": "D",
+          "text": "193 kJ/mol"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "−2 × 96500 × 1.0 = −193000 J/mol."
+    },
+    {
+      "type": "single_choice",
+      "question": "A cell reaction is spontaneous when",
+      "options": [
+        {
+          "label": "A",
+          "text": "E is positive and ΔG is negative"
+        },
+        {
+          "label": "B",
+          "text": "both are zero"
+        },
+        {
+          "label": "C",
+          "text": "both are positive"
+        },
+        {
+          "label": "D",
+          "text": "E is negative and ΔG is positive"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "ΔG = −nFE."
+    },
+    {
+      "type": "single_choice",
+      "question": "The cell equation is multiplied by 2. What happens to E°?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It stays the same"
+        },
+        {
+          "label": "B",
+          "text": "It becomes zero"
+        },
+        {
+          "label": "C",
+          "text": "It halves"
+        },
+        {
+          "label": "D",
+          "text": "It doubles"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Emf is intensive: it does not depend on amount."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The cell equation is reversed. Which change sign?",
+      "options": [
+        {
+          "label": "A",
+          "text": "F"
+        },
+        {
+          "label": "B",
+          "text": "E°"
+        },
+        {
+          "label": "C",
+          "text": "ΔG°"
+        },
+        {
+          "label": "D",
+          "text": "n"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "n and F are only positive numbers."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "At equilibrium, which are zero?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cell emf E"
+        },
+        {
+          "label": "B",
+          "text": "Faraday constant"
+        },
+        {
+          "label": "C",
+          "text": "ΔG"
+        },
+        {
+          "label": "D",
+          "text": "E°"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "No driving force is left. E° is a fixed standard value."
+    },
+    {
+      "type": "true_false",
+      "question": "The maximum work from a cell equals the decrease in Gibbs energy.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is the reversible limit. Real cells give a bit less."
+    },
+    {
+      "type": "true_false",
+      "question": "ΔG depends on how the balanced equation is scaled.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Doubling the equation doubles n, so ΔG doubles."
+    },
+    {
+      "type": "fill_blank",
+      "question": "One mole of electrons carries a charge of about 96500 ______. (unit name, plural)",
+      "correct_answer": [
+        "coulombs"
+      ],
+      "marks": 1,
+      "explanation": "This is the Faraday constant."
+    },
+    {
+      "type": "short_answer",
+      "question": "ΔG for a reaction is positive. Can it run by itself? (yes or no)",
+      "correct_answer": [
+        "no"
+      ],
+      "marks": 1,
+      "explanation": "It needs energy from outside."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "title": "A battery you can refuel",
+    "content": "Astronauts on the Apollo missions got **electricity and drinking water** from the same machine. 🚀 It was a **fuel cell**!\n\nA normal battery stores its chemicals inside and runs out. A fuel cell is **fed from outside**, so it runs as long as you keep giving it fuel."
+  },
+  {
+    "title": "How hydrogen makes power",
+    "content": "In a PEM (proton exchange membrane) fuel cell:\n\n| Electrode | Reaction |\n|---|---|\n| **Anode** | $H_2 \\to 2H^+ + 2e^-$ |\n| **Cathode** | $\\tfrac{1}{2}O_2 + 2H^+ + 2e^- \\to H_2O$ |\n\n- **H⁺ ions** go through the membrane\n- **Electrons** can't, so they take the **wire** and light your bulb 💡\n\n**Overall:** $2H_2 + O_2 \\to 2H_2O$, about 1.23 V at best.\n\nA **platinum** catalyst speeds things up. Efficiency is high: around **60–70%**, compared with about 40% for a thermal power plant."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Trace one H₂ molecule.** Where do its protons go? Where do its electrons go?\n2. **Cut off a gas.** What happens to the current?\n3. **Increase the load** and watch the voltage sag as water production rises.\n\n**The good:** no smoke, only water.\n**The hard part:** hydrogen is tricky to store, platinum is expensive, and most hydrogen today is made from fossil fuels.\n\n> 🚌 Fuel cell buses already run in several cities."
+  }
+]

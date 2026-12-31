@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kohlrausch’s law applies at",
+      "options": [
+        {
+          "label": "A",
+          "text": "very high concentration"
+        },
+        {
+          "label": "B",
+          "text": "infinite dilution"
+        },
+        {
+          "label": "C",
+          "text": "zero temperature"
+        },
+        {
+          "label": "D",
+          "text": "the boiling point only"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Ions are then so far apart that they act independently."
+    },
+    {
+      "type": "single_choice",
+      "question": "λ°(Na⁺) = 50 and λ°(Cl⁻) = 76 S cm²/mol. Λ°m of NaCl is",
+      "options": [
+        {
+          "label": "A",
+          "text": "26"
+        },
+        {
+          "label": "B",
+          "text": "3800"
+        },
+        {
+          "label": "C",
+          "text": "63"
+        },
+        {
+          "label": "D",
+          "text": "126"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "50 + 76 = 126 S cm²/mol."
+    },
+    {
+      "type": "single_choice",
+      "question": "The degree of dissociation of a weak electrolyte is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Λm/Λ°m"
+        },
+        {
+          "label": "B",
+          "text": "Λ°m/Λm"
+        },
+        {
+          "label": "C",
+          "text": "Λm × Λ°m"
+        },
+        {
+          "label": "D",
+          "text": "Λ°m − Λm"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It compares the actual value with full dissociation."
+    },
+    {
+      "type": "single_choice",
+      "question": "For a weak acid, Λm = 39 and Λ°m = 390 S cm²/mol. α is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.1"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "0.01"
+        },
+        {
+          "label": "D",
+          "text": "0.39"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "39 ÷ 390 = 0.1."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which three are combined to find Λ°m of acetic acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HCl"
+        },
+        {
+          "label": "B",
+          "text": "Glucose"
+        },
+        {
+          "label": "C",
+          "text": "CH₃COONa"
+        },
+        {
+          "label": "D",
+          "text": "NaCl"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Add the first two and subtract NaCl."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are uses of Kohlrausch’s law?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Finding Λ°m of weak electrolytes"
+        },
+        {
+          "label": "B",
+          "text": "Measuring the pressure of a gas"
+        },
+        {
+          "label": "C",
+          "text": "Finding the degree of dissociation"
+        },
+        {
+          "label": "D",
+          "text": "Finding the mass of an electron"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Λ°m leads to α and then to K_a."
+    },
+    {
+      "type": "true_false",
+      "question": "Λ°m of a weak electrolyte can be read easily from a graph of Λm against √c.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The curve rises too steeply near zero concentration."
+    },
+    {
+      "type": "true_false",
+      "question": "At infinite dilution, Cl⁻ gives the same share in NaCl and in KCl.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its share does not depend on its partner."
+    },
+    {
+      "type": "fill_blank",
+      "question": "For CaCl₂, the share of the chloride ion is counted ______ times. (number)",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "There are two Cl⁻ ions in each formula unit."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which ion has the highest limiting molar conductivity in water? (one word: sodium, chloride or hydrogen)",
+      "correct_answer": [
+        "hydrogen"
+      ],
+      "marks": 1,
+      "explanation": "H⁺ is passed quickly from molecule to molecule."
+    }
+  ]
+}

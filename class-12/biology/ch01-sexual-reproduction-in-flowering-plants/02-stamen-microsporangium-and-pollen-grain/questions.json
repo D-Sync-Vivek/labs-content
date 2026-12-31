@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which wall layer feeds the developing pollen grains?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Endothecium"
+        },
+        {
+          "label": "B",
+          "text": "Tapetum"
+        },
+        {
+          "label": "C",
+          "text": "Middle layer"
+        },
+        {
+          "label": "D",
+          "text": "Epidermis"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It is the innermost layer and is rich in nutrients."
+    },
+    {
+      "type": "single_choice",
+      "question": "The outer wall of a pollen grain, the exine, is made of",
+      "options": [
+        {
+          "label": "A",
+          "text": "cellulose only"
+        },
+        {
+          "label": "B",
+          "text": "starch"
+        },
+        {
+          "label": "C",
+          "text": "lignin"
+        },
+        {
+          "label": "D",
+          "text": "sporopollenin"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Sporopollenin is extremely resistant to damage."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many microspores form when one microspore mother cell divides by meiosis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Meiosis gives four haploid cells, a tetrad."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many microsporangia does a typical anther have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Two lobes with two pollen sacs each."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are the two parts of a stamen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anther"
+        },
+        {
+          "label": "B",
+          "text": "Filament"
+        },
+        {
+          "label": "C",
+          "text": "Ovary"
+        },
+        {
+          "label": "D",
+          "text": "Stigma"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Stigma and ovary belong to the pistil."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which cells are found in a two-celled pollen grain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Vegetative cell"
+        },
+        {
+          "label": "B",
+          "text": "Synergid"
+        },
+        {
+          "label": "C",
+          "text": "Egg cell"
+        },
+        {
+          "label": "D",
+          "text": "Generative cell"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The generative cell later forms two male gametes."
+    },
+    {
+      "type": "true_false",
+      "question": "Sporopollenin is easily digested by enzymes.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "No enzyme that breaks it down is known so far."
+    },
+    {
+      "type": "true_false",
+      "question": "A pollen grain is haploid.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It forms from a microspore made by meiosis."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The pollen tube comes out through a gap in the exine called the germ ______.",
+      "correct_answer": [
+        "pore"
+      ],
+      "marks": 1,
+      "explanation": "Sporopollenin is absent there."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which pollen cell divides to form the two male gametes? (one word)",
+      "correct_answer": [
+        "generative"
+      ],
+      "marks": 1,
+      "explanation": "The generative cell divides by mitosis."
+    }
+  ]
+}

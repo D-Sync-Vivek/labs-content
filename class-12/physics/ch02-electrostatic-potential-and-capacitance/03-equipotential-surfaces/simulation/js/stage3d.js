@@ -20,13 +20,13 @@
     }
     let W = 1, H = 1, view = null, root = null, tags = []; const orb = { yaw: 0, pitch: 0, zoom: 1 }, v = new T.Vector3();
     const S = {
-      T, scene, orb,
+      T, scene, orb, head: 0, foot: 0, side: 0,
       /* view: { w, h: size that must be visible, at: [x, y, z], yaw, pitch } */
       show(g, vw) { if (root) scene.remove(root); root = g; scene.add(g); view = vw; S.home(); }, home() { orb.yaw = view.yaw; orb.pitch = view.pitch; orb.zoom = 1; },
       size() { W = host.clientWidth; H = host.clientHeight; if (W && H) { gl.setSize(W, H, false); cam.aspect = W / H; cam.updateProjectionMatrix(); } },
       draw() {
-        if (!root || !W || !H) return; const k = Math.tan(T.MathUtils.degToRad(cam.fov / 2)), top = Math.min(W < 500 ? 56 : 46, H * .4) /* room for the message box */, pad = 1 - top / H, d = Math.max(view.h / pad / (2 * k), view.w / (2 * k * cam.aspect)) / orb.zoom + 1; const [ax, ay, az] = view.at;
-        cam.position.set(ax + d * Math.sin(orb.yaw) * Math.cos(orb.pitch), ay + d * Math.sin(orb.pitch), az + d * Math.cos(orb.yaw) * Math.cos(orb.pitch)); cam.lookAt(ax, ay, az); cam.setViewOffset(W, H, 0, -top / 2, W, H); gl.render(scene, cam); place();
+        if (!root || !W || !H) return; const k = Math.tan(T.MathUtils.degToRad(cam.fov / 2)), top = S.head || Math.min(W < 500 ? 56 : 46, H * .4) /* room for the message box */, foot = S.foot /* and for the floating panel */, pad = Math.max(.2, 1 - (top + foot) / H), d = Math.max(view.h / pad / (2 * k), view.w / (2 * k * cam.aspect * (1 - S.side / W))) / orb.zoom + 1; const [ax, ay, az] = view.at;
+        cam.position.set(ax + d * Math.sin(orb.yaw) * Math.cos(orb.pitch), ay + d * Math.sin(orb.pitch), az + d * Math.cos(orb.yaw) * Math.cos(orb.pitch)); cam.lookAt(ax, ay, az); cam.setViewOffset(W, H, S.side / 2, (foot - top) / 2, W, H); gl.render(scene, cam); place();
       },
       /* labels: [{ key, text, at: Vector3 or [x, y, z], cls, dx, dy }]; dy < 0 lifts it off the point and adds a leader line */
       labels(list) { const seen = new Set(list.map(l => l.key)); tags = tags.filter(t => seen.has(t.key) || (t.el.remove(), false)); for (const l of list) { let t = tags.find(t => t.key === l.key); if (!t) { const el = document.createElement('div'); el.append(document.createElement('span'), document.createElement('i')); host.querySelector('#labels').appendChild(el); t = { key: l.key, el }; tags.push(t); } Object.assign(t, { at: l.at, dx: l.dx || 0, dy: l.dy == null ? -26 : l.dy }); if (t.text !== l.text) { t.text = l.text; t.el.firstChild.textContent = l.text; } const cls = 'lb ' + (l.cls || ''); if (t.el.className !== cls) t.el.className = cls; } },
@@ -34,9 +34,9 @@
     };
     /* puts labels at their points, inside the stage, clear of each other, the caption and the view buttons */
     function place() {
-      const R = host.getBoundingClientRect(), busy = [...host.querySelectorAll('.caption,.tools')].map(e => { const r = e.getBoundingClientRect(); return { x: r.left - R.left, y: r.top - R.top, w: r.width, h: r.height }; });
+      const R = host.getBoundingClientRect(), busy = [...host.querySelectorAll('.caption,.tools,#full,.fnav,#fdock')].map(e => { const r = e.getBoundingClientRect(); return { x: r.left - R.left, y: r.top - R.top, w: r.width, h: r.height }; });
       for (const t of tags) {
-        const p = Array.isArray(t.at) ? v.set(...t.at) : v.copy(t.at); p.project(cam); const px = (p.x + 1) / 2 * W, py = (1 - p.y) / 2 * H, w = t.el.offsetWidth, h = t.el.offsetHeight; let x = Math.max(4, Math.min(W - w - 4, px + t.dx - w / 2)), y = Math.max(4, Math.min(H - h - 4, py + t.dy - h / 2));
+        const p = Array.isArray(t.at) ? v.set(...t.at) : v.copy(t.at); p.project(cam); const px = (p.x + 1) / 2 * W, py = (1 - p.y) / 2 * H, w = t.el.offsetWidth, h = t.el.offsetHeight; let x = Math.max(4, Math.min(W - S.side - w - 4, px + t.dx - w / 2)), y = Math.max(4, Math.min(H - h - 4, py + t.dy - h / 2));
         const hit = y => busy.find(b => x < b.x + b.w + 3 && x + w + 3 > b.x && y < b.y + b.h + 3 && y + h + 3 > b.y); const y0 = y; for (let s = 1; hit(y) && s < 40; s++) { const o = Math.ceil(s / 2) * 6 * (s % 2 ? -1 : 1), q = y0 + o; if (q > 3 && q < H - h - 3) y = q; }
         busy.push({ x, y, w, h }); t.el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)'; const lead = t.el.lastChild, gap = py - y - h; lead.style.display = gap > 5 && t.dy < 0 && px > x + 3 && px < x + w - 3 ? '' : 'none'; lead.style.height = Math.max(0, gap - 2) + 'px'; lead.style.left = (px - x) + 'px';
       }

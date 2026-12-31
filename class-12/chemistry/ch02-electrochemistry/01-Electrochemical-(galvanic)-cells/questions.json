@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A galvanic cell converts",
+      "options": [
+        {
+          "label": "A",
+          "text": "light to electrical energy"
+        },
+        {
+          "label": "B",
+          "text": "heat to light"
+        },
+        {
+          "label": "C",
+          "text": "chemical energy to electrical energy"
+        },
+        {
+          "label": "D",
+          "text": "electrical energy to chemical energy"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A spontaneous reaction drives the current."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a Daniell cell, oxidation takes place at the",
+      "options": [
+        {
+          "label": "A",
+          "text": "copper electrode"
+        },
+        {
+          "label": "B",
+          "text": "salt bridge"
+        },
+        {
+          "label": "C",
+          "text": "voltmeter"
+        },
+        {
+          "label": "D",
+          "text": "zinc electrode"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Zinc loses electrons: Zn → Zn²⁺ + 2e⁻."
+    },
+    {
+      "type": "single_choice",
+      "question": "In the wire of a Daniell cell, electrons flow from",
+      "options": [
+        {
+          "label": "A",
+          "text": "zinc to copper"
+        },
+        {
+          "label": "B",
+          "text": "copper to zinc"
+        },
+        {
+          "label": "C",
+          "text": "copper to the salt bridge"
+        },
+        {
+          "label": "D",
+          "text": "the salt bridge to zinc"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "They leave the anode and go to the cathode."
+    },
+    {
+      "type": "single_choice",
+      "question": "The standard emf of the Daniell cell is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.34 V"
+        },
+        {
+          "label": "B",
+          "text": "1.10 V"
+        },
+        {
+          "label": "C",
+          "text": "2.20 V"
+        },
+        {
+          "label": "D",
+          "text": "0.76 V"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "0.34 − (−0.76) = 1.10 V."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does the salt bridge do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carries electrons between the beakers"
+        },
+        {
+          "label": "B",
+          "text": "Completes the circuit"
+        },
+        {
+          "label": "C",
+          "text": "Supplies zinc ions to the cathode"
+        },
+        {
+          "label": "D",
+          "text": "Keeps the solutions electrically neutral"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Its ions move into the beakers. Electrons travel only in the wire."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "As a Daniell cell works, which happen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The zinc plate loses mass"
+        },
+        {
+          "label": "B",
+          "text": "The blue colour fades"
+        },
+        {
+          "label": "C",
+          "text": "The zinc plate gains mass"
+        },
+        {
+          "label": "D",
+          "text": "The copper plate gains mass"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Zn dissolves and Cu²⁺ ions leave the solution as copper."
+    },
+    {
+      "type": "true_false",
+      "question": "A Daniell cell keeps giving current after the salt bridge is removed.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The circuit is broken and charge builds up, so the current stops."
+    },
+    {
+      "type": "true_false",
+      "question": "The anode of a galvanic cell is the negative terminal.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Electrons are released there."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Gain of electrons is called ______.",
+      "correct_answer": [
+        "reduction"
+      ],
+      "marks": 1,
+      "explanation": "It happens at the cathode."
+    },
+    {
+      "type": "short_answer",
+      "question": "At which electrode does reduction always take place? (one word)",
+      "correct_answer": [
+        "cathode"
+      ],
+      "marks": 1,
+      "explanation": "RED CAT: reduction at the cathode."
+    }
+  ]
+}

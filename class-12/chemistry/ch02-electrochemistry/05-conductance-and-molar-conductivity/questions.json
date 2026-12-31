@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Electricity is carried through a salt solution by",
+      "options": [
+        {
+          "label": "A",
+          "text": "protons in nuclei"
+        },
+        {
+          "label": "B",
+          "text": "free electrons"
+        },
+        {
+          "label": "C",
+          "text": "ions"
+        },
+        {
+          "label": "D",
+          "text": "neutral molecules"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Positive and negative ions move in opposite directions."
+    },
+    {
+      "type": "single_choice",
+      "question": "κ = 0.01 S/cm and c = 0.1 mol/L. The molar conductivity is",
+      "options": [
+        {
+          "label": "A",
+          "text": "100 S cm²/mol"
+        },
+        {
+          "label": "B",
+          "text": "1 S cm²/mol"
+        },
+        {
+          "label": "C",
+          "text": "1000 S cm²/mol"
+        },
+        {
+          "label": "D",
+          "text": "10 S cm²/mol"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Λm = 0.01 × 1000 ÷ 0.1 = 100."
+    },
+    {
+      "type": "single_choice",
+      "question": "When a solution is diluted, its conductivity κ",
+      "options": [
+        {
+          "label": "A",
+          "text": "increases"
+        },
+        {
+          "label": "B",
+          "text": "decreases"
+        },
+        {
+          "label": "C",
+          "text": "stays the same"
+        },
+        {
+          "label": "D",
+          "text": "becomes infinite"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "There are fewer ions in each cm³."
+    },
+    {
+      "type": "single_choice",
+      "question": "The cell constant is",
+      "options": [
+        {
+          "label": "A",
+          "text": "R/l"
+        },
+        {
+          "label": "B",
+          "text": "l × A"
+        },
+        {
+          "label": "C",
+          "text": "A/l"
+        },
+        {
+          "label": "D",
+          "text": "l/A"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It is the distance between the plates divided by their area."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "On dilution, why does Λm of a weak electrolyte rise sharply?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The degree of dissociation increases"
+        },
+        {
+          "label": "B",
+          "text": "The ions become heavier"
+        },
+        {
+          "label": "C",
+          "text": "The volume shrinks"
+        },
+        {
+          "label": "D",
+          "text": "More molecules split into ions"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "More ions per mole of electrolyte carry charge."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are strong electrolytes in water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NaOH"
+        },
+        {
+          "label": "B",
+          "text": "Acetic acid"
+        },
+        {
+          "label": "C",
+          "text": "HCl"
+        },
+        {
+          "label": "D",
+          "text": "KCl"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Acetic acid splits only partly."
+    },
+    {
+      "type": "true_false",
+      "question": "Molar conductivity decreases on dilution.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It increases, for both strong and weak electrolytes."
+    },
+    {
+      "type": "true_false",
+      "question": "AC is used to measure the conductance of a solution.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "DC would cause electrolysis and change the solution."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The SI unit of conductance is the ______.",
+      "correct_answer": [
+        "siemens"
+      ],
+      "marks": 1,
+      "explanation": "1 S = 1/ohm."
+    },
+    {
+      "type": "short_answer",
+      "question": "R = 100 ohm and cell constant = 1 cm⁻¹. What is κ in S/cm? (decimal)",
+      "correct_answer": [
+        "0.01"
+      ],
+      "marks": 1,
+      "explanation": "κ = (1/100) × 1 = 0.01 S/cm."
+    }
+  ]
+}

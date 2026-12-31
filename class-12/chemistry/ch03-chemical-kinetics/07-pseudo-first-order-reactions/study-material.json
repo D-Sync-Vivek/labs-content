@@ -1,0 +1,14 @@
+[
+  {
+    "title": "The reaction that pretends",
+    "content": "Take one drop of nail polish remover from a full bucket. Can you see the difference? No. 🪣\n\nThe same happens when a little **ester** reacts in a lot of **water**. Two substances react, but the water is so plentiful that its amount **hardly changes**. Only the ester seems to matter.\n\nA reaction that is really of higher order but **behaves like first order** is called **pseudo first order**. \"Pseudo\" means false."
+  },
+  {
+    "title": "Where does the water hide?",
+    "content": "The true rate law has two concentrations:\n\n**rate = k [ester] [H₂O]**\n\nWith a lot of water, [H₂O] stays the same, so we join it to k:\n\n**rate = k′ [ester]**, where **k′ = k [H₂O]**\n\n| Reaction | In large excess |\n|---|---|\n| Ester + water → acid + alcohol | Water |\n| Cane sugar + water → glucose + fructose | Water (acid is the catalyst) |\n\n**Example:** k′ = 2.0 × 10⁻³ min⁻¹ and [H₂O] = 55 mol/L, so k = **3.6 × 10⁻⁵** L mol⁻¹ min⁻¹."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Drown it in water.** How much water is needed before k stays steady?\n2. **Split sugar with acid.** Watch the turn of the light go from right, through zero, to left.\n3. **Find the true k.** Change the water, measure k′ and draw the line.\n\n> 🍯 Bees do it too! An enzyme splits the sugar in nectar into **glucose** and **fructose**. That is one reason why honey is so sweet."
+  }
+]

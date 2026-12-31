@@ -1,0 +1,11 @@
+{
+  "slug":"01-flower-c12",
+  "title":"Flower — a fascinating organ of angiosperms",
+  "description":"Dissect a model flower and compare bisexual, staminate, and pistillate forms.",
+  "subject":"Biology",
+  "class":12,
+  "curriculum":{"book":"Biology","chapterNo":1,"chapter":"Sexual Reproduction in Flowering Plants","topicNo":1,"topic":"Flower — a fascinating organ of angiosperms"},
+  "simulation":{"folder":"simulation","entry":"index.html","framework":"lab3d"},
+  "badge":{"name":"Flower Structure","description":"Identifies the four floral whorls and distinguishes bisexual and unisexual flowers.","viewerFolder":"badge","entry":"index.html"},
+  "activities":["Dissect a flower","Compare flower types"]
+}

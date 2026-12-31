@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A cell has ε = 1.5 V and r = 0.5 Ω, and is joined to R = 2.5 Ω. The current is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.6 A"
+        },
+        {
+          "label": "B",
+          "text": "3 A"
+        },
+        {
+          "label": "C",
+          "text": "0.75 A"
+        },
+        {
+          "label": "D",
+          "text": "0.5 A"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "I = 1.5 ÷ (2.5 + 0.5) = 0.5 A."
+    },
+    {
+      "type": "single_choice",
+      "question": "For ε = 1.5 V, r = 0.5 Ω and I = 0.5 A, the terminal voltage is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5 V"
+        },
+        {
+          "label": "B",
+          "text": "1.75 V"
+        },
+        {
+          "label": "C",
+          "text": "1.25 V"
+        },
+        {
+          "label": "D",
+          "text": "0.25 V"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "V = 1.5 − 0.5 × 0.5 = 1.25 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "On a V–I graph of a cell, the slope is",
+      "options": [
+        {
+          "label": "A",
+          "text": "R"
+        },
+        {
+          "label": "B",
+          "text": "ε/r"
+        },
+        {
+          "label": "C",
+          "text": "−r"
+        },
+        {
+          "label": "D",
+          "text": "ε"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "V = ε − Ir is a straight line with slope −r."
+    },
+    {
+      "type": "single_choice",
+      "question": "When a cell is short-circuited, its terminal voltage is",
+      "options": [
+        {
+          "label": "A",
+          "text": "equal to ε"
+        },
+        {
+          "label": "B",
+          "text": "infinite"
+        },
+        {
+          "label": "C",
+          "text": "twice ε"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "With R = 0, V = IR = 0."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Terminal voltage is less than the emf when",
+      "options": [
+        {
+          "label": "A",
+          "text": "the circuit is open"
+        },
+        {
+          "label": "B",
+          "text": "the cell is being charged"
+        },
+        {
+          "label": "C",
+          "text": "the cell drives current through a bulb"
+        },
+        {
+          "label": "D",
+          "text": "the cell gives current to a motor"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "V = ε − Ir only when the cell gives out current."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which make the current from a cell larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A smaller internal resistance"
+        },
+        {
+          "label": "B",
+          "text": "A smaller external resistance"
+        },
+        {
+          "label": "C",
+          "text": "A larger emf"
+        },
+        {
+          "label": "D",
+          "text": "A larger external resistance"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "I = ε/(R + r)."
+    },
+    {
+      "type": "true_false",
+      "question": "On open circuit, the terminal voltage equals the emf.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "No current means no voltage lost across r."
+    },
+    {
+      "type": "true_false",
+      "question": "Emf is a force measured in newtons.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Despite its name, emf is a voltage, measured in volts."
+    },
+    {
+      "type": "fill_blank",
+      "question": "While a cell is being charged, its terminal voltage is ______ than its emf. (greater / less)",
+      "correct_answer": [
+        "greater"
+      ],
+      "marks": 1,
+      "explanation": "V = ε + Ir during charging."
+    },
+    {
+      "type": "short_answer",
+      "question": "A cell has ε = 2 V and r = 0.1 Ω. What is the short-circuit current in ampere? (number)",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "I = ε/r = 2 ÷ 0.1 = 20 A."
+    }
+  ]
+}

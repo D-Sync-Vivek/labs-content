@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which cell can be recharged?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lead–acid cell"
+        },
+        {
+          "label": "B",
+          "text": "Mercury cell"
+        },
+        {
+          "label": "C",
+          "text": "None of these"
+        },
+        {
+          "label": "D",
+          "text": "Dry cell"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It is a secondary cell. Its reaction can be reversed."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 12 V car battery has how many lead–acid cells in series?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "12"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Each cell gives about 2 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a dry cell, the anode is made of",
+      "options": [
+        {
+          "label": "A",
+          "text": "mercury"
+        },
+        {
+          "label": "B",
+          "text": "zinc"
+        },
+        {
+          "label": "C",
+          "text": "lead"
+        },
+        {
+          "label": "D",
+          "text": "carbon"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The zinc container is oxidised."
+    },
+    {
+      "type": "single_choice",
+      "question": "While a lead–acid battery discharges, the density of the acid",
+      "options": [
+        {
+          "label": "A",
+          "text": "stays the same"
+        },
+        {
+          "label": "B",
+          "text": "falls"
+        },
+        {
+          "label": "C",
+          "text": "rises"
+        },
+        {
+          "label": "D",
+          "text": "becomes zero"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Sulphuric acid is used up and water is formed."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are primary cells?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nickel–cadmium cell"
+        },
+        {
+          "label": "B",
+          "text": "Lead–acid cell"
+        },
+        {
+          "label": "C",
+          "text": "Mercury cell"
+        },
+        {
+          "label": "D",
+          "text": "Dry cell"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They are used once and not recharged."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which form when a lead–acid cell discharges?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂SO₄"
+        },
+        {
+          "label": "B",
+          "text": "PbSO₄"
+        },
+        {
+          "label": "C",
+          "text": "PbO₂"
+        },
+        {
+          "label": "D",
+          "text": "Water"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Pb, PbO₂ and acid are used up."
+    },
+    {
+      "type": "true_false",
+      "question": "A mercury cell gives a nearly constant voltage during its life.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its overall reaction has no ions whose concentration changes."
+    },
+    {
+      "type": "true_false",
+      "question": "During charging, a lead–acid cell works as a galvanic cell.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It works as an electrolytic cell while charging."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Cells that can be recharged are called ______ cells.",
+      "correct_answer": [
+        "secondary"
+      ],
+      "marks": 1,
+      "explanation": "Their reactions are reversible."
+    },
+    {
+      "type": "short_answer",
+      "question": "Four 1.5 V cells are joined in series. What is the total voltage? (number)",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "4 × 1.5 = 6 V."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Where does fertilisation usually take place?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ampulla of the fallopian tube"
+        },
+        {
+          "label": "B",
+          "text": "Cervix"
+        },
+        {
+          "label": "C",
+          "text": "Uterus"
+        },
+        {
+          "label": "D",
+          "text": "Ovary"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It is the wide part of the tube."
+    },
+    {
+      "type": "single_choice",
+      "question": "The release of an egg from the ovary is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "menstruation"
+        },
+        {
+          "label": "B",
+          "text": "fertilisation"
+        },
+        {
+          "label": "C",
+          "text": "implantation"
+        },
+        {
+          "label": "D",
+          "text": "ovulation"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It usually happens once in each cycle."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which layer of the uterus is shed during a period?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fimbriae"
+        },
+        {
+          "label": "B",
+          "text": "Endometrium"
+        },
+        {
+          "label": "C",
+          "text": "Perimetrium"
+        },
+        {
+          "label": "D",
+          "text": "Myometrium"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It is the inner lining."
+    },
+    {
+      "type": "single_choice",
+      "question": "After ovulation, the empty follicle becomes the",
+      "options": [
+        {
+          "label": "A",
+          "text": "cervix"
+        },
+        {
+          "label": "B",
+          "text": "corpus luteum"
+        },
+        {
+          "label": "C",
+          "text": "endometrium"
+        },
+        {
+          "label": "D",
+          "text": "placenta"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It makes progesterone."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which hormones are made by the ovaries?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Progesterone"
+        },
+        {
+          "label": "B",
+          "text": "Insulin"
+        },
+        {
+          "label": "C",
+          "text": "Oestrogen"
+        },
+        {
+          "label": "D",
+          "text": "Adrenaline"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both help to control the menstrual cycle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps to move the egg along the fallopian tube?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Beating cilia"
+        },
+        {
+          "label": "B",
+          "text": "Its own tail"
+        },
+        {
+          "label": "C",
+          "text": "Gravity only"
+        },
+        {
+          "label": "D",
+          "text": "Muscle contractions"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "An egg has no tail and cannot swim."
+    },
+    {
+      "type": "true_false",
+      "question": "The fimbriae help to collect the egg after ovulation.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They are finger-like ends near the ovary."
+    },
+    {
+      "type": "true_false",
+      "question": "New egg-forming cells are made in the ovary every month after puberty.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "All of them are formed before birth."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The strong muscle layer of the uterus is the ______.",
+      "correct_answer": [
+        "myometrium"
+      ],
+      "marks": 1,
+      "explanation": "It contracts during childbirth."
+    },
+    {
+      "type": "short_answer",
+      "question": "In which organ does the baby grow? (one word)",
+      "correct_answer": [
+        "uterus"
+      ],
+      "marks": 1,
+      "explanation": "It is also called the womb."
+    }
+  ]
+}

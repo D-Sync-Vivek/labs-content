@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A torch has three cells of 1.5 V in a line. One of them is the wrong way round. The total emf is",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.5 V"
+        },
+        {
+          "label": "B",
+          "text": "1.5 V"
+        },
+        {
+          "label": "C",
+          "text": "3.0 V"
+        },
+        {
+          "label": "D",
+          "text": "0 V"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "1.5 + 1.5 − 1.5 = 1.5 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "Four cells of 0.5 Ω internal resistance are in series, and two of them are reversed. The total internal resistance is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 Ω"
+        },
+        {
+          "label": "B",
+          "text": "0.125 Ω"
+        },
+        {
+          "label": "C",
+          "text": "1 Ω"
+        },
+        {
+          "label": "D",
+          "text": "2 Ω"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Turning a cell round changes the sign of its emf, not its resistance: 4 × 0.5 = 2 Ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two cells, each 1.5 V and 1 Ω, are in parallel. They drive a 1 Ω load. The current in the load is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.0 A"
+        },
+        {
+          "label": "B",
+          "text": "0.75 A"
+        },
+        {
+          "label": "C",
+          "text": "1.5 A"
+        },
+        {
+          "label": "D",
+          "text": "3.0 A"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The emf is 1.5 V and r = 0.5 Ω, so I = 1.5 ÷ 1.5 = 1.0 A."
+    },
+    {
+      "type": "single_choice",
+      "question": "You have 12 cells of 1.5 V and 1 Ω. Which arrangement gives the largest current in a 3 Ω load?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 in one row"
+        },
+        {
+          "label": "B",
+          "text": "4 in a row, 3 rows"
+        },
+        {
+          "label": "C",
+          "text": "6 in a row, 2 rows"
+        },
+        {
+          "label": "D",
+          "text": "All 12 in parallel"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The battery resistance should equal the load: 6 × 1 ÷ 2 = 3 Ω. Then I = 9 ÷ 6 = 1.5 A."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "n equal cells (ε, r) are joined in parallel. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The total emf is ε"
+        },
+        {
+          "label": "B",
+          "text": "The total emf is nε"
+        },
+        {
+          "label": "C",
+          "text": "The total internal resistance is r/n"
+        },
+        {
+          "label": "D",
+          "text": "Each cell gives the whole current"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The emf stays ε, the internal resistance is r/n, and the cells share the current."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "n equal cells are joined in series, all the same way round. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The total internal resistance is r/n"
+        },
+        {
+          "label": "B",
+          "text": "The total emf is nε"
+        },
+        {
+          "label": "C",
+          "text": "The cells share the current"
+        },
+        {
+          "label": "D",
+          "text": "The same current goes through every cell"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In series the emfs add, the internal resistances add, and one current goes through all."
+    },
+    {
+      "type": "true_false",
+      "question": "With a load much smaller than the internal resistance of one cell, equal cells in series give much more current than the same cells in parallel.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "With a very small load, parallel gives more current, because its internal resistance is small."
+    },
+    {
+      "type": "true_false",
+      "question": "When two cells with different emfs are joined in parallel, a current flows round between them even without a load.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The cell with the larger emf pushes current backwards through the other one."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A cell of 1.5 V and 0.5 Ω is in parallel with a cell of 1.2 V and 1 Ω, + to + and − to −. The emf of the pair is ______ V.",
+      "correct_answer": [
+        "1.4"
+      ],
+      "marks": 1,
+      "explanation": "(1.5 × 1 + 1.2 × 0.5) ÷ (0.5 + 1) = 2.1 ÷ 1.5 = 1.4 V."
+    },
+    {
+      "type": "short_answer",
+      "question": "A torch with three good cells is dimmer than the same torch with only one cell. What is wrong?",
+      "correct_answer": [
+        "One cell is the wrong way round"
+      ],
+      "marks": 1,
+      "explanation": "Its emf cancels one of the others, so only 1.5 V is left, but the internal resistance of all three cells still adds up."
+    }
+  ]
+}

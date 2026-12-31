@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "5 A flows into a junction. 2 A and 1.5 A flow out through two wires. The third wire carries",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5 A in"
+        },
+        {
+          "label": "B",
+          "text": "8.5 A out"
+        },
+        {
+          "label": "C",
+          "text": "1.5 A out"
+        },
+        {
+          "label": "D",
+          "text": "3.5 A out"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "In = out: 5 = 2 + 1.5 + I, so I = 1.5 A, and it flows out."
+    },
+    {
+      "type": "single_choice",
+      "question": "The junction rule and the loop rule come from the conservation of",
+      "options": [
+        {
+          "label": "A",
+          "text": "charge and energy"
+        },
+        {
+          "label": "B",
+          "text": "energy and charge"
+        },
+        {
+          "label": "C",
+          "text": "momentum and energy"
+        },
+        {
+          "label": "D",
+          "text": "charge and mass"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Charge cannot pile up at a junction. Energy per charge is the same when you come back to the start."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 12 V battery is joined to 2 Ω and 4 Ω in series. You walk through the 4 Ω with the current. The potential changes by",
+      "options": [
+        {
+          "label": "A",
+          "text": "+8 V"
+        },
+        {
+          "label": "B",
+          "text": "−12 V"
+        },
+        {
+          "label": "C",
+          "text": "−4 V"
+        },
+        {
+          "label": "D",
+          "text": "−8 V"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "I = 12 ÷ 6 = 2 A. With the current it falls by IR = 2 × 4 = 8 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 12 V and a 4 V battery face each other in one loop. The total resistance is 4 Ω. The current is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 A"
+        },
+        {
+          "label": "B",
+          "text": "2 A"
+        },
+        {
+          "label": "C",
+          "text": "3 A"
+        },
+        {
+          "label": "D",
+          "text": "4 A"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "They work against each other: I = (12 − 4) ÷ 4 = 2 A."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which steps take you DOWN in potential?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Through a resistor, with the current"
+        },
+        {
+          "label": "B",
+          "text": "Through a resistor, against the current"
+        },
+        {
+          "label": "C",
+          "text": "Through a battery, from − to +"
+        },
+        {
+          "label": "D",
+          "text": "Through a battery, from + to −"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "With the current through a resistor, and from + to − through a battery, the potential falls."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You solve a circuit and get I₂ = −0.5 A. What is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The answer must be wrong"
+        },
+        {
+          "label": "B",
+          "text": "The real current is against your arrow"
+        },
+        {
+          "label": "C",
+          "text": "The size of the current is 0.5 A"
+        },
+        {
+          "label": "D",
+          "text": "No current flows"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The minus sign only tells you the direction. The size is right."
+    },
+    {
+      "type": "true_false",
+      "question": "Some of the current is used up at a junction, so less flows out than in.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Charge is conserved. The same charge leaves each second as arrives."
+    },
+    {
+      "type": "true_false",
+      "question": "If you walk round a loop the other way, every sign flips but the sum is still zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Zero times −1 is still zero, so both ways give the same equation."
+    },
+    {
+      "type": "fill_blank",
+      "question": "4 A and 3 A flow into a junction. 5 A flows out in one wire. The last wire carries ______ A out.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "4 + 3 − 5 = 2 A."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why must all the voltage changes round a closed loop add up to zero?",
+      "correct_answer": [
+        "You come back to the same point, and one point has only one potential. The energy a charge gets from the batteries is all given out in the resistors."
+      ],
+      "marks": 1,
+      "explanation": "It is energy conservation for each coulomb of charge."
+    }
+  ]
+}

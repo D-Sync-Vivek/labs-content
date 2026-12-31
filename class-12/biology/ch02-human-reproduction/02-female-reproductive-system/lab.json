@@ -1,0 +1,29 @@
+{
+  "slug": "02-female-reproductive-system-c12",
+  "title": "Female reproductive system",
+  "description": "Explore anatomy, ovulation and oocyte transport in 3D.",
+  "subject": "Biology",
+  "class": 12,
+  "curriculum": {
+    "book": "Biology",
+    "chapterNo": 2,
+    "chapter": "Human Reproduction",
+    "topicNo": 2,
+    "topic": "Female reproductive system"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Female reproductive system",
+    "description": "Explore anatomy, ovulation and oocyte transport in 3D.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Anatomy",
+    "Ovulation and transport"
+  ]
+}

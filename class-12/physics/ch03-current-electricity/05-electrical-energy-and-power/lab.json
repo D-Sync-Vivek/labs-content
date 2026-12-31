@@ -1,0 +1,30 @@
+{
+  "slug": "05-electrical-energy-and-power-c12",
+  "title": "Electrical energy and power",
+  "description": "Boil water and pay the bill, find out which bulb is brighter in a line, and send power to a village without wasting it.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 5,
+    "topic": "Electrical energy and power"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Power Planner",
+    "description": "Can work out electrical energy, power and cost, and explain why power is sent at high voltage.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Boil the water",
+    "Bulbs in line",
+    "Power to the village"
+  ]
+}

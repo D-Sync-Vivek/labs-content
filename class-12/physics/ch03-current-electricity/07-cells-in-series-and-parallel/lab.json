@@ -1,0 +1,30 @@
+{
+  "slug": "07-cells-in-series-and-parallel-c12",
+  "title": "Cells in series and parallel",
+  "description": "Load a cut-open torch and turn cells round, bet on series or parallel for any load, and arrange twelve cells for the largest current.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 7,
+    "topic": "Cells in series and parallel"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Cell Stacker",
+    "description": "Can find the emf and internal resistance of cells in series, in parallel and in mixed rows, and choose the best way to join them.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Load the torch",
+    "Series or parallel?",
+    "Twelve cells"
+  ]
+}

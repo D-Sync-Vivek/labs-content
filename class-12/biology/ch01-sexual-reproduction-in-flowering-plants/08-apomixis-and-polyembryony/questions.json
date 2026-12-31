@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Apomixis is the formation of seeds",
+      "options": [
+        {
+          "label": "A",
+          "text": "only by insects"
+        },
+        {
+          "label": "B",
+          "text": "after double fertilisation"
+        },
+        {
+          "label": "C",
+          "text": "without fertilisation"
+        },
+        {
+          "label": "D",
+          "text": "without an ovule"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is a form of asexual reproduction that mimics sexual reproduction."
+    },
+    {
+      "type": "single_choice",
+      "question": "More than one embryo in a seed is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "parthenocarpy"
+        },
+        {
+          "label": "B",
+          "text": "polyembryony"
+        },
+        {
+          "label": "C",
+          "text": "xenogamy"
+        },
+        {
+          "label": "D",
+          "text": "syngamy"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Poly means many."
+    },
+    {
+      "type": "single_choice",
+      "question": "In Citrus, the extra embryos come mostly from cells of the",
+      "options": [
+        {
+          "label": "A",
+          "text": "stigma"
+        },
+        {
+          "label": "B",
+          "text": "petal"
+        },
+        {
+          "label": "C",
+          "text": "nucellus"
+        },
+        {
+          "label": "D",
+          "text": "anther"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "These cells divide and push into the embryo sac."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why are apomictic hybrids useful to farmers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Seeds can be saved and reused each year"
+        },
+        {
+          "label": "B",
+          "text": "They grow without soil"
+        },
+        {
+          "label": "C",
+          "text": "They need no water"
+        },
+        {
+          "label": "D",
+          "text": "They have no seeds"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The good features do not get mixed up in the next generation."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which can show polyembryony?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pea"
+        },
+        {
+          "label": "B",
+          "text": "Mango"
+        },
+        {
+          "label": "C",
+          "text": "Orange"
+        },
+        {
+          "label": "D",
+          "text": "Lemon"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Many Citrus and some mango varieties have several embryos in a seed."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which steps are skipped when a diploid egg forms an embryo by apomixis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fertilisation"
+        },
+        {
+          "label": "B",
+          "text": "Cell division"
+        },
+        {
+          "label": "C",
+          "text": "Seed formation"
+        },
+        {
+          "label": "D",
+          "text": "Meiosis"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The egg stays diploid and develops directly."
+    },
+    {
+      "type": "true_false",
+      "question": "Plants produced by apomixis are usually genetically like the mother.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "No meiosis or mixing of genes takes place."
+    },
+    {
+      "type": "true_false",
+      "question": "Seeds saved from an ordinary hybrid always give plants with the same features.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The features separate in the next generation."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Apomixis is a form of ______ reproduction. (sexual / asexual)",
+      "correct_answer": [
+        "asexual"
+      ],
+      "marks": 1,
+      "explanation": "No fusion of gametes takes place."
+    },
+    {
+      "type": "short_answer",
+      "question": "Genetically identical offspring are called what? (one word, plural)",
+      "correct_answer": [
+        "clones"
+      ],
+      "marks": 1,
+      "explanation": "They are copies of one parent."
+    }
+  ]
+}

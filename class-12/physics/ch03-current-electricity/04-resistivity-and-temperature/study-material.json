@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A race over twenty zeros",
+    "content": "A copper rod and a glass rod can look like twins: same length, same thickness. Yet the glass has about $10^{20}$ times more resistance. That is a 1 with twenty zeros! 🤯\n\nThe size of the rods is the same, so the difference is in the **material**. We measure it with a number called **resistivity**, $\\rho$ (say \"rho\"). No other everyday property of solids changes by so much from one material to the next."
+  },
+  {
+    "title": "Resistance and resistivity",
+    "content": "For a rod of length $l$ and area $A$:\n\n$$R = \\frac{\\rho l}{A} \\qquad \\rho = \\frac{RA}{l}$$\n\nThe unit of $\\rho$ is Ω·m.\n\n**Example:** a wire is 0.12 m long, its area is $20$ mm² $= 20 \\times 10^{-6}$ m², and $R = 600$ µΩ.\n\n$$\\rho = \\frac{600 \\times 10^{-6} \\times 20 \\times 10^{-6}}{0.12} = 10 \\times 10^{-8}\\ \\Omega\\text{·m}$$\n\nThat is iron.\n\n**Common mistake:** \"A thin wire has more resistivity.\" No! It has more **resistance**. Cutting or stretching a wire does not change its $\\rho$."
+  },
+  {
+    "title": "Three families of materials",
+    "content": "| Material | $\\rho$ in Ω·m |\n|---|---|\n| Silver | $1.6 \\times 10^{-8}$ |\n| Copper | $1.7 \\times 10^{-8}$ |\n| Nichrome | about $100 \\times 10^{-8}$ |\n| Graphite | $3.5 \\times 10^{-5}$ |\n| Silicon | $2300$ |\n| Glass | $10^{10}$ to $10^{14}$ |\n\n- **Metals** have small $\\rho$: they are full of free electrons.\n- **Semiconductors** are in the middle: they have few free charges.\n- **Insulators** have almost none.\n\nNichrome is an **alloy**. Its mixed atoms scatter electrons strongly, so it is good for heaters."
+  },
+  {
+    "title": "What heat does to a metal",
+    "content": "The free electrons keep hitting the vibrating ions. The formula is\n\n$$\\rho = \\frac{m}{ne^2\\tau}$$\n\nwhere $n$ is the number of free electrons per cubic metre and $\\tau$ is the average time between two collisions.\n\nHeat makes the ions shake more, so $\\tau$ gets **shorter**. In a metal $n$ stays the same, so $\\rho$ goes **up**:\n\n$$\\rho_T = \\rho_0\\,[1 + \\alpha(T - T_0)]$$\n\n**Example:** copper, $\\alpha = 3.9 \\times 10^{-3}$ per °C. A 10.00 Ω coil at 20 °C becomes $10.00 \\times (1 + 0.0039 \\times 80) = 13.12$ Ω at 100 °C."
+  },
+  {
+    "title": "Up, flat or down?",
+    "content": "| Material | When heated | Used for |\n|---|---|---|\n| Copper, platinum | $\\rho$ rises | Resistance thermometers |\n| Manganin, constantan | hardly changes | Standard resistors |\n| Semiconductors | $\\rho$ falls | Thermistors |\n\nIn a semiconductor, heat **sets more charges free**. $n$ grows very fast, and this beats the shorter $\\tau$. So $\\rho$ falls.\n\n**Common mistake:** \"Heat always increases resistance.\" It is true for metals only."
+  },
+  {
+    "title": "A wire that tells temperature",
+    "content": "Platinum does not rust and its resistance rises evenly, so it makes a fine thermometer. A common type has $R_0 = 100.0$ Ω at 0 °C and 138.5 Ω at 100 °C.\n\n$$\\alpha = \\frac{138.5 - 100.0}{100.0 \\times 100} = 3.85 \\times 10^{-3}\\ \\text{per °C}$$\n\n**Example:** it reads 119.3 Ω. Then $t = \\frac{119.3 - 100.0}{100.0 \\times 3.85 \\times 10^{-3}} \\approx 50$ °C.\n\nThe straight-line formula is only an approximation. For very hot places engineers use a more exact table.\n\n**In the lab:** find the temperature of the furnace with the formula, then ask how wrong the straight line is!"
+  }
+]

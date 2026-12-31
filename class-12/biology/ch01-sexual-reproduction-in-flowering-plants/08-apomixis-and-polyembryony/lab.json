@@ -1,0 +1,29 @@
+{
+  "slug": "08-apomixis-and-polyembryony-c12",
+  "title": "Apomixis and polyembryony",
+  "description": "Explore apomictic seed formation and multiple embryos in one seed.",
+  "subject": "Biology",
+  "class": 12,
+  "curriculum": {
+    "book": "Biology",
+    "chapterNo": 1,
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "topicNo": 8,
+    "topic": "Apomixis and polyembryony"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Apomixis and polyembryony",
+    "description": "Identifies apomictic development and polyembryony.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Apomixis",
+    "Polyembryony"
+  ]
+}

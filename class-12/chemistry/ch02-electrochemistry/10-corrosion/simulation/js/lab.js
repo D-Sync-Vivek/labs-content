@@ -31,7 +31,7 @@
     function showSec(id) { if (id) sec = id; const s = sec === 'read' && !body.classList.contains('phone') ? 'setup' : sec; document.querySelectorAll('.panel').forEach(p => p.classList.toggle('open', p.id === s)); secs.forEach(b => { b.setAttribute('aria-pressed', String(b.dataset.sec === s)); if (b.dataset.sec === s) b.classList.remove('dot'); }); }
     const ping = id => { const b = secs.find(b => b.dataset.sec === id); if (b && b.getAttribute('aria-pressed') !== 'true') b.classList.add('dot'); };
     const crowded = () => { if (!body.classList.contains('tabbed') && side.scrollHeight > side.clientHeight + 1) { body.classList.add('tabbed'); showSec(); } };
-    function fit() { const phone = innerWidth < 900; body.classList.toggle('phone', phone); if (!phone && near) toGraph(false); body.classList.toggle('short', phone && innerHeight < 740); body.classList.toggle('tabbed', phone); crowded(); showSec(); body.classList.remove('snug'); const box = $('#setup'); if (body.classList.contains('short') && box.scrollHeight > box.clientHeight + 1) body.classList.add('snug'); /* too many controls: put names beside them */ frameView(true); nudge(); }
+    function fit() { const land = innerHeight < 520 && innerWidth > innerHeight, phone = innerWidth < 900 || land; /* land: a phone held sideways */ body.classList.toggle('phone', phone); body.classList.toggle('land', land); body.classList.toggle('tiny', phone && (innerWidth < 350 || (land && innerWidth < 720))); if (!phone && near) toGraph(false); body.classList.toggle('short', phone && innerHeight < 740); body.classList.toggle('tabbed', phone); crowded(); showSec(); body.classList.remove('snug'); const box = $('#setup'); if (body.classList.contains('short') && box.scrollHeight > box.clientHeight + 1) body.classList.add('snug'); /* too many controls: put names beside them */ frameView(true); nudge(); }
     secs.forEach(b => { b.onclick = () => { Sound.click(); showSec(b.dataset.sec); }; });
 
     /* on a phone a graph board (parts.bd) is too small to read, so a button brings it close; the way back sits beside it */
@@ -42,7 +42,7 @@
     /* the camera stands back far enough for the whole apparatus, whatever the shape of the stage */
     function frameView(snap) {
       if (!cur || !cur.st) return; const w = stage.clientWidth, h = stage.clientHeight, st = cur.st; if (!w || !h) return; const b = cur.d.box, a = w / h, t = Math.tan(st.camera.fov * Math.PI / 360), shrink = a < .95 ? Math.min(1.6, .95 / a) : 1;
-      const low = body.classList.contains('phone') ? 46 / h * b[1] : 0; /* keep clear of the view buttons on a phone */ st.home.target = [b[3] || 0, b[2] - low, 0]; st.home.dist = Math.max((b[1] / 2 + low) / t, b[0] / 2 / (t * a)) / shrink + .5; st.home.minDist = 1; st.home.maxDist = st.home.dist * 2; if (near) return st.setView(boardView(cur.parts.bd, a, t), snap); const z = cur.d.view && cur.d.view(cur.s, cur.parts); if (z && low) z.target[0] += .2; /* leaves room for labels */ st.setView(z || st.home, snap);
+      const low = body.classList.contains('phone') ? 46 / h * b[1] : 0; /* keep clear of the view buttons on a phone */ st.home.target = [b[3] || 0, b[2] - low, 0]; st.home.dist = Math.max((b[1] / 2 + low) / t, b[0] / 2 / (t * a)) / shrink + .5; if (body.classList.contains('full')) { const pad = $('#float').offsetHeight + 16, x = Math.max(b[1] / 2 / t * h / (h - pad), b[0] / 2 / (t * a)); stage.style.setProperty('--pad', pad + 'px'); st.home.dist = x / shrink + .5; st.home.target[1] = b[2] - pad / h * x * t; } /* centre the apparatus above the floating panel */ st.home.minDist = 1; st.home.maxDist = st.home.dist * (body.classList.contains('phone') ? 1.3 : 2); if (near) return st.setView(boardView(cur.parts.bd, a, t), snap); const z = cur.d.view && cur.d.view(cur.s, cur.parts); if (z && low) z.target[0] += .2; /* leaves room for labels */ st.setView(z || st.home, snap);
     }
 
     function panel() {
@@ -67,7 +67,7 @@
     function open(x) {
       if (cur && cur.vis) cur.vis.hidden = true; cur = x; X.forEach(o => { o.btn.setAttribute('aria-selected', String(o === x)); o.btn.tabIndex = o === x ? 0 : -1; }); const { d } = x;
       if (!x.vis && L.renderer) {
-        x.vis = el('div', 'vis'); x.vis.appendChild(el('i', 'transport')); stage.prepend(x.vis); x.vis.appendChild(L.renderer().domElement);
+        x.vis = el('div', 'vis'); x.vis.append(el('i', 'transport'), el('i', 'viewbar')); stage.prepend(x.vis); x.vis.appendChild(L.renderer().domElement);
         const st = x.st = new L.Stage(x.vis, { fov: 30, view: { theta: 0, phi: 1.36, minPhi: .5, maxPhi: 1.5 } }); st.labelsOn = labelsOn;
         st.room = window.Room(st);
         x.parts = d.build(st); ['pointerdown', 'pointermove', 'wheel'].forEach(e => x.vis.addEventListener(e, v => { if (e !== 'pointermove' || v.buttons) nudge(); }, { passive: true }));
@@ -81,8 +81,17 @@
         const id = 'c-' + k.id; w.innerHTML = '<label class="name" for="' + id + '"><span></span><output></output></label><input type="range" id="' + id + '" min="' + k.min + '" max="' + k.max + '" step="' + k.step + '">'; const inp = w.querySelector('input'), out = w.querySelector('output'), nm = w.querySelector('span'); inp.oninput = () => change(+inp.value);
         return () => { if (+inp.value !== x.s[k.id]) inp.value = x.s[k.id]; nm.textContent = typeof k.label === 'function' ? k.label(x.s) : k.label; out.textContent = k.fmt(x.s[k.id], x.s); inp.disabled = !!(k.off && k.off(x.s)); };
       });
-      $('#aim').textContent = d.aim; cheer = 0; sec = 'setup'; secs.forEach(b => b.classList.remove('dot')); panel(); x.zoomKey = zoomKey(); fit();
+      $('#aim').textContent = d.aim; go.forEach(f => f()); cheer = 0; sec = 'setup'; secs.forEach(b => b.classList.remove('dot')); panel(); x.zoomKey = zoomKey(); fit();
     }
+
+    /* full screen: the same action buttons and settings move into a floating panel. Where the browser or portal refuses real full screen, the lab fills its own frame */
+    const fb = $('#full'), eb = $('#exp'), dock = $('#dock'), isFull = () => body.classList.contains('full');
+    function setFull(on) { if (on === isFull()) return; body.classList.toggle('full', on); $('#float').hidden = !on; if (on) dock.append($('.actions'), $('#controls')); else { stage.after($('.actions')); $('#setup').append($('#controls')); } fb.textContent = on ? 'Exit full screen' : 'Full screen'; fb.setAttribute('aria-pressed', String(on)); fit(); }
+    fb.onclick = () => { Sound.click(); const on = !isFull(); setFull(on); if (on && document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => { }); else if (!on && document.fullscreenElement) document.exitFullscreen(); };
+    /* full screen hides the experiment tabs, so Previous and Next stand beside the panel button */
+    const go = [['#prev', -1, 'Previous'], ['#next', 1, 'Next']].map(([q, k, word]) => { const b = $(q), to = () => X[X.indexOf(cur) + k]; b.onclick = () => { Sound.click(); open(to()); }; return () => { const x = to(); b.disabled = !x; b.innerHTML = (k < 0 ? '‹ ' : '') + word + '<span>' + (x ? ': ' + x.d.tab : '') + '</span>' + (k > 0 ? ' ›' : ''); b.setAttribute('aria-label', x ? word + ' experiment: ' + x.d.tab : 'No ' + word.toLowerCase() + ' experiment'); }; });
+    eb.onclick = () => { Sound.click(); dock.hidden = !dock.hidden; eb.textContent = dock.hidden ? 'Perform experiment' : 'Hide controls'; eb.setAttribute('aria-expanded', String(!dock.hidden)); frameView(false); nudge(); };
+    document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) setFull(false); }); document.addEventListener('keydown', e => { if (e.key === 'Escape' && isFull()) document.fullscreenElement ? document.exitFullscreen() : setFull(false); });
 
     const snd = $('#sound'); snd.onclick = () => { Sound.on = !Sound.on; snd.textContent = Sound.on ? 'Sound on' : 'Sound off'; snd.setAttribute('aria-pressed', String(Sound.on)); Sound.click(); };
     const dlg = $('dialog'); $('#manual').onclick = () => { Sound.click(); dlg.showModal(); }; dlg.querySelector('.btn').onclick = () => dlg.close();

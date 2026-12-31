@@ -1,0 +1,30 @@
+{
+  "slug": "05-integrated-rate-equations-c12",
+  "title": "Integrated rate equations",
+  "description": "Follow zero order and first order reactions with time, find the rate constant from a straight line, and predict what is left.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 3,
+    "chapter": "Chemical Kinetics",
+    "topicNo": 5,
+    "topic": "Integrated rate equations"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Rate Equations",
+    "description": "Uses the zero order and first order rate equations to find k and the amount left.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Follow a zero order reaction",
+    "Find k from a log line",
+    "Predict how much is left"
+  ]
+}

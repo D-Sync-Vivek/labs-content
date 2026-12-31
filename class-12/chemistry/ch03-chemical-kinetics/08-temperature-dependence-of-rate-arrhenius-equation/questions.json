@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In the Arrhenius equation k = A e^(−Eₐ/RT), Eₐ is the",
+      "options": [
+        {
+          "label": "A",
+          "text": "rate constant"
+        },
+        {
+          "label": "B",
+          "text": "activation energy"
+        },
+        {
+          "label": "C",
+          "text": "gas constant"
+        },
+        {
+          "label": "D",
+          "text": "temperature"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It is the height of the energy hill."
+    },
+    {
+      "type": "single_choice",
+      "question": "A graph of ln k against 1/T is a straight line. Its slope is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Eₐ/R"
+        },
+        {
+          "label": "B",
+          "text": "−R/Eₐ"
+        },
+        {
+          "label": "C",
+          "text": "ln A"
+        },
+        {
+          "label": "D",
+          "text": "−Eₐ/R"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "ln k = ln A − (Eₐ/R) × (1/T)."
+    },
+    {
+      "type": "single_choice",
+      "question": "The rate of a reaction doubles when it is warmed from 298 K to 308 K. Its activation energy is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "53 kJ/mol"
+        },
+        {
+          "label": "B",
+          "text": "5.3 kJ/mol"
+        },
+        {
+          "label": "C",
+          "text": "530 kJ/mol"
+        },
+        {
+          "label": "D",
+          "text": "10 kJ/mol"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "2.303 × 8.314 × 298 × 308 × 0.301 ÷ 10 = 52.9 kJ/mol."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two reactions are warmed by the same 10 K. The rate rises more for the one with",
+      "options": [
+        {
+          "label": "A",
+          "text": "lower activation energy"
+        },
+        {
+          "label": "B",
+          "text": "no activation energy"
+        },
+        {
+          "label": "C",
+          "text": "higher activation energy"
+        },
+        {
+          "label": "D",
+          "text": "a catalyst added"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A higher hill gains more from a little extra heat."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true about a catalyst?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It gives another path with lower Eₐ"
+        },
+        {
+          "label": "B",
+          "text": "It raises the temperature"
+        },
+        {
+          "label": "C",
+          "text": "It does not change the energy of the products"
+        },
+        {
+          "label": "D",
+          "text": "It speeds up the forward and the backward reaction"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both ways get easier, so the equilibrium does not move."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the rate constant k larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lowering the temperature"
+        },
+        {
+          "label": "B",
+          "text": "Raising the temperature"
+        },
+        {
+          "label": "C",
+          "text": "Adding a catalyst"
+        },
+        {
+          "label": "D",
+          "text": "Adding more reactant"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More reactant changes the rate, but not k."
+    },
+    {
+      "type": "true_false",
+      "question": "In the Arrhenius equation, T must be in kelvin.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Add 273 to the temperature in °C."
+    },
+    {
+      "type": "true_false",
+      "question": "Every reaction doubles its rate for a rise of 10 °C.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It depends on the activation energy and the temperature."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The energy hill that molecules must climb to react is called the ______ energy.",
+      "correct_answer": [
+        "activation"
+      ],
+      "marks": 1,
+      "explanation": "Its symbol is Eₐ."
+    },
+    {
+      "type": "short_answer",
+      "question": "A catalyst makes one energy smaller. Is it the activation energy or the energy of the products? (one word: activation or products)",
+      "correct_answer": [
+        "activation"
+      ],
+      "marks": 1,
+      "explanation": "The start and the finish stay where they are."
+    }
+  ]
+}

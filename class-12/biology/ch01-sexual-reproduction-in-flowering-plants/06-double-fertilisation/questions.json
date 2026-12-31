@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Syngamy is the fusion of a male gamete with",
+      "options": [
+        {
+          "label": "A",
+          "text": "two polar nuclei"
+        },
+        {
+          "label": "B",
+          "text": "an antipodal cell"
+        },
+        {
+          "label": "C",
+          "text": "the egg"
+        },
+        {
+          "label": "D",
+          "text": "a synergid"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It produces the diploid zygote."
+    },
+    {
+      "type": "single_choice",
+      "question": "The ploidy of the primary endosperm nucleus is usually",
+      "options": [
+        {
+          "label": "A",
+          "text": "4n"
+        },
+        {
+          "label": "B",
+          "text": "2n"
+        },
+        {
+          "label": "C",
+          "text": "n"
+        },
+        {
+          "label": "D",
+          "text": "3n"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "One male gamete and two polar nuclei join."
+    },
+    {
+      "type": "single_choice",
+      "question": "A plant has 20 chromosomes in its leaf cells. Its endosperm cells have",
+      "options": [
+        {
+          "label": "A",
+          "text": "10"
+        },
+        {
+          "label": "B",
+          "text": "20"
+        },
+        {
+          "label": "C",
+          "text": "30"
+        },
+        {
+          "label": "D",
+          "text": "40"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "n = 10, so 3n = 30."
+    },
+    {
+      "type": "single_choice",
+      "question": "The pollen tube enters the embryo sac through a",
+      "options": [
+        {
+          "label": "A",
+          "text": "sepal"
+        },
+        {
+          "label": "B",
+          "text": "antipodal cell"
+        },
+        {
+          "label": "C",
+          "text": "synergid"
+        },
+        {
+          "label": "D",
+          "text": "polar nucleus"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The filiform apparatus of the synergid guides it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which take part in triple fusion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two polar nuclei"
+        },
+        {
+          "label": "B",
+          "text": "Antipodal cells"
+        },
+        {
+          "label": "C",
+          "text": "The egg cell"
+        },
+        {
+          "label": "D",
+          "text": "One male gamete"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Three haploid nuclei join."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Double fertilisation includes which two events?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Emasculation"
+        },
+        {
+          "label": "B",
+          "text": "Syngamy"
+        },
+        {
+          "label": "C",
+          "text": "Triple fusion"
+        },
+        {
+          "label": "D",
+          "text": "Pollination"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both happen in the same embryo sac."
+    },
+    {
+      "type": "true_false",
+      "question": "The zygote develops into the endosperm.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The zygote becomes the embryo. The endosperm comes from triple fusion."
+    },
+    {
+      "type": "true_false",
+      "question": "Double fertilisation is a special feature of flowering plants.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is typical of angiosperms."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The endosperm provides ______ for the growing embryo.",
+      "correct_answer": [
+        "food"
+      ],
+      "marks": 1,
+      "explanation": "It is rich in stored nutrients."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many male gametes does one pollen tube release? (number)",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "One for syngamy and one for triple fusion."
+    }
+  ]
+}

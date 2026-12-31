@@ -1,0 +1,30 @@
+{
+  "slug": "01-electric-current-c12",
+  "title": "Electric current",
+  "description": "Count the charge that passes a gate, watch two kinds of ions share the work in salt water, and charge a phone to the exact percentage.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 1,
+    "topic": "Electric current"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Current Counter",
+    "description": "Can count charge, find a current from charge and time, and read the charge from the area under a current-time graph.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count the charge",
+    "Two-way traffic",
+    "Charge a phone"
+  ]
+}

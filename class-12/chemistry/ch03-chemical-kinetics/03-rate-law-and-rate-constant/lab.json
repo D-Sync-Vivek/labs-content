@@ -1,0 +1,11 @@
+{
+  "slug":"03-rate-law-and-rate-constant-c12",
+  "title":"Rate law and rate constant",
+  "description":"Find how the rate depends on each concentration, and work out the rate constant and its units.",
+  "subject":"Chemistry",
+  "class":12,
+  "curriculum":{"book":"Chemistry Part I & II","chapterNo":3,"chapter":"Chemical Kinetics","topicNo":3,"topic":"Rate law and rate constant"},
+  "simulation":{"folder":"simulation","entry":"index.html","framework":"lab3d"},
+  "badge":{"name":"Rate Law and Rate Constant","description":"Finds a rate law from starting rates and works out the rate constant with its units.","viewerFolder":"badge","entry":"index.html"},
+  "activities":["Double one reactant at a time","Find the powers in a rate law","Work out k and its units"]
+}

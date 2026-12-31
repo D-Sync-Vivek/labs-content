@@ -1,0 +1,30 @@
+{
+  "slug": "04-resistivity-and-temperature-c12",
+  "title": "Resistivity and temperature",
+  "description": "Climb a ladder of twenty powers of ten with rods of equal size, heat copper, manganin and a thermistor in an oil bath, and use platinum wire as a thermometer for a freezer and a furnace.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 4,
+    "topic": "Resistivity of materials and its temperature dependence"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Heat Tester",
+    "description": "Can find the resistivity of a material, explain why metals and semiconductors react to heat in opposite ways, and measure temperature with a platinum coil.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Rod ladder",
+    "Hot oil bath",
+    "Pt thermometer"
+  ]
+}

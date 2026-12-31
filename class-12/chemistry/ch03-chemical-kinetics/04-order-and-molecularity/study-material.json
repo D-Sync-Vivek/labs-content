@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Two words that sound alike",
+    "content": "In a school canteen, the food line moves only as fast as the **slowest counter**. Adding more plates at the start does not help. Reactions in many steps work the same way. 🍛\n\n- **Order** is the sum of the powers in the rate law. You find it by **experiment**.\n- **Molecularity** is the number of molecules that must **collide together in one step**. You read it from that step."
+  },
+  {
+    "title": "Order or molecularity?",
+    "content": "| | Order | Molecularity |\n|---|---|---|\n| **Comes from** | Experiment | One step of the reaction |\n| **Can be zero?** | Yes | Never |\n| **Can be a fraction?** | Yes | Never |\n| **For a reaction in many steps** | Has one overall value | Has a meaning only for each step |\n\n**Straight line test:** [R] against time is straight for **zero order**, ln [R] for **first order**, and 1/[R] for **second order**.\n\nThe slowest step is called the **rate determining step**."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Solve three mysteries.** Draw each reaction in three ways and look for the straight line.\n2. **Count the flashes.** Why do three molecules almost never meet at once?\n3. **Open two taps.** Find out which one decides the flow, and try to beat it.\n\n> 🔎 In H₂O₂ splitting with iodide, **IO⁻** is made in the first step and used up in the second. It never appears in the overall equation. Such a substance is called an **intermediate**."
+  }
+]

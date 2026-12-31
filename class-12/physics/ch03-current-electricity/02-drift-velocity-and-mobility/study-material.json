@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Hours to cross a room",
+    "content": "You press the switch and the lamp lights at once. So the electrons must race along the wire like lightning. Right? ⚡\n\n**Wrong.** An electron in that wire creeps along at about a tenth of a millimetre per second. A snail is nearly ten times faster! 🐌\n\nTo go 3 m from the switch to the lamp, one electron needs more than **7 hours**. In this lab you will find out why the lamp does not have to wait for it."
+  },
+  {
+    "title": "Fast, but going nowhere",
+    "content": "A metal is full of **free electrons**. In copper they fly at about $1.6 \\times 10^6$ m/s, but in all directions. They hit something about every $2.5 \\times 10^{-14}$ s and fly off a new way.\n\nFor every electron going left, another goes right. So **the average velocity is zero**, and there is no current.\n\nThink of a swarm of mosquitoes. Each one is fast, but the swarm stays where it is.\n\nThe average time between collisions is the **relaxation time** $\\tau$."
+  },
+  {
+    "title": "The field adds a small drift",
+    "content": "A field $E$ pushes each electron with a force $eE$, so its acceleration is $\\frac{eE}{m}$. It gains speed only until the next collision, about $\\tau$ later. On average it gains\n\n$$v_d = \\frac{eE\\tau}{m}$$\n\nThis is the **drift velocity**. An electron is negative, so it drifts **against** the field.\n\n**Example:** $E = 0.025$ V/m in copper:\n\n$$v_d = \\frac{1.6 \\times 10^{-19} \\times 0.025 \\times 2.5 \\times 10^{-14}}{9.1 \\times 10^{-31}} \\approx 1.1 \\times 10^{-4}\\ \\text{m/s}$$\n\n**Hot metal:** the ions shake more, collisions come sooner, $\\tau$ gets shorter, and the drift is slower."
+  },
+  {
+    "title": "Counting electrons: I = neAv",
+    "content": "In one second every electron moves on by $v_d$. So all the electrons in a piece of wire of length $v_d$ and area $A$ pass by. That is $nAv_d$ electrons, each with charge $e$:\n\n$$I = neAv_d$$\n\n**Example:** 1.5 A in a copper wire of 1.0 mm², with $n = 8.5 \\times 10^{28}$ per m³:\n\n$$v_d = \\frac{1.5}{8.5 \\times 10^{28} \\times 1.6 \\times 10^{-19} \\times 10^{-6}} \\approx 1.1 \\times 10^{-4}\\ \\text{m/s}$$\n\nTiny speed, large current. How? Because $n$ is enormous."
+  },
+  {
+    "title": "A pipe that is already full",
+    "content": "Why does the lamp light at once? The wire is **full of electrons from end to end**, like a pipe full of water. Open the tap, and water comes out at the far end at once.\n\nWhen you close the switch, the electric field spreads along the wire at nearly the speed of light. **All electrons start to drift together**, also those inside the lamp.\n\n| What | Speed in a copper wire |\n|---|---|\n| Random motion | about $10^6$ m/s |\n| Signal (the field) | about $2 \\times 10^8$ m/s |\n| Drift | about $10^{-4}$ m/s |\n\n**Common mistake:** \"electrons run from the switch to the lamp and then it lights.\" They do not have to."
+  },
+  {
+    "title": "Mobility: how easily they move",
+    "content": "**Mobility** tells how fast a carrier drifts for each unit of field:\n\n$$\\mu = \\frac{v_d}{E} = \\frac{e\\tau}{m}$$\n\nIts unit is m²/(V·s).\n\n| Material | $\\mu$ in m²/(V·s) | Free electrons per m³ |\n|---|---|---|\n| Copper | 0.0044 | $8.5 \\times 10^{28}$ |\n| Silicon with added atoms | 0.135 | about $10^{22}$ |\n\nIn the same field, electrons in silicon drift 31 times faster. Yet copper carries far more current, because it has millions of times more electrons.\n\n**Common mistake:** half the **width** is not half the area. It is a quarter!\n\n**In the lab:** open \"Thick and thin\" and predict how much faster the electrons run in the thin parts."
+  }
+]

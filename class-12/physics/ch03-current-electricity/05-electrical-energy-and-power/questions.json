@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A 1000 W immersion rod runs for 30 minutes. How many units (kWh) does it use?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.05"
+        },
+        {
+          "label": "B",
+          "text": "0.5"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "30"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "E = Pt = 1 kW × 0.5 h = 0.5 kWh."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 60 W bulb and a 100 W bulb, both made for 230 V, are joined in series to 230 V. Which is brighter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The 60 W bulb"
+        },
+        {
+          "label": "B",
+          "text": "The 100 W bulb"
+        },
+        {
+          "label": "C",
+          "text": "Both are equal"
+        },
+        {
+          "label": "D",
+          "text": "Neither bulb gets any power"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The current is the same in both, so P = I²R. The 60 W bulb has more resistance (882 Ω against 529 Ω)."
+    },
+    {
+      "type": "single_choice",
+      "question": "The same power is sent at 10 times the voltage through the same line. The power lost in the line becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 times"
+        },
+        {
+          "label": "B",
+          "text": "the same"
+        },
+        {
+          "label": "C",
+          "text": "1/10"
+        },
+        {
+          "label": "D",
+          "text": "1/100"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "I becomes 1/10, and the loss is I²R, so it becomes 1/100."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the resistance of a bulb marked 100 W, 230 V, when it works normally?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.3 Ω"
+        },
+        {
+          "label": "B",
+          "text": "43.5 Ω"
+        },
+        {
+          "label": "C",
+          "text": "529 Ω"
+        },
+        {
+          "label": "D",
+          "text": "23 000 Ω"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "R = V²/P = 230²/100 = 529 Ω."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are units of energy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "joule"
+        },
+        {
+          "label": "B",
+          "text": "watt"
+        },
+        {
+          "label": "C",
+          "text": "kilowatt hour"
+        },
+        {
+          "label": "D",
+          "text": "volt ampere"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The joule and the kilowatt hour are units of energy. The watt and the volt ampere are units of power."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Two rods, 500 W and 1500 W, each heat 2 kg of water from 25 °C to 100 °C. No heat is lost. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The 1500 W rod uses more energy"
+        },
+        {
+          "label": "B",
+          "text": "Both use the same energy"
+        },
+        {
+          "label": "C",
+          "text": "The 500 W rod needs three times as long"
+        },
+        {
+          "label": "D",
+          "text": "The 1500 W rod takes more current"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both must give the same energy mcΔT. The 1500 W rod has three times the power, so it needs one third of the time, and it takes three times the current."
+    },
+    {
+      "type": "true_false",
+      "question": "Power is sent over long distances at high voltage because this makes the current in the line small.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "For the same power, a higher voltage means less current, and the loss I²R becomes much smaller."
+    },
+    {
+      "type": "true_false",
+      "question": "In a parallel circuit, the bulb with the greater resistance is brighter.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The voltage is the same for both, so P = V²/R. The bulb with less resistance is brighter."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A line of 2 Ω carries a current of 5 A. The power lost as heat in the line is ______ W.",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "P = I²R = 5² × 2 = 50."
+    },
+    {
+      "type": "short_answer",
+      "question": "A stronger immersion rod boils the same water faster. Why is the bill the same?",
+      "correct_answer": [
+        "The water needs the same energy, mcΔT. The stronger rod gives it faster but runs for a shorter time, so Pt does not change."
+      ],
+      "marks": 1,
+      "explanation": "We pay for energy (kWh), not for power. This is true when the heat lost to the room can be ignored."
+    }
+  ]
+}

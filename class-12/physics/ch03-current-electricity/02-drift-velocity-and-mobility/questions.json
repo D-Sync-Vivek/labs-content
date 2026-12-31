@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A copper wire of area 1.0 mm² carries 1.5 A. With n = 8.5 × 10²⁸ per m³, the drift speed is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.1 × 10⁶ m/s"
+        },
+        {
+          "label": "B",
+          "text": "1.1 × 10⁻⁴ m/s"
+        },
+        {
+          "label": "C",
+          "text": "1.1 × 10⁻¹ m/s"
+        },
+        {
+          "label": "D",
+          "text": "3 × 10⁸ m/s"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "v = I/(neA) = 1.5 ÷ (8.5 × 10²⁸ × 1.6 × 10⁻¹⁹ × 10⁻⁶) ≈ 1.1 × 10⁻⁴ m/s."
+    },
+    {
+      "type": "single_choice",
+      "question": "The same current flows in two copper wires. Wire Q has twice the cross-section area of wire P. The drift speed in Q is",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 times that in P"
+        },
+        {
+          "label": "B",
+          "text": "2 times that in P"
+        },
+        {
+          "label": "C",
+          "text": "half of that in P"
+        },
+        {
+          "label": "D",
+          "text": "the same as in P"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "v = I/(neA). Twice the area gives half the speed."
+    },
+    {
+      "type": "single_choice",
+      "question": "A copper wire is heated while the field in it stays the same. The drift speed",
+      "options": [
+        {
+          "label": "A",
+          "text": "becomes smaller"
+        },
+        {
+          "label": "B",
+          "text": "becomes larger"
+        },
+        {
+          "label": "C",
+          "text": "stays the same"
+        },
+        {
+          "label": "D",
+          "text": "changes direction"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Collisions come sooner, so τ is shorter and v = eEτ/m is smaller."
+    },
+    {
+      "type": "single_choice",
+      "question": "Electrons drift at 6.0 × 10⁻³ m/s in a field of 1.5 V/m. Their mobility is",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.0 × 10⁻³ m²/(V·s)"
+        },
+        {
+          "label": "B",
+          "text": "250 m²/(V·s)"
+        },
+        {
+          "label": "C",
+          "text": "7.5 × 10⁻³ m²/(V·s)"
+        },
+        {
+          "label": "D",
+          "text": "4.0 × 10⁻³ m²/(V·s)"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "μ = v/E = 6.0 × 10⁻³ ÷ 1.5 = 4.0 × 10⁻³ m²/(V·s)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why does a lamp light at once when the switch is closed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The wire and the lamp are already full of free electrons"
+        },
+        {
+          "label": "B",
+          "text": "One electron runs from the switch to the lamp in a very short time"
+        },
+        {
+          "label": "C",
+          "text": "The electric field spreads along the wire at nearly the speed of light"
+        },
+        {
+          "label": "D",
+          "text": "The lamp stores charge from the last time"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The field reaches the lamp at nearly the speed of light, and the electrons in the lamp start at once."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the electrons in a metal wire drift faster?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Heating the wire in the same field"
+        },
+        {
+          "label": "B",
+          "text": "A stronger electric field"
+        },
+        {
+          "label": "C",
+          "text": "Cooling the wire in the same field"
+        },
+        {
+          "label": "D",
+          "text": "A longer wire on the same cell"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "v = eEτ/m: a stronger field helps, and so does a longer τ, which cold metal has. A longer wire with the same cell has a weaker field."
+    },
+    {
+      "type": "true_false",
+      "question": "Free electrons in a metal drift in the direction of the electric field.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Electrons are negative, so they drift against the field."
+    },
+    {
+      "type": "true_false",
+      "question": "Without an electric field the average velocity of the free electrons in a metal is zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They move fast, but in all directions, so the average is zero."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A copper wire has a part that is half as wide (half the diameter). The drift speed there is ______ times the speed in the wide part.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "Half the diameter means a quarter of the area. With the same current, the speed is 4 times larger."
+    },
+    {
+      "type": "short_answer",
+      "question": "Electrons in copper fly at about 10⁶ m/s. Why does one still need hours to move 3 m along a wire?",
+      "correct_answer": [
+        "It keeps colliding and flies in random directions, so this motion cancels out. Only the slow drift of about 0.1 mm/s takes it along the wire."
+      ],
+      "marks": 1,
+      "explanation": "3 m ÷ 0.11 mm/s is about 27 000 s, or 7.6 hours."
+    }
+  ]
+}

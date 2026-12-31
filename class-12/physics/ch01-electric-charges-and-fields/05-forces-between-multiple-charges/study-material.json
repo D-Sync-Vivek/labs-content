@@ -17,7 +17,7 @@
   },
   {
     "title": "Let symmetry do the work",
-    "content": "Six equal charges sit at the corners of a hexagon. What is the force on a charge in the centre?\n\nNo sums needed! Each push is cancelled by the one from the opposite corner. The answer is **zero**.\n\nNow remove one charge. The other five must give exactly what the missing one would have cancelled. So the force equals **one push**, and points **towards the gap**. Beautiful, isn’t it?"
+    "content": "Six equal positive charges sit at the corners of a hexagon. What is the force on a positive charge in the centre?\n\nNo sums needed! Each push is cancelled by the one from the opposite corner. The answer is **zero**.\n\nNow remove one charge. The other five must give exactly what the missing one would have cancelled. So the force equals **one push**, and points **towards the gap**. Beautiful, isn’t it?"
   },
   {
     "title": "Three charges in a triangle",

@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "After fertilisation, the ovule becomes the",
+      "options": [
+        {
+          "label": "A",
+          "text": "fruit"
+        },
+        {
+          "label": "B",
+          "text": "petal"
+        },
+        {
+          "label": "C",
+          "text": "embryo sac"
+        },
+        {
+          "label": "D",
+          "text": "seed"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "And the ovary becomes the fruit."
+    },
+    {
+      "type": "single_choice",
+      "question": "Coconut water is",
+      "options": [
+        {
+          "label": "A",
+          "text": "the seed coat"
+        },
+        {
+          "label": "B",
+          "text": "free-nuclear endosperm"
+        },
+        {
+          "label": "C",
+          "text": "the ovary wall"
+        },
+        {
+          "label": "D",
+          "text": "the embryo"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It has many free nuclei with no cell walls."
+    },
+    {
+      "type": "single_choice",
+      "question": "In an apple, the fleshy part comes mostly from the",
+      "options": [
+        {
+          "label": "A",
+          "text": "ovule"
+        },
+        {
+          "label": "B",
+          "text": "stigma"
+        },
+        {
+          "label": "C",
+          "text": "thalamus"
+        },
+        {
+          "label": "D",
+          "text": "pollen"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "That is why apple is called a false fruit."
+    },
+    {
+      "type": "single_choice",
+      "question": "The single cotyledon of grasses is called the",
+      "options": [
+        {
+          "label": "A",
+          "text": "radicle"
+        },
+        {
+          "label": "B",
+          "text": "plumule"
+        },
+        {
+          "label": "C",
+          "text": "scutellum"
+        },
+        {
+          "label": "D",
+          "text": "pericarp"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is found in monocots such as maize."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which seeds keep endosperm when mature?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Castor"
+        },
+        {
+          "label": "B",
+          "text": "Pea"
+        },
+        {
+          "label": "C",
+          "text": "Groundnut"
+        },
+        {
+          "label": "D",
+          "text": "Wheat"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Pea and groundnut use it up during development."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes are matched correctly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Integuments → seed coat"
+        },
+        {
+          "label": "B",
+          "text": "Ovule → fruit wall"
+        },
+        {
+          "label": "C",
+          "text": "Zygote → embryo"
+        },
+        {
+          "label": "D",
+          "text": "Ovary → fruit"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The fruit wall comes from the ovary wall."
+    },
+    {
+      "type": "true_false",
+      "question": "Endosperm development starts before embryo development.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The embryo then has food ready."
+    },
+    {
+      "type": "true_false",
+      "question": "A dicot embryo has only one cotyledon.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A dicot has two. A monocot has one."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The wall of a fruit is called the ______.",
+      "correct_answer": [
+        "pericarp"
+      ],
+      "marks": 1,
+      "explanation": "It develops from the ovary wall."
+    },
+    {
+      "type": "short_answer",
+      "question": "Fruit formation without fertilisation is called what? (one word)",
+      "correct_answer": [
+        "parthenocarpy"
+      ],
+      "marks": 1,
+      "explanation": "Banana is an example."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cells, emf and internal resistance · Class 12 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 12 Physics · Chapter 3 · Topic 6</p><h1>Cells, emf and internal resistance</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+      <button class="btn" id="full" type="button" aria-pressed="false">Full screen</button>
+      <div class="float" id="float" hidden><div class="fnav" role="group" aria-label="Experiments"><button class="btn" id="prev" type="button"></button><button class="btn" id="exp" type="button" aria-expanded="true" aria-controls="fdock">Hide controls</button><button class="btn" id="next" type="button"></button></div><div id="fdock"></div></div>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Lemon or cell?</h3>
+    <ol><li>Choose a source and read the voltmeter with nothing joined.</li><li>Join a lamp, a resistor or a spanner and watch the voltmeter.</li><li>One AA cell is worn out. Test both, then bin the right one.</li></ol>
+    <h3>2 · Find ε and r</h3>
+    <ol><li>Close the key, move the rheostat and note at least 3 readings.</li><li>Set ε and r so that your line on the graph meets every point, then check.</li></ol>
+    <h3>3 · Most power</h3>
+    <ol><li>Choose a battery and a heater, then switch on. Each test leaves a column.</li><li>Find the tallest column. Test a little less and a little more to be sure.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>The lamps keep the same resistance at every brightness. A real filament has a lower resistance when it is cold.</li><li>The emf and the internal resistance stay the same during a test. In a real cell they change slowly as it runs down.</li><li>The voltmeters take no current. A real digital one takes a few millionths of an ampere or less.</li><li>The wires and the spanner have no resistance, so the short-circuit current is ε ÷ r. A real one is a little smaller.</li><li>Yellow beads show the direction of the current, from + to − outside the cell.</li></ul>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A steady current of 2 A flows for 3 minutes. The charge that passes is",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 C"
+        },
+        {
+          "label": "B",
+          "text": "60 C"
+        },
+        {
+          "label": "C",
+          "text": "360 C"
+        },
+        {
+          "label": "D",
+          "text": "1.5 C"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Q = It = 2 × 180 s = 360 C. Change minutes to seconds first."
+    },
+    {
+      "type": "single_choice",
+      "question": "About how many electrons pass each second in a wire that carries 1 A? (e = 1.6 × 10⁻¹⁹ C)",
+      "options": [
+        {
+          "label": "A",
+          "text": "6.25 × 10¹⁸"
+        },
+        {
+          "label": "B",
+          "text": "1.6 × 10¹⁹"
+        },
+        {
+          "label": "C",
+          "text": "1.6 × 10⁻¹⁹"
+        },
+        {
+          "label": "D",
+          "text": "6.25 × 10¹⁶"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "n = Q/e = 1 ÷ (1.6 × 10⁻¹⁹) ≈ 6.25 × 10¹⁸."
+    },
+    {
+      "type": "single_choice",
+      "question": "In salt water, Na⁺ ions carry 4 mA to the right. Cl⁻ ions move to the left and carry 6 mA. The conventional current is",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 mA to the left"
+        },
+        {
+          "label": "B",
+          "text": "10 mA to the right"
+        },
+        {
+          "label": "C",
+          "text": "10 mA to the left"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Negative charge moving left counts as current to the right, so the two add: 4 + 6 = 10 mA."
+    },
+    {
+      "type": "single_choice",
+      "question": "A power bank is marked 10 000 mAh. This is a charge of",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 C"
+        },
+        {
+          "label": "B",
+          "text": "2800 C"
+        },
+        {
+          "label": "C",
+          "text": "10 000 C"
+        },
+        {
+          "label": "D",
+          "text": "36 000 C"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "1 mAh = 3.6 C, so 10 000 × 3.6 = 36 000 C."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about electric current are correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is the charge that passes per second"
+        },
+        {
+          "label": "B",
+          "text": "Its unit is the ampere"
+        },
+        {
+          "label": "C",
+          "text": "It is a vector"
+        },
+        {
+          "label": "D",
+          "text": "In a metal it is carried by electrons"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Current adds like a number at a junction, whatever the angles, so it is a scalar."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A battery is joined to two plates in salt water. Which changes make the current larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dissolving more salt"
+        },
+        {
+          "label": "B",
+          "text": "Using distilled water in place of the salt water"
+        },
+        {
+          "label": "C",
+          "text": "Using a battery of higher voltage"
+        },
+        {
+          "label": "D",
+          "text": "Moving the plates further apart"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More salt gives more ions. More voltage makes them drift faster. Distilled water has few ions, and a longer path lets less current through."
+    },
+    {
+      "type": "true_false",
+      "question": "In a metal wire, electrons move in the direction of the conventional current.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Electrons are negative, so they move against the conventional current."
+    },
+    {
+      "type": "true_false",
+      "question": "The area under a current-time graph gives the charge that has passed.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Each thin strip has area I × Δt, which is a small charge. All the strips together give Q."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A current falls evenly from 4 A to 0 in 10 s. The charge that passes is ______ C.",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "The area is a triangle: ½ × 10 × 4 = 20 C."
+    },
+    {
+      "type": "short_answer",
+      "question": "In salt water the + ions and − ions move in opposite directions. Why do their currents not cancel?",
+      "correct_answer": [
+        "Negative charge moving one way is the same current as positive charge moving the other way, so the two currents are in the same direction and add."
+      ],
+      "marks": 1,
+      "explanation": "The direction of current is the direction in which positive charge would move."
+    }
+  ]
+}

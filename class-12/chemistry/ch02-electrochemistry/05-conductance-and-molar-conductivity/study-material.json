@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Is it the water or the salt?",
+    "content": "We are told never to touch switches with wet hands. Yet **pure** water hardly conducts at all! The danger comes from the **ions** dissolved in it. ⚠️\n\nIn metals, **electrons** carry charge. In solutions, **ions** do the job. More ions, or faster ions, means better conduction."
+  },
+  {
+    "title": "The key quantities",
+    "content": "| Quantity | Formula | Unit |\n|---|---|---|\n| Conductance | $G = 1/R$ | S |\n| Conductivity | $\\kappa = G \\times \\frac{l}{A}$ | S/cm |\n| Molar conductivity | $\\Lambda_m = \\frac{\\kappa \\times 1000}{c}$ | S cm²/mol |\n\n$l/A$ is the **cell constant**.\n\n**Now dilute the solution:**\n\n- $\\kappa$ goes **down**: fewer ions in each cm³\n- $\\Lambda_m$ goes **up**: each mole of ions moves more freely\n\n**Weak** electrolytes shoot up at high dilution, because more molecules **split into ions**."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Move the plates** apart and make them bigger. How does the conductance change?\n2. **Calibrate** the cell with KCl to find its cell constant.\n3. **Calculate** the molar conductivity.\n4. **Dilute** a strong and a weak electrolyte and compare the curves.\n\nFor strong electrolytes: $\\Lambda_m = \\Lambda_m^\\circ - A\\sqrt{c}$, a straight line against $\\sqrt{c}$.\n\n> We use **AC**, not DC, so the solution doesn't get electrolysed."
+  }
+]

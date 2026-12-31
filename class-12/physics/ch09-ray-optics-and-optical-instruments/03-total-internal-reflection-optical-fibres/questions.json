@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Total internal reflection can happen when light goes from",
+      "options": [
+        {
+          "label": "A",
+          "text": "air to water"
+        },
+        {
+          "label": "B",
+          "text": "glass to air"
+        },
+        {
+          "label": "C",
+          "text": "air to glass"
+        },
+        {
+          "label": "D",
+          "text": "water to glass"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Light must go from a denser to a rarer medium."
+    },
+    {
+      "type": "single_choice",
+      "question": "A medium has n = 2 and is in air. Its critical angle is",
+      "options": [
+        {
+          "label": "A",
+          "text": "45°"
+        },
+        {
+          "label": "B",
+          "text": "90°"
+        },
+        {
+          "label": "C",
+          "text": "60°"
+        },
+        {
+          "label": "D",
+          "text": "30°"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "sin i_c = 1/2, so i_c = 30°."
+    },
+    {
+      "type": "single_choice",
+      "question": "In an optical fibre, the core has",
+      "options": [
+        {
+          "label": "A",
+          "text": "a lower refractive index than the cladding"
+        },
+        {
+          "label": "B",
+          "text": "the same refractive index as the cladding"
+        },
+        {
+          "label": "C",
+          "text": "no refractive index"
+        },
+        {
+          "label": "D",
+          "text": "a higher refractive index than the cladding"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Light must be in the denser medium to be trapped."
+    },
+    {
+      "type": "single_choice",
+      "question": "At exactly the critical angle, the angle of refraction is",
+      "options": [
+        {
+          "label": "A",
+          "text": "90°"
+        },
+        {
+          "label": "B",
+          "text": "0°"
+        },
+        {
+          "label": "C",
+          "text": "45°"
+        },
+        {
+          "label": "D",
+          "text": "equal to the critical angle"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The refracted ray skims along the surface."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are needed for total internal reflection?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Incidence angle is zero"
+        },
+        {
+          "label": "B",
+          "text": "Light goes from denser to rarer medium"
+        },
+        {
+          "label": "C",
+          "text": "Light goes from rarer to denser medium"
+        },
+        {
+          "label": "D",
+          "text": "Incidence angle is above the critical angle"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both conditions must be met."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which use or show total internal reflection?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Optical fibre"
+        },
+        {
+          "label": "B",
+          "text": "Endoscope"
+        },
+        {
+          "label": "C",
+          "text": "Plane mirror on a wall"
+        },
+        {
+          "label": "D",
+          "text": "Sparkle of a diamond"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A wall mirror reflects from a metal coating, not by TIR."
+    },
+    {
+      "type": "true_false",
+      "question": "Total internal reflection can happen when light goes from air into glass.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Air is rarer than glass, so the light always partly enters."
+    },
+    {
+      "type": "true_false",
+      "question": "A larger n₁ (with n₂ fixed) makes the critical angle smaller.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "sin i_c = n₂/n₁ becomes smaller."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The outer layer around the core of an optical fibre is called the ______.",
+      "correct_answer": [
+        "cladding"
+      ],
+      "marks": 1,
+      "explanation": "It has a lower refractive index and keeps light in the core."
+    },
+    {
+      "type": "short_answer",
+      "question": "A core has n₁ = 1.5 and air has n₂ = 1.0. Is an incidence angle of 50° enough for TIR? (yes or no)",
+      "correct_answer": [
+        "yes"
+      ],
+      "marks": 1,
+      "explanation": "The critical angle is about 41.8°, and 50° is larger."
+    }
+  ]
+}

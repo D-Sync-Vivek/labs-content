@@ -1,34 +1,171 @@
-(()=>{const c=document.getElementById('lab'),x=c.getContext('2d'),k=2,s=[...document.querySelectorAll('input')];let t=0,run=false,mode=0;function resize(){let d=devicePixelRatio||1,b=c.getBoundingClientRect();c.width=b.width*d;c.height=b.height*d;x.setTransform(d,0,0,d,0,0)}window.addEventListener('resize',resize);resize();document.querySelectorAll('.seg [data-mode]').forEach(btn=>btn.onclick=()=>{let g=btn.parentElement;g.querySelectorAll('[data-mode]').forEach(q=>q.setAttribute('aria-pressed',q===btn?'true':'false'));mode=+btn.dataset.mode;draw()});document.getElementById('toggle').onclick=e=>{run=!run;e.target.textContent=run?'Pause experiment':'Start experiment'};document.getElementById('reset').onclick=()=>{s.forEach(q=>{q.value=q.defaultValue;q.dispatchEvent(new Event('input',{bubbles:true}))});t=0;run=false;mode=0;document.querySelectorAll('.seg [data-mode]').forEach(q=>q.setAttribute('aria-pressed',q.dataset.mode==='0'?'true':'false'));document.getElementById('toggle').textContent='Start experiment';draw()};function line(a,b,d,e,col,w=3){x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(a,b);x.lineTo(d,e);x.stroke()}function draw(){let w=c.clientWidth,h=c.clientHeight,cx=w*.5,cy=h*.52,a=+s[0].value,b=+s[1].value,d=+s[2].value,e=+s[3].value;if(run)t+=.06*e;x.clearRect(0,0,w,h);x.fillStyle='#f8faff';x.fillRect(0,0,w,h);if(k<6){x.fillStyle='#0a3a73';x.fillRect(70,cy-90,w-140,180);x.fillStyle='#14508f';x.fillRect(80,cy-80,w-160,160);x.fillStyle='#fff';x.font='bold 16px system-ui';x.fillText('METAL SURFACE',cx-67,cy+7)}if(k===0){
-let threshold=mode===0?d:mode===1?Math.max(1,d-2):Math.max(1,d-4),emits=a>=threshold,count=emits?Math.min(10,Math.floor(b)):0;
-if(mode===0){for(let i=0;i<5+Math.floor(b/2);i++){let yy=cy-105+i*29,xx=35+(t*55+i*58)%(cx-145);line(xx,yy,cx-105,yy,'#FFC20E',3);x.fillStyle='#FFC20E';x.beginPath();x.arc(xx,yy,4,0,Math.PI*2);x.fill()}}
-else if(mode===1){for(let i=0;i<7;i++){let xx=cx-105+i*24;x.strokeStyle='#DC143C';x.lineWidth=2;x.beginPath();x.arc(xx,cy-25,14+(t*8+i*7)%28,Math.PI,Math.PI*2);x.stroke()}}
-else{for(let i=0;i<6;i++){let yy=cy-75+i*30;line(cx-105,yy,cx-25,yy,'#FFC20E',2);line(cx-40,yy-7,cx-25,yy,'#FFC20E',2);line(cx-40,yy+7,cx-25,yy,'#FFC20E',2)}}
-for(let i=0;i<count;i++){let xx=cx-95+((t*75+i*39)%Math.max(60,w*.38)),yy=cy-58+(i%6)*22-Math.sin(t+i)*14;x.fillStyle='#DC143C';x.beginPath();x.arc(xx,yy,5,0,Math.PI*2);x.fill();line(cx-95,cy-30,xx,yy,'#DC143C',1.5)}
-x.fillStyle='#002147';x.font='bold 15px system-ui';x.fillText(['Photoelectric emission','Thermionic emission','Field emission'][mode],30,35)
-}else if(k>=1&&k<=5){
-let emits=false,count=0,photons=2+Math.floor(b/2),energy=0,phi=0,kinetic=0,flux=b;
-if(k===1){energy=a*.25;phi=d*.25;kinetic=Math.max(0,energy-phi);emits=kinetic>0;flux=b*(mode===0?.55:1.2);count=emits?Math.min(10,Math.floor(flux)):0}
-if(k===2){kinetic=Math.max(0,(a-6)*.35);emits=kinetic>0;flux=b*(mode===0?.65:1.25);let collected=kinetic<=d*.15?0:flux*Math.max(0,1-(d*.15)/Math.max(.01,kinetic));count=emits?Math.min(10,Math.floor(collected)):0}
-if(k===3){emits=mode===0?b*d>=25:a>=6;count=emits?Math.min(10,Math.floor(b)):0}
-if(k===4){energy=a*.45;phi=(mode===0?.2:.35)*d;kinetic=Math.max(0,energy-phi);emits=kinetic>0;count=emits?Math.min(10,Math.floor(b)):0}
-if(k===5){photons=mode===0?1:Math.max(1,Math.floor(b))}
-if(k===3&&mode===0){for(let j=0;j<4;j++){x.beginPath();for(let px=24;px<cx-95;px++){let yy=cy-65+j*34+Math.sin((px-24)/22-t)*Math.min(26,6+b*2);px===24?x.moveTo(px,yy):x.lineTo(px,yy)}x.strokeStyle='#FFC20E';x.lineWidth=2;x.stroke()}}
-else{let n=k===5?photons:photons;for(let i=0;i<n;i++){let spacing=k===5?18+d*7:62,yy=cy-65+i*27,xx=30+(t*58+i*spacing)%(cx-140);line(xx,yy,cx-102,yy,'#FFC20E',3);x.fillStyle='#FFC20E';x.beginPath();x.arc(xx,yy,4,0,Math.PI*2);x.fill()}}
-if(k!==5){for(let i=0;i<count;i++){let xx=cx-92+((t*80+i*37)%Math.max(60,w*.38)),yy=cy-55+(i%6)*22-Math.sin(t+i)*15;x.fillStyle='#DC143C';x.beginPath();x.arc(xx,yy,5,0,Math.PI*2);x.fill();line(cx-95,cy-30,xx,yy,'#DC143C',1.5)}}
-if(k===2){line(cx-120,cy-110,cx-120,cy+110,'#FFC20E',8);line(w-100,cy-80,w-100,cy+80,'#DC143C',10);x.fillStyle='#002147';x.font='14px system-ui';x.fillText('Cathode',cx-150,cy+135);x.fillText('Collector',w-140,cy+135)}
-if(k===3){x.fillStyle='#002147';x.font='bold 14px system-ui';x.fillText(mode===0?'Classical wave: intensity and time build energy':'Photon model: each photon has energy h nu',30,35);x.fillText(emits?'Emission predicted in this model':'No emission predicted in this model',30,h-28)}
-if(k===4){let E=a*.45,work=(mode===0?.2:.35)*d,K=Math.max(0,E-work),scale=42,bars=[E*scale,work*scale,K*scale];['h nu','phi','K max'].forEach((label,i)=>{let yy=cy+120-i*34;x.fillStyle=['#FFC20E','#0a3a73','#DC143C'][i];x.fillRect(40,yy,Math.min(w-100,bars[i]),18);x.fillStyle='#002147';x.font='13px system-ui';x.fillText(label,48+Math.min(w-110,bars[i]),yy+14)})}
-if(k===5){x.fillStyle='#002147';x.font='bold 15px system-ui';x.fillText(mode===0?'Single photon packet':'Photon stream: '+photons+' photons',30,35)}
-}else{
-let speed=a*1e5,massScale=b/5,mass=mode===0?9.109e-31:1.673e-27,lambdaVisual=mode===0?170/(a*massScale):Math.max(4,170/(a*1836*massScale)),amplitude=8+d*2;
-for(let j=0;j<5;j++){x.strokeStyle=j%2?'#DC143C':'#FFC20E';x.lineWidth=2;x.beginPath();for(let px=30;px<w-30;px++){let yy=cy-80+j*40+amplitude*Math.sin((px-30)/lambdaVisual*Math.PI*2-t);px===30?x.moveTo(px,yy):x.lineTo(px,yy)}x.stroke()}
-x.fillStyle='#0a3a73';x.beginPath();x.arc(cx,cy,16,0,Math.PI*2);x.fill();x.fillStyle='#002147';x.font='bold 15px system-ui';x.fillText(mode===0?'Electron matter wave':'Proton matter wave',35,35)
-}let r1,r2,r3;
-if(k===0){let threshold=mode===0?d:mode===1?Math.max(1,d-2):Math.max(1,d-4);r1=['Photoelectric','Thermionic','Field'][mode%3];r2=(a*.25).toFixed(2)+' eV';r3=a>=threshold?'Electrons emitted':'Below threshold'}
-else if(k===1){let K=Math.max(0,(a-d)*.25),current=K>0?b*(mode===0?.1:.2):0;r1=(a*1e14).toExponential(2)+' Hz';r2=K.toFixed(2)+' eV';r3=current.toFixed(2)+' \u03bcA'}
-else if(k===2){let K=Math.max(0,(a-6)*.35),current=b*(mode===0?.13:.25);r1=K.toFixed(2)+' V';r2=current.toFixed(2)+' \u03bcA';r3=(a*1e14).toExponential(2)+' Hz'}
-else if(k===3){let classical=b*d>=25,observed=a>=6;r1='6.0 \u00d710\u00b9\u2074 Hz';r2=mode===0?(classical?'Energy builds with intensity':'Energy still accumulating'):(observed?'Photon exceeds threshold':'Photon below threshold');r3=observed?(mode===0?'Observed: prompt emission':'Electrons emitted'):(mode===0?'Observed: no emission':'No emission')}
-else if(k===4){let E=a*.45,work=(mode===0?.2:.35)*d,K=Math.max(0,E-work);r1=E.toFixed(2)+' eV';r2=work.toFixed(2)+' eV';r3=K.toFixed(2)+' V'}
-else if(k===5){let E=a*.45,N=mode===0?1:Math.max(1,Math.floor(b));r1=E.toFixed(2)+' eV';r2=N+' photons';r3=(E*N).toFixed(2)+' eV'}
-else{let v=a*1e5,mass=(mode===0?9.109e-31:1.673e-27)*(b/5),p=mass*v,lambda=6.626e-34/p;r1=(v/1e5).toFixed(1)+' \u00d710\u2075 m/s';r2=p.toExponential(2)+' kg\u00b7m/s';r3=lambda.toExponential(2)+' m'}
-document.getElementById('r1').textContent=r1;document.getElementById('r2').textContent=r2;document.getElementById('r3').textContent=r3;requestAnimationFrame(draw)}draw()})();
+/* Photoelectric effect. Explore: potassium emitter, φ = 2.30 eV. Measure: an unknown metal; the student finds V₀ and h. eV₀ = hν − φ; the saturation current depends only on
+   the photon rate. Electrons leave with a spread of energies up to Kmax, and that same spread gives the current. */
+(() => {
+  'use strict';
+  const canvas = document.getElementById('lab'), ctx = canvas.getContext('2d');
+  const $ = id => document.getElementById(id);
+  const val = id => Number($(id).value);
+  const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
+  let W = 0, H = 0;
+  function resize() {
+    const box = canvas.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+    W = box.width; H = box.height;
+    if (!W || !H) return;
+    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    draw();
+  }
+  function line(x1, y1, x2, y2, color, width = 2, dash = []) {
+    ctx.strokeStyle = color; ctx.lineWidth = width; ctx.setLineDash(dash);
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]);
+  }
+  function text(str, x, y, size = 13, color = '#002147', align = 'left', weight = 600) {
+    ctx.fillStyle = color; ctx.font = weight + ' ' + size + 'px system-ui, sans-serif';
+    ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillText(str, x, y);
+  }
+  function dot(x, y, r, color) { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); }
+  const START = 'Start experiment', PAUSE = 'Pause experiment';
+  const h = 4.1357e-15, VMAX = 3, STEP = 0.05;
+  const METALS = [['caesium', 2.14], ['potassium', 2.30], ['sodium', 2.75], ['calcium', 3.20]];
+  let view = 'explore', secret = Math.floor(Math.random() * METALS.length), seen = [], seenKey = '', graph = null;
+  const phi = () => view === 'measure' ? METALS[secret][1] : 2.30;
+  /* one animation loop only: it runs while the experiment is running and stops completely when paused */
+  let running = false, frame = 0, last = 0, clock = 0;
+  function tick(now) {
+    frame = 0;
+    if (!running) return;
+    clock += Math.min(0.05, (now - last) / 1000) * val('s3') / 5; last = now;
+    draw(); frame = requestAnimationFrame(tick);
+  }
+  function setRunning(on) {
+    running = on; $('toggle').textContent = on ? PAUSE : START;
+    if (on && !frame) { last = performance.now(); frame = requestAnimationFrame(tick); }
+  }
+  $('toggle').addEventListener('click', () => setRunning(!running));
+  const buttons = [...document.querySelectorAll('[data-mode]')];
+  function solve() {
+    const E = h * val('s0') * 1e14, V0 = E - phi(), emits = V0 > 0, V = val('s2');
+    const sat = emits ? 0.2 * val('s1') : 0;
+    return { E, V0: emits ? V0 : 0, emits, V, sat, I: sat * share(V, V0) };
+  }
+  /* fraction of the emitted electrons with energy above eV */
+  const share = (V, V0) => V0 > 0 && V < V0 ? (1 - V / V0) ** 2 : 0;
+  const zero = o => (o.I * 1000).toFixed(1) === '0.0';
+  const amps = I => view === 'measure' ? (I * 1000).toFixed(1) + ' nA' : I.toFixed(2) + ' µA';
+  function draw() {
+    if (!W || !H) return;
+    const measure = view === 'measure', o = solve(), n = val('s1'), tubeT = W < 500 ? 36 : 76, tubeB = H * (W < 500 ? 0.46 : 0.50), x0 = W * 0.16, x1 = W * 0.84, my = (tubeT + tubeB) / 2, gap = x1 - x0 - 12;
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = '#eaf2fb'; ctx.strokeStyle = '#8fa8c4'; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(W * 0.07, tubeT, W * 0.86, tubeB - tubeT, 30); ctx.fill(); ctx.stroke();
+    text('evacuated tube', W * 0.5, tubeB - 13, 11.5, '#5a6b84', 'center');
+    for (let k = 0; k < n; k++) {
+      const ty = tubeT + 24 + (tubeB - tubeT - 48) * (k + 0.5) / n, p = (clock * 0.5 + k * 0.37) % 1, fx = x0 + W * 0.30, fy = ty - 46;
+      line(fx, fy, x0 + 7, ty, 'rgba(255,194,14,.45)', 1.5); dot(fx + (x0 + 7 - fx) * p, fy + (ty - fy) * p, 4, '#e0a400');
+    }
+    line(x0, tubeT + 16, x0, tubeB - 16, '#7f8c9a', 12); line(x1, tubeT + 16, x1, tubeB - 16, '#0a3a73', 10);
+    if (o.emits) for (let k = 0; k < 2 * n; k++) {
+      const K = Math.max(0.03, o.V0 * (1 - Math.sqrt((k + 0.5) / (2 * n)))), v = Math.sqrt(K);
+      /* v² = K − V·x with the plate separation taken as 1 */
+      const arrives = K > o.V, flight = arrives ? (o.V > 0 ? 2 * (v - Math.sqrt(K - o.V)) / o.V : 1 / v) : 4 * v / o.V;
+      const t = (clock * 0.9 + k * 0.618 * flight) % flight, x = v * t - o.V * t * t / 4;
+      dot(x0 + 6 + gap * clamp(x, 0, 1), tubeT + 26 + (tubeB - tubeT - 52) * ((k * 0.618) % 1), 4.5, arrives ? '#dc143c' : '#e88b9d');
+    }
+    const by = tubeB + 24;
+    line(x0, tubeB - 16, x0, by, '#002147', 2); line(x1, tubeB - 16, x1, by, '#002147', 2); line(x0, by, x1, by, '#002147', 2);
+    ctx.fillStyle = '#fff'; ctx.strokeStyle = '#002147'; ctx.beginPath(); ctx.roundRect(W * 0.5 - 92, by - 13, 184, 26, 9); ctx.fill(); ctx.stroke();
+    text((o.V > 0 ? '−' : '') + o.V.toFixed(2) + ' V    ' + amps(o.I), W * 0.5, by, 12.5, '#002147', 'center', 700);
+    text('Emitter (K)', x0, tubeT - 11, 12, '#002147', 'center'); text('Collector', x1, tubeT - 11, 12, '#002147', 'center');
+    const gL = 58, gR = W - 26, gT = by + 40, gB = H - 40, gx = V => gR - (gR - gL) * V / VMAX, gy = I => gB - (gB - gT) * I / 2.1;
+    line(gL, gB, gR, gB, '#002147', 1.6); line(gR, gT, gR, gB, '#002147', 1.6);
+    for (let V = 0; V <= VMAX; V++) { line(gx(V), gB, gx(V), gB + 4, '#002147', 1.4); text(V ? '−' + V : '0', gx(V), gB + 13, 11, '#5a6b84', 'center'); }
+    text('Collector potential / V', (gL + gR) / 2, gB + 28, 11.5, '#002147', 'center'); text('Photocurrent / µA', gR - 6, gT - 10, 11.5, '#002147', 'right');
+    graph = { gL, gR, gT, gB };
+    if (measure) {
+      const key = val('s0') + '|' + n; if (key !== seenKey) { seenKey = key; seen = []; }
+      if (!seen.some(p => p[0] === o.V)) seen.push([o.V, o.I]);
+      seen.forEach(p => dot(gx(p[0]), gy(p[1]), 3.5, '#7f9cc0'));
+    } else if (o.emits) {
+      ctx.strokeStyle = '#14508f'; ctx.lineWidth = 2.4; ctx.beginPath();
+      for (let k = 0; k <= 90; k++) { const V = VMAX * k / 90; k ? ctx.lineTo(gx(V), gy(o.sat * share(V, o.V0))) : ctx.moveTo(gx(0), gy(o.sat)); } ctx.stroke();
+      line(gx(o.V0), gB - 18, gx(o.V0), gB, '#8a6500', 2); text('V₀', gx(o.V0), gB - 27, 12, '#8a6500', 'center', 700);
+    } else text('Below the threshold frequency: no photoelectrons', (gL + gR) / 2, (gT + gB) / 2, 12.5, '#dc143c', 'center');
+    ctx.strokeStyle = 'rgba(220,20,60,.35)'; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(gx(o.V), gy(o.I), 11, 0, Math.PI * 2); ctx.stroke();
+    dot(gx(o.V), gy(o.I), 7, '#dc143c');
+    $('r0').textContent = measure ? 'Find it' : o.E.toFixed(2) + ' eV'; $('r1').textContent = measure ? 'Find it' : o.emits ? o.V0.toFixed(2) + ' V' : 'No emission';
+    $('r2').textContent = amps(o.sat); $('r3').textContent = amps(o.I);
+    $('explain').textContent = measure ? (!o.emits ? 'No current at any voltage: this frequency is below the threshold of the unknown metal.' : zero(o) ? 'The current is zero. If it only just became zero, this voltage is V₀. Record it.' : 'Raise the retarding voltage until the current only just becomes zero. That voltage is V₀.')
+      : !o.emits
+      ? 'Each photon carries ' + o.E.toFixed(2) + ' eV, less than the ' + phi().toFixed(2) + ' eV work function of potassium. No electrons are emitted, however bright the light. Raise the frequency above 5.6 × 10¹⁴ Hz.'
+      : o.V >= o.V0 ? 'The retarding potential has reached the stopping potential (' + o.V0.toFixed(2) + ' V). Even the fastest electrons turn back, so the current is zero. Changing the intensity does not change V₀.'
+      : 'Electrons leave with energies up to ' + o.V0.toFixed(2) + ' eV. Slower ones (pale) turn back before the collector. Raise the intensity: the current grows but V₀ stays the same. Raise the frequency: V₀ grows.';
+  }
+  const FREQ = '×10¹⁴ Hz';
+  const explore = LabKit.investigation($('inv-explore'), {
+    question: 'You make the light <b>brighter</b> but keep its frequency the same. What happens to the stopping potential V₀?',
+    options: [['up', 'It increases'], ['same', 'It stays the same'], ['down', 'It decreases']], answer: 'same',
+    task: 'Record one reading. Change only the intensity and record again. Then try changing only the frequency.',
+    columns: ['Frequency (' + FREQ + ')', 'Intensity', 'V₀', 'Saturation current'],
+    row() { const o = solve(); return o.emits ? [val('s0').toFixed(1), String(val('s1')), o.V0.toFixed(2) + ' V', o.sat.toFixed(2) + ' µA'] : { error: 'No electrons are emitted at this frequency. Raise it above 5.6 ' + FREQ + '.' }; },
+    ready: r => !!match(r), missing: r => r.length ? 'Now change the intensity, keep the frequency at ' + r[r.length - 1][0] + ', and record again.' : 'Record two readings at the same frequency with different intensities.',
+    conclude: r => { const p = match(r); return 'At ' + p[0][0] + ' ' + FREQ + ', changing the intensity from ' + p[0][1] + ' to ' + p[1][1] + ' changed the current from ' + p[0][3] + ' to ' + p[1][3] + ', but V₀ stayed at ' + p[0][2] + '. Brighter light brings more photons, not more energetic ones.'; }
+  });
+  function match(r) { for (const a of r) for (const b of r) if (a[0] === b[0] && a[1] !== b[1]) return [a, b]; return null; }
+  function fit(r) {
+    const n = r.length, x = r.map(p => +p[0]), y = r.map(p => parseFloat(p[1])), mx = x.reduce((a, b) => a + b, 0) / n, my = y.reduce((a, b) => a + b, 0) / n;
+    const sxx = x.reduce((a, v) => a + (v - mx) ** 2, 0); if (sxx < 1e-6) return null;
+    const slope = x.reduce((a, v, i) => a + (v - mx) * (y[i] - my), 0) / sxx; return { slope, cut: my - slope * mx, span: Math.max(...x) - Math.min(...x) };
+  }
+  const different = r => new Set(r.map(p => p[0])).size;
+  const measured = LabKit.investigation($('inv-measure'), {
+    question: 'You plot V₀ against frequency for this metal. What will the graph look like?',
+    options: [['origin', 'A straight line through the origin'], ['threshold', 'A straight line that starts at a threshold frequency'], ['flat', 'A horizontal line']], answer: 'threshold',
+    task: 'Choose a frequency. Raise the retarding voltage until the current only just reaches 0.0 nA: that is V₀. Record it, then repeat for at least four frequencies spread over 3 ' + FREQ + ' or more.',
+    columns: ['Frequency (' + FREQ + ')', 'V₀'], button: 'Record V₀', max: 10, plotLabel: 'Recorded stopping potential against frequency, with the best straight line',
+    row() {
+      const o = solve(); if (!o.emits) return { error: 'There is no current at any voltage here, so there is no V₀ to measure. Raise the frequency.' };
+      if (!zero(o)) return { error: 'The current is still ' + amps(o.I) + '. Raise the retarding voltage until it reaches zero.' };
+      if (o.V >= o.V0 + STEP) return { error: 'You have gone past V₀. Lower the voltage until a current appears, then go back one step.' };
+      return [val('s0').toFixed(1), o.V.toFixed(2) + ' V'];
+    },
+    ready: r => different(r) >= 4 && fit(r).span >= 3,
+    missing: r => { const d = different(r); return d < 4 ? (4 - d) + ' more ' + (4 - d === 1 ? 'frequency' : 'frequencies') + ' needed.' : 'Your frequencies are close together. Record one much higher or lower, so the slope is reliable.'; },
+    conclude: r => {
+      const f = fit(r), plancks = f.slope * 1.602, work = -f.cut, near = METALS.slice().sort((a, b) => Math.abs(a[1] - work) - Math.abs(b[1] - work))[0];
+      /* slope is in V per 10¹⁴ Hz, so h = slope × 10⁻¹⁴ × 1.602 × 10⁻¹⁹ J s */
+      return 'The slope of your line is h/e, which gives <b>h = ' + (plancks * 10).toFixed(1) + ' × 10⁻³⁴ J s</b> (accepted value 6.6 × 10⁻³⁴ J s). The line meets the frequency axis at the threshold, ' + (work / f.slope).toFixed(1) + ' ' + FREQ + ', and gives a work function of ' + work.toFixed(2) + ' eV. That is closest to ' + near[0] + ' (' + near[1].toFixed(2) + ' eV).';
+    },
+    plot(canvas, r) {
+      const d = Math.min(devicePixelRatio || 1, 2), w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return;
+      canvas.width = w * d; canvas.height = h * d; const g = canvas.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0);
+      const L = 40, R = w - 12, T = 12, B = h - 36, X = v => L + (R - L) * (v - 3) / 9, Y = v => B - (B - T) * v / 3;
+      g.font = '600 11px system-ui'; g.lineWidth = 1; g.textBaseline = 'middle';
+      for (let v = 0; v <= 3; v++) { g.strokeStyle = '#e2e8f0'; g.beginPath(); g.moveTo(L, Y(v)); g.lineTo(R, Y(v)); g.stroke(); g.fillStyle = '#40536b'; g.textAlign = 'right'; g.fillText(v, L - 6, Y(v)); }
+      g.textAlign = 'center'; for (let v = 3; v <= 12; v += 3) g.fillText(v, X(v), B + 11);
+      g.fillText('Frequency / ' + FREQ, (L + R) / 2, B + 27); g.save(); g.translate(11, (T + B) / 2); g.rotate(-Math.PI / 2); g.fillText('V₀ / V', 0, 0); g.restore();
+      g.strokeStyle = '#002147'; g.beginPath(); g.moveTo(L, T); g.lineTo(L, B); g.lineTo(R, B); g.stroke();
+      const f = different(r) > 1 && fit(r); if (f && f.slope > 0) { const x0 = Math.max(3, -f.cut / f.slope); g.strokeStyle = '#14508f'; g.lineWidth = 2; g.beginPath(); g.moveTo(X(x0), Y(f.slope * x0 + f.cut)); g.lineTo(X(12), Y(f.slope * 12 + f.cut)); g.stroke(); }
+      g.fillStyle = '#dc143c'; r.forEach(p => { g.beginPath(); g.arc(X(+p[0]), Y(parseFloat(p[1])), 4.5, 0, Math.PI * 2); g.fill(); });
+    }
+  });
+  function setView(next) {
+    view = next; const m = view === 'measure'; seenKey = '';
+    document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
+    $('inv-explore').hidden = m; $('inv-measure').hidden = !m; $('metal').hidden = !m;
+    $('metal-name').textContent = m ? ' · unknown metal' : ' · potassium, φ = 2.30 eV'; draw();
+  }
+  document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
+  $('metal').addEventListener('click', () => { secret = (secret + 1 + Math.floor(Math.random() * (METALS.length - 1))) % METALS.length; seenKey = ''; measured.clear(); put('s2', 0); });
+  /* drag the point on the current–voltage graph (the slider does the same from the keyboard) */
+  let dragging = false;
+  function dragTo(e) { const x = e.clientX - canvas.getBoundingClientRect().left; put('s2', clamp(Math.round((graph.gR - x) / (graph.gR - graph.gL) * VMAX / STEP) * STEP, 0, VMAX)); }
+  const onGraph = e => { const b = canvas.getBoundingClientRect(), y = e.clientY - b.top; return graph && y > graph.gT - 16 && y < graph.gB + 24; };
+  canvas.addEventListener('pointerdown', e => { if (!onGraph(e)) return; dragging = true; try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* capture is optional */ } dragTo(e); });
+  canvas.addEventListener('pointermove', e => { canvas.style.cursor = onGraph(e) ? 'ew-resize' : ''; if (dragging) dragTo(e); });
+  for (const type of ['pointerup', 'pointercancel']) canvas.addEventListener(type, () => { dragging = false; });
+  function sync() { buttons.forEach(b => b.setAttribute('aria-pressed', String((val('s1') <= 5) === (b.dataset.mode === '0')))); draw(); }
+  function put(id, v) { $(id).value = v; $(id).dispatchEvent(new Event('input', { bubbles: true })); }
+  buttons.forEach(b => b.addEventListener('click', () => put('s1', b.dataset.mode === '0' ? 3 : 9)));
+  document.addEventListener('input', sync);
+  $('reset').addEventListener('click', () => { setRunning(false); clock = 0; ['s0', 's1', 's2', 's3'].forEach(id => put(id, $(id).defaultValue)); });
+  setView('explore'); sync(); LabKit.fitStage('.act>.stage'); new ResizeObserver(resize).observe(canvas);
+})();

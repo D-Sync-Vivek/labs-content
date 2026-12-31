@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Rate of reaction · Class 12 Chemistry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><small>Class 12 · Ch 3 Chemical Kinetics</small><h1>Rate of reaction</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button><button class="btn" id="manual" type="button">Manual</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+      <div class="stage" id="stage">
+        <div class="air" aria-hidden="true"><b></b><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="caption" id="hint" aria-live="polite"></p>
+        <div class="view-tools" role="group" aria-label="3D view"><button type="button" id="labels" aria-pressed="true">Labels</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="home">Reset view</button></div>
+        <button type="button" id="full" aria-pressed="false">Full screen</button>
+        <div class="float" id="float" hidden><div class="fnav" role="group" aria-label="Experiments"><button type="button" id="prev"></button><button type="button" id="exp" aria-expanded="true" aria-controls="dock">Hide controls</button><button type="button" id="next"></button></div><div id="dock"></div></div>
+        <div class="msg" id="msg" hidden></div>
+      </div>
+      <div class="actions" role="group" aria-label="Lab actions"></div>
+      <section class="readout panel" id="read" aria-label="Readings"><div class="cards"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div><div class="card banner"></div></section>
+    </div>
+    <aside class="side">
+      <nav class="secs" aria-label="Lab panel"><button type="button" data-sec="setup">Set up</button><button type="button" data-sec="read">Readings</button><button type="button" data-sec="data">Results</button><button type="button" data-sec="quests">Quests</button></nav>
+      <section class="card panel" id="setup"><p id="aim"></p><div id="controls"></div></section>
+      <section class="card panel" id="data"></section>
+      <section class="card panel" id="quests"><h2>Quests · <span id="count"></span></h2><ul class="quests"></ul></section>
+    </aside>
+  </main>
+  <p class="sr" id="say" aria-live="polite"></p>
+  <dialog aria-label="Lab manual"><h2>Lab manual</h2>
+    <h3>1 · Watch it fade</h3><ol><li>Choose a strength, add the acid and wait.</li><li>Measure again and again, and compare the average rates.</li></ol>
+    <h3>2 · Catch one moment</h3><ol><li>Pick a moment and a gap between two readings.</li><li>Make the gap shorter until the line only touches the curve.</li></ol>
+    <h3>3 · Count both sides</h3><ol><li>Choose a reaction and guess the ratio.</li><li>Let it react and compare how fast each substance changes.</li></ol>
+    <h3>What is simplified</h3><ul><li>There is far more methanoic acid than bromine, so only the bromine matters for the rate.</li><li>Readings follow the rate law exactly, at 25 °C. Real readings scatter a little.</li><li>In the third experiment the speeds are chosen for the screen, and only the first minute is shown, before the reverse reaction matters.</li><li>Molecules are drawn far too big, and only a few of them.</li></ul>
+    <p class="note">Safety: bromine is poisonous and burns skin. It is used only in a fume cupboard, by a teacher.</p>
+    <button class="btn main" type="button">Start working</button></dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/kit3d.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/bench.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/real.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

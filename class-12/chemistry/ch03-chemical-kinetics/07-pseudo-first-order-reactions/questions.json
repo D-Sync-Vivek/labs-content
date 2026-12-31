@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A pseudo first order reaction is one that",
+      "options": [
+        {
+          "label": "A",
+          "text": "has only one molecule in its equation"
+        },
+        {
+          "label": "B",
+          "text": "never finishes"
+        },
+        {
+          "label": "C",
+          "text": "is really of higher order but behaves like first order"
+        },
+        {
+          "label": "D",
+          "text": "has no rate constant"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "One reactant is in such excess that its amount does not change."
+    },
+    {
+      "type": "single_choice",
+      "question": "In dilute solution, the hydrolysis of an ester looks like first order because",
+      "options": [
+        {
+          "label": "A",
+          "text": "water is in large excess"
+        },
+        {
+          "label": "B",
+          "text": "the ester is in large excess"
+        },
+        {
+          "label": "C",
+          "text": "water does not react"
+        },
+        {
+          "label": "D",
+          "text": "the acid is used up"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The concentration of water stays practically the same."
+    },
+    {
+      "type": "single_choice",
+      "question": "For rate = k [ester] [H₂O] with a lot of water, the constant k′ equals",
+      "options": [
+        {
+          "label": "A",
+          "text": "k ÷ [H₂O]"
+        },
+        {
+          "label": "B",
+          "text": "k + [H₂O]"
+        },
+        {
+          "label": "C",
+          "text": "k [ester]"
+        },
+        {
+          "label": "D",
+          "text": "k [H₂O]"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The steady amount of water joins the constant."
+    },
+    {
+      "type": "single_choice",
+      "question": "If k′ = 2.0 × 10⁻³ min⁻¹ and [H₂O] = 50 mol/L, the true k in L mol⁻¹ min⁻¹ is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.0 × 10⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "4.0 × 10⁻⁵"
+        },
+        {
+          "label": "C",
+          "text": "2.5 × 10⁴"
+        },
+        {
+          "label": "D",
+          "text": "4.0 × 10⁻³"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "k = k′ ÷ [H₂O] = 2.0 × 10⁻³ ÷ 50."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are pseudo first order reactions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Splitting cane sugar with dilute acid"
+        },
+        {
+          "label": "B",
+          "text": "Hydrolysis of ethyl ethanoate in a lot of water"
+        },
+        {
+          "label": "C",
+          "text": "Decay of iodine-131"
+        },
+        {
+          "label": "D",
+          "text": "Ammonia on hot platinum"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Both have water in huge excess. Radioactive decay is truly first order."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cane sugar is split by dilute acid. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The acid is used up"
+        },
+        {
+          "label": "B",
+          "text": "Glucose and fructose are formed"
+        },
+        {
+          "label": "C",
+          "text": "The turn of the light changes from right to left"
+        },
+        {
+          "label": "D",
+          "text": "Water is the limiting reactant"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The acid is a catalyst and water is in excess."
+    },
+    {
+      "type": "true_false",
+      "question": "The order of a reaction can change when one reactant is in large excess.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The order we observe then drops, for example from 2 to 1."
+    },
+    {
+      "type": "true_false",
+      "question": "If water is halved in an ester mixture, k′ stays the same.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "k′ = k [H₂O], so it falls to half."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The splitting of cane sugar into glucose and fructose is called ______ of cane sugar.",
+      "correct_answer": [
+        "inversion"
+      ],
+      "marks": 1,
+      "explanation": "The turn of the light is inverted from right to left."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which reactant is in large excess when an ester is hydrolysed in dilute solution? (one word)",
+      "correct_answer": [
+        "water"
+      ],
+      "marks": 1,
+      "explanation": "Its concentration, about 55 mol/L, hardly changes."
+    }
+  ]
+}

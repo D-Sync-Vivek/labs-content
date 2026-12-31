@@ -1,0 +1,32 @@
+{
+  "slug": "02-electrode-potential-and-standard-hydrogen-electrode-c12",
+  "title": "Electrode potential and the standard hydrogen electrode",
+  "description": "Build a standard hydrogen reference, measure signed electrode potentials, and predict polarity from standard reduction potentials.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 2,
+    "chapter": "Electrochemistry",
+    "topicNo": 2,
+    "topic": "Electrode potential and the standard hydrogen electrode"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Standard Hydrogen Electrode",
+    "description": "Measures a half-cell against the standard hydrogen electrode and interprets the sign of its reduction potential.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build the hydrogen reference",
+    "Measure a positive reduction potential",
+    "Measure a negative reduction potential",
+    "Reverse the voltmeter leads",
+    "Predict cell polarity"
+  ]
+}
