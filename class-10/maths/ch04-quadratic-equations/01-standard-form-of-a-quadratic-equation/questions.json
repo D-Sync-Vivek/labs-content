@@ -162,7 +162,7 @@
         "D"
       ],
       "marks": 1,
-      "explanation": "In the first one x³ cancels, but 3x² stays. The second one gives x² − 7x = 0."
+      "explanation": "x(x − 5) = 2x gives x² − 7x = 0. In (x + 1)³ = x³ + 4 the x³ cancels, but 3x² stays. In the other two x² cancels."
     },
     {
       "type": "true_false",

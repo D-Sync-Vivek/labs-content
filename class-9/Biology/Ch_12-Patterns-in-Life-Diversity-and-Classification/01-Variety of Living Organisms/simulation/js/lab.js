@@ -1478,10 +1478,10 @@
     set($('stateText'), A.mode === 'tour' ? 'Tour ' + (A.ti + 1) + ' of ' + A.tour.length : A.mode === 'quiz' ? 'Quiz' : ''); set($('caption'), A.mode === 'tour' ? stop.say : A.mode === 'quiz' ? (q.over ? t1 : t1 + (q.msg ? '. ' + q.msg : '')) : ''); $('capBox').hidden = A.mode === 'free'; E.dirty = true;
   }
 
-  /* ---------- what the visitor can do ---------- */
-  A.go = id => { const s = A.sim, P = A.P, p = s.by[id]; P.part = id || ''; s.el = 0; if (p) { if (p.inside && P.open < 60) P.open = 100; if (!p.inside && !p.on && P.open > 0 && (p.hide || s.live.cut && s.live.cut(p.at))) P.open = 0; if (id === 'tongue') P.act = 'drink'; else if (P.act === 'drink' || P.act === 'grow' || P.act === 'bloom') P.act = 'rest'; } s.look(id); sync(); };
-  A.act = a => { const s = A.sim; A.P.act = a; A.P.part = ''; if ((a === 'grow' || a === 'bloom' || A.def.key === 'fly') && a !== 'rest') A.P.open = 0; s.start(a); if (a === 'drink') s.look('tongue'); else E.home(); A.run = true; sync(); };
-  A.open = v => { const s = A.sim, was = A.P.open; A.P.open = v; if (A.P.act === 'grow' || A.P.act === 'bloom') A.P.act = 'rest'; const p = s.by[A.P.part]; if (p && (p.inside && v < 55 || p.hide && v > 30)) A.P.part = ''; if (was < 12 && v >= 12) s.openView(); sync(); };
+  /* ---------- what the visitor can do (nothing until the model has loaded: A.sim is null) ---------- */
+  A.go = id => { const s = A.sim; if (!s) return; const P = A.P, p = s.by[id]; P.part = id || ''; s.el = 0; if (p) { if (p.inside && P.open < 60) P.open = 100; if (!p.inside && !p.on && P.open > 0 && (p.hide || s.live.cut && s.live.cut(p.at))) P.open = 0; if (id === 'tongue') P.act = 'drink'; else if (P.act === 'drink' || P.act === 'grow' || P.act === 'bloom') P.act = 'rest'; } s.look(id); sync(); };
+  A.act = a => { const s = A.sim; if (!s) return; A.P.act = a; A.P.part = ''; if ((a === 'grow' || a === 'bloom' || A.def.key === 'fly') && a !== 'rest') A.P.open = 0; s.start(a); if (a === 'drink') s.look('tongue'); else E.home(); A.run = true; sync(); };
+  A.open = v => { const s = A.sim, was = A.P.open; if (!s) return; A.P.open = v; if (A.P.act === 'grow' || A.P.act === 'bloom') A.P.act = 'rest'; const p = s.by[A.P.part]; if (p && (p.inside && v < 55 || p.hide && v > 30)) A.P.part = ''; if (was < 12 && v >= 12) s.openView(); sync(); };
   const take = () => { if (A.mode === 'tour') { A.mode = 'free'; } };
   A.pause = () => { A.run = !A.run; sync(); };
   const choose = id => { if (A.mode === 'quiz') { answer(id); return; } take(); A.go(id); };
@@ -1494,7 +1494,7 @@
   function ask() { const q = A.quiz, s = A.sim; s.mark = s.ask = ''; if (q.k >= 5) { q.over = true; A.P.open = 0; E.home(); sync(); return; } q.ask = s.ask = q.list[q.k]; q.wrong = 0; q.msg = ''; q.bad = false; q.wait = 0; const p = s.by[q.ask], o = p.inside ? 100 : 0; if (q.k === 0 || A.P.open !== o) { A.P.open = o; if (o) s.openView(); else E.home(); } A.P.act = q.ask === 'tongue' ? 'drink' : 'rest'; sync(); }
   function answer(id) { const q = A.quiz, s = A.sim; if (!q || q.over || q.wait || !id) return; if (id === q.ask) { q.res.push(q.wrong === 0); if (!q.wrong) q.good++; q.msg = 'Right! ' + s.by[id].s; q.bad = false; s.mark = id; s.el = 0; q.wait = 3; } else { q.wrong++; q.bad = true; if (q.wrong >= 2) { q.res.push(false); q.msg = 'That is: ' + s.by[id].name + '. Look, here it is.'; s.mark = q.ask; s.el = 0; s.look(q.ask); q.moved = true; q.wait = 4.5; } else q.msg = 'That is: ' + s.by[id].name + '. Try again.'; } sync(); }
   A.answer = answer;
-  A.setMode = (m, again) => { if (A.mode === m && !again) return; A.mode = m; A.run = true; const P = A.P; A.quiz = null; A.sim.mark = ''; if (m === 'tour') stop(0); else if (m === 'quiz') { P.part = ''; P.names = 'quiz'; newQuiz(); } else { P.names = 'on'; P.act = 'rest'; sync(); } sync(); };
+  A.setMode = (m, again) => { if (!A.sim || A.mode === m && !again) return; A.mode = m; A.run = true; const P = A.P; A.quiz = null; A.sim.mark = ''; if (m === 'tour') stop(0); else if (m === 'quiz') { P.part = ''; P.names = 'quiz'; newQuiz(); } else { P.names = 'on'; P.act = 'rest'; sync(); } sync(); };
 
   /* ---------- tabs ---------- */
   A.select = async i => {
