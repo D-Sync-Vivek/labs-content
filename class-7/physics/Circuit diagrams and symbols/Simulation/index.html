@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Circuit diagrams and symbols · Class 7 Physics</title>
+  <style>
+    :root {
+      --navy: #002147;
+      --blue: #1f74d6;
+      --red: #dc143c;
+      --gold: #ffc20e;
+      --ink: #182c46;
+      --muted: #63758b;
+      --line: #dce4ee;
+      --bg: #f1f5f9;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .hero { padding: 18px clamp(16px, 4vw, 38px); border-bottom: 4px solid var(--gold); background: linear-gradient(125deg, var(--navy), #104578); color: #fff; }
+    .eyebrow { margin: 0; color: #ffd957; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .hero h1 { margin: 6px 0; font-size: clamp(1.35rem, 3vw, 2rem); line-height: 1.18; }
+    .hero p:last-child { max-width: 850px; margin: 0; color: #dce7f4; }
+    .tabs { display: flex; gap: 8px; overflow: auto; padding: 12px clamp(12px, 3vw, 30px); border-bottom: 1px solid var(--line); background: #fff; }
+    .tabs button { flex: 1 0 max-content; min-height: 46px; padding: 9px 18px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--navy); font: 700 14px system-ui; cursor: pointer; touch-action: manipulation; }
+    .tabs button[aria-selected="true"] { border-color: var(--navy); background: var(--navy); color: #fff; }
+    main { max-width: 1440px; margin: auto; padding: clamp(12px, 2.5vw, 26px); }
+    .lab { display: grid; grid-template-columns: minmax(0, 1.42fr) minmax(290px, .82fr); gap: 16px; }
+    .lab[hidden] { display: none; }
+    .visual, .card { border: 1px solid var(--line); border-radius: 17px; background: #fff; box-shadow: 0 6px 24px #0021470b; }
+    .visual { position: relative; min-height: clamp(380px, 62vh, 680px); overflow: hidden; background: #0f2340; }
+    canvas { display: block; width: 100%; height: 100%; min-height: inherit; touch-action: pan-y; }
+    .panel { display: flex; flex-direction: column; gap: 12px; }
+    .card { padding: clamp(15px, 2vw, 20px); }
+    .card h2 { margin: 0 0 9px; color: var(--navy); font-size: 1.06rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .control { margin: 11px 0 0; }
+    .control-head { display: flex; justify-content: space-between; gap: 10px; font-weight: 700; }
+    .control output { color: var(--red); font-weight: 850; white-space: nowrap; }
+    input[type="range"] { width: 100%; height: 34px; accent-color: var(--red); touch-action: pan-y; }
+    select { width: 100%; min-height: 40px; margin-top: 6px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font: 600 14px system-ui; }
+    .readings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .reading { padding: 10px; border: 1px solid #e4ebf3; border-radius: 11px; background: #f7f9fc; }
+    .reading span { display: block; color: var(--muted); font-size: .76rem; }
+    .reading b { display: block; overflow-wrap: anywhere; color: var(--navy); font-size: 1.02rem; }
+    .equation { margin-top: 10px; padding: 11px; border-radius: 10px; background: #edf3fa; color: var(--navy); text-align: center; font-weight: 800; overflow-wrap: anywhere; }
+    .insight { border-left: 4px solid var(--gold); }
+    .insight strong { color: var(--red); }
+    .action { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .btn { min-height: 42px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--navy); font: 700 14px system-ui; cursor: pointer; }
+    .btn.primary { background: var(--navy); color: #fff; }
+    .btn:focus-visible, input:focus-visible, select:focus-visible, .tabs button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    .table-wrap { max-width: 100%; overflow: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: .86rem; }
+    th, td { padding: 7px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+    th { color: var(--navy); }
+    .feedback { min-height: 1.5em; color: var(--navy) !important; font-weight: 700; }
+    .step { display: inline-grid; width: 25px; height: 25px; margin-right: 5px; place-items: center; border-radius: 50%; background: #e8eef6; color: var(--navy); font-size: .78rem; font-weight: 800; }
+    #rp3 { position: absolute; z-index: 2; inset: 0; background: radial-gradient(ellipse at 50% 38%, #24476f, #0f2340 70%, #0a1a30); }
+    #c3 { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; touch-action: pan-y; cursor: grab; }
+    #r3svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    #r3labs > * { position: absolute; z-index: 3; white-space: nowrap; }
+    .lb { padding: 3px 8px; border: 1px solid #cfd9e6; border-left: 4px solid var(--navy); border-radius: 8px; background: #fffffff0; color: #44566c; font: 700 12px system-ui; cursor: pointer; }
+    .lb.on { border-left-color: var(--red); background: #fff; color: var(--red); }
+    #r3vt { position: absolute; z-index: 4; top: 10px; left: 10px; display: flex; gap: 6px; }
+    #r3vt .btn { min-height: 36px; padding: 4px 12px; }
+    #r3info { position: absolute; z-index: 4; right: 10px; bottom: 10px; left: 10px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fffffff2; color: var(--ink); font-size: 13px; }
+    #r3info b { color: var(--red); }
+    #r3title { position: absolute; z-index: 4; top: 16px; right: 10px; left: 100px; color: #fff; font: 800 16px system-ui; text-shadow: 0 1px 3px #0008; }
+    .graphbox { width: 100%; height: 220px; }
+    .graphbox canvas { min-height: 190px; }
+    .lab > .visual { position: sticky; top: 12px; align-self: start; height: clamp(380px, 62vh, 680px); }
+    .schematic { margin-top: 12px; padding: 8px; border: 1px solid var(--line); border-radius: 12px; background: #f7f9fc; }
+    .schematic svg { display: block; width: 100%; height: auto; }
+    .schematic .diagram-wire { fill: none; stroke: #344b67; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .schematic .diagram-source, .schematic .diagram-switch { fill: none; stroke: #344b67; stroke-width: 6; stroke-linecap: round; }
+    .schematic .diagram-lamp { fill: #fff; stroke: #344b67; stroke-width: 6; }
+    .schematic text { fill: var(--muted); font: 700 16px system-ui, sans-serif; text-anchor: middle; }
+    .schematic .active { stroke: var(--red); filter: drop-shadow(0 0 3px #dc143c77); }
+    .schematic .diagram-lamp.active { fill: #ffe083; }
+    .diagram-caption { margin-top: 8px !important; color: var(--navy) !important; font-weight: 700; }
+    @media (max-width: 820px) {
+      .lab { grid-template-columns: 1fr; }
+      .lab > .visual { position: relative; top: 0; height: clamp(340px, 52vh, 500px); }
+      .panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+      .panel .wide { grid-column: 1 / -1; }
+    }
+    @media (max-width: 520px) {
+      body { font-size: 14px; }
+      .hero { padding: 14px 16px; }
+      .tabs { padding: 9px 10px; }
+      .tabs button { flex: 1 1 0; min-width: 0; min-height: 44px; padding: 8px 10px; white-space: normal; }
+      .lab { gap: 11px; }
+      .lab > .visual { min-height: 340px; border-radius: 14px; }
+      .panel { display: flex; }
+      .card { border-radius: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <script src="js/three.min.js"></script>
+  <script src="js/viewer3d.js"></script>
+  <script src="js/labkit.js"></script>
+  <script src="js/lab.js"></script>
+</body>
+</html>
