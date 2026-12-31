@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Resistivity and temperature · Class 12 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 12 Physics · Chapter 3 · Topic 4</p><h1>Resistivity and temperature</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+      <button class="btn" id="full" type="button" aria-pressed="false">Full screen</button>
+      <div class="float" id="float" hidden><div class="fnav" role="group" aria-label="Experiments"><button class="btn" id="prev" type="button"></button><button class="btn" id="exp" type="button" aria-expanded="true" aria-controls="fdock">Hide controls</button><button class="btn" id="next" type="button"></button></div><div id="fdock"></div></div>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Rod ladder</h3>
+    <ol><li>Choose a rod. Set your guess for its resistance, then clamp and measure it.</li><li>Measure all six rods and look at the whole ladder.</li><li>Take a mystery rod. Work out ρ = RA/l, pick the metal with the slider and name it.</li></ol>
+    <h3>2 · Hot oil bath</h3>
+    <ol><li>Choose a test piece and predict what heating will do to it.</li><li>Set the thermostat, heat the bath and write down R at two or more temperatures.</li><li>Cool the copper coil again. Then find where the thermistor has half its first value.</li></ol>
+    <h3>3 · Pt thermometer</h3>
+    <ol><li>Put the platinum coil in ice, then in steam, and write down R each time.</li><li>Go to an unknown place. Work out t from R = R₀(1 + αt), set your answer and check it.</li><li>Test the furnace last. Compare your answer with the true temperature.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>One tester reads every rod. A real lab needs three instruments: a micro-ohmmeter for metals, a multimeter, and an electrometer for glass.</li><li>Glass has no single value: 10¹⁰ to 10¹⁴ Ω·m. We use 10¹² Ω·m. Real graphite and silicon also change a lot with purity.</li><li>Heating and cooling are much faster than in a real bath, and the whole bath is at one temperature. Every test piece starts in a fresh bath at 20 °C.</li><li>The zoom picture is not to scale. Copper really has about 8.5 × 10²⁸ free electrons in each cubic metre, and a semiconductor has far fewer.</li><li>The platinum coil follows the standard table for real platinum. The formula R = R₀(1 + αt) is a straight line, so it is only an approximation, and it is poor at high temperatures.</li></ul>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

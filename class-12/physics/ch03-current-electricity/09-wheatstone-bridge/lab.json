@@ -1,0 +1,30 @@
+{
+  "slug": "09-wheatstone-bridge-c12",
+  "title": "Wheatstone bridge",
+  "description": "Balance a bridge to measure three unknown coils, use a real metre bridge with a jockey, and turn a bridge into a weighing scale.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 9,
+    "topic": "Wheatstone bridge"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Bridge Master",
+    "description": "Can balance a Wheatstone bridge, measure an unknown resistance with a metre bridge, and explain how a tiny change in resistance is measured.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Balance it",
+    "Metre bridge",
+    "Weighing scale"
+  ]
+}

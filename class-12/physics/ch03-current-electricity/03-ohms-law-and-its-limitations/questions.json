@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A wire carries 0.25 A at 2.0 V. At the same temperature, what current flows at 5.0 V?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.10 A"
+        },
+        {
+          "label": "B",
+          "text": "0.50 A"
+        },
+        {
+          "label": "C",
+          "text": "0.625 A"
+        },
+        {
+          "label": "D",
+          "text": "1.25 A"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "R = 2.0 ÷ 0.25 = 8.0 Ω, so I = 5.0 ÷ 8.0 = 0.625 A."
+    },
+    {
+      "type": "single_choice",
+      "question": "A nichrome wire is replaced by one of the same length and half the diameter. Its resistance becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "half"
+        },
+        {
+          "label": "B",
+          "text": "the same"
+        },
+        {
+          "label": "C",
+          "text": "2 times"
+        },
+        {
+          "label": "D",
+          "text": "4 times"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Half the diameter gives a quarter of the area, and R = ρl/A, so R is 4 times as large."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does the V-I graph of a filament lamp bend?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The lamp uses up the current"
+        },
+        {
+          "label": "B",
+          "text": "Its resistance grows as it gets hot"
+        },
+        {
+          "label": "C",
+          "text": "The glass stops the electrons"
+        },
+        {
+          "label": "D",
+          "text": "The voltmeter takes most of the current"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The filament gets very hot, and the resistance of a metal grows with temperature."
+    },
+    {
+      "type": "single_choice",
+      "question": "A silicon diode is connected in the forward direction. Its current starts to rise sharply near",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.7 V"
+        },
+        {
+          "label": "B",
+          "text": "7 V"
+        },
+        {
+          "label": "C",
+          "text": "0 V"
+        },
+        {
+          "label": "D",
+          "text": "−3 V"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "For silicon the current is tiny below about 0.6 V and shoots up near 0.7 V."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these do not obey Ohm's law?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A diode"
+        },
+        {
+          "label": "B",
+          "text": "A nichrome wire kept at one temperature"
+        },
+        {
+          "label": "C",
+          "text": "A lamp filament that heats up"
+        },
+        {
+          "label": "D",
+          "text": "A carbon resistor in normal use"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A diode and a hot filament have curved V-I graphs. The other two have a fixed resistance."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A V-I graph has V on the vertical axis and is a straight line through zero. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The resistance grows with the current"
+        },
+        {
+          "label": "B",
+          "text": "The slope of the line is the resistance"
+        },
+        {
+          "label": "C",
+          "text": "The part must be a diode"
+        },
+        {
+          "label": "D",
+          "text": "Double the voltage gives double the current"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "V/I is the same at every point, so R is constant, and it equals the slope."
+    },
+    {
+      "type": "true_false",
+      "question": "For a lamp, R = V/I still gives the resistance at each voltage, even though the lamp does not obey Ohm's law.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "R = V/I defines resistance. Ohm's law says more: that R stays the same."
+    },
+    {
+      "type": "true_false",
+      "question": "A diode passes the same current when the battery is turned round.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "In reverse a diode passes almost no current."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A straight V-I line passes through 1.5 V, 0.30 A. The resistance is ______ Ω.",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "R = V/I = 1.5 ÷ 0.30 = 5.0 Ω."
+    },
+    {
+      "type": "short_answer",
+      "question": "With the supply at 0 V, a current still flows through a closed box. What must be inside?",
+      "correct_answer": [
+        "A source of emf, such as a cell"
+      ],
+      "marks": 1,
+      "explanation": "A resistor, a lamp or a diode gives no current at 0 V. Only a source can push a current by itself."
+    }
+  ]
+}

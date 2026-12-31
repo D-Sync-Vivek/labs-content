@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Light can turn corners",
+    "content": "You can **hear** a friend around a corner but can't **see** them. Both are waves, so why? 🤔\n\nWaves spread when they pass through a gap close to their own **wavelength**. Sound waves are about a metre long. Light waves are about a **thousandth of a millimetre** or less, so you need a really thin slit to see light spread.\n\nThis spreading is **diffraction**."
+  },
+  {
+    "title": "The pattern",
+    "content": "You see a **wide, bright central band** with weaker bands on both sides.\n\nDark bands appear when:\n\n$$a\\sin\\theta = n\\lambda \\quad (n = 1, 2, 3 \\dots)$$\n\nWidth of the central band on a screen at distance $D$:\n\n$$W = \\frac{2\\lambda D}{a}$$\n\n- **Narrower slit** → wider pattern\n- **Longer wavelength** (red) → wider pattern\n\nThe central band is **twice as wide** as the others."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Make the slit narrower.** Did the pattern shrink or grow? Surprise!\n2. **Go from blue to red.** Which one spreads more?\n3. **Compare the brightness** of the centre with the side bands.\n\n**Try it at home:** look at a distant street light through a tiny gap between two fingers. You may see faint dark lines. ✌️ (Never look at the Sun!)"
+  }
+]

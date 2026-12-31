@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A thin glowing gas gives",
+      "options": [
+        {
+          "label": "A",
+          "text": "no light"
+        },
+        {
+          "label": "B",
+          "text": "a continuous spectrum"
+        },
+        {
+          "label": "C",
+          "text": "a line spectrum"
+        },
+        {
+          "label": "D",
+          "text": "only white light"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Isolated atoms give only certain wavelengths."
+    },
+    {
+      "type": "single_choice",
+      "question": "A photon is given out when an electron",
+      "options": [
+        {
+          "label": "A",
+          "text": "stays in one level"
+        },
+        {
+          "label": "B",
+          "text": "drops to a lower energy level"
+        },
+        {
+          "label": "C",
+          "text": "jumps to a higher energy level"
+        },
+        {
+          "label": "D",
+          "text": "leaves the nucleus"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The lost energy is carried away by the photon."
+    },
+    {
+      "type": "single_choice",
+      "question": "An electron drops from −1.5 eV to −3.4 eV. The photon energy is",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.4 eV"
+        },
+        {
+          "label": "B",
+          "text": "1.5 eV"
+        },
+        {
+          "label": "C",
+          "text": "1.9 eV"
+        },
+        {
+          "label": "D",
+          "text": "4.9 eV"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "E = −1.5 − (−3.4) = 1.9 eV."
+    },
+    {
+      "type": "single_choice",
+      "question": "A bigger energy jump gives light of",
+      "options": [
+        {
+          "label": "A",
+          "text": "the same wavelength"
+        },
+        {
+          "label": "B",
+          "text": "longer wavelength"
+        },
+        {
+          "label": "C",
+          "text": "zero frequency"
+        },
+        {
+          "label": "D",
+          "text": "shorter wavelength"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "E = hc/λ, so more energy means a smaller λ."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which give a line spectrum?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrogen discharge tube"
+        },
+        {
+          "label": "B",
+          "text": "Neon sign"
+        },
+        {
+          "label": "C",
+          "text": "Hot bulb filament"
+        },
+        {
+          "label": "D",
+          "text": "Sodium vapour lamp"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Glowing gases give lines. A hot solid gives a continuous spectrum."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true about atomic spectra?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They show that energy levels are discrete"
+        },
+        {
+          "label": "B",
+          "text": "All elements give the same lines"
+        },
+        {
+          "label": "C",
+          "text": "They prove electrons have any energy"
+        },
+        {
+          "label": "D",
+          "text": "Each element has its own set of lines"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Fixed levels lead to fixed colours for each element."
+    },
+    {
+      "type": "true_false",
+      "question": "A cool gas absorbs the same wavelengths that it emits when hot.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The same pairs of energy levels are involved."
+    },
+    {
+      "type": "true_false",
+      "question": "An electron in an atom can have any energy value.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only certain energy levels are allowed."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The packet of light given out in an electron jump is called a ______.",
+      "correct_answer": [
+        "photon"
+      ],
+      "marks": 1,
+      "explanation": "Its energy equals the difference between the two levels."
+    },
+    {
+      "type": "short_answer",
+      "question": "Which has more energy per photon: red light or violet light? (one word)",
+      "correct_answer": [
+        "violet"
+      ],
+      "marks": 1,
+      "explanation": "Violet has a higher frequency."
+    }
+  ]
+}

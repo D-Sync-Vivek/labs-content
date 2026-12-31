@@ -1,0 +1,26 @@
+[
+  {
+    "title": "When Ohm's law gets stuck",
+    "content": "One battery and one resistor: easy, $I = \\frac{V}{R}$. Now put **two batteries** in one circuit. Which one pushes the current? Which resistor gets how many volts? 🤔\n\nIn 1845 a student named Gustav Kirchhoff wrote down two short rules that solve *every* such circuit. He was only 21.\n\n- The **junction rule** is about charge.\n- The **loop rule** is about energy.\n\nYou already believe both of them. You only have to learn to write them down."
+  },
+  {
+    "title": "Junction rule: nothing piles up",
+    "content": "A junction is a place where three or more wires meet. Charge cannot be made there, and it cannot wait there. So in every second:\n\n$$\\text{current in} = \\text{current out}$$\n\nCount a current that comes in as + and one that goes out as −. Then $\\Sigma I = 0$.\n\n**Example:** 4 A and 1.5 A come in, and 3 A goes out. The fourth wire must carry $4 + 1.5 - 3 = 2.5$ A **out**.\n\nIt is like a road crossing: the cars that drive in must also drive out."
+  },
+  {
+    "title": "Loop rule: back to the same height",
+    "content": "Think of voltage as **height**. A battery is a lift. A resistor is a slope. Walk round any closed loop and you end where you began, so all the ups and downs add up to zero:\n\n$$\\Sigma \\Delta V = 0$$\n\n**Example:** a 12 V battery drives 2 A through 2 Ω and 4 Ω.\n\n$$+12 - 2 \\times 2 - 2 \\times 4 = 0$$\n\nThis is energy conservation: one coulomb gains 12 J in the battery and gives 12 J to the resistors."
+  },
+  {
+    "title": "Up or down?",
+    "content": "Most lost marks are lost on signs. This table is all you need:\n\n| You walk through | Way you walk | Change |\n|---|---|---|\n| Battery | from − to + | $+E$ |\n| Battery | from + to − | $-E$ |\n| Resistor | with the current | $-IR$ |\n| Resistor | against the current | $+IR$ |\n\nThe sign for a battery does **not** depend on the current. The sign for a resistor does.\n\nIf you walk the whole loop the other way, every sign flips. The sum is still zero."
+  },
+  {
+    "title": "Two batteries, step by step",
+    "content": "Battery 1: 8 V with 1 Ω. Battery 2: 5 V with 2 Ω. Both feed a shared 4 Ω resistor.\n\n1. Draw arrows: $I_1$ and $I_2$ out of the + ends, $I_3$ through the 4 Ω.\n2. Junction: $I_3 = I_1 + I_2$\n3. Left loop: $8 = 1I_1 + 4I_3$, so $8 = 5I_1 + 4I_2$\n4. Right loop: $5 = 2I_2 + 4I_3$, so $5 = 4I_1 + 6I_2$\n5. Solve: $I_1 = 2$ A, $I_2 = -0.5$ A, $I_3 = 1.5$ A\n\n**Check:** $1 \\times 2 + 4 \\times 1.5 = 8$ ✓"
+  },
+  {
+    "title": "What does a minus sign mean?",
+    "content": "$I_2 = -0.5$ A is not an error. It only says: **your arrow points the wrong way**. The real current is 0.5 A *into* the + end of battery 2. The stronger battery is charging the weaker one, like a charger and a phone. 🔋\n\n**Common mistake:** turning the arrow round in the middle of the sum. Do not! Keep all arrows until the end, then read the signs.\n\n**In the lab:** in \"Two batteries\", set R₃ to 4 Ω and find the voltage that makes the current in battery 2 exactly zero. Work it out before you move the slider!"
+  }
+]

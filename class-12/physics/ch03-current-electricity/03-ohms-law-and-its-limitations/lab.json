@@ -1,0 +1,30 @@
+{
+  "slug": "03-ohms-law-and-its-limitations-c12",
+  "title": "Ohm's law and its limitations",
+  "description": "Test a nichrome wire on the bench, watch a hot lamp bend the V-I graph, and find out what four closed boxes hide.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 3,
+    "topic": "Ohm's law and its limitations"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Ohm Ranger",
+    "description": "Can find resistance from a V-I graph and tell which parts do not obey Ohm's law.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Test a wire",
+    "Bend the line",
+    "Mystery boxes"
+  ]
+}

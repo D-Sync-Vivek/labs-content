@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A rule that works, until it does not",
+    "content": "Double the voltage on a wire and the current doubles. Double the voltage on a bulb and it does **not**. Same battery, same meters. Why? 💡\n\nIn 1828 Georg Ohm found the simple rule. Knowing where it *fails* is just as useful: every phone and computer is built from parts that break it."
+  },
+  {
+    "title": "Ohm's law",
+    "content": "For many conductors, as long as the temperature stays the same, current is proportional to voltage:\n\n$$V = IR$$\n\nThe graph of $V$ against $I$ is a **straight line through zero**, and its slope is the resistance $R$, in ohms (Ω).\n\n**Example:** a wire carries 0.40 A at 2.0 V and 0.80 A at 4.0 V.\n\n$$R = \\frac{4.0 - 2.0}{0.80 - 0.40} = 5.0\\ \\Omega$$"
+  },
+  {
+    "title": "Long and thin means more ohms",
+    "content": "For a wire of length $l$ and area $A$:\n\n$$R = \\frac{\\rho l}{A}$$\n\n$\\rho$ (rho) depends only on the material. For nichrome it is $1.10 \\times 10^{-6}$ Ω·m.\n\n**Example:** 1.00 m of nichrome, 0.40 mm thick.\n\n- $A = \\frac{\\pi d^2}{4} = 1.26 \\times 10^{-7}$ m²\n- $R = \\frac{1.10 \\times 10^{-6} \\times 1.00}{1.26 \\times 10^{-7}} \\approx 8.75$ Ω\n\nTwice the length gives 2 times $R$. **Half the thickness gives 4 times $R$**, because the area becomes a quarter."
+  },
+  {
+    "title": "The lamp that bends the line",
+    "content": "A lamp filament goes from about 300 K to about 2700 K. Its atoms shake harder, electrons bump into them more often, and $R$ grows more than ten times.\n\nSo the graph is a **curve**.\n\n**Example:** our 12 V lamp takes 0.474 A at 3 V, but only 0.688 A at 6 V.\n\n- At 3 V: $R = 3 \\div 0.474 = 6.3$ Ω\n- At 6 V: $R = 6 \\div 0.688 = 8.7$ Ω\n\n**Common mistake:** \"$V = IR$ fails for a lamp.\" No! $R = V/I$ gives the resistance at each point. What fails is **Ohm's law**, which says that $R$ stays the same."
+  },
+  {
+    "title": "Three ways to break the law",
+    "content": "NCERT lists three kinds of failure:\n\n| What happens | Example |\n|---|---|\n| $V$ is not proportional to $I$: the line bends | Hot lamp filament |\n| The current depends on the **direction** of $V$ | Diode |\n| One current can belong to **more than one** $V$ | Gallium arsenide (GaAs) |\n\nA silicon diode passes almost nothing in reverse. Forwards, the current shoots up near **0.7 V**.\n\nParts that obey the law are called **ohmic**. The others are **non-ohmic**."
+  },
+  {
+    "title": "Read a graph like a detective",
+    "content": "Ask three questions about any V-I graph:\n\n1. Is it straight?\n2. Does it go through zero?\n3. Is it the same on both sides of zero?\n\nThree times yes: it is an ohmic resistor. If there is a current even at 0 V, a **source** is hiding inside.\n\n**Careful with the axes!** With $V$ going up the page, the slope is $R$. With $I$ going up the page, the slope is $\\frac{1}{R}$, so a steeper line means a *smaller* resistance.\n\n**In the lab:** open Mystery boxes and name all four. One of them seems dead until you turn it round!"
+  }
+]

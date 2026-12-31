@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The torch that would not light",
+    "content": "You put four fresh cells in a torch. You press the switch. Nothing! 🔦\n\nThe lamp is fine and the cells are full. Two of them are simply the **wrong way round**.\n\nA cell is like a small pump that pushes charge from its − end to its + end, inside the cell. Two pumps push one way and two push the other way. The pushes cancel, so no current flows.\n\nSo it is not enough to count the cells. You must also look at **which way each one points**."
+  },
+  {
+    "title": "In a line: series",
+    "content": "In series, the + end of one cell touches the − end of the next. The same current goes through all of them.\n\n- The emfs add: $\\varepsilon = \\varepsilon_1 + \\varepsilon_2 + \\dots$\n- The internal resistances add too: $r = r_1 + r_2 + \\dots$\n- A cell the wrong way round **subtracts** its emf, but its resistance still **adds**.\n\n**Example:** three cells of 1.5 V and 0.5 Ω, one of them reversed, with a 4.5 Ω lamp.\n\n$\\varepsilon = 1.5 + 1.5 - 1.5 = 1.5$ V and $r = 1.5$ Ω, so $I = \\frac{1.5}{4.5 + 1.5} = 0.25$ A.\n\nOne cell alone gives $\\frac{1.5}{4.5 + 0.5} = 0.30$ A. That is more!"
+  },
+  {
+    "title": "Side by side: parallel",
+    "content": "In parallel, all + ends are joined together, and all − ends are joined together.\n\nFor $n$ equal cells:\n\n- The emf is the same as for **one** cell: $\\varepsilon$\n- The internal resistance is smaller: $\\frac{r}{n}$\n- Each cell gives only $\\frac{I}{n}$, so the cells last longer.\n\n**Example:** two cells of 1.5 V and 1 Ω in parallel with a 1 Ω load: $I = \\frac{1.5}{1 + 0.5} = 1.0$ A, and each cell gives 0.5 A.\n\n**Common mistake:** \"Two cells in parallel give 3 V.\" No. They still give 1.5 V."
+  },
+  {
+    "title": "Which one gives more current?",
+    "content": "For $n$ equal cells and a load $R$:\n\n| | Series | Parallel |\n|---|---|---|\n| Emf | $n\\varepsilon$ | $\\varepsilon$ |\n| Internal resistance | $nr$ | $r/n$ |\n| Current | $\\frac{n\\varepsilon}{R + nr}$ | $\\frac{\\varepsilon}{R + r/n}$ |\n| Better when | $R$ is bigger than $r$ | $R$ is smaller than $r$ |\n\nWith a big load, the extra volts matter most. With a very small load, the cells' own resistance matters most.\n\nAt $R = r$ the two currents are exactly equal."
+  },
+  {
+    "title": "Unequal cells in parallel",
+    "content": "What if the two cells are different? Join + to + and − to −. Then\n\n$$\\varepsilon = \\frac{\\varepsilon_1 r_2 + \\varepsilon_2 r_1}{r_1 + r_2} \\qquad r = \\frac{r_1 r_2}{r_1 + r_2}$$\n\n**Example:** 1.5 V with 0.5 Ω, and 1.2 V with 1 Ω:\n\n$\\varepsilon = \\frac{1.5 \\times 1 + 1.2 \\times 0.5}{1.5} = 1.4$ V\n\nThe answer always lies **between** the two emfs.\n\nEven with no load, a current flows round: $\\frac{1.5 - 1.2}{1.5} = 0.2$ A. The strong cell wastes its energy on the weak one. Never mix old and new cells."
+  },
+  {
+    "title": "Twelve cells, one best way",
+    "content": "Put $s$ cells in series in each row, and join $p$ such rows in parallel:\n\n$$I = \\frac{s\\varepsilon}{R + \\frac{sr}{p}}$$\n\nLong rows give more volts but also more internal resistance. The current is largest when the internal resistance of the whole battery equals the load: $\\frac{sr}{p} = R$.\n\n**Example:** 12 cells of 1.5 V and 1 Ω with a load of 3 Ω. Six in a row, two rows: $\\frac{6 \\times 1}{2} = 3$ Ω. It matches! $I = \\frac{9}{3 + 3} = 1.5$ A.\n\n**In the lab:** open \"Twelve cells\", take the 1.33 Ω coil, and find its best arrangement with your very first test."
+  }
+]

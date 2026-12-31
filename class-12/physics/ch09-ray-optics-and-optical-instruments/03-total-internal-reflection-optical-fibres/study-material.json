@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Your video travels as light",
+    "content": "The video you streamed last night probably crossed an ocean as **flashes of light** inside a glass thread thinner than a hair. 🌊\n\nHow does the light not leak out? **Total internal reflection (TIR)**: light hits the edge of the glass and **all of it** bounces back inside."
+  },
+  {
+    "title": "Two conditions for TIR",
+    "content": "1. Light travels from a **denser** to a **rarer** medium\n2. The angle of incidence is **greater than the critical angle**\n\n$$\\sin i_c = \\frac{n_2}{n_1} \\quad (n_1 > n_2)$$\n\n| Angle | What happens |\n|---|---|\n| $i < i_c$ | Light bends out |\n| $i = i_c$ | Light skims the surface |\n| $i > i_c$ | **All** light reflects back |\n\nAn optical fibre has a **core** (higher $n$) and a **cladding** (lower $n$)."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Raise the incidence angle** slowly. Catch the exact moment light stops escaping!\n2. **Change n₁ and n₂.** What makes the critical angle smaller?\n3. **Make n₂ bigger than n₁.** Can you still get TIR?\n\n> 💎 A diamond's critical angle is only about 24°. Light gets trapped and bounces many times. That is its sparkle!\n\nTIR is also behind mirages and the endoscopes doctors use."
+  }
+]

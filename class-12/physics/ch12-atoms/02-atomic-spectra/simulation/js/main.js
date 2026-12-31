@@ -1,1 +1,110 @@
-(()=>{const c=document.getElementById('lab'),x=c.getContext('2d'),k=1,s=[...document.querySelectorAll('input')];let t=0,run=false,mode=0;function resize(){let d=devicePixelRatio||1,b=c.getBoundingClientRect();c.width=b.width*d;c.height=b.height*d;x.setTransform(d,0,0,d,0,0)}window.addEventListener('resize',resize);resize();document.querySelectorAll('.seg [data-mode]').forEach(btn=>btn.onclick=()=>{let g=btn.parentElement;g.querySelectorAll('[data-mode]').forEach(q=>q.setAttribute('aria-pressed',q===btn?'true':'false'));mode=+btn.dataset.mode;draw()});document.getElementById('toggle').onclick=e=>{run=!run;e.target.textContent=run?'Pause':'Run transition'};document.getElementById('reset').onclick=()=>{s.forEach(q=>{q.value=q.defaultValue;q.dispatchEvent(new Event('input',{bubbles:true}))});t=0;run=false;mode=0;document.querySelectorAll('.seg [data-mode]').forEach(q=>q.setAttribute('aria-pressed',q.dataset.mode==='0'?'true':'false'));document.getElementById('toggle').textContent='Run transition';draw()};function line(a,b,d,e,col,w=3){x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(a,b);x.lineTo(d,e);x.stroke()}function draw(){let w=c.clientWidth,h=c.clientHeight,cx=w*.52,cy=h*.51,a=+s[0].value,b=+s[1].value,d=+s[2].value,e=+s[3].value;if(run)t+=.04*e;x.clearRect(0,0,w,h);x.fillStyle='#f8faff';x.fillRect(0,0,w,h);if(k===0){x.fillStyle='#d8dfe8';x.beginPath();x.ellipse(cx,cy,110,85,0,0,7);x.fill();x.fillStyle='#DC143C';x.beginPath();x.arc(cx,cy,18,0,7);x.fill();x.fillStyle='white';x.font='bold 13px system-ui';x.fillText('+Ze',cx-14,cy+5);for(let j=-3;j<=3;j++){let yy=cy+j*18;line(25,yy,cx-150,yy,'#FFC20E',2);let endx=cx-130+(j===0?100:0);line(cx-150,yy,endx,cy+j*8,'#DC143C',2);x.fillStyle='#DC143C';x.beginPath();x.arc(endx,cy+j*8,4,0,7);x.fill()}x.fillStyle='#002147';x.font='14px system-ui';x.fillText('gold foil atom',cx-50,cy+120)}else if(k===1||k===3){let levels=[1,2,3,4,5,6],lx=cx-90,rx=cx+90;levels.forEach(n=>{let yy=cy+125-25*(n-1);line(lx,yy,rx,yy,'#0a3a73',3);x.fillStyle='#002147';x.font='13px system-ui';x.fillText('n='+n,rx+8,yy+4)});let nf=k===1?Math.max(1,mode+1):mode===0?1:mode===1?2:3,ni=Math.max(nf+1,Math.min(6,b+2)),y1=cy+125-25*(ni-1),y2=cy+125-25*(nf-1);line(cx,y1,cx,y2,'#DC143C',4);x.fillStyle='#FFC20E';x.beginPath();x.arc(cx,y2,8,0,7);x.fill();if(run){x.fillStyle='#FFC20E';x.beginPath();x.arc(cx+Math.sin(t)*45,cy-30,7,0,7);x.fill()}if(k===3){let wavelengths=[410,434,486,656],colors=['#8b00ff','#4b3f9b','#2563eb','#DC143C'];for(let j=0;j<4;j++){let xx=50+j*(w-100)/4;x.fillStyle=colors[j];x.fillRect(xx,cy+165,18,60);x.fillStyle='#002147';x.font='12px system-ui';x.fillText(wavelengths[j]+' nm',xx-8,cy+145)}}}else if(k===2||k===4){let n=Math.max(1,mode+1),r=24+n*20,loops=k===4?n:1;for(let j=0;j<loops;j++){x.strokeStyle=j%2?'#DC143C':'#FFC20E';x.lineWidth=2;x.beginPath();x.arc(cx,cy,r+j*3,0,7);x.stroke()}x.fillStyle='#DC143C';x.beginPath();x.arc(cx,cy,18,0,7);x.fill();x.fillStyle='white';x.font='bold 12px system-ui';x.fillText('+',cx-4,cy+5);for(let j=0;j<n;j++){let ang=t+j*2*Math.PI/n;x.fillStyle='#0a3a73';x.beginPath();x.arc(cx+r*Math.cos(ang),cy+r*Math.sin(ang),7,0,7);x.fill()}x.fillStyle='#002147';x.font='14px system-ui';x.fillText('n = '+n,cx+r+20,cy)}let r1,r2,r3;if(k===0){let b=a*.4,Z=d+70,E=e*.5+1,theta=Math.min(150,(Z*18)/(b*E));r1=(a*.4).toFixed(2)+' fm';r2=theta.toFixed(1)+' deg';r3='Z = '+Z}else if(k===1){let ni=a,nf=b,delta=Math.max(.1,13.6*(1/(nf*nf)-1/(ni*ni))),lambda=1239.84/delta;r1=['Emission line','Continuous','Absorption'][mode%3];r2=delta.toFixed(2)+' eV';r3=lambda.toFixed(1)+' nm'}else if(k===2){let n=Math.max(1,mode+1),R=52.9*n*n,E=-13.6/(n*n);r1='n = '+n;r2=(R/10).toFixed(2)+' Angstrom';r3=E.toFixed(2)+' eV'}else if(k===3){let nf=mode+1,ni=Math.max(nf+1,b+1),delta=Math.max(.1,13.6*(1/(nf*nf)-1/(ni*ni))),lambda=1239.84/delta;r1=['Lyman (n=1)','Balmer (n=2)','Paschen (n=3)'][mode%3];r2=delta.toFixed(2)+' eV';r3=lambda.toFixed(1)+' nm'}else{let n=mode+1,r=52.9*n*n*.01,wavelength=2*Math.PI*r/n;r1='n = '+n;r2=wavelength.toFixed(2)+' nm';r3=(Math.abs(2*Math.PI*r/wavelength-n)<.2?'Standing wave fits':'No complete standing wave')}document.getElementById('r1').textContent=r1;document.getElementById('r2').textContent=r2;document.getElementById('r3').textContent=r3;requestAnimationFrame(draw)}draw()})();
+/* Hydrogen spectra from the Bohr levels Eₙ = −13.6/n² eV. The level diagram, the spectrum and the readings
+   all use the same initial and final levels. */
+(() => {
+  'use strict';
+  const canvas = document.getElementById('lab'), ctx = canvas.getContext('2d');
+  const $ = id => document.getElementById(id);
+  const val = id => Number($(id).value);
+  const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
+  let W = 0, H = 0;
+  function resize() {
+    const box = canvas.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+    W = box.width; H = box.height;
+    if (!W || !H) return;
+    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    draw();
+  }
+  function line(x1, y1, x2, y2, color, width = 2, dash = []) {
+    ctx.strokeStyle = color; ctx.lineWidth = width; ctx.setLineDash(dash);
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]);
+  }
+  function text(str, x, y, size = 13, color = '#002147', align = 'left', weight = 600) {
+    ctx.fillStyle = color; ctx.font = weight + ' ' + size + 'px system-ui, sans-serif';
+    ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillText(str, x, y);
+  }
+  function dot(x, y, r, color) { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); }
+  const START = 'Run transition', PAUSE = 'Pause';
+  /* one animation loop only: it runs while the experiment is running and stops completely when paused */
+  let running = false, frame = 0, last = 0, clock = 0;
+  function tick(now) {
+    frame = 0;
+    if (!running) return;
+    clock += Math.min(0.05, (now - last) / 1000) * val('s3') / 5; last = now;
+    draw(); frame = requestAnimationFrame(tick);
+  }
+  function setRunning(on) {
+    running = on; $('toggle').textContent = on ? PAUSE : START;
+    if (on && !frame) { last = performance.now(); frame = requestAnimationFrame(tick); }
+  }
+  $('toggle').addEventListener('click', () => setRunning(!running));
+  const buttons = [...document.querySelectorAll('[data-mode]')], TYPES = ['Emission', 'Continuous', 'Absorption'];
+  let mode = 0;
+  const level = n => -13.6 / (n * n), wavelength = (a, b) => 1239.84 / Math.abs(level(a) - level(b));
+  const region = nm => nm < 380 ? 'ultraviolet' : nm > 720 ? 'infrared' : 'visible';
+  function solve() {
+    const ni = val('s0'), nf = val('s1'), ok = mode === 0 ? ni > nf : mode === 2 ? nf > ni : false;
+    return { ni, nf, ok, dE: ok ? Math.abs(level(ni) - level(nf)) : 0, nm: ok ? wavelength(ni, nf) : 0 };
+  }
+  function colour(nm, k = 1) {
+    let r = 0, g = 0, b = 0;
+    if (nm < 440) { r = 0.55 * (440 - nm) / 60 + 0.12; b = 0.6 + 0.4 * (nm - 380) / 60; } else if (nm < 490) { g = (nm - 440) / 50; b = 1; }
+    else if (nm < 510) { g = 1; b = (510 - nm) / 20; } else if (nm < 580) { r = (nm - 510) / 70; g = 1; }
+    else if (nm < 645) { r = 1; g = (645 - nm) / 65; } else r = 1;
+    return 'rgb(' + [r, g, b].map(c => Math.round(255 * clamp(c, 0, 1) * k)) + ')';
+  }
+  function draw() {
+    if (!W || !H) return;
+    const o = solve(), stripB = H - 40, stripT = stripB - clamp(H * 0.11, 40, 64), sx = nm => 24 + (W - 48) * (nm - 380) / 340;
+    ctx.clearRect(0, 0, W, H);
+    if (mode === 1) {
+      const y = (70 + stripT) / 2 - 20;
+      const g = ctx.createRadialGradient(W / 2, y, 4, W / 2, y, 70); g.addColorStop(0, '#fff6cf'); g.addColorStop(0.35, '#ffc20e'); g.addColorStop(1, 'rgba(255,194,14,0)');
+      ctx.fillStyle = g; ctx.fillRect(W / 2 - 75, y - 75, 150, 150);
+      text('Hot, glowing solid (such as a lamp filament)', W / 2, y + 88, 13, '#002147', 'center');
+    } else {
+      const top = 84, bottom = stripT - 62, lx = W * 0.24, rx = W * 0.66, yOf = n => bottom - (bottom - top) * [0, 0, 0.42, 0.62, 0.77, 0.89, 1][n];
+      for (let n = 1; n <= 6; n++) {
+        const used = n === o.ni || n === o.nf;
+        line(lx, yOf(n), rx, yOf(n), used ? '#0a3a73' : '#9db1c8', used ? 3.5 : 2);
+        text('n = ' + n, lx - 8, yOf(n), 12, '#002147', 'right'); text(level(n).toFixed(2) + ' eV', rx + 8, yOf(n), 11.5, '#5a6b84');
+      }
+      if (o.ok) {
+        const x = (lx + rx) / 2, y1 = yOf(o.ni), y2 = yOf(o.nf), dir = Math.sign(y2 - y1), c = region(o.nm) === 'visible' ? colour(o.nm) : '#7a3fb0';
+        line(x, y1, x, y2 - dir * 10, '#dc143c', 3); ctx.fillStyle = '#dc143c'; ctx.beginPath(); ctx.moveTo(x, y2 - dir * 2); ctx.lineTo(x - 7, y2 - dir * 14); ctx.lineTo(x + 7, y2 - dir * 14); ctx.fill();
+        const cycle = (clock / 3) % 1, jump = clamp((cycle - 0.4) / 0.2, 0, 1); dot(x - 26, y1 + (y2 - y1) * jump, 7, '#0a3a73');
+        const flight = mode === 0 ? (cycle - 0.55) / 0.45 : cycle / 0.42;
+        if (flight > 0 && flight < 1) {
+          const from = mode === 0 ? x + 14 : x + 0.34 * W, to = mode === 0 ? x + 0.34 * W : x + 14, px = from + (to - from) * flight, my = (y1 + y2) / 2;
+          ctx.strokeStyle = c; ctx.lineWidth = 3; ctx.beginPath(); for (let k = 0; k <= 34; k++) { const yy = my + 7 * Math.sin(k * 0.75); k ? ctx.lineTo(px + k - 17, yy) : ctx.moveTo(px - 17, yy); } ctx.stroke();
+        }
+      } else text(mode === 0 ? 'Emission needs ni greater than nf' : 'Absorption needs nf greater than ni', W / 2, 68, 13, '#dc143c', 'center', 700);
+      text('level spacing not to scale', (lx + rx) / 2, bottom + 16, 11, '#5a6b84', 'center');
+    }
+    for (let x = 24; x < W - 24; x++) { ctx.fillStyle = mode === 0 ? '#10131a' : colour(380 + 340 * (x - 24) / (W - 48)); ctx.fillRect(x, stripT, 1.5, stripB - stripT); }
+    if (mode !== 1) for (let n = 3; n <= 6; n++) {
+      const nm = wavelength(n, 2), chosen = o.ok && Math.min(o.ni, o.nf) === 2 && Math.max(o.ni, o.nf) === n;
+      line(sx(nm), stripT, sx(nm), stripB, mode === 0 ? colour(nm, chosen ? 1 : 0.85) : '#10131a', chosen ? 5 : 2);
+      if (chosen) { ctx.fillStyle = '#dc143c'; ctx.beginPath(); ctx.moveTo(sx(nm), stripT - 2); ctx.lineTo(sx(nm) - 6, stripT - 11); ctx.lineTo(sx(nm) + 6, stripT - 11); ctx.fill(); }
+    }
+    for (let nm = 400; nm <= 700; nm += 100) text(nm + ' nm', sx(nm), stripB + 13, 11, '#5a6b84', 'center');
+    text(mode === 1 ? 'Continuous spectrum' : 'Hydrogen ' + TYPES[mode].toLowerCase() + ' spectrum (visible part)', 24, stripT - 20, 12.5);
+    $('r1').textContent = mode === 1 ? 'Continuous' : o.ok ? TYPES[mode] + ' line, ' + region(o.nm) : 'No ' + TYPES[mode].toLowerCase();
+    $('r2').textContent = mode === 1 ? 'All values' : o.ok ? o.dE.toFixed(2) + ' eV' : '—'; $('r3').textContent = mode === 1 ? 'All wavelengths' : o.ok ? o.nm.toFixed(1) + ' nm' : '—';
+    $('explain').textContent = mode === 1 ? 'A hot, dense source gives light of every wavelength with no gaps. The levels belong to single hydrogen atoms, so the level sliders are switched off here.'
+      : !o.ok ? (mode === 0 ? 'A photon is emitted only when the electron drops to a lower level. Make the initial level higher than the final level.' : 'A photon is absorbed only when the electron jumps to a higher level. Make the final level higher than the initial level.')
+      : 'The electron ' + (mode === 0 ? 'drops' : 'jumps') + ' from n = ' + o.ni + ' to n = ' + o.nf + ' and one photon of exactly ' + o.dE.toFixed(2) + ' eV is ' + (mode === 0 ? 'emitted' : 'absorbed') + '. Its wavelength is ' + o.nm.toFixed(1) + ' nm (' + region(o.nm) + ')' + (region(o.nm) === 'visible' ? ', marked on the spectrum.' : ', which lies outside the visible strip.') + (mode === 2 && o.ni === 2 ? ' This needs hot hydrogen, with some atoms already in n = 2.' : '');
+  }
+  function put(id, v) { $(id).value = v; $(id).dispatchEvent(new Event('input', { bubbles: true })); }
+  function setMode(next) {
+    mode = next; buttons.forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.mode) === mode)));
+    $('s0').disabled = $('s1').disabled = mode === 1;
+    const ni = val('s0'), nf = val('s1');
+    if ((mode === 0 && ni < nf) || (mode === 2 && ni > nf)) { put('s0', nf); put('s1', ni); }
+    draw();
+  }
+  buttons.forEach(b => b.addEventListener('click', () => setMode(Number(b.dataset.mode))));
+  document.addEventListener('input', draw);
+  $('reset').addEventListener('click', () => { setRunning(false); clock = 0; ['s0', 's1', 's3'].forEach(id => put(id, $(id).defaultValue)); setMode(0); });
+  setMode(0); new ResizeObserver(resize).observe(canvas);
+})();

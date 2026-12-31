@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A copper wire is 2 m long and its area is 1 mm². With ρ = 1.7 × 10⁻⁸ Ω·m, its resistance is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.034 Ω"
+        },
+        {
+          "label": "B",
+          "text": "0.0085 Ω"
+        },
+        {
+          "label": "C",
+          "text": "0.34 Ω"
+        },
+        {
+          "label": "D",
+          "text": "3.4 Ω"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "R = ρl/A = 1.7 × 10⁻⁸ × 2 ÷ 10⁻⁶ = 0.034 Ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "The resistivity of a metal wire depends on",
+      "options": [
+        {
+          "label": "A",
+          "text": "its length"
+        },
+        {
+          "label": "B",
+          "text": "its area"
+        },
+        {
+          "label": "C",
+          "text": "its material and temperature"
+        },
+        {
+          "label": "D",
+          "text": "the current in it"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is a property of the material at a given temperature. The size of the wire does not matter."
+    },
+    {
+      "type": "single_choice",
+      "question": "A platinum thermometer reads 100.0 Ω at 0 °C and 138.5 Ω at 100 °C. It reads 123.1 Ω in warm oil. The oil is at about",
+      "options": [
+        {
+          "label": "A",
+          "text": "23 °C"
+        },
+        {
+          "label": "B",
+          "text": "60 °C"
+        },
+        {
+          "label": "C",
+          "text": "85 °C"
+        },
+        {
+          "label": "D",
+          "text": "123 °C"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "t = (123.1 − 100.0) ÷ (138.5 − 100.0) × 100 = 60 °C."
+    },
+    {
+      "type": "single_choice",
+      "question": "A wire is stretched evenly to twice its length. Its volume stays the same. Its resistance becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "half"
+        },
+        {
+          "label": "B",
+          "text": "the same"
+        },
+        {
+          "label": "C",
+          "text": "2 times"
+        },
+        {
+          "label": "D",
+          "text": "4 times"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The length doubles and the area halves, so R = ρl/A becomes 4 times."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The resistivity of which materials falls when they are heated?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Silicon"
+        },
+        {
+          "label": "B",
+          "text": "Copper"
+        },
+        {
+          "label": "C",
+          "text": "Germanium"
+        },
+        {
+          "label": "D",
+          "text": "Nichrome"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Silicon and germanium are semiconductors. Heat sets more charges free in them."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A copper wire is heated. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ions vibrate more"
+        },
+        {
+          "label": "B",
+          "text": "The time between collisions gets shorter"
+        },
+        {
+          "label": "C",
+          "text": "Many more electrons become free"
+        },
+        {
+          "label": "D",
+          "text": "The resistivity rises"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The number of free electrons stays almost the same. The ions shake more, so electrons collide more often and ρ rises."
+    },
+    {
+      "type": "true_false",
+      "question": "A thick copper wire has a smaller resistivity than a thin copper wire at the same temperature.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The resistivity is the same. The thick wire has a smaller resistance."
+    },
+    {
+      "type": "true_false",
+      "question": "Manganin is used for standard resistors because its resistance hardly changes with temperature.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its temperature coefficient is very small, so the value stays steady."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A coil has 10.0 Ω at 20 °C, and α = 0.004 per °C at 20 °C. At 70 °C its resistance is ______ Ω.",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "R = 10.0 × (1 + 0.004 × 50) = 12 Ω."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does the resistivity of a semiconductor fall when it is heated?",
+      "correct_answer": [
+        "Heat sets many more charges free, so n increases."
+      ],
+      "marks": 1,
+      "explanation": "In ρ = m/(ne²τ) the large rise in n beats the small fall in τ."
+    }
+  ]
+}

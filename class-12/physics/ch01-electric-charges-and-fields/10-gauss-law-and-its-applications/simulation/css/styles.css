@@ -63,3 +63,21 @@ dialog{border:0;border-radius:14px;padding:20px;max-width:620px;width:calc(100% 
   .ctl{margin-bottom:6px}.pick .lab{flex-basis:60px;font-size:.8rem}.picks{gap:4px}.picks .btn{font-size:.82rem;padding:4px}.actions{gap:5px}.actions .btn{font-size:.84rem}
 }
 @media(max-width:640px) and (max-height:740px){.cards span{display:none}.brand h1{font-size:.92rem}}
+
+/* full screen: the picture fills the page and the controls float over it, in a panel that can be hidden */
+#full{position:absolute;left:10px;bottom:10px;background:#0b1d38cc;border-color:#ffffff40;color:#fff}#full:hover{border-color:#fff}
+.float{position:absolute;z-index:4;left:0;right:0;bottom:8px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 10px;pointer-events:none}.float>*{pointer-events:auto}.float[hidden],#fdock[hidden]{display:none}
+.fnav{display:flex;justify-content:center;gap:8px;max-width:100%}.fnav .btn{box-shadow:0 4px 14px #0006}.fnav .btn:disabled{opacity:.55}#exp{background:var(--navy);border-color:#ffffff70;color:#fff}
+#fdock{width:100%;max-width:1100px;max-height:50vh;overflow:auto;padding:10px 13px;border:1px solid var(--line);border-radius:13px;background:#fffffff5;box-shadow:0 6px 24px #0006}
+body.full{min-height:0;overflow:hidden}.full .top,.full .side,.full .cards,.full #why{display:none!important}.full .work{display:block;padding:0}.full .left{display:block;height:100%}.full .stage{height:100%;border-radius:0}
+.full #full{left:auto;right:10px;bottom:auto;top:62px}.full .tools{display:flex;top:10px;bottom:auto}.full #zin,.full #zout{display:block}
+#fdock .actions{display:flex;flex-wrap:wrap}#fdock #controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:6px 20px;margin-top:9px}#fdock .ctl{margin:0}#fdock output{white-space:nowrap}#fdock .actions .btn{padding:5px 13px}#fdock .pick .lab{flex:0 0 auto;max-width:92px}
+/* phones: smaller buttons that still take a finger (the invisible ::before keeps the touch area 44 px high) */
+@media(max-width:640px),(max-height:520px){
+  .btn{min-height:38px;position:relative}.btn::before{content:"";position:absolute;inset:-3px 0}#full{position:absolute;left:6px;bottom:6px;font-size:.76rem;padding:4px 9px}
+  .full .tools{left:6px;right:auto;top:6px}.full #full{top:6px;right:6px}.full .tools .btn,.fnav .btn{font-size:.76rem;padding:4px 10px;min-width:36px}.full .caption{top:50px}.full .toast{top:100px}.fnav{gap:6px}.fnav span{display:none}
+  #fdock{padding:9px 10px}#fdock #controls{gap:7px 14px}#fdock .actions .btn{flex:1 1 auto;font-size:.78rem;padding:4px 6px}#fdock .ctl{display:grid;grid-template-columns:33% minmax(0,1fr);align-items:center;gap:7px}#fdock .ctl .lab{max-width:none;font-size:.76rem;line-height:1.2;gap:1px 4px;flex-wrap:wrap}#fdock output{white-space:normal}#fdock .picks .btn{font-size:.74rem;padding:2px 3px}
+}
+@media(min-width:641px) and (min-height:521px){.full .caption{max-width:calc(100% - 290px)}}
+/* phone held sideways: the panel stands beside the picture */
+@media(max-height:520px) and (min-width:641px){body:not(.full) #full{left:auto;right:6px;top:52px;bottom:auto}#fdock .ctl{display:block}.split .float{left:auto;right:6px;top:50px;bottom:6px;width:47%;padding:0;justify-content:flex-start}.split #fdock{max-height:none;flex:0 1 auto}.split #fdock #controls{grid-template-columns:1fr}.full.split .caption{max-width:calc(53% - 20px)}.full.split .toast{left:26%}}

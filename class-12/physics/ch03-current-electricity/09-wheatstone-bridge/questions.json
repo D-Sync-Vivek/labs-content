@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A bridge balances with P = 10 Ω, Q = 100 Ω and R = 86 Ω. What is S?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8.6 Ω"
+        },
+        {
+          "label": "B",
+          "text": "86 Ω"
+        },
+        {
+          "label": "C",
+          "text": "860 Ω"
+        },
+        {
+          "label": "D",
+          "text": "96 Ω"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "S = QR/P = 100 × 86 ÷ 10 = 860 Ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "A bridge is balanced with a 2 V cell. The cell is replaced by a 6 V battery. The needle",
+      "options": [
+        {
+          "label": "A",
+          "text": "stays at zero"
+        },
+        {
+          "label": "B",
+          "text": "moves three times as far"
+        },
+        {
+          "label": "C",
+          "text": "moves to the other side"
+        },
+        {
+          "label": "D",
+          "text": "moves a little"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The balance condition P/Q = R/S has no battery voltage in it, so the needle stays at zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a metre bridge R = 6 Ω is in the left gap and the zero point is at 60 cm from the left. The unknown in the right gap is",
+      "options": [
+        {
+          "label": "A",
+          "text": "9 Ω"
+        },
+        {
+          "label": "B",
+          "text": "4 Ω"
+        },
+        {
+          "label": "C",
+          "text": "6 Ω"
+        },
+        {
+          "label": "D",
+          "text": "3.6 Ω"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "X = R(100 − ℓ)/ℓ = 6 × 40 ÷ 60 = 4 Ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "A 120 Ω strain gauge has gauge factor 2. The strain is 0.0005. Its resistance changes by",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.2 Ω"
+        },
+        {
+          "label": "B",
+          "text": "0.24 Ω"
+        },
+        {
+          "label": "C",
+          "text": "0.06 Ω"
+        },
+        {
+          "label": "D",
+          "text": "0.12 Ω"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "ΔR = 120 × 2 × 0.0005 = 0.12 Ω."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for a balanced Wheatstone bridge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The two middle points have the same voltage"
+        },
+        {
+          "label": "B",
+          "text": "No current flows in any arm"
+        },
+        {
+          "label": "C",
+          "text": "No current flows through the galvanometer"
+        },
+        {
+          "label": "D",
+          "text": "All four resistors must be equal"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The two middle points are at the same voltage, so no current flows between them. The arms still carry current."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which steps make a metre bridge reading better?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sliding the jockey along the wire"
+        },
+        {
+          "label": "B",
+          "text": "Choosing R so that the zero is near the middle"
+        },
+        {
+          "label": "C",
+          "text": "Taking the zero point very near one end"
+        },
+        {
+          "label": "D",
+          "text": "Swapping the gaps and taking the mean"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Near the middle a small slip matters least, and swapping the gaps removes most of the end error."
+    },
+    {
+      "type": "true_false",
+      "question": "The resistance of the galvanometer must be known to find S from a balanced bridge.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "At balance no current flows through the galvanometer, so its resistance does not matter."
+    },
+    {
+      "type": "true_false",
+      "question": "In a balanced bridge you may exchange the cell and the galvanometer, and the bridge stays balanced.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "P/Q = R/S is the same as P/R = Q/S, which is the condition for the exchanged circuit."
+    },
+    {
+      "type": "fill_blank",
+      "question": "P = Q = 10 Ω and the bridge balances at R = 47 Ω. The unknown S is ______ Ω.",
+      "correct_answer": [
+        "47"
+      ],
+      "marks": 1,
+      "explanation": "S = QR/P = 10 × 47 ÷ 10 = 47 Ω."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why should the zero point of a metre bridge be near the middle of the wire?",
+      "correct_answer": [
+        "A small mistake in reading the length then causes the smallest error in the unknown resistance."
+      ],
+      "marks": 1,
+      "explanation": "The error for a slip Δℓ is about 100Δℓ / [ℓ(100 − ℓ)], and this is smallest at ℓ = 50 cm."
+    }
+  ]
+}

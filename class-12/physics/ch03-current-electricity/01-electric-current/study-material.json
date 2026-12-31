@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A crowd at the gate",
+    "content": "Stand at a school gate and count: 30 students pass in 10 seconds. The flow is 3 students per second. 🚪\n\nElectric current is the same idea. Pick any cut across a wire and count the **charge** that passes in each second:\n\n$$I = \\frac{Q}{t}$$\n\nThe unit is the **ampere**: 1 A = 1 coulomb per second.\n\n**Example:** 6 C pass in 4 s, so $I = 6 \\div 4 = 1.5$ A.\n\nIf the current changes, look at a very short time: $I = \\frac{dQ}{dt}$."
+  },
+  {
+    "title": "How many electrons?",
+    "content": "Each electron carries $e = 1.6 \\times 10^{-19}$ C, so the number that pass is\n\n$$n = \\frac{Q}{e} = \\frac{It}{e}$$\n\nFor 1 A, in each second: $1 \\div (1.6 \\times 10^{-19}) \\approx 6.24 \\times 10^{18}$ electrons. (The exact $e$ is 1.602.)\n\n| Where | Current |\n|---|---|\n| Nerve signal | about 1 µA |\n| LED lamp | about 0.05 A |\n| Phone charger | 1 to 3 A |\n| Lightning | about 30 000 A |\n\n**Example:** 0.5 A for 8 s is 4 C, or $2.5 \\times 10^{19}$ electrons."
+  },
+  {
+    "title": "Which way does it go?",
+    "content": "Long ago, before electrons were known, people chose the direction in which **positive** charge would move. We still use it. It is called **conventional current**.\n\n- Outside a cell, current goes from + to −.\n- In a metal, the electrons move from − to +, **against** the current.\n\n**Common mistake:** calling current a vector because we draw an arrow. Current is a **scalar**. At a junction, 2 A and 3 A make 5 A, whatever the angle between the wires."
+  },
+  {
+    "title": "Two-way traffic",
+    "content": "In a metal only electrons move. In salt water there are two kinds of carriers: Na⁺ and Cl⁻ ions. They move in **opposite** directions. Do they cancel?\n\nNo! Negative charge going left does the same job as positive charge going right. Both make the + side lose + charge. So the two currents **add**:\n\n$$I = I_+ + I_-$$\n\n**Example:** + ions carry 12 mA to the right and − ions carry 18 mA by moving left. The current is 30 mA to the right.\n\nPure water has very few ions, so it carries almost no current."
+  },
+  {
+    "title": "The area is the charge",
+    "content": "When the current is steady, $Q = It$. On an $I$–$t$ graph that is a rectangle: height × width. When the current changes, the charge is still the **area under the graph**.\n\n**Example:** the current stays at 2 A for 10 s, then falls evenly to 0 in the next 10 s.\n\n- Rectangle: $2 \\times 10 = 20$ C\n- Triangle: $\\frac12 \\times 10 \\times 2 = 10$ C\n- Total: 30 C\n\nIn symbols: $Q = \\int I\\,dt$."
+  },
+  {
+    "title": "What does 4000 mAh mean?",
+    "content": "The number on a phone battery is a charge, not an energy. 🔋\n\n$$1\\text{ mAh} = 0.001\\text{ A} \\times 3600\\text{ s} = 3.6\\text{ C}$$\n\nSo $4000 \\times 3.6 = 14\\,400$ C.\n\nA battery does **not** fill up with charge. As much leaves at one end as enters at the other. mAh tells how much charge can be pushed through it.\n\nA phone lowers the current when it is nearly full, so the last part is slow.\n\n**In the lab:** in Charge a phone, choose 90 % and hit it on your first try. The current falls after 70 %, so use the area!"
+  }
+]

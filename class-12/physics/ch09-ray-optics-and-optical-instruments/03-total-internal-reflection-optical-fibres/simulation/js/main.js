@@ -1,9 +1,103 @@
-(()=>{const kind=2,c=document.getElementById('lab'),x=c.getContext('2d'),s=[...document.querySelectorAll('input[type=range]')],buttons=[...document.querySelectorAll('[data-mode]')];let mode=0,show=true;const v=i=>+s[i].value,clamp=(a,l,h)=>Math.max(l,Math.min(h,a));function resize(){let r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);c.width=Math.max(1,Math.floor(r.width*d));c.height=Math.max(1,Math.floor(r.height*d));x.setTransform(d,0,0,d,0,0);draw()}function labels(){s.forEach((q,i)=>document.getElementById('v'+i).textContent=Number(q.value).toLocaleString()+q.dataset.unit)}s.forEach(q=>q.addEventListener('input',()=>{labels();draw()}));buttons.forEach(b=>b.addEventListener('click',()=>{mode=+b.dataset.mode;buttons.forEach(q=>q.setAttribute('aria-pressed',q===b?'true':'false'));draw()}));document.getElementById('toggle').onclick=e=>{show=!show;e.currentTarget.textContent=show?'Hide rays':'Show rays';draw()};document.getElementById('reset').onclick=()=>{s.forEach(q=>q.value=q.defaultValue);mode=0;show=true;buttons.forEach((q,i)=>q.setAttribute('aria-pressed',i===0?'true':'false'));document.getElementById('toggle').textContent='Hide rays';labels();draw()};function line(a,b,d,e,color='#dc143c',width=3){x.strokeStyle=color;x.lineWidth=width;x.beginPath();x.moveTo(a,b);x.lineTo(d,e);x.stroke()}function txt(t,a,b,size=13,color='#002147',align='left'){x.fillStyle=color;x.font=`${size}px system-ui`;x.textAlign=align;x.fillText(t,a,b)}function measure(a,b,d){['r0','r1','r2'].forEach((q,i)=>document.getElementById(q).textContent=[a,b,d][i])}function draw(){let w=c.clientWidth,h=c.clientHeight;if(!w||!h)return;let cx=w*.5,cy=h*.52;x.clearRect(0,0,w,h);x.fillStyle='#f9fbfe';x.fillRect(0,0,w,h);let a=v(0),b=v(1),d=s[2]?v(2):0,e=s[3]?v(3):0;line(28,cy,w-28,cy,'#ffc20e',2);
-if(kind===0||kind===3){let u=a,f=b*(kind===0?(mode===0?-1:1):(mode===0?1:-1)),image=kind===0?1/(1/f+1/u):1/(1/f-1/u),m=kind===0?image/u:-image/u,objx=cx-220,devx=cx,scale=clamp(120/u,1,4),objh=clamp(d*9,20,90);line(devx,cy-135,devx,cy+135,kind===0?'#0a3a73':'#1f74d6',10);line(objx,cy,objx,cy-objh,'#dc143c',6);txt('O',objx,cy+20,12);let ix=devx+clamp(image*1.5,-230,270),ih=clamp(Math.abs(m)*objh,12,160);if(show){line(objx,cy-objh,devx,cy-objh,'#dc143c');line(devx,cy-objh,ix,cy+Math.sign(m)*ih,'#dc143c');line(objx,cy-objh,devx,cy,'#14508f');line(devx,cy,ix,cy+Math.sign(m)*ih,'#14508f');line(objx,cy-objh*.55,devx,cy-objh*.55,'#dc143c');line(devx,cy-objh*.55,ix,cy+Math.sign(m)*ih*.55,'#dc143c')}line(devx+f*1.5,cy-7,devx+f*1.5,cy+7,'#002147',3);txt('F',devx+f*1.5,cy+22);txt(kind===0?(mode?'Convex mirror':'Concave mirror'):(mode?'Diverging lens':'Converging lens'),devx,cy+155,13,'#002147','center');measure(kind===0?(mode?'Convex':'Concave'):(mode?'Diverging':'Converging'),Number.isFinite(image)?image.toFixed(1)+' cm':'∞',m.toFixed(2))}
-else if(kind===1){let i=a*Math.PI/180,n=b,r=Math.asin(clamp(Math.sin(i)/n,-1,1)),boundary=cx; x.fillStyle='#dceeff';x.fillRect(0,cy,w,h-cy);line(boundary,cy-160,boundary,cy+160,'#0a3a73',5);line(boundary-150,cy,boundary+150,cy,'#ffc20e',2);let len=155;if(show){line(boundary-len*Math.cos(i),cy-len*Math.sin(i),boundary,cy,'#dc143c',4);line(boundary,cy,boundary+len*Math.cos(r),cy+len*Math.sin(r),'#dc143c',4);line(boundary,cy-80,boundary,cy+80,'#ffc20e',1)}measure(a+'°', (r*180/Math.PI).toFixed(1)+'°',(a-r*180/Math.PI).toFixed(1)+'°')}
-else if(kind===2){let n1=a,n2=b,C=Math.asin(n2/n1)*180/Math.PI,i=d,hit=i>C,bound=cx; x.fillStyle='#dceeff';x.fillRect(0,cy,w,h-cy);x.fillStyle='#0a3a73';x.globalAlpha=.16;x.fillRect(35,cy-95,w-70,190);x.globalAlpha=1;line(bound,cy-145,bound,cy+145,'#002147',4);line(35,cy,w-35,cy,'#ffc20e',2);let ang=i*Math.PI/180;if(show){let raydx=Math.min(180,(h*.38)/Math.max(Math.tan(ang),.08));line(bound-raydx,cy-h*.38,bound,cy,'#dc143c',4);if(hit){let rr=cy+38;for(let k=0;k<5;k++){line(bound+5,rr+k*22,bound+95,rr+k*22,'#dc143c',2)}}else{let r=Math.asin(Math.min(.99,n1/n2*Math.sin(ang)));line(bound,cy,bound+150,cy+150*Math.tan(r),'#dc143c',4)}}txt('core n₁='+n1.toFixed(2),45,cy+125,13);txt('cladding n₂='+n2.toFixed(2),w-180,cy-110,13);measure(C.toFixed(1)+'°',i.toFixed(1)+'°',hit?'Total internal reflection':'Refracts out')}
-else if(kind===4){let n=a,R1=b/100,R2=-d/100,power=(n-1)*(1/R1-1/R2),f=1/power;line(cx,cy-135,cx,cy+135,'#0a3a73',11);if(show){for(let q=-75;q<=75;q+=75){line(30,cy+q,cx,cy+q,'#dc143c');line(cx,cy+q,w-35,cy+q-(q*power*.35),'#dc143c')}}line(cx+f*80,cy-8,cx+f*80,cy+8,'#002147',3);txt('F',cx+f*80,cy+25);measure(n.toFixed(2),(f*100).toFixed(2)+' cm',power.toFixed(2)+' D')}
-else if(kind===5){let p1=a,p2=b,gap=mode===0?0:d/100,Peq=p1+p2-gap*p1*p2,feq=Peq===0?Infinity:100/Peq,x2=cx+30+(mode===0?0:d*3);line(cx-30,cy-100,cx-30,cy+100,'#0a3a73',9);line(x2,cy-90,x2,cy+90,'#dc143c',9);if(show){for(let q=-60;q<=60;q+=60){line(30,cy+q,cx-30,cy+q,'#dc143c');line(cx-30,cy+q,x2,cy+q+(Peq*q*.025),'#dc143c');line(x2,cy+q+(Peq*q*.025),w-30,cy+q+(Peq*q*.05),'#dc143c')}}txt('L₁',cx-30,cy+125,12,'#0a3a73','center');txt('L₂',x2,cy+125,12,'#dc143c','center');measure(Peq.toFixed(2)+' D',Number.isFinite(feq)?feq.toFixed(2)+' cm':'∞','d = '+d+' cm')}
-else if(kind===6){let A=a*Math.PI/180,n=b,i=d*Math.PI/180,r1=Math.asin(Math.sin(i)/n),inside=A-r1,C=Math.asin(1/n),tir=inside>C,eang=tir?NaN:Math.asin(n*Math.sin(inside)),delta=tir?NaN:(i+eang-A);let px=cx-65,py=cy;x.fillStyle='#0a3a73';x.globalAlpha=.15;x.beginPath();x.moveTo(px-75,py-120);x.lineTo(px+75,py);x.lineTo(px-75,py+120);x.closePath();x.fill();x.globalAlpha=1;if(show){line(30,py-85,px-75,py-85,'#dc143c',4);line(px-75,py-85,px+75,py,'#dc143c',4);if(!tir)line(px+75,py,px+170,py+Math.tan(eang)*95,'#dc143c',4);else txt('TIR',px+92,py-15,14,'#dc143c')}txt('A = '+a+'°',px,py+145,13,'#002147','center');measure(a+'°',Number.isFinite(delta)?(delta*180/Math.PI).toFixed(1)+'°':'TIR',Number.isFinite(eang)?(eang*180/Math.PI).toFixed(1)+'°':'No emergence')}
-else{let fo=a,fe=b,L=d,M=mode===0?(L/fo)*(25/fe):fo/fe,objx=cx-210,ox=cx-55,ey=cx+90;line(ox,cy-115,ox,cy+115,'#0a3a73',9);line(ey,cy-100,ey,cy+100,'#dc143c',8);line(objx,cy,objx,cy-70,'#dc143c',5);if(show){line(objx,cy-70,ox,cy-30,'#dc143c');line(ox,cy-30,ey,cy,'#dc143c');line(ey,cy,w-30,cy-45,'#dc143c');line(objx,cy-70,ox,cy,'#14508f');line(ox,cy,w-30,cy-20,'#14508f')}txt(mode?'Astronomical telescope':'Compound microscope',cx,cy+145,13,'#002147','center');measure(mode?'Telescope':'Microscope',M.toFixed(2)+'×',`fₒ/fₑ = ${(fo/fe).toFixed(2)}`)}document.getElementById('explain').textContent=window.LAB_EXPLAIN;}
-function cfgExplain(k,m){return document.getElementById('explain').dataset.base||''}labels();s.forEach((q,i)=>q.dataset.i=i);new ResizeObserver(resize).observe(c);draw()})();
+/* Total internal reflection in an optical fibre. Side view: the ray travels inside the core and meets the
+   core–cladding boundary. Angles are measured from the normal, which is perpendicular to that boundary. */
+(() => {
+  'use strict';
+  const canvas = document.getElementById('lab'), ctx = canvas.getContext('2d');
+  const $ = id => document.getElementById(id);
+  const val = id => Number($(id).value);
+  const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
+  let W = 0, H = 0;
+  function resize() {
+    const box = canvas.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+    W = box.width; H = box.height;
+    if (!W || !H) return;
+    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    draw();
+  }
+  function line(x1, y1, x2, y2, color, width = 2, dash = []) {
+    ctx.strokeStyle = color; ctx.lineWidth = width; ctx.setLineDash(dash);
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]);
+  }
+  function text(str, x, y, size = 13, color = '#002147', align = 'left', weight = 600) {
+    ctx.fillStyle = color; ctx.font = weight + ' ' + size + 'px system-ui, sans-serif';
+    ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillText(str, x, y);
+  }
+  function dot(x, y, r, color) { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); }
+  const RAY = '#dc143c', RAD = Math.PI / 180;
+  let showRays = true;
+
+  function solve() {
+    const n1 = val('s0'), n2 = val('s1'), i = val('s2');
+    const s = n1 / n2 * Math.sin(i * RAD);
+    return { n1, n2, i, critical: Math.asin(n2 / n1) / RAD, total: s > 1, r: s > 1 ? null : Math.asin(s) / RAD };
+  }
+  function arrow(x1, y1, x2, y2, color, width) {
+    line(x1, y1, x2, y2, color, width);
+    const a = Math.atan2(y2 - y1, x2 - x1), mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+    ctx.fillStyle = color; ctx.beginPath(); ctx.moveTo(mx + 9 * Math.cos(a), my + 9 * Math.sin(a));
+    ctx.lineTo(mx + 8 * Math.cos(a + 2.5), my + 8 * Math.sin(a + 2.5)); ctx.lineTo(mx + 8 * Math.cos(a - 2.5), my + 8 * Math.sin(a - 2.5)); ctx.fill();
+  }
+  function draw() {
+    if (!W || !H) return;
+    const o = solve(), left = 18, right = W - 18, half = clamp(H * 0.15, 48, 96), clad = clamp(H * 0.13, 40, 84);
+    const cy = H * 0.55, top = cy - half, bottom = cy + half, px = W * 0.42, a = o.i * RAD;
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = '#e4ebf4'; ctx.fillRect(left, top - clad, right - left, 2 * (half + clad));
+    ctx.fillStyle = '#b9d7f5'; ctx.fillRect(left, top, right - left, 2 * half);
+    line(left, top, right, top, '#0a3a73', 2); line(left, bottom, right, bottom, '#0a3a73', 2);
+    text('Cladding  n₂ = ' + o.n2.toFixed(2), right - 10, top - clad + 14, 12.5, '#0a3a73', 'right');
+    line(px, top - clad + 6, px, bottom - 8, '#8a6500', 1.5, [6, 5]);
+    text('normal', px + 6, bottom - 14, 11.5, '#8a6500');
+    if (showRays) {
+      ctx.save(); ctx.beginPath(); ctx.rect(left, top - clad, right - left, 2 * (half + clad)); ctx.clip();
+      const back = Math.min(1.7 * half / Math.max(Math.cos(a), 1e-6), a > 0 ? (px - left) / Math.sin(a) : Infinity);
+      const sx = px - back * Math.sin(a), sy = top + back * Math.cos(a);
+      arrow(sx, sy, px, top, RAY, 3.5); dot(sx, sy, 5, '#ffc20e');
+      if (o.total) {
+        let x = px, y = top, down = true;
+        for (let k = 0; k < 60 && x < right; k++) {
+          const nx = x + 2 * half * Math.tan(a), ny = down ? bottom : top;
+          const f = Math.min(1, (right - x) / (nx - x)), ex = x + (nx - x) * f, ey = y + (ny - y) * f;
+          arrow(x, y, ex, ey, RAY, 3.5); x = nx; y = ny; down = !down;
+        }
+      } else {
+        const r = o.r * RAD, len = Math.min(clad / Math.max(Math.cos(r), 1e-6), W);
+        arrow(px, top, px + len * Math.sin(r), top - len * Math.cos(r), RAY, 3.5);
+        const back2 = 2 * half / Math.cos(a);
+        line(px, top, px + back2 * Math.sin(a), top + back2 * Math.cos(a), 'rgba(220,20,60,.35)', 2, [5, 5]);
+      }
+      ctx.restore();
+      ctx.strokeStyle = '#002147'; ctx.lineWidth = 1.5;
+      if (o.i > 0) { ctx.beginPath(); ctx.arc(px, top, 30, Math.PI / 2, Math.PI / 2 + a); ctx.stroke(); }
+      /* steep rays: label outside the ray; shallow rays: label in the wedge beside the normal */
+      const wide = o.i >= 45, ly = top + (wide ? 58 : 44), lx = wide ? 8 : 44 * Math.tan(a) + 10;
+      text('i = ' + o.i + '°', px - lx, ly, 12.5, '#002147', 'right', 700);
+      if (o.total) {
+        ctx.beginPath(); ctx.arc(px, top, 38, Math.PI / 2 - a, Math.PI / 2); ctx.stroke();
+        text('i′ = ' + o.i + '°', px + lx, ly, 12.5, '#002147', 'left', 700);
+      } else if (o.r > 0) {
+        ctx.beginPath(); ctx.arc(px, top, 24, -Math.PI / 2, -Math.PI / 2 + o.r * RAD); ctx.stroke();
+        text('r = ' + o.r.toFixed(1) + '°', px - 10, top - 22, 12.5, '#002147', 'right', 700);
+      }
+    }
+    ctx.fillStyle = 'rgba(185,215,245,.9)'; ctx.fillRect(right - 108, bottom - 25, 104, 22);
+    text('Core  n₁ = ' + o.n1.toFixed(2), right - 10, bottom - 14, 12.5, '#0a3a73', 'right');
+    $('r0').textContent = o.critical.toFixed(1) + '°'; $('r1').textContent = o.i.toFixed(1) + '°';
+    $('r2').textContent = o.total ? 'Total internal reflection' : 'Refracts out';
+    $('explain').textContent = o.total
+      ? 'The incidence angle (' + o.i + '°) is greater than the critical angle (' + o.critical.toFixed(1) + '°), so no light refracts into the cladding. The ray reflects at an equal angle at every boundary and is guided along the fibre.'
+      : 'The incidence angle (' + o.i + '°) is less than the critical angle (' + o.critical.toFixed(1) + '°). Light leaves the core, bending away from the normal (r = ' + o.r.toFixed(1) + '°). The faint dashed ray is the small part that is reflected. Increase i to trap the light.';
+  }
+  function update() {
+    $('v0').textContent = val('s0').toFixed(2); $('v1').textContent = val('s1').toFixed(2); $('v2').textContent = val('s2') + '°';
+    draw();
+  }
+  document.addEventListener('input', update);
+  $('toggle').addEventListener('click', () => { showRays = !showRays; $('toggle').textContent = showRays ? 'Hide rays' : 'Show rays'; draw(); });
+  $('reset').addEventListener('click', () => {
+    ['s0', 's1', 's2'].forEach(id => { $(id).value = $(id).defaultValue; $(id).dispatchEvent(new Event('input', { bubbles: true })); });
+    showRays = true; $('toggle').textContent = 'Hide rays'; draw();
+  });
+  update(); new ResizeObserver(resize).observe(canvas);
+})();

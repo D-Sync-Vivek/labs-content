@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Light that kicks out electrons",
+    "content": "Shine light on a metal and electrons **jump out**. That is the **photoelectric effect**, and it puzzled every physicist around 1900. ⚡\n\nIn the experiment, light hits a metal plate in a vacuum tube. Freed electrons cross to the other plate and make a small **photocurrent**. A voltage can help them across or push them back."
+  },
+  {
+    "title": "What the experiment shows",
+    "content": "| Change this | What happens |\n|---|---|\n| **More intensity** | More electrons → bigger current |\n| **Higher frequency** | Faster electrons → bigger stopping voltage |\n| **Below threshold frequency** | Nothing, however bright! |\n\nThe **stopping potential** $V_0$ is the reverse voltage that stops even the fastest electron:\n\n$$K_{max} = eV_0$$\n\nEmission starts **almost instantly** (about $10^{-9}$ s)."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Sweep the voltage** and find where the current becomes zero.\n2. **Turn up the intensity.** The current grows. Does the stopping voltage move?\n3. **Compare two frequencies.** Which one needs more voltage to stop?\n\n> 🧠 Think: a dim violet light can free electrons when a blinding red light can't. That is the clue Einstein used, and it won him the Nobel Prize!"
+  }
+]

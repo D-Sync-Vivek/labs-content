@@ -1,0 +1,30 @@
+{
+  "slug": "08-kirchhoffs-rules-c12",
+  "title": "Kirchhoff's rules",
+  "description": "Work out a hidden current at a junction, walk round a circuit where height is voltage, and solve a circuit with two batteries.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 8,
+    "topic": "Kirchhoff's rules"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "lab3d"
+  },
+  "badge": {
+    "name": "Loop Walker",
+    "description": "Can use the junction rule and the loop rule to solve a circuit with two batteries, and can explain a negative current.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Junction",
+    "Walk the loop",
+    "Two batteries"
+  ]
+}

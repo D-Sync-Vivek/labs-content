@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A cell of emf 1.5 V and internal resistance 0.5 Ω feeds a 2.5 Ω lamp. The voltage across the lamp is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5 V"
+        },
+        {
+          "label": "B",
+          "text": "0.25 V"
+        },
+        {
+          "label": "C",
+          "text": "1.25 V"
+        },
+        {
+          "label": "D",
+          "text": "1.0 V"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "I = 1.5 ÷ 3 = 0.5 A, so V = 1.5 − 0.5 × 0.5 = 1.25 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "The V-I line of a cell starts at 2.0 V when I = 0 and passes through 1.2 V at 2 A. Its internal resistance is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.4 Ω"
+        },
+        {
+          "label": "B",
+          "text": "0.6 Ω"
+        },
+        {
+          "label": "C",
+          "text": "1.0 Ω"
+        },
+        {
+          "label": "D",
+          "text": "1.6 Ω"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "r = (2.0 − 1.2) ÷ 2 = 0.4 Ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "A battery has an emf of 12 V and an internal resistance of 2 Ω. The most power it can give to a load is",
+      "options": [
+        {
+          "label": "A",
+          "text": "72 W"
+        },
+        {
+          "label": "B",
+          "text": "36 W"
+        },
+        {
+          "label": "C",
+          "text": "24 W"
+        },
+        {
+          "label": "D",
+          "text": "18 W"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "P = ε²/4r = 144 ÷ 8 = 18 W, when R = 2 Ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "A lemon cell reads 0.9 V on a voltmeter but cannot light a 5 Ω lamp. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its emf is zero"
+        },
+        {
+          "label": "B",
+          "text": "Nearly all its volts are lost inside it"
+        },
+        {
+          "label": "C",
+          "text": "The lamp has too much resistance"
+        },
+        {
+          "label": "D",
+          "text": "Lemon juice does not conduct"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Its internal resistance is about 1000 Ω. Almost all the 0.9 V is used inside the lemon."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "When is the terminal voltage of a cell equal to its emf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "When no current flows"
+        },
+        {
+          "label": "B",
+          "text": "When it is short-circuited"
+        },
+        {
+          "label": "C",
+          "text": "When it gives a large current"
+        },
+        {
+          "label": "D",
+          "text": "When its internal resistance is zero"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "V = ε − Ir equals ε when I = 0 or when r = 0."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A load R is equal to the internal resistance r of a cell. Which are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The current is the greatest possible"
+        },
+        {
+          "label": "B",
+          "text": "The load gets the greatest possible power"
+        },
+        {
+          "label": "C",
+          "text": "Half of the energy is lost inside the cell"
+        },
+        {
+          "label": "D",
+          "text": "The terminal voltage is ε/2"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The power is greatest, V = ε/2, and half of the energy is lost inside. The current is greatest at R = 0, not here."
+    },
+    {
+      "type": "true_false",
+      "question": "A voltmeter reads 1.4 V across an AA cell with nothing joined, so the cell must be good.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "With no current there is no Ir loss. A worn-out cell can still show nearly its full emf. Test it with a load."
+    },
+    {
+      "type": "true_false",
+      "question": "When a cell is short-circuited by a thick wire, its terminal voltage is nearly zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "R is nearly 0, so V = IR is nearly 0. All of the emf is used inside the cell."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A car battery has an emf of 12 V and an internal resistance of 0.01 Ω. Its short-circuit current is ______ A.",
+      "correct_answer": [
+        "1200"
+      ],
+      "marks": 1,
+      "explanation": "I = ε ÷ r = 12 ÷ 0.01 = 1200 A."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why do the headlamps of a car become dim for a moment when the engine is started?",
+      "correct_answer": [
+        "The starter motor takes a very large current, so the volts lost inside the battery (Ir) are large and the terminal voltage V = ε − Ir falls."
+      ],
+      "marks": 1,
+      "explanation": "A starter may take 200 A. With r = 0.01 Ω, 2 V are lost inside the battery."
+    }
+  ]
+}

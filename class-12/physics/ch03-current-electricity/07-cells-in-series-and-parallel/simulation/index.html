@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cells in series and parallel · Class 12 Physics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-dock="do">
+  <header class="top">
+    <div class="brand"><p>Class 12 Physics · Chapter 3 · Topic 7</p><h1>Cells in series and parallel</h1></div>
+    <nav class="tabs" role="tablist" aria-label="Experiments"></nav>
+    <div class="top-actions"><button class="btn" id="manual" type="button">Manual</button><button class="btn" id="sound" type="button" aria-pressed="true">Sound on</button></div>
+  </header>
+  <main class="work">
+    <div class="left">
+    <section class="stage" aria-label="Experiment">
+      <canvas id="gl" tabindex="0" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="tools"><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zreset" type="button">Reset view</button></div>
+      <p class="toast" id="toast" role="status"></p>
+      <button class="btn" id="full" type="button" aria-pressed="false">Full screen</button>
+      <div class="float" id="float" hidden><div class="fnav" role="group" aria-label="Experiments"><button class="btn" id="prev" type="button"></button><button class="btn" id="exp" type="button" aria-expanded="true" aria-controls="fdock">Hide controls</button><button class="btn" id="next" type="button"></button></div><div id="fdock"></div></div>
+    </section>
+    <section class="cards" aria-label="Readings"><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></section>
+    <section class="card pane" id="why" aria-live="polite"></section>
+    </div>
+    <div class="side">
+    <section class="card pane" id="do"><p id="aim"></p><div id="controls"></div><div class="actions" role="group" aria-label="Lab actions"></div></section>
+    <div class="dock" role="group" aria-label="Panels"><button class="btn" type="button" data-dock="do">Do it</button><button class="btn" type="button" data-dock="why">Why?</button><button class="btn" type="button" data-dock="quests">Quests <span class="count"></span></button><button class="btn" type="button" data-dock="data">Data</button></div>
+    <section class="card pane" id="quests"><h2>Lab quests · <span class="count"></span></h2><ul></ul></section>
+    <section class="card pane" id="data"></section>
+    </div>
+  </main>
+  <dialog aria-label="Lab manual">
+    <h2>Lab manual</h2>
+    <h3>1 · Load the torch</h3>
+    <ol><li>Choose how many cells go in, and turn any of them round.</li><li>Guess the total emf, then switch on.</li><li>Make a pack of 4 cells that gives no light.</li></ol>
+    <h3>2 · Series or parallel?</h3>
+    <ol><li>Set the load and bet which pack drives more current.</li><li>Close the switches and compare.</li><li>Find the load where both are equal, then run the cells until they are empty.</li></ol>
+    <h3>3 · Twelve cells</h3>
+    <ol><li>Choose a coil, then choose how many cells stand in each row.</li><li>Connect the coil and read the current.</li><li>Press "This is the best" when you are sure.</li></ol>
+    <h3>What we simplified</h3>
+    <ul><li>Every cell keeps its emf and its internal resistance until it is empty. A real cell gets weaker little by little.</li><li>The resistance of the torch lamp stays 4.5 Ω. In a real lamp it grows when the wire gets hot.</li><li>Old cells with r = 1 Ω are used in the last two experiments, so that the effect is easy to see. A fresh AA cell has about 0.2 Ω.</li><li>A cell holds 2 A h: it can give 1 A for 2 hours. At large currents a real cell gives less than that.</li><li>The yellow beads show conventional current, from + to − outside the cells. They are far slower and fewer than real charges.</li></ul>
+    <p>Drag the picture to turn it.</p>
+    <button class="btn main" type="button">Start working</button>
+  </dialog>
+  <script src="js/three.min.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/stage3d.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

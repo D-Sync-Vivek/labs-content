@@ -1,0 +1,60 @@
+/* kit.css — layout and learning tools shared by the labs. Load after the lab's own styles. */
+/* The experiment, with its buttons, fits in what is left of the first screen and stays in view while the panel scrolls. */
+.lab>.visual,.act>.stage{position:sticky;top:10px;height:clamp(390px,calc(100vh - var(--kit-top,230px) - 14px),760px);min-height:0;max-height:none}
+@supports(height:1dvh){.lab>.visual,.act>.stage{height:clamp(390px,calc(100dvh - var(--kit-top,230px) - 14px),760px)}}
+.kit-steps{list-style:none;counter-reset:kit;margin:0;padding:0}
+.kit-steps>li{counter-increment:kit;position:relative;padding:0 0 14px 38px}
+.kit-steps>li:last-child{padding-bottom:0}
+.kit-steps>li::before{content:counter(kit);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#e8eef6;color:#002147;font:800 13px system-ui}
+.kit-steps>li::after{content:"";position:absolute;left:12px;top:30px;bottom:4px;width:2px;background:#dce4ee}
+.kit-steps>li:last-child::after{display:none}
+.kit-steps>li.done::before{content:"✓";background:#13875b;color:#fff}
+.kit-steps h3{margin:0;padding-top:2px;font:800 15px/1.5 system-ui;color:#002147}
+.kit-body p{margin:3px 0 0;font-size:14px;line-height:1.5;color:#40536b}
+.kit-opts{display:grid;gap:6px;margin-top:8px}
+.kit-inv .btn{min-height:44px;padding:8px 13px;border:1px solid #c7d2e0;border-radius:10px;background:#fff;color:#002147;font:700 14px/1.35 system-ui;cursor:pointer}
+.kit-opts .btn{text-align:left;font-weight:600}
+.kit-inv .btn:hover:not(:disabled){background:#f4f8fc;border-color:#9fb3ca}
+.kit-inv .btn.primary{background:#002147;color:#fff}.kit-inv .btn.primary:hover:not(:disabled){background:#0b3566}
+.kit-opts .btn[aria-pressed=true]{background:#e6eefb;border-color:#14508f;box-shadow:inset 0 0 0 1px #14508f}
+.kit-inv .btn:disabled{cursor:default}.kit-opts .btn:disabled:not([aria-pressed=true]){opacity:.55}
+.kit-inv .btn:focus-visible,.actions .btn:focus-visible{outline:3px solid #ffc20e;outline-offset:2px}
+.kit-bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.kit-inv [hidden]{display:none}
+.kit-note{min-height:1.5em;font-weight:600}
+.kit-table{max-width:100%;overflow-x:auto;margin-top:4px}
+.kit-table table{width:100%;border-collapse:collapse;font-size:13px}
+.kit-table th,.kit-table td{padding:6px 8px 6px 0;border-bottom:1px solid #dce4ee;text-align:left;white-space:normal;vertical-align:top;color:#182c46}
+.kit-table th{font-weight:700;color:#40536b}
+.kit-plot{display:block;width:100%;height:210px;min-height:0;margin-top:10px}
+.kit-result .match{color:#0d5c3e;font-weight:700}.kit-result .differ{color:#a3102d;font-weight:700}
+/* buttons that carry out the experiment, on the experiment itself */
+.transport.actions{gap:8px;padding:8px}
+.transport.actions .btn{min-height:44px;flex:0 1 auto}
+.transport.actions .btn.next{background:#002147;color:#fff;border-color:#002147}
+.transport.actions .again{margin-left:auto}
+.kit-tip{position:absolute;z-index:6;pointer-events:none;padding:4px 9px;border-radius:8px;background:#002147;color:#fff;font:700 12px system-ui;white-space:nowrap;transform:translate(-50%,-150%)}
+.visual canvas.gl.hot{cursor:pointer}
+@media(max-width:820px){
+  .hero>p:not(.eyebrow){display:none}
+  .hero{padding-top:10px;padding-bottom:10px}
+  .lab>.visual,.act>.stage{top:0;z-index:20;height:clamp(300px,50vh,430px)}
+  .viewbar .btn,.viewbar .seg .btn,.transport .btn,.selrow .btn{min-height:44px}
+  .viewbar [data-a=spin],.viewbar [data-a=zin],.viewbar [data-a=zout]{display:none}
+  .stagepill{top:62px}
+  .panel{display:flex;flex-direction:column;align-items:stretch}
+  .panel>.c-ctl{order:-2}.panel>.c-inv{order:-1}
+}
+@media(max-width:520px){
+  .hero{position:relative;padding-right:112px}
+  .hero .sound-button{position:absolute;top:10px;right:12px;margin:0;min-height:44px;padding:6px 10px;font-size:13px}
+  .transport.actions{gap:6px;padding:6px}
+  .transport.actions .btn{flex:1 1 auto;padding:6px 8px;font-size:13px}
+  .transport.actions .again{margin-left:0}
+}
+[hidden]{display:none!important}
+.act>.stage canvas{touch-action:pan-y}
+@media(max-width:900px){.act .btns button,.act .seg button{min-height:44px}.act>.stage{top:0;z-index:20;height:clamp(300px,50vh,430px)}.act .panel{display:flex;flex-direction:column;align-items:stretch}.act .panel>.c-ctl{order:-2}.act .panel>.c-inv{order:-1}}
+@media(max-width:560px){.act>.stage .hint{display:none}}
+/* phones held sideways: experiment and controls side by side */
+@media(max-height:520px) and (min-width:600px){.lab,.act{grid-template-columns:minmax(0,1.3fr) minmax(250px,.9fr)}.lab>.visual,.act>.stage{top:6px;height:calc(100vh - 12px);min-height:0}}

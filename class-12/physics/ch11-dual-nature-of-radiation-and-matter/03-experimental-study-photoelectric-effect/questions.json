@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Intensity is increased at the same frequency (above threshold). What increases?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The stopping potential"
+        },
+        {
+          "label": "B",
+          "text": "The saturation current"
+        },
+        {
+          "label": "C",
+          "text": "The maximum speed of electrons"
+        },
+        {
+          "label": "D",
+          "text": "The threshold frequency"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "More light frees more electrons, but each has the same maximum energy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Stopping potential depends on",
+      "options": [
+        {
+          "label": "A",
+          "text": "the intensity of light"
+        },
+        {
+          "label": "B",
+          "text": "the area of the plate"
+        },
+        {
+          "label": "C",
+          "text": "the frequency of light and the metal"
+        },
+        {
+          "label": "D",
+          "text": "the distance of the lamp"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It measures the maximum kinetic energy, set by frequency and metal."
+    },
+    {
+      "type": "single_choice",
+      "question": "The stopping potential is 2 V. The maximum kinetic energy of the electrons is",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 eV"
+        },
+        {
+          "label": "B",
+          "text": "1 eV"
+        },
+        {
+          "label": "C",
+          "text": "4 eV"
+        },
+        {
+          "label": "D",
+          "text": "0.5 eV"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "K_max = eV₀ = 2 eV."
+    },
+    {
+      "type": "single_choice",
+      "question": "Light below the threshold frequency is made very bright. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electrons come out after a long wait"
+        },
+        {
+          "label": "B",
+          "text": "Many electrons come out"
+        },
+        {
+          "label": "C",
+          "text": "A few electrons come out slowly"
+        },
+        {
+          "label": "D",
+          "text": "No electrons come out"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Below the threshold no electron is freed, at any brightness."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which are true for the photoelectric effect?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Emission is almost instant"
+        },
+        {
+          "label": "B",
+          "text": "Any light works if it is bright enough"
+        },
+        {
+          "label": "C",
+          "text": "There is a minimum frequency for each metal"
+        },
+        {
+          "label": "D",
+          "text": "Intensity decides the electrons’ maximum speed"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Frequency decides whether electrons come out and how fast."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Frequency is raised, above threshold. Which increase?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Charge of an electron"
+        },
+        {
+          "label": "B",
+          "text": "Threshold frequency"
+        },
+        {
+          "label": "C",
+          "text": "Maximum kinetic energy"
+        },
+        {
+          "label": "D",
+          "text": "Stopping potential"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Faster electrons need a larger voltage to stop."
+    },
+    {
+      "type": "true_false",
+      "question": "Changing the intensity does not change the stopping potential.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It changes only the number of electrons."
+    },
+    {
+      "type": "true_false",
+      "question": "At the stopping potential, the photocurrent is at its maximum.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The current is zero there."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The largest current, when all the emitted electrons are collected, is the ______ current.",
+      "correct_answer": [
+        "saturation"
+      ],
+      "marks": 1,
+      "explanation": "More voltage cannot raise it further."
+    },
+    {
+      "type": "short_answer",
+      "question": "The minimum frequency that can free electrons is called the ______ frequency. (one word)",
+      "correct_answer": [
+        "threshold"
+      ],
+      "marks": 1,
+      "explanation": "It is different for each metal."
+    }
+  ]
+}

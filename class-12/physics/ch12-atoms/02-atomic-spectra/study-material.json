@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Barcodes made of light",
+    "content": "How do we know what the Sun is made of when nobody has been there? We read its **light**. ☀️\n\nEvery element gives out its own set of colours, like a **barcode**. Helium was discovered in sunlight before anyone found it on Earth!\n\n- **Continuous spectrum:** all colours, like a hot bulb filament\n- **Line spectrum:** only certain colours, like a glowing gas"
+  },
+  {
+    "title": "Why only certain colours?",
+    "content": "Electrons in an atom sit on **energy levels**, like steps of a ladder. No standing between steps!\n\nWhen an electron **drops** to a lower step, it gives out one **photon**:\n\n$$E_2 - E_1 = h\\nu = \\frac{hc}{\\lambda}$$\n\n- **Big drop** → more energy → **shorter** wavelength (towards violet)\n- **Small drop** → less energy → **longer** wavelength (towards red)\n\n**Handy:** $\\lambda\\,(\\text{nm}) \\approx 1240 / E\\,(\\text{eV})$"
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Switch the spectrum type.** Spot the difference between a rainbow and lines.\n2. **Change the energy of the jump.** Which way does the colour move?\n3. **Watch the photon** leave as the electron falls.\n\n**Emission and absorption** are partners: a cool gas **absorbs** the same colours that it **gives out** when hot, leaving dark lines in a rainbow.\n\n> 🌈 Neon signs glow in their colours because of these jumps."
+  }
+]

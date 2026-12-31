@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Can a lemon light a lamp?",
+    "content": "Push a zinc strip and a copper strip into a lemon. A voltmeter reads about 0.9 V. Not bad! 🍋 An AA cell gives only 1.5 V.\n\nNow join a small torch lamp. It stays **dark**, and the voltmeter falls almost to zero.\n\nSo where did the volts go? They were used up **inside the lemon**. Every cell has some resistance of its own, called its **internal resistance** $r$. For a lemon it is huge, about $1000\\ \\Omega$."
+  },
+  {
+    "title": "Emf: the full lift",
+    "content": "A cell lifts charge from its − end to its + end. The energy it gives to each coulomb is its **emf**, written $\\varepsilon$.\n\n$$\\varepsilon = \\frac{W}{q}$$\n\nIts unit is the volt, because 1 V = 1 J/C. A 1.5 V cell gives 1.5 J to each coulomb.\n\n**Careful!** The name says \"force\", but emf is *not* a force. It is energy for each unit of charge.\n\nWith no current, nothing is lost inside. Then the voltage across the cell is the full emf."
+  },
+  {
+    "title": "The toll inside the cell",
+    "content": "When a current $I$ flows, the cell itself uses up $Ir$ volts. What is left for the circuit is the **terminal voltage**:\n\n$$V = \\varepsilon - Ir \\qquad I = \\frac{\\varepsilon}{R + r}$$\n\n**Example:** a cell of 1.5 V and $0.5\\ \\Omega$ feeds a lamp of $2.5\\ \\Omega$.\n\n1. $I = \\frac{1.5}{2.5 + 0.5} = 0.5$ A\n2. Lost inside: $Ir = 0.5 \\times 0.5 = 0.25$ V\n3. Left for the lamp: $V = 1.5 - 0.25 = 1.25$ V"
+  },
+  {
+    "title": "Read a cell from its graph",
+    "content": "Measure $V$ for several currents and draw $V$ against $I$. The equation $V = \\varepsilon - Ir$ is a **straight line going down**.\n\n| On the graph | What it tells you |\n|---|---|\n| Where the line meets $I = 0$ | The emf $\\varepsilon$ |\n| How steeply it falls | The internal resistance $r$ |\n\n**Example:** 1.4 V at 0.2 A and 1.1 V at 0.8 A.\n\n$$r = \\frac{1.4 - 1.1}{0.8 - 0.2} = 0.5\\ \\Omega$$\n\nThen $\\varepsilon = 1.4 + 0.2 \\times 0.5 = 1.5$ V."
+  },
+  {
+    "title": "Good, worn out or dangerous?",
+    "content": "| Source | emf | Internal resistance | Largest current $\\varepsilon/r$ |\n|---|---|---|---|\n| New AA cell | 1.5 V | 0.2 Ω | 7.5 A |\n| Worn-out AA cell | 1.4 V | 8 Ω | 0.18 A |\n| Lemon | 0.9 V | 1000 Ω | 0.9 mA |\n| Car battery | 12 V | 0.01 Ω | 1200 A |\n\n**Common mistake:** \"It reads 1.4 V, so the cell is fine.\" An old cell keeps most of its emf, but its $r$ has grown. Test it **with a load**.\n\n**Stay safe:** never join the two posts of a car battery with metal. 1200 A melts tools and can cause a fire."
+  },
+  {
+    "title": "Which load gets the most power?",
+    "content": "The power in a load is $P = I^2R$. If $R$ is tiny, the cell takes nearly all the volts. If $R$ is huge, hardly any current flows. The best is in between, at $R = r$:\n\n$$P_{max} = \\frac{\\varepsilon^2}{4r}$$\n\n**Example:** 12 V and $3\\ \\Omega$ give $\\frac{144}{12} = 12$ W.\n\nBut then **half** of the energy only heats the cell. To waste little, choose $R$ much bigger than $r$.\n\n**In the lab:** in \"Most power\", three batteries hide their internal resistance. Find each peak, and the peak will tell you $r$!"
+  }
+]

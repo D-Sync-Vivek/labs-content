@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Weighing a resistor",
+    "content": "How does a shopkeeper weigh rice with an old beam balance? He adds weights until the beam is **level**. He never has to know how strong gravity is. ⚖️\n\nA **Wheatstone bridge** does the same with resistance. You change a known resistor until a needle stands at zero. Then the unknown is found from a simple ratio.\n\nReading \"zero\" is easy and exact. That is why this is called a **null method**."
+  },
+  {
+    "title": "Four resistors and a needle",
+    "content": "Join $P$, $Q$, $R$ and $S$ in a diamond. A cell feeds two opposite corners. A galvanometer joins the other two, B and D.\n\nIf B and D are at the **same voltage**, no current flows through the galvanometer. The bridge is **balanced**:\n\n$$\\frac{P}{Q} = \\frac{R}{S}$$\n\n| Needle | Voltages at B and D |\n|---|---|\n| One side | B is higher |\n| Zero | Equal |\n| Other side | D is higher |"
+  },
+  {
+    "title": "Why the ratio?",
+    "content": "At balance the same current $I_1$ goes through $P$ and $Q$, and the same current $I_2$ through $R$ and $S$. Equal voltages mean\n\n$$I_1P = I_2R \\quad\\text{and}\\quad I_1Q = I_2S$$\n\nDivide them: $\\frac{P}{Q} = \\frac{R}{S}$.\n\n**Example:** $P = 100$ Ω, $Q = 10$ Ω, balance at $R = 137$ Ω:\n\n$$S = \\frac{QR}{P} = \\frac{10 \\times 137}{100} = 13.7 \\text{ Ω}$$\n\n**Common mistake:** thinking a stronger battery moves the balance. It does not: the battery voltage is not in the formula."
+  },
+  {
+    "title": "The metre bridge",
+    "content": "Replace two of the arms by one uniform wire, 100 cm long. A **jockey** touches it at length $l$ and splits it in the ratio $l : (100 - l)$.\n\nWith $R$ in the left gap and $X$ in the right gap:\n\n$$X = R\\,\\frac{100 - l}{l}$$\n\n**Example:** $R = 5$ Ω, zero at $l = 40$ cm. Then $X = 5 \\times \\frac{60}{40} = 7.5$ Ω.\n\n**Common mistake:** sliding the jockey along the wire. That scrapes the wire and makes it uneven. Always **tap**."
+  },
+  {
+    "title": "Better readings",
+    "content": "Two easy tricks make a metre bridge more exact:\n\n1. **Stay near the middle.** A slip of 1 mm at 50 cm changes $X$ by 0.4 %. At 10 cm it changes $X$ by more than 1 %.\n2. **Swap the gaps.** Joints at the ends act like a little extra wire. When you swap $R$ and $X$, this error pushes the other way, so take the **mean**.\n\n| Zero point | Error for a 1 mm slip |\n|---|---|\n| 50 cm | 0.4 % |\n| 20 cm | 0.6 % |\n| 10 cm | 1.1 % |"
+  },
+  {
+    "title": "A bridge that weighs you",
+    "content": "Bathroom scales, kitchen scales and weighbridges for trucks hide a bridge. A thin metal **strain gauge** is glued to a bar. A load bends the bar, the gauge stretches, and its resistance goes up a tiny bit.\n\n**Example:** a 120 Ω gauge stretched by 1 part in 1000 changes by only $120 \\times 2 \\times 0.001 = 0.24$ Ω. An ordinary ohmmeter hardly sees it. A bridge fed with 5 V gives\n\n$$V \\approx \\frac{5 \\times 2 \\times 0.001}{4} = 2.5 \\text{ mV}$$\n\nand that is easy to measure.\n\n**In the lab:** set the scale to zero, find the millivolts for 1 kg, and then weigh the school bag. How close can you get?"
+  }
+]

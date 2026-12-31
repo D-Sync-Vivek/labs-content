@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Why your torch gets dim",
+    "content": "An old battery still reads almost 1.5 V on a voltmeter, yet the torch glows weakly. Who is stealing the voltage? 🔦\n\nA resistor **hidden inside the cell**: the **internal resistance** $r$.\n\n- **emf (ε):** the voltage of the cell when **no current** flows\n- **Terminal voltage (V):** what your circuit really gets when current flows"
+  },
+  {
+    "title": "The two formulas you need",
+    "content": "$$I = \\frac{\\varepsilon}{R + r}, \\qquad V = \\varepsilon - Ir$$\n\n| Situation | Terminal voltage |\n|---|---|\n| Open circuit ($I = 0$) | $V = \\varepsilon$ |\n| Giving current | $V < \\varepsilon$ |\n| Short circuit ($R = 0$) | $V = 0$ |\n| Being charged | $V = \\varepsilon + Ir$ |\n\n**V–I graph:** a straight line. It meets the V-axis at **ε**, and its slope is **−r**."
+  },
+  {
+    "title": "Your mission in the lab",
+    "content": "1. **Lower R** and watch the current rise while V falls.\n2. **Take readings** of a mystery cell and plot the graph. Find ε and r like a detective. 🕵️\n3. **Short the cell** (only in the lab!). The current is huge and V drops to zero.\n4. **Charge the cell** and see V go *above* ε.\n\n> Never short a real battery. It can get very hot, very fast."
+  }
+]

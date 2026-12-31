@@ -56,7 +56,7 @@
     },
     {
       "type": "single_choice",
-      "question": "Equal charges sit at all six corners of a hexagon. One is removed. The force on a charge at the centre is",
+      "question": "Equal positive charges sit at all six corners of a hexagon. One is removed. The force on a positive charge at the centre is",
       "options": [
         {
           "label": "A",
