@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What was the name of India’s first satellite?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AstroSat"
+        },
+        {
+          "label": "B",
+          "text": "Aryabhata"
+        },
+        {
+          "label": "C",
+          "text": "Mangalyaan"
+        },
+        {
+          "label": "D",
+          "text": "Vikram"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Aryabhata went into space in 1975."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where does Aditya-L1 work?",
+      "options": [
+        {
+          "label": "A",
+          "text": "On a path round Mars"
+        },
+        {
+          "label": "B",
+          "text": "On the ground of the Moon"
+        },
+        {
+          "label": "C",
+          "text": "Between the Earth and the Sun, much nearer to the Earth"
+        },
+        {
+          "label": "D",
+          "text": "Inside the Sun"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is 1.5 million km from the Earth. The Sun is 150 million km away."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why can a parachute not brake a lander on the Moon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Moon has no air"
+        },
+        {
+          "label": "B",
+          "text": "The Moon is too dark"
+        },
+        {
+          "label": "C",
+          "text": "The Moon is too dusty"
+        },
+        {
+          "label": "D",
+          "text": "The Moon has no pull"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Air must push a parachute open. The Moon does pull, but it has no air."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does the word yaan mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sky"
+        },
+        {
+          "label": "B",
+          "text": "Moon"
+        },
+        {
+          "label": "C",
+          "text": "Star"
+        },
+        {
+          "label": "D",
+          "text": "Vehicle"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Chandrayaan is a Moon vehicle, Mangalyaan is a Mars vehicle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two belong to Chandrayaan-3?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The rover Pragyan"
+        },
+        {
+          "label": "B",
+          "text": "The satellite Aryabhata"
+        },
+        {
+          "label": "C",
+          "text": "The space telescope AstroSat"
+        },
+        {
+          "label": "D",
+          "text": "The lander Vikram"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Vikram landed on 23 August 2023, and Pragyan drove out of it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about Pragyan are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It carried two people"
+        },
+        {
+          "label": "B",
+          "text": "It drove round the whole Moon"
+        },
+        {
+          "label": "C",
+          "text": "It has six wheels"
+        },
+        {
+          "label": "D",
+          "text": "It drove very slowly"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Pragyan drove about 100 m, about 1 cm in one second."
+    },
+    {
+      "type": "true_false",
+      "question": "The spacecraft Aditya-L1 landed on the Sun.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It stays far away from the Sun and watches it."
+    },
+    {
+      "type": "true_false",
+      "question": "National Space Day in India is on 23 August.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "On this day in 2023 Vikram landed softly on the Moon."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Mangalyaan went to the planet ______.",
+      "correct_answer": [
+        "Mars"
+      ],
+      "marks": 1,
+      "explanation": "Mangal means Mars."
+    },
+    {
+      "type": "short_answer",
+      "question": "A radio message needs 5 minutes to a planet and 5 minutes back. You send a question. After how many minutes can the answer be here? Write only the number.",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "5 + 5 = 10 minutes."
+    }
+  ]
+}

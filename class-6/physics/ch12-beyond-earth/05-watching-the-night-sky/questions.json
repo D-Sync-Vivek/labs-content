@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is light pollution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Smoke from cars and factories"
+        },
+        {
+          "label": "B",
+          "text": "The light of the stars"
+        },
+        {
+          "label": "C",
+          "text": "Too much light at night or light in the wrong place"
+        },
+        {
+          "label": "D",
+          "text": "A dark street without lamps"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Light that goes up makes the sky glow and hides the stars."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do we see more stars far away from a city?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The stars are larger there"
+        },
+        {
+          "label": "B",
+          "text": "The sky is darker there"
+        },
+        {
+          "label": "C",
+          "text": "There are more stars there"
+        },
+        {
+          "label": "D",
+          "text": "The stars are nearer there"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The stars are the same. A dark sky lets us see the faint ones too."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does a shade on a street lamp do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It sends the light down"
+        },
+        {
+          "label": "B",
+          "text": "It sends the light up"
+        },
+        {
+          "label": "C",
+          "text": "It switches the lamp off"
+        },
+        {
+          "label": "D",
+          "text": "It makes the light red"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "More light reaches the street and less goes into the sky."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which light is best for reading a star map at night?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The lights of a car"
+        },
+        {
+          "label": "B",
+          "text": "A bright white lamp"
+        },
+        {
+          "label": "C",
+          "text": "A bright phone"
+        },
+        {
+          "label": "D",
+          "text": "A dim red torch"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Dim red light hardly disturbs eyes that are used to the dark."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps against light pollution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Leave shop signs on all night"
+        },
+        {
+          "label": "B",
+          "text": "Switch off lamps that nobody needs"
+        },
+        {
+          "label": "C",
+          "text": "Give street lamps a shade"
+        },
+        {
+          "label": "D",
+          "text": "Turn lamps to the sky"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Light belongs only where and when we need it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You want to see many faint stars. What is good?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A place far away from cities"
+        },
+        {
+          "label": "B",
+          "text": "A place under a street lamp"
+        },
+        {
+          "label": "C",
+          "text": "A night with a full Moon"
+        },
+        {
+          "label": "D",
+          "text": "A night without clouds"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A dark, clear sky shows the most stars."
+    },
+    {
+      "type": "true_false",
+      "question": "Eyes need about 20 to 30 minutes to get used to the dark.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Then they can see the faint stars too."
+    },
+    {
+      "type": "true_false",
+      "question": "To see the stars well, all street lamps must be switched off for ever.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "People need safe streets. Lamps with a shade give good light and keep the sky dark."
+    },
+    {
+      "type": "fill_blank",
+      "question": "India’s first dark sky reserve is in Ladakh, at a place called ______.",
+      "correct_answer": [
+        "Hanle"
+      ],
+      "marks": 1,
+      "explanation": "There the people keep the nights dark."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ravi goes into the dark at 8:00. At 8:15 he looks at his bright phone for a moment. His eyes need 25 minutes in the dark. How many minutes after 8:00 are his eyes ready? Write only the number.",
+      "correct_answer": [
+        "40"
+      ],
+      "marks": 1,
+      "explanation": "The waiting begins again at 8:15. 15 + 25 = 40 minutes."
+    }
+  ]
+}

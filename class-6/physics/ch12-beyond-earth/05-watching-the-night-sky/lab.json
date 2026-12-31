@@ -1,0 +1,30 @@
+{
+  "slug": "watching-the-night-sky-c6",
+  "title": "Watching the night sky and light pollution",
+  "description": "Shade, turn and switch the lamps of a town and see how many stars come out while the street stays safe. Let your eyes get used to the dark and learn what a phone screen does. Choose the place and the night for watching stars and pack the bag.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "Beyond Earth",
+    "topicNo": 5,
+    "topic": "Watching the night sky and light pollution"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Star Keeper",
+    "description": "Sends the light of lamps down, keeps night eyes and finds the best night for watching stars.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Shade, turn and switch lamps so that stars come out and the street stays safe",
+    "Find fainter and fainter stars while your eyes get used to the dark",
+    "Choose the best place and night for watching stars and pack the bag",
+    "Solve five problems about lamps, eyes and stars"
+  ]
+}

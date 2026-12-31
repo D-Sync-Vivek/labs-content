@@ -1,0 +1,30 @@
+{
+  "slug": "the-solar-system-c6",
+  "title": "The Solar System",
+  "description": "Drag the Earth and Jupiter to their places when the Sun is a football. Sort mystery bodies into stars, planets, dwarf planets and moons and find the one that does not belong. Put the planets in order with riddles, then count birthdays on other planets.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "Beyond Earth",
+    "topicNo": 2,
+    "topic": "The Solar System — Sun, planets, dwarf planets, moons"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Planet Pilot",
+    "description": "Knows the Sun, its eight planets, dwarf planets and moons.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Drag the Earth and Jupiter to the right place when the Sun is a football",
+    "Sort ever new mystery bodies and find the one that does not belong to the Solar System",
+    "Put eight planets in order with riddles, then count birthdays on them",
+    "Solve five missions about the Solar System"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "stars-and-constellations-c6",
+  "title": "Stars and constellations",
+  "description": "Pin a star and turn the real night sky over India until morning. Join the seven stars of Saptarishi, carry the pointer line on to the Pole Star and walk north. Join Orion, follow his belt to Sirius and fly to the side to see how far the stars are.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "Beyond Earth",
+    "topicNo": 1,
+    "topic": "Stars and constellations — Saptarishi, Orion, the Pole Star"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Star Guide",
+    "description": "Finds the Pole Star and north with the seven stars of Saptarishi.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Pin a star, turn the sky through a whole night and find the star that stays",
+    "Join Saptarishi, carry the pointer line on to the Pole Star and walk north",
+    "Join Orion, follow his belt to Sirius and fly to the side of the hunter",
+    "Solve five problems about stars and constellations"
+  ]
+}

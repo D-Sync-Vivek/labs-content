@@ -1,0 +1,30 @@
+{
+  "slug": "indias-space-missions-c6",
+  "title": "India’s space missions",
+  "description": "Drag Aryabhata, Chandrayaan-1, Mangalyaan, AstroSat, Aditya-L1 and Vikram to the places where they work. Hold the engine and land Vikram softly with the true pull of the Moon. Plan a list of commands for the rover Pragyan, because radio needs time.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "Beyond Earth",
+    "topicNo": 6,
+    "topic": "India's space missions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Moon Lander",
+    "description": "Lands Vikram softly, plans a rover trip and knows where India’s spacecraft work.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Bring India’s spacecraft to the places where they work",
+    "Land Vikram softly on the Moon by holding the engine",
+    "Plan a list of commands and drive Pragyan round the craters",
+    "Solve five missions about India in space"
+  ]
+}

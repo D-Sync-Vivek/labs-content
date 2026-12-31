@@ -1,0 +1,30 @@
+{
+  "slug": "our-moon-c6",
+  "title": "Our Moon",
+  "description": "Drop stones into a tray of sand and copy the craters of the Moon, compare jumps and falling things on the Earth and on the Moon, and pull the Moon round the Earth until it looks like the picture.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "Beyond Earth",
+    "topicNo": 4,
+    "topic": "Our Moon"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Moon Walker",
+    "description": "Knows the craters, the jumps and the changing shapes of the Moon.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Drop stones into sand and make craters as wide as those in a picture",
+    "Guess how high a jump goes on the Moon, and what lands first: hammer or feather",
+    "Pull the Moon round the Earth and find where it looks like the picture",
+    "Solve five problems about the Moon"
+  ]
+}
