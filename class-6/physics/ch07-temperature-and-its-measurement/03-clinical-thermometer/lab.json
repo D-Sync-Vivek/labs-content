@@ -1,0 +1,30 @@
+{
+  "slug": "clinical-thermometer-c6",
+  "title": "Clinical thermometer",
+  "description": "Measure the temperature of a child step by step with a glass clinical thermometer. Turn the glass until the red line shines and read it to 0.1 °C. Race against a thermometer without a kink.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Temperature and its Measurement",
+    "topicNo": 3,
+    "topic": "Clinical thermometer"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Fever Detective",
+    "description": "Washes, flicks, waits and reads a clinical thermometer to 0.1 °C.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Wash, flick, place, wait and read: measure ever new children",
+    "Turn the glass, bring the eye level and read to 0.1 °C",
+    "Compare a thermometer with and one without a kink",
+    "Solve five missions about the clinical thermometer"
+  ]
+}

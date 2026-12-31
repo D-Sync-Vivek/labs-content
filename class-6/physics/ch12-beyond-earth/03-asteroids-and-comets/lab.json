@@ -1,0 +1,31 @@
+{
+  "slug": "asteroids-and-comets-c6",
+  "title": "Asteroids and comets",
+  "description": "Steer a ship through a belt as in films and through the true, almost empty asteroid belt. Pull a comet along its path and lay its tail at four places. Pull Halley’s Comet to its place in a given year. Catch shooting stars in a dark night.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 12,
+    "chapter": "Beyond Earth",
+    "topicNo": 3,
+    "topic": "Asteroids and comets"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Comet Watcher",
+    "description": "Tells asteroids, comets and meteors apart and knows where a tail points.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Steer a ship through a film belt and through the true asteroid belt",
+    "Pull a comet along its path and lay its tail at four places",
+    "Pull Halley’s Comet to the place where it is in a given year",
+    "Catch shooting stars and find out how big they are",
+    "Solve five missions about asteroids, comets and shooting stars"
+  ]
+}

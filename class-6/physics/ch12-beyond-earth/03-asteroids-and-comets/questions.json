@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Where are most asteroids?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Inside the Sun"
+        },
+        {
+          "label": "B",
+          "text": "Between Venus and Mercury"
+        },
+        {
+          "label": "C",
+          "text": "Between the Earth and the Moon"
+        },
+        {
+          "label": "D",
+          "text": "Between Mars and Jupiter"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "This ring of small rocky bodies is the asteroid belt."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is a comet made of?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only metal"
+        },
+        {
+          "label": "B",
+          "text": "Ice, dust and rock"
+        },
+        {
+          "label": "C",
+          "text": "Only hot gas"
+        },
+        {
+          "label": "D",
+          "text": "Fire"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Near the Sun the ice turns into gas. Then the tail forms."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where does the tail of a comet point?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Away from the Sun"
+        },
+        {
+          "label": "B",
+          "text": "Always behind the comet"
+        },
+        {
+          "label": "C",
+          "text": "Always to the Earth"
+        },
+        {
+          "label": "D",
+          "text": "To the Sun"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The Sun pushes gas and dust away. On the way out the tail even goes ahead of the comet."
+    },
+    {
+      "type": "single_choice",
+      "question": "When will Halley’s Comet be near the Sun again?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2161"
+        },
+        {
+          "label": "B",
+          "text": "2030"
+        },
+        {
+          "label": "C",
+          "text": "2061"
+        },
+        {
+          "label": "D",
+          "text": "2100"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It was here in 1986 and comes back about every 76 years. This trip takes 75 years."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about asteroids are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They have long bright tails"
+        },
+        {
+          "label": "B",
+          "text": "They make their own light"
+        },
+        {
+          "label": "C",
+          "text": "They are made mostly of rock"
+        },
+        {
+          "label": "D",
+          "text": "They are smaller than planets"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Asteroids are small rocky bodies. The Sun shines on them, and they have hardly any ice."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens when a comet comes near the Sun?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It gets faster"
+        },
+        {
+          "label": "B",
+          "text": "Its tail points to the Sun"
+        },
+        {
+          "label": "C",
+          "text": "Its ice turns into gas"
+        },
+        {
+          "label": "D",
+          "text": "It becomes a planet"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Near the Sun a comet is fastest, and gas and dust form the tail."
+    },
+    {
+      "type": "true_false",
+      "question": "A spacecraft can fly safely through the asteroid belt.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The asteroids are very far apart. Many spacecraft have flown through."
+    },
+    {
+      "type": "true_false",
+      "question": "A shooting star is a star that falls down.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is a small piece of rock or dust that glows in our air. It is called a meteor."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Near the Sun, gas and dust from a comet form a long bright ______.",
+      "correct_answer": [
+        "tail"
+      ],
+      "marks": 1,
+      "explanation": "The tail forms only near the Sun, when ice turns into gas."
+    },
+    {
+      "type": "short_answer",
+      "question": "A comet comes back every 10 years. It was here in 2024. In which year does it come next? Write only the number.",
+      "correct_answer": [
+        "2034"
+      ],
+      "marks": 1,
+      "explanation": "2024 + 10 = 2034."
+    }
+  ]
+}

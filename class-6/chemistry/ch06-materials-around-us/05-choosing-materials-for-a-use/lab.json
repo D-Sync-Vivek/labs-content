@@ -1,0 +1,30 @@
+{
+  "slug": "choosing-materials-for-a-use-c6",
+  "title": "Choosing materials for a use",
+  "description": "Test umbrellas of five materials in heavy rain, compare the cost and the rubbish of three water bottles over a year, and drop four balls to find the right one for each job.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Materials Around Us",
+    "topicNo": 5,
+    "topic": "Choosing materials for a use"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wise Chooser",
+    "description": "Asks what a thing must do before choosing the material.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Test umbrellas of five materials in the rain",
+    "Compare the cost and rubbish of three water bottles",
+    "Find the right ball for three different jobs",
+    "Solve five problems about choosing a material"
+  ]
+}

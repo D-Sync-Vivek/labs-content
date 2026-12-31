@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What is an angle?",
+    "content": "Open a book a little. The two covers make a corner. Open it more: the corner gets wider. This opening is an **angle**. 📖\n\nAn angle is made by **two rays with a common starting point**.\n\n- The common point is the **vertex**.\n- The two rays are the **arms**.\n\n**Find them in things around you:**\n\n| Thing | Vertex | Arms |\n|---|---|---|\n| crocodile mouth | corner of the jaws | two jaws |\n| scissors | screw in the middle | two blades |\n| laptop | hinge | screen and keys |\n| clock | centre | two hands |"
+  },
+  {
+    "title": "The point that stays",
+    "content": "How do you find the vertex of a thing that opens? Put small stickers on it and open it. 🐊\n\nA sticker at the tip moves a long way. A sticker nearer to the vertex moves less. And the sticker **on the vertex does not move at all**!\n\nThe arms turn about the vertex. The size of an angle is the **amount of this turn**.\n\n**Be careful with scissors:** many children look for the vertex at the end. But the blades turn about the **screw**, and the screw is in the middle.\n\n**Example:** you open a door. The edge with the handle moves. The hinges stay. So the vertex is at the hinges."
+  },
+  {
+    "title": "How to name an angle",
+    "content": "Take one point on each arm and the vertex. That gives three letters. ✍️\n\n**The letter of the vertex always stands in the middle.**\n\n**Example:** the vertex is B. D lies on one arm, E on the other. The name is **angle DBE**, or short: ∠DBE.\n\nYou can also read it backwards: ∠EBD. It is the **same angle**. Its arms are BD and BE.\n\nBut ∠BDE is a **different** angle: now D stands in the middle, so D is the vertex.\n\n**Trick:** walk along the letters with your finger, D → B → E. Where your finger turns, there is the vertex."
+  },
+  {
+    "title": "Three letters, six names",
+    "content": "Three flags stand on a field: D, B and E. How many names can you write with the three letters? 🚩\n\n| Names | Vertex | Arms |\n|---|---|---|\n| ∠DBE and ∠EBD | B | BD and BE |\n| ∠BDE and ∠EDB | D | DB and DE |\n| ∠BED and ∠DEB | E | EB and ED |\n\nThere are **six names**, but only **three angles**. Every angle has two names: one forwards and one backwards.\n\nThese are the three corners of the triangle DBE. A triangle has three angles, one at each corner."
+  },
+  {
+    "title": "Many rays from one point",
+    "content": "Four roads start at a well O. They go to A, B, C and D. How many angles do they make? 🏘️\n\nEvery **pair** of roads makes one angle. Count in order:\n\n- with OA: AOB, AOC, AOD → 3\n- new ones with OB: BOC, BOD → 2\n- new one with OC: COD → 1\n\n3 + 2 + 1 = **6 angles**.\n\n| Rays | Angles |\n|---|---|\n| 2 | 1 |\n| 3 | 3 |\n| 4 | 6 |\n| 5 | 10 |\n\nIf there is **only one** angle at O, you may call it ∠O. With many rays the name ∠O is not clear. Then use three letters."
+  },
+  {
+    "title": "Tips and practice",
+    "content": "Three questions help you with every angle. 🔎\n\n1. Where do the two arms meet? That is the vertex.\n2. Which points lie on the arms?\n3. Is the vertex letter in the middle?\n\n**Try first, then check:**\n\n- **What is the vertex of ∠PQR?** Q, the middle letter.\n- **Another name for ∠XYZ?** ∠ZYX.\n- **The arms of ∠MTK?** TM and TK. Both start at T.\n- **Three rays start at O. How many angles?** 3. Do not forget the large one!\n\n⚠️ Longer arms do not make a larger angle. Arms are rays, so they go on without end. You only draw a part of them.\n\n**In the lab:** open a crocodile mouth, find the angles between village roads and walk the name of an angle."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "slug": "normal-body-temperature-c6",
+  "title": "Normal body temperature",
+  "description": "Measure ten healthy children and put the results on a number line. Follow the temperature of one child from early morning to evening while a stone follows the air. Sort children and animals: healthy, rest and measure again, or tell a grown-up.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Temperature and its Measurement",
+    "topicNo": 6,
+    "topic": "Normal body temperature"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Body Heat Expert",
+    "description": "Knows the normal temperature of the body, and when to tell a grown-up.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure ten children, drop the results on a number line and set the band of healthy temperatures",
+    "Drag the Sun through a day and compare the temperature of a child, a stone and the air",
+    "Sort children and animals into healthy, rest and measure again, and tell a grown-up",
+    "Solve five problems about body temperature"
+  ]
+}

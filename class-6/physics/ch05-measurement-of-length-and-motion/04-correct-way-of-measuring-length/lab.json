@@ -1,0 +1,30 @@
+{
+  "slug": "correct-way-of-measuring-length-c6",
+  "title": "Correct way of measuring length",
+  "description": "Drag a scale to a pencil, a comb or a spoon, read the mark at the end and see if the case fits. Find the right place for the eye. Measure with a broken scale and cut the missing piece of a toy railway.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Measurement of Length and Motion",
+    "topicNo": 4,
+    "topic": "Correct way of measuring length"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Scale Master",
+    "description": "Lays the scale well, looks from above and can even use a broken scale.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Lay a scale along a pencil, a comb and a spoon yourself and read the length",
+    "Drag the eye and find the place for a correct reading",
+    "Measure ever new gaps with a broken scale and cut a rail that fits",
+    "Solve five missions about measuring length"
+  ]
+}

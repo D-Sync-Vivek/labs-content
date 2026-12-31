@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What do we call the common starting point of the two arms of an angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line"
+        },
+        {
+          "label": "B",
+          "text": "End"
+        },
+        {
+          "label": "C",
+          "text": "Vertex"
+        },
+        {
+          "label": "D",
+          "text": "Arm"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both rays start at the vertex."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which point is the vertex of angle KLM?",
+      "options": [
+        {
+          "label": "A",
+          "text": "M"
+        },
+        {
+          "label": "B",
+          "text": "You cannot know"
+        },
+        {
+          "label": "C",
+          "text": "K"
+        },
+        {
+          "label": "D",
+          "text": "L"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The vertex letter stands in the middle."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which is another name for angle RST?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Angle TSR"
+        },
+        {
+          "label": "B",
+          "text": "Angle SRT"
+        },
+        {
+          "label": "C",
+          "text": "Angle STR"
+        },
+        {
+          "label": "D",
+          "text": "Angle RTS"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Read the name backwards. S stays in the middle."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where is the vertex when you open a pair of scissors?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At the screw"
+        },
+        {
+          "label": "B",
+          "text": "At the handles"
+        },
+        {
+          "label": "C",
+          "text": "At the tip of a blade"
+        },
+        {
+          "label": "D",
+          "text": "There is none"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The blades turn about the screw. It stays in its place."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two rays are the arms of angle DBE?",
+      "options": [
+        {
+          "label": "A",
+          "text": "BE"
+        },
+        {
+          "label": "B",
+          "text": "DE"
+        },
+        {
+          "label": "C",
+          "text": "ED"
+        },
+        {
+          "label": "D",
+          "text": "BD"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both arms start at the vertex B."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which names mean the same angle, with the vertex O?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Angle COA"
+        },
+        {
+          "label": "B",
+          "text": "Angle ACO"
+        },
+        {
+          "label": "C",
+          "text": "Angle OAC"
+        },
+        {
+          "label": "D",
+          "text": "Angle AOC"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "O must stand in the middle."
+    },
+    {
+      "type": "true_false",
+      "question": "The arms of an angle are rays.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Two rays with a common starting point make an angle."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In the name of an angle the letter of the vertex stands in the ______.",
+      "correct_answer": [
+        "middle"
+      ],
+      "marks": 1,
+      "explanation": "For example, angle AOB has the vertex O."
+    },
+    {
+      "type": "short_answer",
+      "question": "Three rays start at O and point to A, B and C, all on the same side. How many angles do they make?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "AOB, BOC and the large one, AOC."
+    },
+    {
+      "type": "short_answer",
+      "question": "Write the letter of the vertex of angle GHJ.",
+      "correct_answer": [
+        "H"
+      ],
+      "marks": 1,
+      "explanation": "H stands in the middle."
+    }
+  ]
+}

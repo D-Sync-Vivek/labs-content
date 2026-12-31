@@ -1,0 +1,30 @@
+{
+  "slug": "properties-of-materials-c6",
+  "title": "Properties of materials",
+  "description": "Look at a picture through six materials and rub them until some of them shine, let two materials scratch each other to put five of them in order from soft to hard, and stir six things in water to see what dissolves.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Materials Around Us",
+    "topicNo": 2,
+    "topic": "Properties — lustre, hardness, solubility, transparency"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Material Detective",
+    "description": "Can test materials with light, a scratch and a glass of water.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Look through six materials and rub them to see if they shine",
+    "Scratch materials with each other and put them in order",
+    "Stir six things in water and count the spoons",
+    "Solve five problems about materials"
+  ]
+}

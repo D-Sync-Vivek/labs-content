@@ -1,0 +1,30 @@
+{
+  "slug": "point-line-segment-line-and-ray-c6",
+  "title": "Point, line segment, line and ray",
+  "description": "Find the shortest way between two points, see how a segment, a ray and a line differ, and test how many lines pass through one, two and three points.",
+  "subject": "Maths",
+  "class": 6,
+  "curriculum": {
+    "book": "Ganita Prakash",
+    "chapterNo": 2,
+    "chapter": "Lines and Angles",
+    "topicNo": 1,
+    "topic": "Point, line segment, line and ray"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Line Explorer",
+    "description": "Knows points, line segments, rays and lines and can tell them apart.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the shortest string from A to B",
+    "Predict how many lamps a segment, a ray and a line light up",
+    "Draw lines through one, two and three pins",
+    "Solve five missions about points and lines"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Is it moving?",
+    "content": "You sit in a bus. Are you moving? 🚌\n\nYour friend beside you says: “No, you sit still.” A girl at the bus stop says: “Yes, you go past me!” Both are right!\n\nTo see motion, we compare with something. This is called the **reference point**.\n\n- Compared with your **seat**, your place does not change. You are **at rest**.\n- Compared with the **bus stop**, your place changes. You are **moving**.\n\n**Motion** means: the place of a thing changes with time, compared with a reference point.\n\n🧩 **Puzzle:** You sit in a train and look at your bag beside you. Is the bag moving?\n\n*Answer:* Compared with you: no. Compared with the trees outside: yes."
+  },
+  {
+    "title": "Linear motion",
+    "content": "A mango falls from a tree. It takes the shortest way: straight down. 🥭\n\nWhen a thing moves along a **straight line**, we call it **linear motion**.\n\nMore examples:\n- a car on a straight road\n- a child on a straight slide\n- soldiers who march along a straight road\n- a ball that rolls straight on\n\nWhat if the road has a bend? Then the path is no longer a straight line, and the motion is no longer linear."
+  },
+  {
+    "title": "Circular motion",
+    "content": "Sit on a merry-go-round. You go round and round the middle. 🎠\n\nWhen a thing moves along a **circle**, we call it **circular motion**.\n\nMore examples:\n- the tip of a clock hand\n- a cabin of a giant wheel\n- a red dot on a potter’s wheel\n- the tip of a fan blade\n\nLook at **one point** of the thing and follow it with your eyes. Then you see the path best.\n\n🧩 **Puzzle:** Is a car on a round track in linear or circular motion?\n\n*Answer:* Circular. Its path is a circle, not a straight line."
+  },
+  {
+    "title": "Oscillatory motion",
+    "content": "A swing goes to one side, turns back, and goes to the other side. 🌳\n\nA motion **to and fro** about a middle place is called **oscillatory motion**.\n\nBe careful! The path of a swing is bent, like a small part of a circle. But the swing never goes all the way round. It **turns back** each time. So it is oscillatory, not circular.\n\nMore examples: a swinging bell, the pendulum of an old clock, a see-saw that goes up and down."
+  },
+  {
+    "title": "Periodic motion",
+    "content": "**One swing** means once there and back. Measure the time of each swing: 2 seconds, 2 seconds, 2 seconds ... ⏱️\n\nWhen a motion **repeats after equal times**, it is **periodic**.\n\n| Thing | Path | Periodic? |\n|---|---|---|\n| swing | to and fro | yes |\n| clock hand | circle | yes |\n| giant wheel, turning steadily | circle | yes |\n| falling mango | straight line | no |\n\nSo one thing can have two names. A clock hand is in **circular** motion and also in **periodic** motion.\n\n**Example:** one swing takes 2 seconds. Then 5 swings take 5 × 2 = 10 seconds.\n\n🧩 **Puzzle:** The fan is switched off and gets slower and slower. Is its motion still periodic?\n\n*Answer:* No. Each turn now takes more time than the one before."
+  },
+  {
+    "title": "The secret of the swing",
+    "content": "Does a swing need more time after a bigger pull? Most people say yes. Let us look! 🤔\n\n| Rope | Pull | One swing takes |\n|---|---|---|\n| 1 m | small | about 2 s |\n| 1 m | big | about 2 s |\n| 2 m 25 cm | small | about 3 s |\n\nAfter a big pull the swing goes farther, but it is also faster. So the time stays nearly the same. A **longer rope** makes the time longer.\n\nTry it: tie an eraser to a thread and let it swing. Measure the time for 10 swings, first with a small pull, then with a bigger pull. Are the times nearly the same?\n\n**In the lab:** move a ball, a merry-go-round and a swing with your own hand, count the time of a swing, and sort the things of a fair."
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which numbers are at the two ends of the scale of a clinical thermometer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−10 °C and 110 °C"
+        },
+        {
+          "label": "B",
+          "text": "20 °C and 35 °C"
+        },
+        {
+          "label": "C",
+          "text": "0 °C and 100 °C"
+        },
+        {
+          "label": "D",
+          "text": "35 °C and 42 °C"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It is made only for the human body, so 35 to 42 °C is enough."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why must you flick a clinical thermometer before you use it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To make the scale longer"
+        },
+        {
+          "label": "B",
+          "text": "To bring the line below 35 °C"
+        },
+        {
+          "label": "C",
+          "text": "To dry the glass"
+        },
+        {
+          "label": "D",
+          "text": "To warm the bulb"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Without flicking it can still show the value of the last person."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does the kink do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It stops the liquid from flowing back"
+        },
+        {
+          "label": "B",
+          "text": "It makes the bulb warmer"
+        },
+        {
+          "label": "C",
+          "text": "It keeps the glass clean"
+        },
+        {
+          "label": "D",
+          "text": "It shows where to hold the glass"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The line stays in its place, so you have time to read it."
+    },
+    {
+      "type": "single_choice",
+      "question": "The line ends 6 small marks above 37. What does the thermometer show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "43 °C"
+        },
+        {
+          "label": "B",
+          "text": "38.6 °C"
+        },
+        {
+          "label": "C",
+          "text": "37.6 °C"
+        },
+        {
+          "label": "D",
+          "text": "36.4 °C"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "One small step is 0.1 °C. 37 and 6 small marks make 37.6 °C."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps you to read the thermometer correctly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hold the eye level with the end of the line"
+        },
+        {
+          "label": "B",
+          "text": "Look from far above"
+        },
+        {
+          "label": "C",
+          "text": "Hold the bulb in your warm hand"
+        },
+        {
+          "label": "D",
+          "text": "Turn the glass until the line looks broad"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The line is very thin, and from above or below you read a wrong mark."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two mistakes can give a wrong temperature?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Taking it out after 1 minute"
+        },
+        {
+          "label": "B",
+          "text": "Forgetting to flick it"
+        },
+        {
+          "label": "C",
+          "text": "Washing it in cool water"
+        },
+        {
+          "label": "D",
+          "text": "Reading it one minute after you took it out"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Without flicking the old value can stay. After 1 minute the line is still rising."
+    },
+    {
+      "type": "true_false",
+      "question": "The line of a clinical thermometer stays in its place when you take it out from under the arm.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The kink stops the liquid from flowing back."
+    },
+    {
+      "type": "true_false",
+      "question": "You may wash a clinical thermometer in very hot water.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The scale ends at 42 °C. In hotter water the glass can break."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The silver liquid in old thermometers is poisonous. It is called ______.",
+      "correct_answer": [
+        "mercury"
+      ],
+      "marks": 1,
+      "explanation": "If such a thermometer breaks, do not touch anything and call a grown-up."
+    },
+    {
+      "type": "short_answer",
+      "question": "Asha has 36.6 °C in the morning and 37.1 °C in the evening. How many °C higher is it in the evening? Write only the number.",
+      "correct_answer": [
+        "0.5"
+      ],
+      "marks": 1,
+      "explanation": "37.1 − 36.6 = 0.5 °C."
+    }
+  ]
+}

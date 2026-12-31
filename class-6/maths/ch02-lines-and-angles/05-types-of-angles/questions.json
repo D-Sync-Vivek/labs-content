@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "An angle has 100°. Which type is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Obtuse"
+        },
+        {
+          "label": "B",
+          "text": "Acute"
+        },
+        {
+          "label": "C",
+          "text": "Right"
+        },
+        {
+          "label": "D",
+          "text": "Reflex"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "100° is between 90° and 180°."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which angle is reflex?",
+      "options": [
+        {
+          "label": "A",
+          "text": "180°"
+        },
+        {
+          "label": "B",
+          "text": "170°"
+        },
+        {
+          "label": "C",
+          "text": "200°"
+        },
+        {
+          "label": "D",
+          "text": "90°"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A reflex angle is more than 180°."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which time shows a right angle between the hands?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 o’clock"
+        },
+        {
+          "label": "B",
+          "text": "3 o’clock"
+        },
+        {
+          "label": "C",
+          "text": "5 o’clock"
+        },
+        {
+          "label": "D",
+          "text": "6 o’clock"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "3 steps of 30° are 90°."
+    },
+    {
+      "type": "single_choice",
+      "question": "The plank of a see-saw is tilted. Which angle does it make at the middle, from end to end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Obtuse angle"
+        },
+        {
+          "label": "B",
+          "text": "Acute angle"
+        },
+        {
+          "label": "C",
+          "text": "Straight angle"
+        },
+        {
+          "label": "D",
+          "text": "Right angle"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It is still one straight line: 180°."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which angles are acute?",
+      "options": [
+        {
+          "label": "A",
+          "text": "120°"
+        },
+        {
+          "label": "B",
+          "text": "90°"
+        },
+        {
+          "label": "C",
+          "text": "15°"
+        },
+        {
+          "label": "D",
+          "text": "89°"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Acute angles are less than 90°. Exactly 90° is a right angle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A reflex angle is smaller than 90°"
+        },
+        {
+          "label": "B",
+          "text": "Two right angles make a straight angle"
+        },
+        {
+          "label": "C",
+          "text": "A straight angle has 90°"
+        },
+        {
+          "label": "D",
+          "text": "Half of an obtuse angle is acute"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "90° + 90° = 180°, and half of less than 180° is less than 90°."
+    },
+    {
+      "type": "true_false",
+      "question": "An angle of 90° is an obtuse angle.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is a right angle. Obtuse angles are more than 90°."
+    },
+    {
+      "type": "true_false",
+      "question": "If you turn a sheet of paper, the angles drawn on it stay equally large.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Turning does not change the opening between the arms."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An angle of more than 180° and less than 360° is called a ______ angle.",
+      "correct_answer": [
+        "reflex"
+      ],
+      "marks": 1,
+      "explanation": "It is the larger side of an angle."
+    },
+    {
+      "type": "short_answer",
+      "question": "The smaller side of an angle has 150 degrees. How many degrees has the other side?",
+      "correct_answer": [
+        "210"
+      ],
+      "marks": 1,
+      "explanation": "360 − 150 = 210."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A key, a nail and a steel spoon are in one group. What is the best rule for this group?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Used for eating"
+        },
+        {
+          "label": "B",
+          "text": "Made of wood"
+        },
+        {
+          "label": "C",
+          "text": "Made of metal"
+        },
+        {
+          "label": "D",
+          "text": "You can see through it"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All three are made of metal. Only the spoon is used for eating."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which thing does not belong: window pane, drinking glass, brick, clear marble?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Window pane"
+        },
+        {
+          "label": "B",
+          "text": "Drinking glass"
+        },
+        {
+          "label": "C",
+          "text": "Brick"
+        },
+        {
+          "label": "D",
+          "text": "Clear marble"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "You can see through the other three, but not through a brick."
+    },
+    {
+      "type": "single_choice",
+      "question": "You want to set the table for dinner. Which rule helps you most?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sort by age"
+        },
+        {
+          "label": "B",
+          "text": "Sort by use"
+        },
+        {
+          "label": "C",
+          "text": "Sort by colour"
+        },
+        {
+          "label": "D",
+          "text": "Sort by weight"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "All things for eating are then in one group."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things belong to the group “made of wood”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Towel"
+        },
+        {
+          "label": "B",
+          "text": "Wooden spoon"
+        },
+        {
+          "label": "C",
+          "text": "Marble"
+        },
+        {
+          "label": "D",
+          "text": "Cricket bat"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A marble is made of glass and a towel is made of cloth."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Things in a group have something in common"
+        },
+        {
+          "label": "B",
+          "text": "There is only one right way to sort things"
+        },
+        {
+          "label": "C",
+          "text": "Sorting changes the material of a thing"
+        },
+        {
+          "label": "D",
+          "text": "A new rule can give new groups"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The things stay the same. Only the groups change."
+    },
+    {
+      "type": "true_false",
+      "question": "A steel spoon and a steel ruler are in the same group if you sort by material.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Both are made of steel, a metal."
+    },
+    {
+      "type": "true_false",
+      "question": "A shelf where every jar has its own sign is always the quickest.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Then you must read sign after sign. A few groups are quicker."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Putting things into groups by a rule is called ______.",
+      "correct_answer": [
+        "classification"
+      ],
+      "marks": 1,
+      "explanation": "Classification means sorting things into groups that have something in common."
+    },
+    {
+      "type": "short_answer",
+      "question": "You sort 3 glass things, 4 wooden things and 2 metal things by material. How many groups do you get?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "One group for each material: glass, wood and metal."
+    },
+    {
+      "type": "short_answer",
+      "question": "Your jar is in group 3, and it is jar 2 of that group. You read the signs in order, then look at the jars. How many looks do you need?",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "3 signs and 2 jars: 3 + 2 = 5 looks."
+    }
+  ]
+}

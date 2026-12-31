@@ -1,0 +1,26 @@
+[
+  {
+    "title": "What is a degree?",
+    "content": "Turn round once and look at the same tree again. 🌳 You made a **full turn**. People cut the full turn into **360 equal parts**. One part is called **one degree**. We write **1°**.\n\n| Turn | Degrees |\n|---|---|\n| full turn | 360° |\n| half turn | 180° |\n| quarter turn | 90° |\n\nThe corner of a book has 90°. It is called a **right angle**. A **protractor** is the tool that measures angles. Most protractors are half circles, so they go from 0° to 180°."
+  },
+  {
+    "title": "Three steps",
+    "content": "Meera wants to measure an angle. She does three things: 📐\n\n1. **Centre on the vertex.** The vertex is the corner of the angle. The middle of the protractor must lie exactly on it.\n2. **Zero line on one arm.** She turns the protractor until this arm lies on 0.\n3. **Read the other arm.** Where does it cross the numbers?\n\nIf the centre lies beside the vertex, she still reads a number. But it is **not** the size of the angle! The protractor does not tell you that it lies badly. You must look."
+  },
+  {
+    "title": "Two rows of numbers",
+    "content": "A protractor has **two rows** of numbers. One starts with 0 on the right, the other on the left. That is useful: you can start at any arm.\n\n**Rule: use the row that has 0 at your first arm.**\n\nAt every place the two numbers make 180 together:\n\n| Blue row | Red row |\n|---|---|\n| 30 | 150 |\n| 50 | 130 |\n| 90 | 90 |\n\n**Check yourself:** is the angle smaller than a book corner? Then the answer must be less than 90°. So it is 50°, not 130°. ✅ On your own protractor both rows may have the same colour."
+  },
+  {
+    "title": "No arm at 0?",
+    "content": "Sometimes no arm lies on 0. Do not worry! Read both arms in the **same row** and take the **difference**.\n\n**Example:** one arm points at 40, the other at 100.\n\n100 − 40 = **60°**\n\nIt is like a ruler. A pencil from 4 cm to 10 cm is 6 cm long. ✏️\n\nThe centre must still lie on the vertex. This never changes."
+  },
+  {
+    "title": "Fold a protractor",
+    "content": "You can make a protractor from paper. 📄\n\n1. Take a round piece of paper and fold it in the middle. The straight edge is **180°**.\n2. Fold it once more in the middle. The tip is **90°**.\n3. Fold it again. The tip is **45°**.\n\nOpen it. The folds show 45°, 90° and 135°.\n\nEach fold makes the angle half as large: 180, 90, 45. With one more fold you get 22 and a half degrees."
+  },
+  {
+    "title": "Estimate first",
+    "content": "To **estimate** means: to say a size without measuring. Ravi and Asha play carrom. 🎯 Ravi looks and says: \"About 60°.\" Then they measure: 50°. He is 10° off. The next time he is only 5° off.\n\nHow to estimate well:\n\n- Smaller or larger than a book corner (90°)?\n- Near half of a corner (45°)?\n- Near a straight line (180°)?\n\nAn estimate also helps you to find mistakes. You estimate 60° and read 120°? Then you looked at the other row.\n\n**In the lab:** lay the protractor on three angles, cut a new pane for a round window and aim a carrom striker by eye."
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What made most of the craters on the Moon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Astronauts"
+        },
+        {
+          "label": "B",
+          "text": "Wind"
+        },
+        {
+          "label": "C",
+          "text": "Rain"
+        },
+        {
+          "label": "D",
+          "text": "Rocks from space"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The rocks hit the ground very fast. The Moon has no wind and no rain."
+    },
+    {
+      "type": "single_choice",
+      "question": "About how many Earths, side by side, fit between the Earth and the Moon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "300"
+        },
+        {
+          "label": "C",
+          "text": "30"
+        },
+        {
+          "label": "D",
+          "text": "3000"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The Moon is about 384 000 km away."
+    },
+    {
+      "type": "single_choice",
+      "question": "You let a hammer and a feather go on the Moon. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The hammer lands first"
+        },
+        {
+          "label": "B",
+          "text": "They land together"
+        },
+        {
+          "label": "C",
+          "text": "The feather lands first"
+        },
+        {
+          "label": "D",
+          "text": "Both float away"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "There is no air that holds the feather back."
+    },
+    {
+      "type": "single_choice",
+      "question": "You are in India and see the Moon with its right half lit. What will it do in the next days?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It grows"
+        },
+        {
+          "label": "B",
+          "text": "It shrinks"
+        },
+        {
+          "label": "C",
+          "text": "It stands still"
+        },
+        {
+          "label": "D",
+          "text": "It turns red"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Lit on the right: the Moon grows until it is full."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for the Moon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has rivers"
+        },
+        {
+          "label": "B",
+          "text": "It makes its own light"
+        },
+        {
+          "label": "C",
+          "text": "It has no air"
+        },
+        {
+          "label": "D",
+          "text": "It has many craters"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "We see sunlight that comes back from the Moon."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps footprints to stay on the Moon for a very long time?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Moon does not turn"
+        },
+        {
+          "label": "B",
+          "text": "There is no wind"
+        },
+        {
+          "label": "C",
+          "text": "The ground is wet"
+        },
+        {
+          "label": "D",
+          "text": "There is no rain"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Without air there is no weather."
+    },
+    {
+      "type": "true_false",
+      "question": "The half Moon is half dark because the shadow of the Earth falls on it.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The dark half simply gets no sunlight. The shadow of the Earth is far away from the half Moon."
+    },
+    {
+      "type": "true_false",
+      "question": "We always see the same side of the Moon.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The Moon turns once in each trip round the Earth."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The pull of the Earth or the Moon is called ______.",
+      "correct_answer": [
+        "gravity"
+      ],
+      "marks": 1,
+      "explanation": "Gravity brings you down again after a jump."
+    },
+    {
+      "type": "short_answer",
+      "question": "Asha jumps 50 cm high on the Earth. With the same push she gets 6 times as high on the Moon. How many cm is this? Write only the number.",
+      "correct_answer": [
+        "300"
+      ],
+      "marks": 1,
+      "explanation": "6 × 50 = 300 cm."
+    }
+  ]
+}

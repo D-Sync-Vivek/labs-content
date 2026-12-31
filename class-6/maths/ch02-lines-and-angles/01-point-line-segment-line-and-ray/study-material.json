@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A point: only a place",
+    "content": "Press a sharp pencil on paper. You get a tiny dot. 📍\n\nThe dot shows a **point**. A point tells you an **exact place**. It has no length, no width and no height.\n\nA real dot has a small size, because you must see it. The point itself has **no size** at all.\n\nWe name a point with a **capital letter**: point A, point P, point Z.\n\n**Things that remind us of a point:**\n\n- the tip of a needle\n- the sharp end of a pencil\n- a star in the night sky\n- a small mark for your school on a map"
+  },
+  {
+    "title": "The line segment",
+    "content": "An ant sits at point A. The sugar lies at point B. There are many ways from A to B. Some make bends, some go zigzag. 🐜\n\nThe **shortest way** is straight. It is called the **line segment AB**.\n\n- A and B are its two **end points**.\n- Segment AB and segment BA are the same.\n- You can measure its length with a ruler.\n\n**Try it:** hold a string at A and B and pull it tight. The tight string shows the segment. A loose string is always longer.\n\n**Example:** strings of 36 cm and 31 cm hang loose between two nails. A string of 28 cm is tight. So the segment is **28 cm** long."
+  },
+  {
+    "title": "The line",
+    "content": "Now think of the segment AB. Let it go on past A, and also past B. It never stops. This is the **line AB**. ↔️\n\nA line has **no end points**. You can never draw a whole line, because no paper is big enough. So we draw a part of it and put an **arrow at both ends**.\n\nYou can name a line in two ways:\n\n- with two of its points: line AB\n- with one small letter: line m\n\n**Two important facts:**\n\n1. Through **one** point pass **endless** lines.\n2. Through **two** points passes **exactly one** line.\n\nSo two points are enough to fix a line."
+  },
+  {
+    "title": "The ray",
+    "content": "Switch on a torch. The light starts at the torch and goes on and on in one direction. This is like a **ray**. 🔦\n\nA ray has **one starting point** and **no end**. Sunlight also comes to us in rays.\n\nWe name it with two letters:\n\n- the **first** letter is the starting point,\n- the **second** letter is any other point on the way.\n\n**Ray AB** starts at A and passes through B. **Ray BA** starts at B and passes through A. They go in opposite directions, so they are **not** the same!\n\n**Example:** C lies between A and B. Then ray AC and ray AB are the same ray. Both start at A and go the same way."
+  },
+  {
+    "title": "Compare all four",
+    "content": "Look at the table. The **ends** make the difference. 👀\n\n| Figure | End points | Can you measure its length? |\n|---|---|---|\n| Point | it is only a place | no length |\n| Line segment AB | 2: A and B | yes |\n| Ray AB | 1: A | no, it goes on |\n| Line AB | none | no, it goes on |\n\n**How to draw them:**\n\n- segment: a dot at both ends\n- ray: a dot at the start, an arrow at the other side\n- line: an arrow at both ends\n\n**Remember:** the segment AB is a part of the ray AB. And the ray AB is a part of the line AB."
+  },
+  {
+    "title": "Tips and practice",
+    "content": "Take a pencil and draw a small picture first. ✏️\n\n**Try first, then check:**\n\n- **P, Q, R lie on one line, in this order. How many segments?** PQ, QR and PR: 3 segments.\n- **Is ray PQ the same as ray QP?** No. They start at different points.\n- **How many lines pass through two points?** Exactly one.\n- **Two straight lines cross. How many crossing points?** Only one.\n\n⚠️ Do not forget the long segment! With P, Q and R many children count only PQ and QR.\n\n**Look around you:** the edge of a book, a cricket pitch from wicket to wicket and a stretched thread all remind us of a line segment.\n\n**In the lab:** pull a string tight for an ant, light lamps with rays and lines, and draw lines through pins."
+  }
+]

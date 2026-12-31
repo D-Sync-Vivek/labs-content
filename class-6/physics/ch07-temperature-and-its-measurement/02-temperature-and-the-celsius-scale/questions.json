@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does temperature tell us?",
+      "options": [
+        {
+          "label": "A",
+          "text": "How long a thing is"
+        },
+        {
+          "label": "B",
+          "text": "How hot or cold a thing is"
+        },
+        {
+          "label": "C",
+          "text": "How old a thing is"
+        },
+        {
+          "label": "D",
+          "text": "How heavy a thing is"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A hotter thing has a higher temperature."
+    },
+    {
+      "type": "single_choice",
+      "question": "You make your own scale. Where do you find the mark 0 °C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In boiling water"
+        },
+        {
+          "label": "B",
+          "text": "In your hand"
+        },
+        {
+          "label": "C",
+          "text": "In hot tea"
+        },
+        {
+          "label": "D",
+          "text": "In melting ice"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Melting ice always has 0 °C."
+    },
+    {
+      "type": "single_choice",
+      "question": "Between 40 and 50 there are 5 equal parts. How much is one part?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 °C"
+        },
+        {
+          "label": "B",
+          "text": "1 °C"
+        },
+        {
+          "label": "C",
+          "text": "10 °C"
+        },
+        {
+          "label": "D",
+          "text": "5 °C"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "10 ÷ 5 = 2, so one part is 2 °C."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which is the correct way to write it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "°25 C"
+        },
+        {
+          "label": "B",
+          "text": "25 C°"
+        },
+        {
+          "label": "C",
+          "text": "25 °C"
+        },
+        {
+          "label": "D",
+          "text": "C 25°"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "First the number, then a space, then °C."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two marks do we set first on a Celsius scale?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Melting ice: 0 °C"
+        },
+        {
+          "label": "B",
+          "text": "Classroom: 0 °C"
+        },
+        {
+          "label": "C",
+          "text": "Boiling water: 100 °C"
+        },
+        {
+          "label": "D",
+          "text": "Healthy body: 50 °C"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The space between these two marks is divided into 100 equal parts."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things are hotter than a healthy body?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hot tea"
+        },
+        {
+          "label": "B",
+          "text": "Melting ice"
+        },
+        {
+          "label": "C",
+          "text": "The inside of a fridge"
+        },
+        {
+          "label": "D",
+          "text": "Boiling water"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A healthy body has about 37 °C. Tea has about 60 °C, boiling water 100 °C."
+    },
+    {
+      "type": "true_false",
+      "question": "You may set the mark 0 while the red liquid is still falling.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Wait until it stands still. If not, the mark is too high."
+    },
+    {
+      "type": "true_false",
+      "question": "The kelvin is the SI unit of temperature.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Scientists use the kelvin. In daily life we use °C."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The marks and numbers beside the red liquid are called a ______.",
+      "correct_answer": [
+        "scale"
+      ],
+      "marks": 1,
+      "explanation": "Without a scale we cannot read a number."
+    },
+    {
+      "type": "short_answer",
+      "question": "In the morning it is 12 °C. In the afternoon it is 30 °C. By how many degrees Celsius did it become warmer? Write only the number.",
+      "correct_answer": [
+        "18"
+      ],
+      "marks": 1,
+      "explanation": "30 − 12 = 18."
+    }
+  ]
+}

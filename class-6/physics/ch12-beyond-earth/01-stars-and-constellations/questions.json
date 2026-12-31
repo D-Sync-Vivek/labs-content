@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which star stands over the north all night?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Pole Star"
+        },
+        {
+          "label": "B",
+          "text": "Bellatrix"
+        },
+        {
+          "label": "C",
+          "text": "Sirius"
+        },
+        {
+          "label": "D",
+          "text": "Rigel"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The Pole Star is almost exactly above the North Pole, so it shows north."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do the stars seem to move during the night?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Because the Moon pulls them"
+        },
+        {
+          "label": "B",
+          "text": "Because they fly away from us"
+        },
+        {
+          "label": "C",
+          "text": "Because the Earth turns"
+        },
+        {
+          "label": "D",
+          "text": "Because the wind moves them"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "We turn with the Earth, so the sky seems to turn the other way."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which stars point to the Pole Star?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The three belt stars of Orion"
+        },
+        {
+          "label": "B",
+          "text": "Two stars on the outer side of the bowl of Saptarishi"
+        },
+        {
+          "label": "C",
+          "text": "The last two stars of the handle of Saptarishi"
+        },
+        {
+          "label": "D",
+          "text": "Sirius and Rigel"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "These two are the pointer stars. Carry their line on about 5 times."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do we see no stars at noon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They fall down in the morning"
+        },
+        {
+          "label": "B",
+          "text": "They stop shining"
+        },
+        {
+          "label": "C",
+          "text": "They are all below the ground"
+        },
+        {
+          "label": "D",
+          "text": "The bright sky hides them"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Sunlight makes the air bright. The faint stars cannot be seen in it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about stars are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Stars shine with their own light"
+        },
+        {
+          "label": "B",
+          "text": "All stars are equally far away"
+        },
+        {
+          "label": "C",
+          "text": "The Sun is a star"
+        },
+        {
+          "label": "D",
+          "text": "The Pole Star is the brightest star of the night"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Stars are at very different distances. Sirius is the brightest star of the night."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about Orion are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its belt points to Sirius"
+        },
+        {
+          "label": "B",
+          "text": "Its stars are close neighbours in space"
+        },
+        {
+          "label": "C",
+          "text": "It is the same as Saptarishi"
+        },
+        {
+          "label": "D",
+          "text": "Three of its stars form a belt"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The stars of Orion are at very different distances from us."
+    },
+    {
+      "type": "true_false",
+      "question": "People in different countries saw different figures in the same stars.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The seven stars of Saptarishi are a big spoon, the Big Dipper, for other people."
+    },
+    {
+      "type": "true_false",
+      "question": "The Pole Star is the brightest star of the night sky.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The brightest star of the night is Sirius."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A pattern of stars that people have named is called a ______.",
+      "correct_answer": [
+        "constellation"
+      ],
+      "marks": 1,
+      "explanation": "Orion is a constellation."
+    },
+    {
+      "type": "short_answer",
+      "question": "On a star map the two pointer stars are 2 cm apart. About how many cm from them is the Pole Star? Write only the number.",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "Carry their distance on 5 times: 5 × 2 cm = 10 cm."
+    }
+  ]
+}

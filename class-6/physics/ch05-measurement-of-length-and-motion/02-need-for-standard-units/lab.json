@@ -1,0 +1,30 @@
+{
+  "slug": "need-for-standard-units-c6",
+  "title": "Need for standard units",
+  "description": "Pull a small and a large hand along the same mat and compare the two numbers. Mark, saw and hang a door that was ordered in handspans. Hand sticks to four cloth sellers until every buyer gets the same length.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Measurement of Length and Motion",
+    "topicNo": 2,
+    "topic": "Need for standard units"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Fair Measurer",
+    "description": "Knows why everybody must use the same unit.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure one mat yourself with the hands of a child and a grandfather",
+    "Mark, saw and hang a door ordered in handspans or in sticks",
+    "Hand out sticks until a cloth market is fair",
+    "Solve five problems about standard units"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Where must the centre of the protractor lie?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anywhere inside the angle"
+        },
+        {
+          "label": "B",
+          "text": "On the edge of the page"
+        },
+        {
+          "label": "C",
+          "text": "On the end of an arm"
+        },
+        {
+          "label": "D",
+          "text": "On the vertex of the angle"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both arms start at the vertex. The protractor counts from there."
+    },
+    {
+      "type": "single_choice",
+      "question": "One arm lies on 0 of the inner row. The other arm points at 40 in the inner row and at 140 in the outer row. How large is the angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "140°"
+        },
+        {
+          "label": "B",
+          "text": "40°"
+        },
+        {
+          "label": "C",
+          "text": "100°"
+        },
+        {
+          "label": "D",
+          "text": "180°"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Stay in the row that has 0 at the first arm."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two arms point at 20 and 90 in the same row. How large is the angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20°"
+        },
+        {
+          "label": "B",
+          "text": "70°"
+        },
+        {
+          "label": "C",
+          "text": "110°"
+        },
+        {
+          "label": "D",
+          "text": "90°"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "90 − 20 = 70."
+    },
+    {
+      "type": "single_choice",
+      "question": "An angle is smaller than the corner of a book. Sita reads 120°. What happened?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The arms are too short"
+        },
+        {
+          "label": "B",
+          "text": "The paper is too large"
+        },
+        {
+          "label": "C",
+          "text": "Nothing, 120° is right"
+        },
+        {
+          "label": "D",
+          "text": "She read the other row"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A book corner is 90°. The right number is 60°."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What must you do before you read the number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Put the centre on the vertex"
+        },
+        {
+          "label": "B",
+          "text": "Put the zero line on one arm"
+        },
+        {
+          "label": "C",
+          "text": "Make both arms equally long"
+        },
+        {
+          "label": "D",
+          "text": "Turn the page upside down"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Centre and zero line decide if the reading is right."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are true for a full turn and a half turn?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A full turn is 360°"
+        },
+        {
+          "label": "B",
+          "text": "A half turn is 180°"
+        },
+        {
+          "label": "C",
+          "text": "A full turn is 100°"
+        },
+        {
+          "label": "D",
+          "text": "A half turn is 90°"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A half turn is half of 360°."
+    },
+    {
+      "type": "true_false",
+      "question": "If you make the arms of an angle longer, the angle gets larger.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The size is only the opening between the arms."
+    },
+    {
+      "type": "true_false",
+      "question": "At one place of the protractor the two numbers make 180 together.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "For example 50 and 130."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The point where the two arms of an angle meet is called the ______.",
+      "correct_answer": [
+        "vertex"
+      ],
+      "marks": 1,
+      "explanation": "It is the corner of the angle."
+    },
+    {
+      "type": "short_answer",
+      "question": "You fold a paper half circle in the middle, and then once more in the middle. How many degrees has the tip?",
+      "correct_answer": [
+        "45"
+      ],
+      "marks": 1,
+      "explanation": "180, then 90, then 45."
+    }
+  ]
+}

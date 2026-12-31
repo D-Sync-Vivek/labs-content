@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The first step: Aryabhata",
+    "content": "In 1975 a small shiny ball with 26 flat sides went into space. It was **Aryabhata**, India’s first satellite! 🛰️\n\nA **satellite** is a body that goes round a planet or a moon. The Moon is a natural satellite of the Earth. Aryabhata was made by people.\n\nIt was named after a great Indian mathematician. He lived about 1500 years ago.\n\nIndia’s space work is done by **ISRO**, the Indian Space Research Organisation. Today its satellites help us every day:\n\n- they watch clouds and storms\n- they carry TV and phone signals\n- they help ships and buses find their way\n\n🧩 **Puzzle:** The Earth goes round the Sun. Is the Earth a satellite of the Moon?\n\n*Answer:* No. The Moon goes round the Earth, not the other way round."
+  },
+  {
+    "title": "Names that tell the way",
+    "content": "Many names come from Indian languages. **Yaan** means vehicle. 🚀\n\n| Mission | Start | Where it worked |\n|---|---|---|\n| Chandrayaan-1 | 2008 | round the Moon |\n| Mangalyaan | 2013 | round Mars |\n| AstroSat | 2015 | round the Earth |\n| Chandrayaan-3 | 2023 | on the Moon |\n| Aditya-L1 | 2023 | between Earth and Sun |\n\n**Chandra** means Moon, **Mangal** means Mars, **Aditya** means Sun.\n\nChandrayaan-1 helped to find water on the Moon. Mangalyaan came to Mars in September 2014, at India’s first try. AstroSat is a space telescope: it looks at stars from above the air.\n\n🧩 **Puzzle:** Gagan means sky. What does Gaganyaan mean?\n\n*Answer:* Sky vehicle. It is to carry people from India to space. India is preparing it."
+  },
+  {
+    "title": "Watching the Sun from far away",
+    "content": "Does Aditya-L1 fly to the Sun? No! It would get far too hot. ☀️\n\nIt works at a place **1.5 million km** from the Earth. This sounds far. It is about 4 times as far as the Moon. But the Sun is **150 million km** away. So Aditya-L1 went only 1 of 100 steps.\n\nWhy not stay close to the Earth? There the Earth hides the Sun again and again. From its place Aditya-L1 sees the Sun all the time.\n\nIt looks for storms on the Sun. They can disturb satellites and radio.\n\n**Be careful:** never look at the Sun yourself, not even with sunglasses, and never through a telescope or binoculars. Aditya-L1 has special instruments for it."
+  },
+  {
+    "title": "A soft landing",
+    "content": "The Moon pulls everything down. This pull is called **gravity**. It is about 6 times weaker than on the Earth. Still, a falling lander gets faster and faster! 🌙\n\nOn the Earth a parachute helps. On the Moon it does not: there is **no air** that could push it open. Only an engine can brake.\n\nIn 2019 the lander of Chandrayaan-2 did not land softly. Its other part, the **orbiter**, worked well and flew round the Moon. The team looked for the mistakes and made the next lander stronger.\n\nOn **23 August 2023** Vikram, the lander of Chandrayaan-3, landed softly near the south pole of the Moon. No country had done this there before. It landed all alone, with its own computer, because radio from the Earth is too slow. The way down took about 19 minutes. Now 23 August is **National Space Day**.\n\n🧩 **Puzzle:** Why does Vikram have legs and no wheels?\n\n*Answer:* It only has to stand. Driving is the job of the rover Pragyan."
+  },
+  {
+    "title": "Pragyan plans ahead",
+    "content": "**Pragyan** is a rover, a small car for another world. It has six wheels, a solar panel and a mass of 26 kg. It drove about 100 m, very slowly: about 1 cm in one second. 🐢\n\nCan you steer it like a toy car? No. Radio is as fast as light, but the Moon is 384 000 km away:\n\n- your command needs about 1.3 seconds to the Moon\n- the answer needs about 1.3 seconds back\n- together: about **2.6 seconds**\n\nYou would see a crater too late. So people look at the pictures, make a **list of commands** and send it.\n\nOne day Pragyan met a crater 4 m wide. The people on the Earth sent it back on a safer way."
+  },
+  {
+    "title": "Be a mission planner",
+    "content": "Play rover with a friend, in a safe open room. 🤖\n\n1. Put a book on the floor. It is the crater.\n2. Write a list: 3 steps forward, turn left, 2 steps forward ...\n3. Your friend listens to the whole list first and then walks.\n4. Did your friend touch the book? Then change the list.\n\n**Left** and **right** are always seen from the rover, not from you! This is the most common mistake.\n\nReal planners do the same. They test each list on the Earth before they send it.\n\n**In the lab:** bring six spacecraft to their places, land Vikram with short pushes of the engine and lead Pragyan round the craters with only one message."
+  }
+]

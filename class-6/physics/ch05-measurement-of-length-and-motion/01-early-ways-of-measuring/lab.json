@@ -1,0 +1,30 @@
+{
+  "slug": "early-ways-of-measuring-c6",
+  "title": "Early ways of measuring",
+  "description": "Drag a hand along a cloth and lay handspan after handspan. Check for gaps and overlaps. Measure a leaf, a bench and a path with angul, handspan, cubit and pace, and measure the leftover part with a smaller unit.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Measurement of Length and Motion",
+    "topicNo": 1,
+    "topic": "Early ways of measuring — handspan, cubit, angul"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Handspan Hero",
+    "description": "Measures with hand, arm and pace, without gaps and overlaps.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Lay handspans along a cloth yourself and check for gaps and overlaps",
+    "Measure a leaf, a bench and a path with four body units",
+    "Measure ever new lengths with handspans and angul",
+    "Solve five problems about body units"
+  ]
+}

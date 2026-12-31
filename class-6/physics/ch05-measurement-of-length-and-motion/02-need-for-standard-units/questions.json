@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Two people measure the same table with handspans and get different numbers. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tables cannot be measured"
+        },
+        {
+          "label": "B",
+          "text": "Their hands are not equally long"
+        },
+        {
+          "label": "C",
+          "text": "One of them was tired"
+        },
+        {
+          "label": "D",
+          "text": "The table grew"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The unit is different from person to person."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is a standard unit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A unit that is the same for everybody"
+        },
+        {
+          "label": "B",
+          "text": "The longest unit"
+        },
+        {
+          "label": "C",
+          "text": "The width of my finger"
+        },
+        {
+          "label": "D",
+          "text": "A unit only for kings"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Everybody can use it and gets the same result."
+    },
+    {
+      "type": "single_choice",
+      "question": "Anu counts 12 handspans, Grandfather 8 for the same mat. Whose hand is longer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anu’s"
+        },
+        {
+          "label": "B",
+          "text": "Nobody can know"
+        },
+        {
+          "label": "C",
+          "text": "Both are equal"
+        },
+        {
+          "label": "D",
+          "text": "Grandfather’s"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A longer unit fits fewer times, so the number is smaller."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ravi wants a door from another town. What is the safest thing to send?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number 10"
+        },
+        {
+          "label": "B",
+          "text": "A photo of his hand"
+        },
+        {
+          "label": "C",
+          "text": "A stick cut to the right length"
+        },
+        {
+          "label": "D",
+          "text": "The words “10 handspans”"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The stick has the same length in both towns."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these change from person to person?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pace"
+        },
+        {
+          "label": "B",
+          "text": "Its exact copy"
+        },
+        {
+          "label": "C",
+          "text": "One agreed stick"
+        },
+        {
+          "label": "D",
+          "text": "Handspan"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Body units depend on the person."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does a good standard unit need?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Everybody agrees on it"
+        },
+        {
+          "label": "B",
+          "text": "It does not change"
+        },
+        {
+          "label": "C",
+          "text": "It must be made of gold"
+        },
+        {
+          "label": "D",
+          "text": "It must be very long"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Its length can be chosen freely, but it must stay the same for all."
+    },
+    {
+      "type": "true_false",
+      "question": "Three sellers use the same stick, but the fourth seller uses a longer one. All buyers get the same length of cloth.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Buyers of the fourth seller get more cloth. All four must use the same unit."
+    },
+    {
+      "type": "true_false",
+      "question": "A standard unit is the same in every town.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is why people can trust it."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A result of a measurement needs a number and a ______.",
+      "correct_answer": [
+        "unit"
+      ],
+      "marks": 1,
+      "explanation": "Without the unit nobody knows what the number means."
+    },
+    {
+      "type": "short_answer",
+      "question": "Every seller has a copy of the same stick. One piece of cloth is 3 sticks long. How many sticks long are 4 such pieces together? Write only the number.",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "4 × 3 = 12 sticks. With one agreed stick you can simply add up all the pieces."
+    }
+  ]
+}

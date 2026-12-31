@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Meet your scale",
+    "content": "Take the scale out of your school bag. 📏 What do you see?\n\n- Long marks with **numbers**: 0, 1, 2, 3 ... From one number to the next it is **1 centimetre (cm)**.\n- Short marks between them. They cut each centimetre into **10 small parts**. Each small part is **1 millimetre (mm)**.\n\n**Example:** the tip of a pencil is 4 small parts after the 11. We write **11.4 cm** and say “eleven point four centimetres”.\n\nLook at the left end. On many scales the **0 mark** is not at the edge. There is a little wood or plastic before it. Remember this, it is a famous trap!\n\n🧩 **Puzzle:** A leaf ends 6 small parts after the 8. How long is it, if it starts at 0?\n\n*Answer:* 8.6 cm."
+  },
+  {
+    "title": "Lay it well",
+    "content": "Asha measures her pencil three times and gets three numbers. What went wrong? 🤔\n\n| The scale lies | What happens |\n|---|---|\n| **far away** | The eye must jump over to the marks. |\n| **slanted** | The marks do not run along the pencil. |\n| **with the edge at the start** | The part before the 0 is left out. |\n| **touching, straight, 0 at the start** | Now the reading is right. ✅ |\n\nSo check three things: Does the scale **touch**? Does it lie **along** the length? Is the **0 mark** at the start?"
+  },
+  {
+    "title": "Read the end mark",
+    "content": "The scale lies well. Now read the end. 🔍\n\n1. Find the last number **before** the end. Say it is 7.\n2. Count the small parts **after** this number. Say there are 3.\n3. The length is **7.3 cm**.\n\n**Two small mistakes that many people make**\n- They take the number *after* the end, here 8. But the end is between 7 and 8, so it is 7 point something.\n- They forget the unit. “7.3” alone says nothing. 7.3 **cm** is a length."
+  },
+  {
+    "title": "Where is your eye?",
+    "content": "Three friends read the same scale. Ravi sits on the left, Meera on the right. Kabir looks from exactly above. They get three numbers! 👀\n\nThe tip of a thick thing is a little **above** the marks. From the side the eye looks past the tip and meets another mark.\n\n- Eye on the left: the number is too large.\n- Eye on the right: the number is too small.\n- Eye **exactly above** the end: right.\n\nA flat paper arrow lies on the marks. For it the place of the eye does not matter. The thicker the thing, the larger the mistake.\n\n🧩 **Puzzle:** You sit beside a friend. You both look at the same scale, but it lies in front of your friend. Who reads better?\n\n*Answer:* Your friend, who can look from exactly above."
+  },
+  {
+    "title": "The broken scale",
+    "content": "Oh no, the scale is broken and the 0 is gone! 😮 Can you throw it away? No, it still works.\n\nPut any full mark at the start, for example the **2**. Read the mark at the end, for example **8.5**.\n\nNow take the smaller number away from the larger one:\n\n**8.5 − 2 = 6.5**, so the length is **6.5 cm**.\n\nDo not count the marks. From 2 to 5 there are *four* marks (2, 3, 4, 5), but only **three spaces**. The length is 3 cm. Count the spaces!\n\n🧩 **Puzzle:** A stick starts at 3 and ends at 11. How long is it?\n\n*Answer:* 11 − 3 = 8, so 8 cm."
+  },
+  {
+    "title": "Be a careful measurer",
+    "content": "Try this at home with a pencil, a comb and a spoon. 🏠\n\n1. **Guess** first.\n2. Lay the scale: touching, straight, 0 at the start.\n3. Look from exactly above the end.\n4. Write the number **and** the unit.\n5. Start at the 3 now and take 3 away. Do you get the same length?\n\nAsk a friend to measure the same things. If your numbers differ, look for the reason together.\n\n**In the lab:** drag the scale to a pencil, a comb and a spoon and see if the case fits, move the eye, and repair a toy railway with a broken scale."
+  }
+]

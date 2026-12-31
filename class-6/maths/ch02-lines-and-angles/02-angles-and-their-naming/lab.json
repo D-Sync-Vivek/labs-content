@@ -1,0 +1,30 @@
+{
+  "slug": "angles-and-their-naming-c6",
+  "title": "Angles and their naming",
+  "description": "Find the vertex and the arms of an angle in things that open, name every angle between four roads and learn why the vertex letter stands in the middle.",
+  "subject": "Maths",
+  "class": 6,
+  "curriculum": {
+    "book": "Ganita Prakash",
+    "chapterNo": 2,
+    "chapter": "Lines and Angles",
+    "topicNo": 2,
+    "topic": "Angles and their naming"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Vertex Finder",
+    "description": "Finds the vertex and the arms of an angle and names it correctly.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the point that does not move when a thing opens",
+    "Find and name all angles between four roads",
+    "Walk the three letters of a name and see where the angle is",
+    "Solve five missions about names of angles"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A thing is moving when, compared with a reference point, its ... changes with time.",
+      "options": [
+        {
+          "label": "A",
+          "text": "name"
+        },
+        {
+          "label": "B",
+          "text": "colour"
+        },
+        {
+          "label": "C",
+          "text": "place"
+        },
+        {
+          "label": "D",
+          "text": "weight"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Motion means that the place changes with time."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which kind of motion is a mango falling from a tree?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oscillatory"
+        },
+        {
+          "label": "B",
+          "text": "Linear"
+        },
+        {
+          "label": "C",
+          "text": "Periodic"
+        },
+        {
+          "label": "D",
+          "text": "Circular"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It falls down along a straight line, and only once."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is the motion of a swing not circular?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It turns back and never goes all the way round"
+        },
+        {
+          "label": "B",
+          "text": "It is too slow"
+        },
+        {
+          "label": "C",
+          "text": "It has ropes"
+        },
+        {
+          "label": "D",
+          "text": "It moves along a straight line"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Its path is bent, but the swing moves to and fro."
+    },
+    {
+      "type": "single_choice",
+      "question": "You sit in a moving bus. Compared with which thing are you at rest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A house beside the road"
+        },
+        {
+          "label": "B",
+          "text": "The bus stop"
+        },
+        {
+          "label": "C",
+          "text": "A tree beside the road"
+        },
+        {
+          "label": "D",
+          "text": "Your seat"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Your place does not change compared with your seat."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things are in circular motion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A cabin of a giant wheel"
+        },
+        {
+          "label": "B",
+          "text": "A see-saw"
+        },
+        {
+          "label": "C",
+          "text": "The tip of a clock hand"
+        },
+        {
+          "label": "D",
+          "text": "A child on a straight slide"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both go round a middle point along a circle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which motions are periodic?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A fan that turns steadily"
+        },
+        {
+          "label": "B",
+          "text": "A swinging bell"
+        },
+        {
+          "label": "C",
+          "text": "A ball that rolls away"
+        },
+        {
+          "label": "D",
+          "text": "A falling mango"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "They repeat after equal times."
+    },
+    {
+      "type": "true_false",
+      "question": "With a much bigger pull, one swing takes twice as long.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The time stays nearly the same. A longer rope makes it longer."
+    },
+    {
+      "type": "true_false",
+      "question": "The motion of a clock hand is circular and also periodic.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It goes along a circle and is back after equal times."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Motion along a straight line is called ______ motion.",
+      "correct_answer": [
+        "linear"
+      ],
+      "marks": 1,
+      "explanation": "Linear comes from the word line."
+    },
+    {
+      "type": "short_answer",
+      "question": "One swing takes 3 seconds, there and back. How many seconds do 4 swings take? Write only the number.",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "4 × 3 = 12 seconds. Every swing takes the same time."
+    }
+  ]
+}

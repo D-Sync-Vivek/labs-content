@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Why are window panes made of clear glass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It bends easily"
+        },
+        {
+          "label": "B",
+          "text": "You can see through it"
+        },
+        {
+          "label": "C",
+          "text": "It is soft"
+        },
+        {
+          "label": "D",
+          "text": "It soaks up water"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Light comes in through clear glass, and the rain stays out."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which material is best for a towel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Plastic sheet"
+        },
+        {
+          "label": "B",
+          "text": "Cotton cloth"
+        },
+        {
+          "label": "C",
+          "text": "Steel"
+        },
+        {
+          "label": "D",
+          "text": "Glass"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A towel must soak up water. Cotton cloth does this well."
+    },
+    {
+      "type": "single_choice",
+      "question": "An umbrella made of steel keeps the rain out. Why is it still a poor choice?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It tears in the rain"
+        },
+        {
+          "label": "B",
+          "text": "It is too heavy"
+        },
+        {
+          "label": "C",
+          "text": "It soaks up water"
+        },
+        {
+          "label": "D",
+          "text": "You can see through it"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "You must carry an umbrella. It has to be light and should fold."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which materials are good for a raincoat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Paper"
+        },
+        {
+          "label": "B",
+          "text": "Nylon that keeps water out"
+        },
+        {
+          "label": "C",
+          "text": "Plastic sheet"
+        },
+        {
+          "label": "D",
+          "text": "Wool"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Paper gets weak in water, and wool soaks it up."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What should you think about when you choose a material?",
+      "options": [
+        {
+          "label": "A",
+          "text": "What the object must do"
+        },
+        {
+          "label": "B",
+          "text": "If it is safe"
+        },
+        {
+          "label": "C",
+          "text": "Only the colour"
+        },
+        {
+          "label": "D",
+          "text": "Only what your friend has"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The job and safety are important. Weight, price and rubbish matter too."
+    },
+    {
+      "type": "true_false",
+      "question": "There can be more than one good material for an object.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Nylon and plastic sheet are both good for an umbrella."
+    },
+    {
+      "type": "true_false",
+      "question": "The object with the lowest price is always the cheapest after a year.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "If it lasts only a week, you must buy it again and again."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Bicycle tyres are made of ______, because it bends and grips the road.",
+      "correct_answer": [
+        "rubber"
+      ],
+      "marks": 1,
+      "explanation": "Rubber can be squeezed and springs back, and it does not slip easily."
+    },
+    {
+      "type": "short_answer",
+      "question": "A thin bottle costs 20 rupees and lasts 1 week. How many rupees do you pay for 4 weeks?",
+      "correct_answer": [
+        "80"
+      ],
+      "marks": 1,
+      "explanation": "4 × 20 = 80 rupees."
+    },
+    {
+      "type": "short_answer",
+      "question": "One glass bottle lasts 10 weeks. How many glass bottles do you need for 30 weeks?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "10 + 10 + 10 = 30, so 3 bottles."
+    }
+  ]
+}

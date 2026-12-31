@@ -1,0 +1,30 @@
+{
+  "slug": "comparing-angles-c6",
+  "title": "Comparing angles",
+  "description": "Compare two angles by laying one on the other, copy an angle with a transparent circle and find slopes with equal angles in a toy car race.",
+  "subject": "Maths",
+  "class": 6,
+  "curriculum": {
+    "book": "Ganita Prakash",
+    "chapterNo": 2,
+    "chapter": "Lines and Angles",
+    "topicNo": 3,
+    "topic": "Comparing angles"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Angle Judge",
+    "description": "Compares angles by laying one on the other or with a clear circle.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Guess which angle is greater, then lay one on the other",
+    "Open an angle until it equals another one and check with a clear circle",
+    "Make two sloping boards equally steep and race toy cars",
+    "Solve five missions about comparing angles"
+  ]
+}

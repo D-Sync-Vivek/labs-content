@@ -1,0 +1,30 @@
+{
+  "slug": "measuring-curved-lines-c6",
+  "title": "Measuring curved lines",
+  "description": "Drag a thread along every bend of a river, a toy snake and a leaf, and see how it gets shorter when you cut the bends. Lay long and short straws along a snail trail and compare them with the thread. Roll a bottle cap, a bangle and a jar lid for one full turn.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Measurement of Length and Motion",
+    "topicNo": 5,
+    "topic": "Measuring curved lines"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Curve Tracker",
+    "description": "Measures curved lines with a thread, straws and one full turn.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Lay a thread along ever new curves yourself and measure it",
+    "Lay straws of three lengths along a snail trail and compare them with the thread",
+    "Guess and test how far a round thing rolls in one full turn",
+    "Solve five missions about curved lines"
+  ]
+}

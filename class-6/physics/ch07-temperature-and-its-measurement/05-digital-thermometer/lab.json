@@ -1,0 +1,30 @@
+{
+  "slug": "digital-thermometer-c6",
+  "title": "Digital thermometer",
+  "description": "Measure with a digital thermometer yourself: wash the tip, press the button, put it into the armpit and wait for the beep. Use an infrared thermometer at the school gate, and choose the right thermometer for a sleeping baby, hot water, an ill friend and the air.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 7,
+    "chapter": "Temperature and its Measurement",
+    "topicNo": 5,
+    "topic": "Digital thermometer"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Beep Master",
+    "description": "Measures with digital and infrared thermometers and picks the right one for each job.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Measure the temperature of children with a digital thermometer and wait for the beep",
+    "Check a queue of children with an infrared thermometer without touching them",
+    "Give the right thermometer to ever new jobs",
+    "Solve five problems about digital thermometers"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A big log floats and a small coin sinks. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The log is brown"
+        },
+        {
+          "label": "B",
+          "text": "The log is light for its size"
+        },
+        {
+          "label": "C",
+          "text": "The coin is round"
+        },
+        {
+          "label": "D",
+          "text": "Small things always sink"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The same size of water is heavier than the log, but lighter than the coin."
+    },
+    {
+      "type": "single_choice",
+      "question": "What happens if you make a lump of clay into a boat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The clay gets lighter"
+        },
+        {
+          "label": "B",
+          "text": "The water gets heavier"
+        },
+        {
+          "label": "C",
+          "text": "It sinks faster"
+        },
+        {
+          "label": "D",
+          "text": "The same clay can float"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The weight stays the same, but the hollow boat pushes away more water."
+    },
+    {
+      "type": "single_choice",
+      "question": "An egg lies at the bottom of a glass. What makes it float?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More tap water"
+        },
+        {
+          "label": "B",
+          "text": "A darker glass"
+        },
+        {
+          "label": "C",
+          "text": "Much salt in the water"
+        },
+        {
+          "label": "D",
+          "text": "A larger glass"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Salty water is heavier for its size than tap water."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things sink in tap water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A stone"
+        },
+        {
+          "label": "B",
+          "text": "A plastic ball full of air"
+        },
+        {
+          "label": "C",
+          "text": "A coin"
+        },
+        {
+          "label": "D",
+          "text": "A wooden log"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A stone and a coin are heavy for their size."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for a floating ice block?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is lighter than the same size of water"
+        },
+        {
+          "label": "B",
+          "text": "Most of it is above the water"
+        },
+        {
+          "label": "C",
+          "text": "Most of it is under water"
+        },
+        {
+          "label": "D",
+          "text": "It lies at the bottom"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "About 9 of 10 parts are under water."
+    },
+    {
+      "type": "true_false",
+      "question": "All heavy things sink.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A log or a ship is heavy, but it floats."
+    },
+    {
+      "type": "true_false",
+      "question": "A boat goes deeper into the water when you load it.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It must push away more water, because it weighs more now."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A thing that is heavier than the same size of water will ______.",
+      "correct_answer": [
+        "sink"
+      ],
+      "marks": 1,
+      "explanation": "It is heavy for its size."
+    },
+    {
+      "type": "short_answer",
+      "question": "A toy boat weighs 50 g and carries 30 g of marbles. It floats. How many grams of water does it push away?",
+      "correct_answer": [
+        "80"
+      ],
+      "marks": 1,
+      "explanation": "50 g + 30 g = 80 g. It pushes away as much water as it weighs."
+    },
+    {
+      "type": "short_answer",
+      "question": "A block weighs 300 g. The same size of water weighs 250 g. Does the block float or sink? (one word)",
+      "correct_answer": [
+        "sink"
+      ],
+      "marks": 1,
+      "explanation": "It is heavier than the same size of water."
+    }
+  ]
+}

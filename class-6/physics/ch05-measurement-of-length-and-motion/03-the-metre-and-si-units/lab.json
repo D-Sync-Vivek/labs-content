@@ -1,0 +1,30 @@
+{
+  "slug": "the-metre-and-si-units-c6",
+  "title": "The metre and SI units",
+  "description": "Fill 1 metre with pieces of 10 cm, 1 cm and 1 mm. Put the unit mm, cm, m or km on eight things and see each thing really get this size. Change centimetres and millimetres into metres and dig for a treasure.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Measurement of Length and Motion",
+    "topicNo": 3,
+    "topic": "The metre and SI units"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Metre Master",
+    "description": "Knows km, m, cm and mm and puts the right unit on everything.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill ever new gaps in 1 metre with pieces of 10 cm, 1 cm and 1 mm",
+    "Put the right unit on eight things and see the size of wrong ones",
+    "Change cm and mm into metres, walk there and dig for a treasure",
+    "Solve five problems about SI units of length"
+  ]
+}

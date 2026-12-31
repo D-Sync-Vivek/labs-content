@@ -1,0 +1,30 @@
+{
+  "slug": "sorting-and-grouping-materials-c6",
+  "title": "Sorting and grouping materials",
+  "description": "Sort twelve things by material, by use and by seeing through them, find the secret rule behind a group with few questions, and measure how groups on a shop shelf save time.",
+  "subject": "Chemistry",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Materials Around Us",
+    "topicNo": 4,
+    "topic": "Sorting and grouping materials"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Group Genius",
+    "description": "Finds the rule behind every group and sorts things so that they are quick to find.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sort the same heap by three different rules",
+    "Find a secret rule with as few questions as possible",
+    "Measure how groups on a shelf save time",
+    "Solve five problems about groups"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Same mat, two numbers",
+    "content": "Anu is 8. She measures a mat with her handspan: **12 handspans**. Then her grandfather measures the same mat: **8 handspans**. 🤨\n\nWho made a mistake? Nobody! Both worked well. But their hands are not equally long.\n\n| Unit | Anu | Grandfather |\n|---|---|---|\n| Handspan | 12 | 8 |\n| Cubit | 5 | 4 |\n| Foot | 9 | 7 |\n\nA **shorter** hand fits more often, so the number is **larger**. The mat did not change. Only the unit was different.\n\n🧩 **Puzzle:** Your little brother measures your bed with his handspan. Does he get a larger or a smaller number than you?\n\n*Answer:* If his hand is smaller than yours, he gets a larger number."
+  },
+  {
+    "title": "The door that did not fit",
+    "content": "Ravi orders a door: “10 handspans high, please!” The carpenter lives in another town. 🚪\n\n- Asha has a smaller hand than Ravi. Her door is **too short**. A crow can fly in!\n- Bala has a larger hand. This door is **too tall**. It does not go in.\n- Kiran has the same hand as Ravi. This door fits, but only **by luck**.\n\nThen Ravi sends a stick. He writes: “8 sticks high.” Now every carpenter makes the right door.\n\nThe words “10 handspans” change from person to person. The stick keeps its length.\n\n🧩 **Puzzle:** Could Ravi send a piece of string instead of the stick?\n\n*Answer:* Yes, if it has the right length and does not stretch."
+  },
+  {
+    "title": "A number is not enough",
+    "content": "“Bring a rope. It must be 7 long.” Can you do it? No! 7 fingers? 7 paces? 🪢\n\nEvery measurement needs a **number** and a **unit**.\n\nAnd both people must mean the **same** unit. In 1999 a spacecraft was lost near the planet Mars. Two teams had worked on it. One team used other units than the second team, and nobody noticed in time. The spacecraft came too close to Mars. 🚀\n\nSo a small word can be very important. Always write the unit, and use one that the others know."
+  },
+  {
+    "title": "What is a standard unit?",
+    "content": "Four cloth sellers all sell “4 cubits” for the same money. Each one measures with their own arm. The buyers are angry: some get much less cloth. 😠\n\nFirst everybody takes a stick, but the sticks are different. Still not fair! Then the market agrees on **one stick**. Every seller gets an exact copy. Now all pieces are equal.\n\nA unit that is **the same for everybody, everywhere** is called a **standard unit**.\n\nHow long must the stick be? That does not matter. People can agree on any length. But **all** of them must use the same one."
+  },
+  {
+    "title": "What makes a good standard?",
+    "content": "A good standard unit has four properties: ✅\n\n1. **Same for all:** it does not depend on one person.\n2. **It does not change:** not today, not in 50 years. A child's hand grows!\n3. **Easy to copy:** every shop and every school can have one.\n4. **Everybody agrees:** a unit helps only if others use it too.\n\n| Unit | Same for all? | Does not change? |\n|---|---|---|\n| my handspan | no | no |\n| a pace | no | no |\n| copies of one stick | yes | yes |\n\n🧩 **Puzzle:** Is a stick of ice a good standard?\n\n*Answer:* No. It melts, so its length changes."
+  },
+  {
+    "title": "One world, one system",
+    "content": "Long ago many towns and countries had their own units. Trade between them was hard. 🌍\n\nSo people from many countries agreed on common units. Today this set of units is called the **SI**, the International System of Units. It is used across the world.\n\nIts unit of length is the same in Delhi, in Paris and in Nairobi. You will meet it in the next lab.\n\n**In the lab:** pull a small and a large hand along one mat, make doors for Ravi, and hand out sticks until the market is fair."
+  }
+]

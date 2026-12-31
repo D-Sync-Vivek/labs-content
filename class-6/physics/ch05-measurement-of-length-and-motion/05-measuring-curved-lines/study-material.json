@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A scale cannot bend",
+    "content": "Look at a river on a map. It turns left, then right, then left again. 🏞️\n\nNow take your scale. It is straight and stiff. It can only measure from one end of the river to the other end, **straight across**. But a boat must follow every bend!\n\nA line that is not straight is called a **curved line**. You find them everywhere:\n\n- the edge of a leaf\n- a sleeping snake\n- the rim of a bangle\n- a path in a park\n\nA curved line is always **longer** than the straight way between its two ends.\n\n🧩 **Puzzle:** Two ants go from one end of a leaf to the other. One walks straight across, one walks along the edge. Who walks farther?\n\n*Answer:* The ant on the edge. Its way is curved."
+  },
+  {
+    "title": "The thread trick",
+    "content": "A thread can bend, and it can also be straight. So it is a perfect helper! 🧵\n\n1. Hold one end of the thread at the start of the line.\n2. Lay the thread along the line, bit by bit, into every bend.\n3. Mark the place on the thread where the line ends.\n4. Pull the thread straight and measure it with a scale.\n\n**Example:** Straight across, a small river on a map is 17 cm. The thread along the river is 26 cm. So the bends make the river 9 cm longer."
+  },
+  {
+    "title": "What can go wrong?",
+    "content": "The thread is only right if it lies well on the line. 🐍\n\n| The thread | The result |\n|---|---|\n| jumps over the bends | too short |\n| lies loose, with extra waves | too long |\n| follows every bend | right |\n\nAnu is in a hurry. Her thread jumps over two bends. She measures 21 cm. Ravi takes his time and gets 26 cm for the same line.\n\nWho is right? Ravi! Anu did not measure the two bends that she jumped over."
+  },
+  {
+    "title": "Straws on a snail trail",
+    "content": "No thread? Then lay short straight pieces, for example straws, one after the other. Count them. 🐌\n\n**Example:** 7 straws of 4 cm fit along a line. The line is about 7 × 4 = **28 cm** long.\n\nBut be careful: a straw is straight. It cuts across the bends.\n\n- **Long** straws cut across big bends. The result is much too short.\n- **Short** straws follow the bends better. The result is closer to the truth.\n\nOn a straight line there is nothing to cut across. There, long straws are just as good.\n\n🧩 **Puzzle:** You lay straws of 8 cm, then straws of 2 cm on the same trail. Which result is closer to the truth?\n\n*Answer:* The one with the 2 cm straws. They follow the bends better."
+  },
+  {
+    "title": "Roll it once",
+    "content": "How long is the way around a bangle? Roll it! ⭕\n\nMake a mark on the edge. Put the mark on the 0 of a scale. Roll the bangle until the mark is at the bottom again. This is **one full turn**. The bangle has rolled exactly as far as the way around it.\n\n| Thing | Width | One turn |\n|---|---|---|\n| Bottle cap | 5 cm | 15.7 cm |\n| Bangle | 6 cm | 18.8 cm |\n| Jar lid | 8 cm | 25.1 cm |\n\nSurprise: it is always **a little more than 3 widths**, for small things and for big things.\n\n🧩 **Puzzle:** A plate is 20 cm wide. Does it roll more or less than 60 cm in one turn?\n\n*Answer:* A little more, because one turn is a little more than 3 widths."
+  },
+  {
+    "title": "Try it at home",
+    "content": "You need a thread, a scale and a round lid. 🔍\n\n1. Draw a winding line on paper. You and a friend both **guess** its length.\n2. Lay a thread along it. Measure the thread.\n3. Who was closer, you or your friend?\n4. Roll the lid along the table for one full turn. Measure the way.\n5. Now lay the thread once around the lid. Do you get the same number?\n\nBoth ways should give nearly the same length. If not, did the lid slip?\n\n**In the lab:** lay a thread along a river, a snake and a leaf, lay straws along a snail trail, and roll a bangle for one full turn."
+  }
+]

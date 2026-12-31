@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which of these makes its own light?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Sun"
+        },
+        {
+          "label": "B",
+          "text": "The Moon"
+        },
+        {
+          "label": "C",
+          "text": "Jupiter"
+        },
+        {
+          "label": "D",
+          "text": "Venus"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The Sun is a star. The others are lit by the Sun."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which planet is the hottest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mars"
+        },
+        {
+          "label": "B",
+          "text": "Neptune"
+        },
+        {
+          "label": "C",
+          "text": "Mercury"
+        },
+        {
+          "label": "D",
+          "text": "Venus"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The thick air of Venus keeps the heat in, like a blanket."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which planet comes next after Mars, going away from the Sun?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Saturn"
+        },
+        {
+          "label": "B",
+          "text": "Venus"
+        },
+        {
+          "label": "C",
+          "text": "Jupiter"
+        },
+        {
+          "label": "D",
+          "text": "Earth"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The order is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which one does not belong to the Solar System?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Our Moon"
+        },
+        {
+          "label": "B",
+          "text": "Sirius"
+        },
+        {
+          "label": "C",
+          "text": "Saturn"
+        },
+        {
+          "label": "D",
+          "text": "Pluto"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Sirius is a star of its own, very far away. The others belong to our Sun."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are small rocky planets?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mercury"
+        },
+        {
+          "label": "B",
+          "text": "Saturn"
+        },
+        {
+          "label": "C",
+          "text": "Mars"
+        },
+        {
+          "label": "D",
+          "text": "Neptune"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Mercury, Venus, Earth and Mars are small and rocky. Saturn and Neptune are much larger."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Neptune needs much more time for one trip round the Sun than the Earth. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a dwarf planet"
+        },
+        {
+          "label": "B",
+          "text": "It moves more slowly"
+        },
+        {
+          "label": "C",
+          "text": "It has a blue colour"
+        },
+        {
+          "label": "D",
+          "text": "Its way is longer"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A far planet has a longer way, and it is slower too."
+    },
+    {
+      "type": "true_false",
+      "question": "A moon is always smaller than every planet.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Ganymede, a moon of Jupiter, is larger than the planet Mercury."
+    },
+    {
+      "type": "true_false",
+      "question": "Pluto is called a dwarf planet today.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It shares its path with many other bodies. Since 2006 it is no longer called a planet."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The largest planet of the Solar System is ______.",
+      "correct_answer": [
+        "Jupiter"
+      ],
+      "marks": 1,
+      "explanation": "About 11 Earths fit side by side across Jupiter."
+    },
+    {
+      "type": "short_answer",
+      "question": "How many planets go round the Sun? Do not count dwarf planets. Write only the number.",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
+    }
+  ]
+}
