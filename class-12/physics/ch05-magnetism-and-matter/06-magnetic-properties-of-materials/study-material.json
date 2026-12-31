@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Everything feels a magnet",
+    "content": "Iron jumps to a magnet. But what about aluminium, water or your own finger? With a strong magnet and a very good scale you find: **every** material feels the field! 🧲\n\nThere are three main groups:\n\n| Group | In a strong field | Examples |\n|---|---|---|\n| **Diamagnetic** | pushed out, very weakly | bismuth, copper, water |\n| **Paramagnetic** | pulled in, weakly | aluminium, platinum, oxygen |\n| **Ferromagnetic** | pulled in strongly | iron, nickel, cobalt |"
+  },
+  {
+    "title": "One number tells the group",
+    "content": "The **susceptibility** $\\chi$ tells how strongly a material is magnetised: $M = \\chi H$. The **relative permeability** is $\\mu_r = 1 + \\chi$.\n\n| | $\\chi$ | $\\mu_r$ |\n|---|---|---|\n| Diamagnetic | small, negative | a little below 1 |\n| Paramagnetic | small, positive | a little above 1 |\n| Ferromagnetic | very large | hundreds to thousands |\n\n**Examples:** water $-9 \\times 10^{-6}$, bismuth $-1.7 \\times 10^{-4}$, aluminium $+2.3 \\times 10^{-5}$.\n\nSome books print a value for bismuth that is ten times smaller. The group is the same."
+  },
+  {
+    "title": "Weighing a magnetic force",
+    "content": "Hang a long rod with its lower end in a strong field $B$ and its upper end outside. The force on it is\n\n$$F = \\frac{\\chi A B^2}{2\\mu_0}$$\n\n$A$ is the area of the end. This method is called the **Gouy balance**.\n\n**Example:** aluminium, 1 cm², 1 T:\n\n$$F = \\frac{2.3 \\times 10^{-5} \\times 10^{-4} \\times 1^2}{2 \\times 4\\pi \\times 10^{-7}} = 0.92\\ \\text{mN}$$\n\nThe scale shows 93 mg more. Because of $B^2$, the direction of the field does not matter."
+  },
+  {
+    "title": "Why do they differ?",
+    "content": "**Diamagnetic:** the electrons of each atom make fields that cancel. An outer field changes their motion a little, and this change acts **against** the field. It happens in every material, but it is weak.\n\n**Paramagnetic:** each atom is a tiny magnet, but heat turns them in all directions. A field lines up a few more of them.\n\n**Ferromagnetic:** neighbouring atoms line up by themselves. They form regions called **domains**. A field makes the well-placed domains grow, and the whole piece becomes a strong magnet."
+  },
+  {
+    "title": "Lines in, lines out",
+    "content": "Put a ball into an even field:\n\n- **Iron:** the lines crowd into it.\n- **Platinum:** a few more lines inside than outside.\n- **Bismuth:** a few less lines inside.\n- **Superconductor:** no line gets in at all.\n\nA superconductor is a **perfect diamagnet**: $\\chi = -1$ and $\\mu_r = 0$. This is the **Meissner effect**. It lets a magnet float above a cold superconductor. 🚄\n\n**Common mistake:** thinking that iron blocks the field. It gathers the lines and leads them."
+  },
+  {
+    "title": "Heat against order",
+    "content": "In a **paramagnet** heat disturbs the order. **Curie's law**:\n\n$$\\chi = \\frac{C}{T}$$\n\nwith $T$ in kelvin. Half the temperature, twice the $\\chi$.\n\nIn a **ferromagnet** the order breaks down at the **Curie temperature** $T_C$. Above it, the metal is only paramagnetic:\n\n| Metal | $T_C$ |\n|---|---|\n| Cobalt | 1394 K |\n| Iron | 1043 K (770 °C) |\n| Nickel | 631 K (358 °C) |\n| Gadolinium | 293 K (20 °C) |\n\nDiamagnetism hardly changes with temperature."
+  },
+  {
+    "title": "Soft or hard?",
+    "content": "Take the outer field away. What is left?\n\n- **Hard** magnetic materials, such as Alnico or steel, stay magnetic. They make permanent magnets.\n- **Soft** magnetic materials, such as soft iron, lose nearly all of it. They are used in electromagnets and transformers.\n\nA ferromagnet remembers its past: its magnetisation lags behind the field. This is called **hysteresis**.\n\n**In the lab:** in Too hot to hold, find out which metal loses its magnetism in a warm hand."
+  }
+]

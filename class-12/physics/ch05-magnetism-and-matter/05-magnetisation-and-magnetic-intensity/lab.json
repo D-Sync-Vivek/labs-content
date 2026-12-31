@@ -1,0 +1,31 @@
+{
+  "slug": "05-magnetisation-and-magnetic-intensity-c12",
+  "title": "Magnetisation and magnetic intensity",
+  "description": "Put different cores into a coil, line up the tiny magnets of a rod, and measure the susceptibility of three metals.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Magnetism and Matter",
+    "topicNo": 5,
+    "topic": "Magnetisation and magnetic intensity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Core Designer",
+    "description": "Can tell H, M and B apart, work out the magnetisation of a rod and find a susceptibility from the slope of a line.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill the core",
+    "Line them up",
+    "Measure χ",
+    "Challenge"
+  ]
+}

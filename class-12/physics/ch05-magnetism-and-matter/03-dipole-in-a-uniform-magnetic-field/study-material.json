@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A magnet in an even field",
+    "content": "Hang a bar magnet on a thread. It turns until it points north. Why does it only **turn**, and not fly away to the north? 🧭\n\nThe field of the Earth is **even** (uniform) around the magnet: same size and same direction everywhere. So\n\n- the N end is pulled one way,\n- the S end is pulled just as strongly the other way.\n\nThe two forces cancel, but they make a **torque**. With the magnetic moment $m$ and the angle $\\theta$ between $\\vec m$ and $\\vec B$:\n\n$$\\tau = m B \\sin\\theta$$"
+  },
+  {
+    "title": "Swinging about the field",
+    "content": "Turn the magnet a little and let go. The torque pulls it back, it swings past, and comes back again: an **oscillation**.\n\nFor small angles $\\sin\\theta \\approx \\theta$, and the time of one swing is\n\n$$T = 2\\pi\\sqrt{\\frac{I}{mB}}$$\n\n$I$ is the **moment of inertia**. It is large when much mass lies far from the thread.\n\n**Example:** $I = 1.5 \\times 10^{-5}$ kg m², $m = 0.60$ A m², $B = 0.40$ mT:\n\n$$T = 2\\pi\\sqrt{\\frac{1.5 \\times 10^{-5}}{0.60 \\times 4.0 \\times 10^{-4}}} = 1.6\\ \\text{s}$$"
+  },
+  {
+    "title": "Measuring a field with a watch",
+    "content": "Square the formula and solve it for the field:\n\n$$B = \\frac{4\\pi^2 I}{m\\,T^2}$$\n\n| Change | Time of one swing |\n|---|---|\n| 4 times the field | half |\n| 4 times the moment of inertia | double |\n| 4 times the magnetic moment | half |\n\n**A good trick:** do not time one swing. Time **ten** swings and divide by 10. Then your slow finger on the stopwatch matters ten times less. ⏱️"
+  },
+  {
+    "title": "Work and energy",
+    "content": "To turn the magnet **away** from the field you must do work. From $\\theta_1$ to $\\theta_2$:\n\n$$W = \\int_{\\theta_1}^{\\theta_2} mB\\sin\\theta\\,d\\theta = mB\\,(\\cos\\theta_1 - \\cos\\theta_2)$$\n\nThe work is stored as energy. We choose $U = 0$ at 90°. Then\n\n$$U = -mB\\cos\\theta = -\\vec m \\cdot \\vec B$$\n\n**Example:** $m = 1.0$ A m² and $B = 0.10$ T. From 0° to 60° you need $W = 0.10 \\times (1 - 0.5) = 0.050$ J.\n\n**Common mistake:** thinking that energy zero means the lowest energy. The lowest energy is $-mB$, at 0°."
+  },
+  {
+    "title": "Stable and unstable",
+    "content": "The torque is zero at two angles. But they are very different!\n\n| Angle | Energy | Balance |\n|---|---|---|\n| 0°, m along B | lowest, $-mB$ | **stable** |\n| 90° | zero | largest torque, no balance |\n| 180°, m against B | highest, $+mB$ | **unstable** |\n\nThink of a ball: at 0° it lies in a valley, at 180° it stands on top of a hill. ⛰️ To turn a dipole from the valley to the top you need $W = 2mB$."
+  },
+  {
+    "title": "When the field is uneven",
+    "content": "Near one pole of a magnet the field is **uneven**: strong close by, weak further away. Now one end of a small magnet is in a stronger field than the other end. The forces do not cancel any more.\n\n- $\\vec m$ along $\\vec B$: pulled to the **stronger** field.\n- $\\vec m$ against $\\vec B$: pushed to the **weaker** field.\n\nThat is why a magnet picks up a nail. First the nail becomes a magnet with its $\\vec m$ along the field. Then the uneven field pulls it in."
+  },
+  {
+    "title": "Electric and magnetic dipoles",
+    "content": "You know these formulas already from the electric dipole!\n\n| | Electric dipole | Magnetic dipole |\n|---|---|---|\n| Moment | $\\vec p$ | $\\vec m$ |\n| Field | $\\vec E$ | $\\vec B$ |\n| Torque | $\\vec p \\times \\vec E$ | $\\vec m \\times \\vec B$ |\n| Energy | $-\\vec p \\cdot \\vec E$ | $-\\vec m \\cdot \\vec B$ |\n\n**In the lab:** in Time the swing, use the strong magnet with the ring. Which T do you expect at 0.8 mT? Work it out first, then time it."
+  }
+]

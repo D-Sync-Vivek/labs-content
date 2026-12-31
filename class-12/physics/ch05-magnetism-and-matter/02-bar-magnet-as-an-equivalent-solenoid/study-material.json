@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Two things, one field",
+    "content": "Put a bar magnet and a coil with a current behind a curtain. Could you tell them apart with a compass? 🧲🌀\n\nOutside, their field lines look the same: out of one end, round, and into the other end. Both have an N and an S pole. Both turn in a magnetic field.\n\nSo we can think of a bar magnet as a **solenoid** with a hidden current. We call it the **equivalent solenoid**."
+  },
+  {
+    "title": "Ampère’s big idea",
+    "content": "But a magnet has no battery and no wire! Where is the current?\n\nAndré-Marie Ampère had the answer: inside the magnet flow countless **tiny current loops**. Today we know that every atom can act like such a loop, because its electrons move and spin.\n\nIn a magnet very many of these loops point the **same way**. Inside, the currents of neighbours cancel. At the surface one large current is left, running round the bar like the wire of a coil.\n\nThat is also why a cut magnet always gives two complete magnets. A cut coil does the same."
+  },
+  {
+    "title": "The magnetic moment",
+    "content": "How strong is a coil as a magnet? One number tells you, the **magnetic moment**:\n\n$$m = N I A$$\n\nwith $N$ turns, the current $I$ and the area $A$. The unit is A m².\n\nA coil and a bar magnet of the same size are twins if their moments are equal.\n\n**Example:** a magnet has $m = 0.80$ A m². A coil with 1000 turns and 4 cm² needs\n\n$$I = \\frac{m}{N A} = \\frac{0.80}{1000 \\times 4 \\times 10^{-4}} = 2.0\\ \\text{A}$$"
+  },
+  {
+    "title": "Far away on the axis",
+    "content": "Add up the fields of all the turns of a solenoid at a point on its axis, at a large distance $r$ from the middle. The result is short:\n\n$$B = \\frac{\\mu_0}{4\\pi}\\,\\frac{2m}{r^3}$$\n\nThis is exactly the field of a bar magnet with the moment $m$, far away. It is the proof that the two are equivalent.\n\n| Distance | Field |\n|---|---|\n| $r$ | $B$ |\n| $2r$ | $\\frac18 B$ |\n| $3r$ | $\\frac1{27} B$ |"
+  },
+  {
+    "title": "Beside the magnet",
+    "content": "Go to a point beside the magnet, at the same distance $r$. There the field is only **half** as strong, and it points **against** the moment:\n\n$$B = \\frac{\\mu_0}{4\\pi}\\,\\frac{m}{r^3}$$\n\n**Example:** $m = 0.80$ A m² and $r = 0.20$ m, with $\\frac{\\mu_0}{4\\pi} = 10^{-7}$ T m/A:\n\n- on the axis: $B = 10^{-7} \\times \\frac{1.6}{0.008} = 20$ µT\n- beside it: $B = 10$ µT\n\n**Common mistake:** using these formulas very close to the magnet. They need $r$ to be much larger than the magnet."
+  },
+  {
+    "title": "The same rules as for charges",
+    "content": "A small magnet is a **magnetic dipole**. Its formulas look like those of an electric dipole with the moment $p$:\n\n| | Electric dipole | Magnetic dipole |\n|---|---|---|\n| Constant | $\\frac{1}{4\\pi\\varepsilon_0}$ | $\\frac{\\mu_0}{4\\pi}$ |\n| On the axis | $\\frac{1}{4\\pi\\varepsilon_0}\\frac{2p}{r^3}$ | $\\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3}$ |\n| Beside it | $\\frac{1}{4\\pi\\varepsilon_0}\\frac{p}{r^3}$ | $\\frac{\\mu_0}{4\\pi}\\frac{m}{r^3}$ |\n\nIf you know one column, you know the other. Just swap $p$ for $m$ and the constant."
+  },
+  {
+    "title": "Many recipes for one twin",
+    "content": "Only the product $N I A$ counts. So one magnet has many twins!\n\nFor $m = 1.0$ A m²:\n\n- 500 turns, 20 cm², 1.0 A\n- 500 turns, 10 cm², 2.0 A\n- 200 turns, 20 cm², 2.5 A\n\nEngineers choose the recipe that fits. Thick wire allows more current, but it needs more space. Too much current makes the coil hot.\n\n**In the lab:** in Build a twin, find two different coils for magnet R. Then look at the product $N I A$ of both."
+  }
+]

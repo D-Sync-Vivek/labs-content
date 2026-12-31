@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A bag that never fills",
+    "content": "Imagine a closed bag round one end of a magnet. Field lines come out of it on all sides. Does more come out than goes in? 🎒\n\nIt looks like it. But look **inside the magnet**: there the lines run back from S to N, and they enter the bag through the inside of the magnet.\n\nCount carefully, and you always get the same: **as much goes in as comes out**."
+  },
+  {
+    "title": "Magnetic flux",
+    "content": "The **flux** tells how much field passes through a surface:\n\n$$\\Phi = B A \\cos\\theta$$\n\n$\\theta$ is the angle between the field and the line at right angles to the surface. The unit is the **weber**: $1\\ \\text{Wb} = 1\\ \\text{T m}^2$.\n\n**Example:** a field of 0.30 T goes straight through a face of 10 cm × 10 cm:\n\n$$\\Phi = 0.30 \\times 0.010 = 3.0 \\times 10^{-3}\\ \\text{Wb} = 3.0\\ \\text{mWb}$$\n\nFor a **closed** surface we count flux going **out** as + and flux going **in** as −."
+  },
+  {
+    "title": "Gauss’s law for magnetism",
+    "content": "Add the flux of all parts of a closed surface. For a magnetic field the answer is always the same:\n\n$$\\oint \\vec B \\cdot d\\vec S = 0$$\n\n**The net magnetic flux through any closed surface is zero.**\n\nIt does not matter if the surface is large or small, round or square. It does not matter if it holds a whole magnet, half a magnet or nothing.\n\nThe law is named after Carl Friedrich Gauss, who also has a law for electric fields."
+  },
+  {
+    "title": "Electric and magnetic",
+    "content": "| | Electric field | Magnetic field |\n|---|---|---|\n| Net flux of a closed surface | $\\dfrac{q}{\\varepsilon_0}$ | $0$ |\n| Lines begin and end | at charges | never |\n| Single source | a charge + or − | does not exist |\n\n**Example:** a bag holds a charge of 2.0 nC. The net electric flux is\n\n$$\\frac{q}{\\varepsilon_0} = \\frac{2.0 \\times 10^{-9}}{8.85 \\times 10^{-12}} = 226\\ \\text{V m}$$\n\nNo bag round a piece of a magnet can ever do that."
+  },
+  {
+    "title": "Why zero? No single poles",
+    "content": "Electric flux comes from charges. If there were single magnetic poles, a bag round an N pole would have a net flux, too.\n\nBut nobody has ever found a single pole, a **magnetic monopole**. Many scientists have searched for one, even in rocks from the Moon. 🌙\n\nThe simplest magnetic object is a **dipole**, a small current loop. It has both sides at once.\n\nIf one day someone finds a monopole, this law must be changed!"
+  },
+  {
+    "title": "Five faces tell the sixth",
+    "content": "The law is a handy tool. If you know the flux of all faces but one, you know the last one.\n\n**Example:** a box has the fluxes $+4$, $-3$, $+2$, $0$ and $-5$ mWb. Their sum is $-2$ mWb. So the sixth face must have\n\n$$+2\\ \\text{mWb}$$\n\n**Common mistake:** giving the sum $-2$ as the answer. The sixth face must **cancel** the sum."
+  },
+  {
+    "title": "Which maps are possible?",
+    "content": "With this law you can unmask wrong drawings. Draw a closed loop anywhere on the map and count lines out and lines in.\n\n- **Star of lines from one point:** never. More goes out than in.\n- **New lines that begin in empty space:** never.\n- **Closed rings:** possible, for example round a wire.\n- **Even parallel lines:** possible, for example in a solenoid.\n\nAnd there is one more rule: lines must not **cross**.\n\n**In the lab:** in Possible or not, find the map that has a zero count everywhere and is still impossible."
+  }
+]

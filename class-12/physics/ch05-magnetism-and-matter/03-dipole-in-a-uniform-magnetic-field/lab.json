@@ -1,0 +1,31 @@
+{
+  "slug": "03-dipole-in-a-uniform-magnetic-field-c12",
+  "title": "Magnetic dipole in a uniform field",
+  "description": "Time a swinging magnet to measure a hidden field, do work to turn it against the field, and find out when a field pulls it along.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Magnetism and Matter",
+    "topicNo": 3,
+    "topic": "Dipole in a uniform magnetic field"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Dipole Captain",
+    "description": "Can measure a field with a swinging magnet, work out the energy of a dipole and explain when a field pulls it.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Time the swing",
+    "Turn it by hand",
+    "Pull or only turn",
+    "Challenge"
+  ]
+}

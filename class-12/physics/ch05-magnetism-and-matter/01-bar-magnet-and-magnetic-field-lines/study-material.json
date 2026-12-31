@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A stone that points north",
+    "content": "More than 2000 years ago people found stones that pull iron. A long piece of such a stone, hung on a thread, always turns to the north. 🧭\n\nToday we know:\n\n- Every magnet has a **north pole** (N) and a **south pole** (S).\n- Like poles push each other away, unlike poles attract.\n- A bar magnet that can turn freely points north and south.\n\nThe pull is strongest near the two ends. That is where we picture the poles."
+  },
+  {
+    "title": "What a field line tells you",
+    "content": "A **magnetic field line** is a curve that a tiny compass would follow. It tells you two things:\n\n1. **Direction:** the tangent to the line gives the direction of $\\vec B$.\n2. **Strength:** where the lines are close together, the field is strong.\n\nTwo field lines **never cross**. At a crossing the needle would have to point in two directions at once.\n\n**Careful:** the lines are a drawing, not real threads. There is a field between the lines too."
+  },
+  {
+    "title": "Lines without an end",
+    "content": "Outside a magnet the lines run from **N to S**. But they do not stop at S! They go on **inside** the magnet from S back to N.\n\n| | Magnetic lines | Electric lines |\n|---|---|---|\n| Begin | nowhere | at + charges |\n| End | nowhere | at − charges |\n| Shape | closed loops | open curves |\n\nFar away, a bar magnet and a pair of charges + and − have the same pattern of lines. Between the poles, or between the charges, the patterns are completely different.\n\n**Common mistake:** drawing the lines inside the magnet from N to S."
+  },
+  {
+    "title": "Cutting a magnet",
+    "content": "Cut a magnet across the middle. Do you get an N pole and an S pole? No! You get **two complete magnets**. 🧲🧲\n\nWhy? The magnetism comes from countless tiny current loops in the atoms. Each loop has both sides. Nobody has ever found a single magnetic pole, a **monopole**.\n\nThe **magnetic moment** of a bar is\n\n$$m = q_m \\times L$$\n\nwith the pole strength $q_m$ in A m and the length $L$. The unit of $m$ is A m²."
+  },
+  {
+    "title": "Across or along?",
+    "content": "The pole strength depends on the **area** of the end.\n\n| Cut into 2 halves | Pole strength | Length | Moment |\n|---|---|---|---|\n| across | same | half | **half** |\n| along the length | half | same | **half** |\n\n**Example:** a magnet has $q_m = 100$ A m and $L = 0.08$ m, so $m = 8.0$ A m². Cut it into 4 parts across and 2 parts along. Each of the 8 pieces has\n\n$$m = 50 \\times 0.02 = 1.0\\ \\text{A m}^2$$\n\nThat is $\\frac18$ of the whole. Put the pieces together again, and the moments add up to 8.0 A m²."
+  },
+  {
+    "title": "A magnet in the field of the Earth",
+    "content": "The Earth has a magnetic field too. Its horizontal part is about 40 µT in many places in India, and it points north. 🌍\n\nNear a magnet both fields add like arrows. Where they are equal and opposite, the sum is zero: a **neutral point**. A compass there does not know where to point.\n\n| N pole of the magnet points | Neutral points lie |\n|---|---|\n| north | east and west of the magnet |\n| south | north and south of the magnet |"
+  },
+  {
+    "title": "Measure a magnet with a compass",
+    "content": "For a **short** magnet the field at a distance $r$ is\n\n$$B_{axis} = \\frac{\\mu_0}{4\\pi}\\,\\frac{2m}{r^3} \\qquad B_{beside} = \\frac{\\mu_0}{4\\pi}\\,\\frac{m}{r^3}$$\n\nAt a neutral point this is equal to the field of the Earth. So the distance tells you $m$!\n\n**Example:** the N pole points north and the neutral point is 10 cm to the east. With 40 µT:\n\n$$m = \\frac{B\\,r^3}{10^{-7}} = \\frac{40 \\times 10^{-6} \\times 0.10^3}{10^{-7}} = 0.40\\ \\text{A m}^2$$\n\n**In the lab:** in Magnet and Earth, find the moments of magnets B and C."
+  }
+]

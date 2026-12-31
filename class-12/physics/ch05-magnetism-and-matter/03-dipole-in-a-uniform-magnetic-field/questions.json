@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A magnetic dipole lies in a uniform field at an angle of 40°. What does the field do to it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It pulls the dipole towards the N pole"
+        },
+        {
+          "label": "B",
+          "text": "It pulls and turns the dipole"
+        },
+        {
+          "label": "C",
+          "text": "It does nothing"
+        },
+        {
+          "label": "D",
+          "text": "It turns the dipole but does not pull it along"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In a uniform field the forces on both ends are equal and opposite. They give a torque, but no net force."
+    },
+    {
+      "type": "single_choice",
+      "question": "A magnetic needle swings with T = 3.0 s. The field becomes 9 times as strong. The new time of one swing is",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.0 s"
+        },
+        {
+          "label": "B",
+          "text": "1.0 s"
+        },
+        {
+          "label": "C",
+          "text": "0.33 s"
+        },
+        {
+          "label": "D",
+          "text": "27 s"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "T is proportional to 1/√B. √9 = 3, so T = 3.0 ÷ 3 = 1.0 s."
+    },
+    {
+      "type": "single_choice",
+      "question": "A dipole with m = 2.0 A m² is turned from 0° to 90° in a field of 0.30 T. The work needed is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.60 J"
+        },
+        {
+          "label": "B",
+          "text": "1.2 J"
+        },
+        {
+          "label": "C",
+          "text": "0.30 J"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "W = mB (cos 0° − cos 90°) = 2.0 × 0.30 × 1 = 0.60 J."
+    },
+    {
+      "type": "single_choice",
+      "question": "In which position is a magnetic dipole in unstable balance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "m along B"
+        },
+        {
+          "label": "B",
+          "text": "m at right angles to B"
+        },
+        {
+          "label": "C",
+          "text": "m opposite to B"
+        },
+        {
+          "label": "D",
+          "text": "In every position"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "At 180° the torque is zero, but the energy has its largest value. A small push tips it over."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make a magnetic needle swing faster?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A stronger field"
+        },
+        {
+          "label": "B",
+          "text": "A brass ring fixed to the needle"
+        },
+        {
+          "label": "C",
+          "text": "A smaller first turn"
+        },
+        {
+          "label": "D",
+          "text": "A needle with a larger magnetic moment"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "T = 2π√(I/mB). A stronger field or a larger moment shortens T. More moment of inertia makes it longer. For small swings the size of the swing does not matter."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about U = −mB cos θ are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "U is zero at 0°"
+        },
+        {
+          "label": "B",
+          "text": "U is zero at 90°"
+        },
+        {
+          "label": "C",
+          "text": "U is lowest when m points along B"
+        },
+        {
+          "label": "D",
+          "text": "U is lowest at 180°"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "U is lowest at 0° (−mB), zero at 90° and highest at 180° (+mB)."
+    },
+    {
+      "type": "true_false",
+      "question": "In a field that gets stronger to the right, a dipole pointing along the field is pulled to the right.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The end in the stronger field is pulled harder, so the net force points to the stronger field."
+    },
+    {
+      "type": "true_false",
+      "question": "To turn a dipole from 0° to 180° you need the same work as from 0° to 90°.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "0° to 90° needs mB, but 0° to 180° needs 2mB."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A dipole has mB = 50 mJ. The work to turn it from 0° to 180° is ______ mJ.",
+      "correct_answer": [
+        "100"
+      ],
+      "marks": 1,
+      "explanation": "W = mB (cos 0° − cos 180°) = 2 × 50 mJ = 100 mJ."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is it better to time ten swings of a magnet and not just one?",
+      "correct_answer": [
+        "The error of starting and stopping the watch stays the same, but it is divided by ten, so the time of one swing is much more exact."
+      ],
+      "marks": 1,
+      "explanation": "T is found from the total time divided by 10, so the reaction time matters ten times less."
+    }
+  ]
+}

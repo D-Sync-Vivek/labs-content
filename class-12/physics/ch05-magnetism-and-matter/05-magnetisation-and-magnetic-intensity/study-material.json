@@ -1,0 +1,30 @@
+[
+  {
+    "title": "What happens inside the iron?",
+    "content": "Push an iron rod into a coil and the magnet becomes hundreds of times stronger. But the current is the same! Where does the extra field come from? 🧲\n\nFrom the iron itself. Its atoms are tiny magnets. The field of the coil turns them the same way, and together they make a strong field of their own.\n\nTo describe this we need three quantities: $\\vec H$, $\\vec M$ and $\\vec B$. Let us meet them one by one."
+  },
+  {
+    "title": "M: how strongly is it magnetised?",
+    "content": "Add up the magnetic moments of all atoms in a piece of material and divide by its volume. That is the **magnetisation**:\n\n$$\\vec M = \\frac{\\vec m_{net}}{V}$$\n\nIts unit is A m² ÷ m³ = **A/m**.\n\n**Example:** a magnet with a moment of 0.80 A m² and a volume of 2.0 cm³:\n\n$$M = \\frac{0.80}{2.0 \\times 10^{-6}} = 4.0 \\times 10^5\\ \\text{A/m}$$\n\nA piece twice as large has twice the moment, but the **same** $M$."
+  },
+  {
+    "title": "H: what the coil does",
+    "content": "The **magnetic intensity** $\\vec H$ tells you what the current in the coil does, whatever is inside. For a long solenoid with $n$ turns per metre:\n\n$$H = nI$$\n\nThe unit is again **A/m**.\n\n**Example:** 1000 turns per metre and 2.0 A give $H = 2000$ A/m, with air inside or with iron inside.\n\n**Common mistake:** putting $\\mu_0$ into $H$. The formula $\\mu_0 nI$ gives the field $B$ of the empty coil, not $H$."
+  },
+  {
+    "title": "B: both together",
+    "content": "The field in the core comes from the current **and** from the material:\n\n$$\\vec B = \\mu_0(\\vec H + \\vec M)$$\n\nwith $\\mu_0 = 4\\pi \\times 10^{-7}$ T m/A.\n\n**Example:** $H = 1000$ A/m in iron with $M = 499\\,000$ A/m:\n\n$$B = 4\\pi \\times 10^{-7} \\times 500\\,000 = 0.63\\ \\text{T}$$\n\nThe coil alone would give only 1.26 mT."
+  },
+  {
+    "title": "χ: how willing is the material?",
+    "content": "For many materials $M$ grows evenly with $H$:\n\n$$M = \\chi H$$\n\nThe number $\\chi$ (say: kai) is the **magnetic susceptibility**. It has no unit.\n\n| Material | $\\chi$ at room temperature |\n|---|---|\n| copper | $-9.8 \\times 10^{-6}$ |\n| aluminium | $+2.3 \\times 10^{-5}$ |\n| platinum | $+2.9 \\times 10^{-4}$ |\n| soft iron | hundreds or thousands |\n\nA **negative** $\\chi$ means that the material magnetises **against** the field."
+  },
+  {
+    "title": "Permeability",
+    "content": "Put $M = \\chi H$ into the formula for $B$:\n\n$$B = \\mu_0(1 + \\chi)H = \\mu_0\\mu_r H = \\mu H$$\n\n- $\\mu_r = 1 + \\chi$ is the **relative permeability**. It has no unit.\n- $\\mu = \\mu_0\\mu_r$ is the **permeability** of the material.\n\nFor copper $\\mu_r$ is slightly less than 1, for aluminium slightly more. For iron it can be many hundreds.\n\n**Careful:** for iron, $\\mu_r$ is not a fixed number. It changes with $H$ and with the history of the iron."
+  },
+  {
+    "title": "Nothing left to turn: saturation",
+    "content": "Every material has only a certain number of atomic magnets. When all of them point along the field, $M$ has reached its limit. This is **saturation**.\n\nA stronger field still raises $H$, but $M$ stays the same.\n\n**Example:** a salt with $10^{28}$ atoms per m³, each with one Bohr magneton ($9.27 \\times 10^{-24}$ A m²):\n\n$$M_{max} = 10^{28} \\times 9.27 \\times 10^{-24} = 9.3 \\times 10^4\\ \\text{A/m}$$\n\n**In the lab:** in Line them up, find the field at which more than half of this limit is reached."
+  }
+]

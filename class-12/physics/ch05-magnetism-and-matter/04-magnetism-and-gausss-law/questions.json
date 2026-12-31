@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The net magnetic flux through a closed surface that encloses only the N pole end of a bar magnet is",
+      "options": [
+        {
+          "label": "A",
+          "text": "positive"
+        },
+        {
+          "label": "B",
+          "text": "negative"
+        },
+        {
+          "label": "C",
+          "text": "zero"
+        },
+        {
+          "label": "D",
+          "text": "it depends on the size of the surface"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The lines that leave through the air come in through the inside of the magnet. The net flux is always zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "Five faces of a cube have the magnetic fluxes +3, +1, −6, +4 and −5 mWb. The sixth face has",
+      "options": [
+        {
+          "label": "A",
+          "text": "−3 mWb"
+        },
+        {
+          "label": "B",
+          "text": "+3 mWb"
+        },
+        {
+          "label": "C",
+          "text": "0 mWb"
+        },
+        {
+          "label": "D",
+          "text": "+19 mWb"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The sum of the five is −3 mWb. All six must add up to zero, so the sixth face has +3 mWb."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gauss’s law for magnetism tells us that",
+      "options": [
+        {
+          "label": "A",
+          "text": "the field inside a magnet is zero"
+        },
+        {
+          "label": "B",
+          "text": "magnetic fields are always weak"
+        },
+        {
+          "label": "C",
+          "text": "currents make magnetic fields"
+        },
+        {
+          "label": "D",
+          "text": "single magnetic poles do not exist"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A single pole would give a net flux through a surface around it. It is always zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "A field of 0.20 T makes an angle of 60° with the normal of a face of 50 cm². The flux through the face is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.50 mWb"
+        },
+        {
+          "label": "B",
+          "text": "1.0 mWb"
+        },
+        {
+          "label": "C",
+          "text": "0.87 mWb"
+        },
+        {
+          "label": "D",
+          "text": "5.0 mWb"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Φ = B A cos θ = 0.20 × 0.0050 × 0.5 = 5.0 × 10⁻⁴ Wb = 0.50 mWb."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sets of lines can belong to a magnetic field?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lines that start at one point like a star"
+        },
+        {
+          "label": "B",
+          "text": "Closed rings round a wire"
+        },
+        {
+          "label": "C",
+          "text": "Lines that cross each other"
+        },
+        {
+          "label": "D",
+          "text": "Straight parallel lines with even gaps"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Closed rings and even parallel lines have as many lines in as out everywhere. Lines that start at a point or cross are impossible."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A closed surface has a net electric flux of zero. Which reasons are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There is no charge inside"
+        },
+        {
+          "label": "B",
+          "text": "Exactly one electron is inside"
+        },
+        {
+          "label": "C",
+          "text": "The charges + and − inside add up to zero"
+        },
+        {
+          "label": "D",
+          "text": "The surface is too large"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The net electric flux is the charge inside divided by ε₀. It is zero without a charge inside, or if the charges inside add up to zero."
+    },
+    {
+      "type": "true_false",
+      "question": "A closed surface with half a magnet inside has a larger net magnetic flux than one with a whole magnet inside.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Both are zero. The net magnetic flux through a closed surface is always zero."
+    },
+    {
+      "type": "true_false",
+      "question": "The magnetic flux through one single face of a box can be different from zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Only the sum over the whole closed surface must be zero."
+    },
+    {
+      "type": "fill_blank",
+      "question": "25 µWb enter a closed surface through its left side. 10 µWb leave through the top. The rest leaves through the right side: ______ µWb.",
+      "correct_answer": [
+        "15"
+      ],
+      "marks": 1,
+      "explanation": "In = out: 25 = 10 + 15."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is Gauss’s law for magnetism different from Gauss’s law for electricity?",
+      "correct_answer": [
+        "Electric field lines begin and end at charges, so a closed surface round a charge has a net flux. Single magnetic poles do not exist and magnetic lines are closed, so the net magnetic flux is always zero."
+      ],
+      "marks": 1,
+      "explanation": "Net electric flux = q/ε₀, net magnetic flux = 0."
+    }
+  ]
+}

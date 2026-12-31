@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Inside a bar magnet the magnetic field lines run",
+      "options": [
+        {
+          "label": "A",
+          "text": "from N to S"
+        },
+        {
+          "label": "B",
+          "text": "there are no lines inside"
+        },
+        {
+          "label": "C",
+          "text": "from S to N"
+        },
+        {
+          "label": "D",
+          "text": "in circles round the axis"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The lines are closed. Outside they run from N to S, so inside they must run back from S to N."
+    },
+    {
+      "type": "single_choice",
+      "question": "A magnet has a magnetic moment of 6.0 A m². It is cut across into 3 equal pieces. The moment of each piece is",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.0 A m²"
+        },
+        {
+          "label": "B",
+          "text": "6.0 A m²"
+        },
+        {
+          "label": "C",
+          "text": "18 A m²"
+        },
+        {
+          "label": "D",
+          "text": "0.67 A m²"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The pole strength stays the same and the length is one third: 6.0 ÷ 3 = 2.0 A m²."
+    },
+    {
+      "type": "single_choice",
+      "question": "A bar magnet is cut along its length into two equal halves. Compared with the whole magnet, each half has",
+      "options": [
+        {
+          "label": "A",
+          "text": "the same pole strength and half the length"
+        },
+        {
+          "label": "B",
+          "text": "half the pole strength and half the length"
+        },
+        {
+          "label": "C",
+          "text": "the same pole strength and the same length"
+        },
+        {
+          "label": "D",
+          "text": "half the pole strength and the same length"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Each end has only half the area, so the pole strength is halved. The length does not change."
+    },
+    {
+      "type": "single_choice",
+      "question": "A short magnet lies on a table with its N pole pointing north. Where are the neutral points?",
+      "options": [
+        {
+          "label": "A",
+          "text": "North and south of the magnet"
+        },
+        {
+          "label": "B",
+          "text": "East and west of the magnet"
+        },
+        {
+          "label": "C",
+          "text": "Only at its N pole"
+        },
+        {
+          "label": "D",
+          "text": "There are none"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Beside the magnet its field points south, against the field of the Earth. There the two can cancel."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about magnetic field lines are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are closed loops"
+        },
+        {
+          "label": "B",
+          "text": "They end at the S pole"
+        },
+        {
+          "label": "C",
+          "text": "Where they are close together, the field is strong"
+        },
+        {
+          "label": "D",
+          "text": "Two lines can cross near a pole"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The lines are closed loops, and close lines mean a strong field. They never cross and do not end at the S pole."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is the same for a bar magnet and for a pair of charges + and −?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The lines are closed loops"
+        },
+        {
+          "label": "B",
+          "text": "The pattern of lines far away"
+        },
+        {
+          "label": "C",
+          "text": "The two parts can be separated"
+        },
+        {
+          "label": "D",
+          "text": "The field far away falls with 1/r³"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Far away both patterns are the same and both fields fall with 1/r³. But electric lines end at charges, and a single charge exists while a single pole does not."
+    },
+    {
+      "type": "true_false",
+      "question": "If you cut a magnet often enough, you get a piece with only an N pole.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Every piece has both poles. A single magnetic pole has never been found."
+    },
+    {
+      "type": "true_false",
+      "question": "At a neutral point the field of the magnet alone is not zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is as strong as the field of the Earth, but opposite. Only the sum is zero."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A bar magnet has a pole strength of 50 A m and a length of 10 cm. Its magnetic moment is ______ A m².",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "m = 50 A m × 0.10 m = 5 A m²."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why can two magnetic field lines never cross?",
+      "correct_answer": [
+        "At the crossing point the field would have two directions at the same time, but a compass needle there can point only in one direction."
+      ],
+      "marks": 1,
+      "explanation": "The tangent to a field line gives the direction of the field, and at each point there is only one."
+    }
+  ]
+}

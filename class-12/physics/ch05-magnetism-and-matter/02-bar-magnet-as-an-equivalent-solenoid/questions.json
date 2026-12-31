@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A coil has 400 turns, an area of 5.0 cm² and a current of 3.0 A. Its magnetic moment is",
+      "options": [
+        {
+          "label": "A",
+          "text": "6000 A m²"
+        },
+        {
+          "label": "B",
+          "text": "0.60 A m²"
+        },
+        {
+          "label": "C",
+          "text": "0.060 A m²"
+        },
+        {
+          "label": "D",
+          "text": "6.0 A m²"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "m = N I A = 400 × 3.0 × 5.0 × 10⁻⁴ = 0.60 A m²."
+    },
+    {
+      "type": "single_choice",
+      "question": "On the axis of a small magnet the field at 15 cm is 54 µT. At 45 cm on the same axis it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "18 µT"
+        },
+        {
+          "label": "B",
+          "text": "6.0 µT"
+        },
+        {
+          "label": "C",
+          "text": "0.67 µT"
+        },
+        {
+          "label": "D",
+          "text": "2.0 µT"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Three times the distance: 3³ = 27, so 54 ÷ 27 = 2.0 µT."
+    },
+    {
+      "type": "single_choice",
+      "question": "At the same large distance from a short magnet, the field on its axis compared with the field beside it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "twice as strong"
+        },
+        {
+          "label": "B",
+          "text": "half as strong"
+        },
+        {
+          "label": "C",
+          "text": "equally strong"
+        },
+        {
+          "label": "D",
+          "text": "eight times as strong"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "On the axis there is 2m in the formula, beside the magnet only m."
+    },
+    {
+      "type": "single_choice",
+      "question": "A small magnet has a moment of 0.50 A m². The field on its axis at 10 cm is (μ₀/4π = 10⁻⁷ T m/A)",
+      "options": [
+        {
+          "label": "A",
+          "text": "50 µT"
+        },
+        {
+          "label": "B",
+          "text": "10 µT"
+        },
+        {
+          "label": "C",
+          "text": "100 µT"
+        },
+        {
+          "label": "D",
+          "text": "1.0 µT"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "B = 10⁻⁷ × 2 × 0.50 ÷ 0.10³ = 1.0 × 10⁻⁴ T = 100 µT."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which coils have a magnetic moment of 1.2 A m²?",
+      "options": [
+        {
+          "label": "A",
+          "text": "300 turns, 1.0 A, 20 cm²"
+        },
+        {
+          "label": "B",
+          "text": "300 turns, 2.0 A, 20 cm²"
+        },
+        {
+          "label": "C",
+          "text": "600 turns, 4.0 A, 5 cm²"
+        },
+        {
+          "label": "D",
+          "text": "600 turns, 4.0 A, 10 cm²"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "N I A must be 1.2: 300 × 2.0 × 0.0020 = 1.2 and 600 × 4.0 × 0.0005 = 1.2. The others give 0.6 and 2.4."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do a bar magnet and a solenoid with a current have in common?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An N and an S pole"
+        },
+        {
+          "label": "B",
+          "text": "The same pattern of field lines outside"
+        },
+        {
+          "label": "C",
+          "text": "You can switch both off"
+        },
+        {
+          "label": "D",
+          "text": "The field far away falls with 1/r³"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Both have two poles, the same pattern of lines and the 1/r³ law far away. But only the solenoid can be switched off."
+    },
+    {
+      "type": "true_false",
+      "question": "If you cut a solenoid into two halves, one half has only an N pole.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Each half with a current has an N end and an S end, like the pieces of a bar magnet."
+    },
+    {
+      "type": "true_false",
+      "question": "If you double the turns and halve the current of a coil, its magnetic moment stays the same.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "2N × ½I × A = N I A."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A coil of 200 turns with an area of 10 cm² should have a moment of 0.80 A m². It needs a current of ______ A.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "I = m ÷ (N A) = 0.80 ÷ (200 × 0.0010) = 4.0 A."
+    },
+    {
+      "type": "short_answer",
+      "question": "A bar magnet has no battery. Where does its field come from?",
+      "correct_answer": [
+        "From tiny current loops in its atoms. In a magnet very many of them point the same way, and together they act like the current in a solenoid."
+      ],
+      "marks": 1,
+      "explanation": "This is why a bar magnet can be replaced by an equivalent solenoid."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A long solenoid has 600 turns per metre and carries 3.0 A. The magnetic intensity H inside is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1800 A/m"
+        },
+        {
+          "label": "B",
+          "text": "2.3 × 10⁻³ A/m"
+        },
+        {
+          "label": "C",
+          "text": "200 A/m"
+        },
+        {
+          "label": "D",
+          "text": "603 A/m"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "H = nI = 600 × 3.0 = 1800 A/m. μ₀ is not part of H."
+    },
+    {
+      "type": "single_choice",
+      "question": "A bar with a volume of 5.0 × 10⁻⁶ m³ has a magnetic moment of 1.0 A m². Its magnetisation is",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0 × 10⁻⁶ A/m"
+        },
+        {
+          "label": "B",
+          "text": "5.0 × 10⁶ A/m"
+        },
+        {
+          "label": "C",
+          "text": "2.0 × 10⁵ A/m"
+        },
+        {
+          "label": "D",
+          "text": "2.0 × 10⁻⁵ A/m"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "M = m ÷ V = 1.0 ÷ (5.0 × 10⁻⁶) = 2.0 × 10⁵ A/m."
+    },
+    {
+      "type": "single_choice",
+      "question": "An air core is replaced by an iron core. The current does not change. Inside the solenoid",
+      "options": [
+        {
+          "label": "A",
+          "text": "H, M and B all grow"
+        },
+        {
+          "label": "B",
+          "text": "H stays the same, M and B grow"
+        },
+        {
+          "label": "C",
+          "text": "B stays the same, H grows"
+        },
+        {
+          "label": "D",
+          "text": "H and B stay the same, M grows"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "H = nI depends only on the coil. The iron adds a large M, so B = μ₀(H + M) grows."
+    },
+    {
+      "type": "single_choice",
+      "question": "A material has the susceptibility χ = 0.005. Its relative permeability is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.005"
+        },
+        {
+          "label": "B",
+          "text": "0.995"
+        },
+        {
+          "label": "C",
+          "text": "200"
+        },
+        {
+          "label": "D",
+          "text": "1.005"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "μr = 1 + χ = 1 + 0.005 = 1.005."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which quantities are measured in A/m?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magnetic intensity H"
+        },
+        {
+          "label": "B",
+          "text": "Magnetic field B"
+        },
+        {
+          "label": "C",
+          "text": "Magnetisation M"
+        },
+        {
+          "label": "D",
+          "text": "Susceptibility χ"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "H = nI and M = moment ÷ volume both have the unit A/m. B is measured in tesla, and χ has no unit."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A rod of copper (χ = −9.8 × 10⁻⁶) lies in a magnetic field. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its M points along H"
+        },
+        {
+          "label": "B",
+          "text": "Its M points against H"
+        },
+        {
+          "label": "C",
+          "text": "The field in it is much stronger than outside"
+        },
+        {
+          "label": "D",
+          "text": "Its μr is slightly less than 1"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "χ is negative, so M points against H and μr is slightly less than 1. The effect is very small."
+    },
+    {
+      "type": "true_false",
+      "question": "A rod with twice the volume, made of the same material in the same field, has twice the magnetisation M.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has twice the magnetic moment, but M = moment ÷ volume stays the same."
+    },
+    {
+      "type": "true_false",
+      "question": "When a material is saturated, all its atomic magnets point along the field.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Then M has its largest value and cannot grow any more."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A core has a relative permeability of 250. Its susceptibility χ is ______.",
+      "correct_answer": [
+        "249"
+      ],
+      "marks": 1,
+      "explanation": "χ = μr − 1 = 250 − 1 = 249."
+    },
+    {
+      "type": "short_answer",
+      "question": "A piece of iron is not magnetised, although each of its atoms is a small magnet. How can that be?",
+      "correct_answer": [
+        "The magnetic moments of the atoms point in different directions, so they cancel and the net moment is zero."
+      ],
+      "marks": 1,
+      "explanation": "M is the sum of all moments divided by the volume. If they cancel, M = 0."
+    }
+  ]
+}

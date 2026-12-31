@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A material has a susceptibility of −1.0 × 10⁻⁵. It is",
+      "options": [
+        {
+          "label": "A",
+          "text": "paramagnetic"
+        },
+        {
+          "label": "B",
+          "text": "ferromagnetic"
+        },
+        {
+          "label": "C",
+          "text": "diamagnetic"
+        },
+        {
+          "label": "D",
+          "text": "a superconductor"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A small negative χ is the sign of a diamagnetic material."
+    },
+    {
+      "type": "single_choice",
+      "question": "A paramagnetic salt has χ = 4.0 × 10⁻⁴ at 300 K. At 100 K its susceptibility is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.3 × 10⁻⁴"
+        },
+        {
+          "label": "B",
+          "text": "4.0 × 10⁻⁴"
+        },
+        {
+          "label": "C",
+          "text": "3.6 × 10⁻³"
+        },
+        {
+          "label": "D",
+          "text": "1.2 × 10⁻³"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Curie’s law: χ × T stays the same, so χ = 4.0 × 10⁻⁴ × 300 ÷ 100 = 1.2 × 10⁻³."
+    },
+    {
+      "type": "single_choice",
+      "question": "Iron is heated above 1043 K. It then becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "paramagnetic"
+        },
+        {
+          "label": "B",
+          "text": "diamagnetic"
+        },
+        {
+          "label": "C",
+          "text": "a stronger ferromagnet"
+        },
+        {
+          "label": "D",
+          "text": "a superconductor"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Above the Curie temperature the domains lose their order. Only paramagnetism is left."
+    },
+    {
+      "type": "single_choice",
+      "question": "A superconductor is placed in a weak magnetic field. The field inside it is",
+      "options": [
+        {
+          "label": "A",
+          "text": "twice as strong"
+        },
+        {
+          "label": "B",
+          "text": "zero"
+        },
+        {
+          "label": "C",
+          "text": "the same as outside"
+        },
+        {
+          "label": "D",
+          "text": "half as strong"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A superconductor is a perfect diamagnet: χ = −1 and μr = 0, so B = 0 inside."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which materials are pulled into the stronger part of a magnetic field?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aluminium"
+        },
+        {
+          "label": "B",
+          "text": "Oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Copper"
+        },
+        {
+          "label": "D",
+          "text": "Nickel"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Aluminium and oxygen are paramagnetic and nickel is ferromagnetic. Copper is diamagnetic and is pushed out."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about ferromagnetic materials are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They contain domains"
+        },
+        {
+          "label": "B",
+          "text": "They stay ferromagnetic at any temperature"
+        },
+        {
+          "label": "C",
+          "text": "Their χ is very large"
+        },
+        {
+          "label": "D",
+          "text": "They push field lines out"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They contain domains and have a very large χ. Above the Curie temperature they are only paramagnetic, and they gather field lines."
+    },
+    {
+      "type": "true_false",
+      "question": "Reversing the magnetic field turns the push on a diamagnetic rod into a pull.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The force depends on B², so its direction does not change."
+    },
+    {
+      "type": "true_false",
+      "question": "The relative permeability of a paramagnetic material is a little larger than 1.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "μr = 1 + χ, and χ is small and positive."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A paramagnetic rod is pulled into a field with a force of 2 mN. The field is made three times as strong. The force is now ______ mN.",
+      "correct_answer": [
+        "18"
+      ],
+      "marks": 1,
+      "explanation": "The force grows with B²: 3² × 2 mN = 18 mN."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does a paramagnet become weaker when it gets warmer?",
+      "correct_answer": [
+        "The atoms shake more strongly at a higher temperature, so the field can line up fewer of the tiny atomic magnets."
+      ],
+      "marks": 1,
+      "explanation": "This is Curie’s law, χ = C ÷ T."
+    }
+  ]
+}

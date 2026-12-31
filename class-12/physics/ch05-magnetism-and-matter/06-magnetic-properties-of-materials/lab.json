@@ -1,0 +1,31 @@
+{
+  "slug": "06-magnetic-properties-of-materials-c12",
+  "title": "Dia-, para- and ferromagnetism",
+  "description": "Weigh how a magnet pulls or pushes a material, see field lines gather or spread, and heat a nail until its magnetism is gone.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Magnetism and Matter",
+    "topicNo": 6,
+    "topic": "Magnetic properties of materials — dia-, para- and ferromagnetism"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Material Master",
+    "description": "Can tell dia-, para- and ferromagnetic materials apart and explain what heat does to them.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Weigh the pull",
+    "Lines through",
+    "Too hot to hold",
+    "Challenge"
+  ]
+}

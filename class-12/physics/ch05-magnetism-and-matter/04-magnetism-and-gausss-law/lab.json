@@ -1,0 +1,31 @@
+{
+  "slug": "04-magnetism-and-gausss-law-c12",
+  "title": "Magnetism and Gauss’s law",
+  "description": "Pull a closed bag over a magnet and count its field lines, find a hidden flux, and unmask maps that can never be magnetic fields.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Magnetism and Matter",
+    "topicNo": 4,
+    "topic": "Magnetism and Gauss's law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Flux Detective",
+    "description": "Can use Gauss’s law for magnetism to find missing fluxes and to tell possible magnetic fields from impossible ones.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Close the bag",
+    "Add up the faces",
+    "Possible or not",
+    "Challenge"
+  ]
+}

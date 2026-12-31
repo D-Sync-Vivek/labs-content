@@ -1,0 +1,31 @@
+{
+  "slug": "01-bar-magnet-and-magnetic-field-lines-c12",
+  "title": "Bar magnet and magnetic field lines",
+  "description": "Follow a field line right through a magnet, cut a magnet into pieces, and find the spots where a magnet and the Earth cancel.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Magnetism and Matter",
+    "topicNo": 1,
+    "topic": "The bar magnet and magnetic field lines"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Magnet Explorer",
+    "description": "Can follow closed magnetic field lines, work out the moment of a cut magnet and find a neutral point in the field of the Earth.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Close the loop",
+    "Cut the magnet",
+    "Magnet and Earth",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "02-bar-magnet-as-an-equivalent-solenoid-c12",
+  "title": "Bar magnet as an equivalent solenoid",
+  "description": "Copy a bar magnet with a coil, find out how fast its field fades, and build a coil that fools a compass.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 5,
+    "chapter": "Magnetism and Matter",
+    "topicNo": 2,
+    "topic": "Bar magnet as an equivalent solenoid"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Twin Builder",
+    "description": "Can design a solenoid with the same magnetic moment as a bar magnet and use the 1/r³ law for the field far away.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Look-alikes",
+    "Far-away law",
+    "Build a twin",
+    "Challenge"
+  ]
+}
