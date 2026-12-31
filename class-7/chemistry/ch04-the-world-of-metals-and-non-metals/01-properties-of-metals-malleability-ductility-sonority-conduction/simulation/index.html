@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Properties of Metals | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .bench-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.86);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .seg.seg-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
+      padding: 5px;
+    }
+    .seg.seg-grid button {
+      padding: 8px 6px;
+      font-size: 12.5px;
+    }
+
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack .primary {
+      width: 100%;
+      padding: 11px 14px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      gap: 8px;
+      width: 100%;
+    }
+    .btns-row button {
+      width: 100%;
+      padding: 9px 10px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-stack button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-stack button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+      .stage-tools {
+        top: 10px;
+        right: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <rect x="5" y="21" width="22" height="5" rx="2" fill="#FFC20E"/>
+        <path d="M10 15l9-9 4 4-9 9z" fill="#ffffff"/>
+        <path d="M18 14l7 7" stroke="#DC143C" stroke-width="3.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 4 The World of Metals and Non-metals</p>
+      <h1>Properties of Metals</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Properties of Metals">
+    <button role="tab" data-tab="malleability" aria-selected="true"><span class="num">1</span>Malleability</button>
+    <button role="tab" data-tab="ductility"><span class="num">2</span>Ductility</button>
+    <button role="tab" data-tab="sonority"><span class="num">3</span>Sonority</button>
+    <button role="tab" data-tab="conduction"><span class="num">4</span>Conduction</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Malleability -->
+    <section class="act" id="act-malleability" role="tabpanel">
+      <div class="stage" id="stage-malleability">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry bench showing properties of metals. Click the tool or use the panel controls, and drag empty space to rotate the 3D view."></canvas>
+        <div class="bench-chip" id="lab3d-chip">Click the hammer to strike sample</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Click the 3D claw hammer to strike the sample on the anvil · Drag empty space to rotate 3D view</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Malleability (Beaten into Sheets)</h2>
+          <ol class="steps" id="mal-steps">
+            <li><span>Select a <b>metal</b> or <b>non-metal</b> sample to place on the steel anvil</span></li>
+            <li><span>Click the <b>3D claw hammer</b> (or press Strike) up to 3 times to hammer it</span></li>
+            <li><span>Compare how metals flatten into <b>thin sheets</b> while non-metals <b>crumble</b></span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Sample on anvil:</p>
+          <div class="seg seg-grid" id="mal-sample">
+            <button data-v="aluminium" aria-pressed="true">Aluminium</button>
+            <button data-v="copper">Copper</button>
+            <button data-v="iron">Iron</button>
+            <button data-v="coal">Coal (non-metal)</button>
+            <button data-v="sulfur">Sulfur (non-metal)</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="mal-strike" class="primary">Strike with hammer</button>
+            <div class="btns-row">
+              <button id="mal-reset" class="secondary">Reset sample</button>
+              <button id="mal-clear" class="secondary">Clear log</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Malleability observation</h2>
+          <div class="row"><span>Sample on anvil</span><b id="mal-cur">Aluminium</b></div>
+          <div class="row"><span>Hammer strikes</span><b id="mal-strikes">0 / 3</b></div>
+          <div class="row"><span>Observed shape</span><b id="mal-shape">Intact solid block</b></div>
+          <div class="row total"><span>Conclusion</span><b id="mal-result">Strike to test</b></div>
+          <div class="formula" id="mal-table"><span class="sub">No hammer tests recorded yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="mal-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Ductility -->
+    <section class="act" id="act-ductility" role="tabpanel" hidden>
+      <div class="stage" id="stage-ductility">
+        <p class="hint">Drag Pull tension or click the clamp rig to draw the specimen into a wire · Drag empty space to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Ductility (Drawn into Wires)</h2>
+          <ol class="steps" id="duc-steps">
+            <li><span>Choose a <b>specimen</b> to lock between the wire-drawing clamps</span></li>
+            <li><span>Press <b>Pull into wire</b> or slide the tension control outward</span></li>
+            <li><span>Compare ductile metals stretching into <b>thin wires</b> vs brittle non-metals <b>snapping</b></span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Specimen in clamp rig:</p>
+          <div class="seg seg-grid" id="duc-sample">
+            <button data-v="copper" aria-pressed="true">Copper</button>
+            <button data-v="aluminium">Aluminium</button>
+            <button data-v="iron">Iron</button>
+            <button data-v="coal">Coal (non-metal)</button>
+            <button data-v="sulfur">Sulfur (non-metal)</button>
+          </div>
+
+          <label class="field" for="duc-pull">
+            <span>Pull tension</span>
+            <output id="duc-pull-out">0%</output>
+            <input type="range" id="duc-pull" min="0" max="100" step="1" value="0">
+          </label>
+
+          <div class="btns btns-stack">
+            <button id="duc-go" class="primary">Pull into wire</button>
+            <div class="btns-row">
+              <button id="duc-reset" class="secondary">Reset rig</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Ductility observation</h2>
+          <div class="row"><span>Specimen</span><b id="duc-cur">Copper</b></div>
+          <div class="row"><span>Stretch length</span><b id="duc-len">1.0× original</b></div>
+          <div class="row"><span>Wire thickness</span><b id="duc-thick">Thick rod</b></div>
+          <div class="row total"><span>Conclusion</span><b id="duc-result">Pull to test</b></div>
+          <div class="formula" id="duc-table"><span class="sub">No wire-drawing tests recorded yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="duc-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 3: Sonority -->
+    <section class="act" id="act-sonority" role="tabpanel" hidden>
+      <div class="stage" id="stage-sonority">
+        <p class="hint">Click the 3D wooden mallet to strike the hanging specimen · Drag empty space to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Sonority (Ringing Sound)</h2>
+          <ol class="steps" id="son-steps">
+            <li><span>Hang a <b>metallic</b> or <b>non-metallic</b> specimen on the wooden stand</span></li>
+            <li><span>Click the <b>3D wooden mallet</b> (or press Strike) to tap the specimen</span></li>
+            <li><span>Observe the <b>expanding sound waves</b> and compare bell-like rings vs dull thuds</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Hanging specimen:</p>
+          <div class="seg seg-grid" id="son-sample">
+            <button data-v="copper" aria-pressed="true">Copper plate</button>
+            <button data-v="iron">Iron bar</button>
+            <button data-v="aluminium">Aluminium disc</button>
+            <button data-v="coal">Coal lump</button>
+            <button data-v="wood">Wood block</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="son-strike" class="primary">Strike sample</button>
+            <div class="btns-row">
+              <button id="son-sound" class="secondary">Sound: On</button>
+              <button id="son-reset" class="secondary">Reset log</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Sonority observation</h2>
+          <div class="row"><span>Specimen</span><b id="son-cur">Copper plate</b></div>
+          <div class="row"><span>Sound produced</span><b id="son-tone">Not struck yet</b></div>
+          <div class="row"><span>Resonance sustain</span><b id="son-sustain">—</b></div>
+          <div class="row total"><span>Conclusion</span><b id="son-result">Strike to test</b></div>
+          <div class="formula" id="son-table"><span class="sub">No sonority tests recorded yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="son-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 4: Conduction -->
+    <section class="act" id="act-conduction" role="tabpanel" hidden>
+      <div class="stage" id="stage-conduction">
+        <p class="hint">Click the 3D knife switch or press Test circuit to check if the bulb glows · Drag empty space to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Electrical Conduction</h2>
+          <ol class="steps" id="con-steps">
+            <li><span>Place a <b>test rod</b> between the two brass clips in the electric circuit</span></li>
+            <li><span>Close the switch by pressing <b>Test circuit</b> (or clicking the 3D switch)</span></li>
+            <li><span>Test metals, insulators, and <b>graphite</b> to discover the non-metal exception</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Test rod between clips:</p>
+          <div class="seg seg-grid" id="con-sample">
+            <button data-v="copper" aria-pressed="true">Copper</button>
+            <button data-v="iron">Iron</button>
+            <button data-v="aluminium">Aluminium</button>
+            <button data-v="sulfur">Sulfur</button>
+            <button data-v="wood">Wood</button>
+            <button data-v="graphite">Graphite (exception)</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="con-test" class="primary">Test circuit</button>
+            <div class="btns-row">
+              <button id="con-reset" class="secondary">Reset circuit</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Circuit observation</h2>
+          <div class="row"><span>Test rod</span><b id="con-cur">Copper</b></div>
+          <div class="row"><span>Circuit switch</span><b id="con-switch">Open</b></div>
+          <div class="row"><span>Light bulb</span><b id="con-bulb">Off</b></div>
+          <div class="row total"><span>Classification</span><b id="con-result">Close switch to test</b></div>
+          <div class="formula" id="con-table"><span class="sub">No circuit tests recorded yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="con-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/sonority-audio.js"></script>
+  <script src="js/metals.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
