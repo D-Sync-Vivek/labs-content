@@ -1,0 +1,26 @@
+{
+  "slug": "neutralisation-in-daily-life-c7",
+  "title": "Neutralisation in Daily Life",
+  "description": "Topic 2.5 (Neutralisation in Daily Life): explore three 3D chemistry bench activities — soothing acidic ant bites with mild bases, balancing acidic or basic farm soil for healthy crops, and treating acidic factory effluent so aquatic life thrives.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Exploring Substances: Acidic, Basic, and Neutral",
+    "topicNo": 5,
+    "topic": "Neutralisation in daily life"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Daily Neutraliser",
+    "description": "Can apply neutralisation to soothe acidic ant bites, balance acidic or basic farm soil, and treat acidic factory waste safely.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Ant Bite Relief — apply a mild base to neutralise formic acid on irritated skin",
+    "Activity 2: Farm Soil Treatment — treat overly acidic or basic farm soil so the crop sprout grows healthy",
+    "Activity 3: Factory Waste Treatment — neutralise acidic factory waste before release so fish swim safely"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "acid-base-reactions-c7",
+  "title": "Acid–Base Reactions",
+  "description": "Activity 2.4 (Neutralisation): add Sodium hydroxide (NaOH) base drop by drop into dilute Hydrochloric acid (HCl) with phenolphthalein or red rose extract on a 3D lab bench, observing pH change, indicator colour transitions, and exothermic heat on a 3D thermometer.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Exploring Substances: Acidic, Basic, and Neutral",
+    "topicNo": 4,
+    "topic": "Acid–base reactions"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Neutralisation Pro",
+    "description": "Can explain how an acid and a base react to form salt, water, and heat (neutralisation), and how indicators show when neutralisation is complete.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 2.4: Neutralisation Titration — drip Sodium hydroxide (NaOH) into Hydrochloric acid (HCl) with phenolphthalein or red rose extract and track temperature rise on a 3D laboratory thermometer"
+  ]
+}

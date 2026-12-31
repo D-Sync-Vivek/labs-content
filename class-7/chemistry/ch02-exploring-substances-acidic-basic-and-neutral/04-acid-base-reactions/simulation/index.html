@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acid–Base Reactions | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+
+    .bottle-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      max-width: calc(100% - 24px);
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.84);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .seg.seg-ind {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px;
+      padding: 5px;
+    }
+    .seg.seg-ind button {
+      padding: 8px 6px;
+      font-size: 12.5px;
+    }
+
+    .btns-stack {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack button {
+      width: 100%;
+      padding: 10px 12px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-stack button.btn-full {
+      grid-column: 1 / -1;
+    }
+    .btns-stack button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-stack button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+
+    .rx-eq-sub {
+      display: block;
+      margin-top: 4px;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .readout .row b.ok { color: var(--ok); }
+
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+      .stage-tools {
+        top: 10px;
+        right: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M10 6h7M11 6v5.5L5.8 21a2.2 2.2 0 0 0 1.9 3.3h11.6a2.2 2.2 0 0 0 1.9-3.3L16 11.5V6" fill="none" stroke="#FFC20E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M8.4 18.5h10.2l1.6 2.8a1 1 0 0 1-.9 1.5H7.7a1 1 0 0 1-.9-1.5Z" fill="#DC143C"/>
+        <rect x="23" y="6" width="3.2" height="14" rx="1.6" fill="none" stroke="#FFC20E" stroke-width="1.8"/>
+        <circle cx="24.6" cy="22.5" r="2.8" fill="#DC143C"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 2 Exploring Substances</p>
+      <h1>Acid–Base Reactions</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="reactions" aria-selected="true"><span class="num">2.4</span>Neutralisation Reaction</button>
+  </nav>
+
+  <main>
+    <section class="act" id="act-reactions" role="tabpanel">
+      <div class="stage" id="stage-reactions">
+        <canvas id="c-reactions" aria-label="Interactive 3D chemistry bench with a beaker of dilute hydrochloric acid and indicator, a 3D glass thermometer, a base reagent beaker, and a clickable 3D NaOH eye dropper. Click the dropper to add base drops, and drag to rotate the 3D view."></canvas>
+        <div class="bottle-chip" id="rx-chip">Click NaOH dropper to add base drop</div>
+        <div class="stage-tools" id="rx-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint" id="rx-hint">Click anywhere on the 3D NaOH dropper to add a base drop · Drag to rotate 3D view</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Activity 2.4: Neutralisation</h2>
+          <ol class="steps" id="rx-steps">
+            <li><span>Choose an <b>indicator</b> below (<b>Phenolphthalein</b> or <b>Red rose extract</b>)</span></li>
+            <li><span>Click the <b>3D NaOH eye dropper</b> (or press <b>Add base drop (+1)</b>) to reach neutralisation at <b>5 drops</b> and watch the thermometer rise</span></li>
+            <li><span>Add a <b>6th drop</b> for excess base, then press <b>Add acid drop</b> to reverse it back to <b>pH 2.0</b> (volume rises further) and press <b>Reset</b>!</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Indicator in acid beaker:</p>
+          <div class="seg seg-ind" id="rx-indicator">
+            <button data-v="phenol" aria-pressed="true">Phenolphthalein</button>
+            <button data-v="rose">Red rose extract</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="rx-add-base" class="primary btn-full">Add base drop (+1)</button>
+            <button id="rx-add-acid" class="secondary">Add acid drop</button>
+            <button id="rx-reset" class="secondary">Reset</button>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Neutralisation readout</h2>
+          <div class="row"><span>Drops added</span><b id="rx-drops">0 drops</b></div>
+          <div class="row"><span>Beaker volume</span><b id="rx-vol">100 mL</b></div>
+          <div class="row"><span>Solution pH</span><b id="rx-ph" class="pos">2.0 (Acidic)</b></div>
+          <div class="row"><span>Temperature</span><b id="rx-temp">25.0 °C</b></div>
+          <div class="row total"><span>Indicator colour</span><b id="rx-color">Colourless (Acidic)</b></div>
+          <div class="formula">
+            <span class="eq">Acid + Base → Salt + Water + Heat</span>
+            <span class="rx-eq-sub" id="rx-eq-sub">HCl + NaOH → NaCl + H₂O + Heat</span>
+          </div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="rx-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/reactions.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

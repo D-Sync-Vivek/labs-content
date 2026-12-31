@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neutralisation in Daily Life | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .bottle-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.84);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .seg.seg-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
+      padding: 5px;
+    }
+    .seg.seg-grid button {
+      padding: 8px 6px;
+      font-size: 12.5px;
+    }
+
+    .seg.seg-stack {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 5px;
+      padding: 5px;
+    }
+    .seg.seg-stack button {
+      padding: 8px 10px;
+      font-size: 13px;
+    }
+
+    .btns-daily {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-daily button {
+      width: 100%;
+      padding: 10px 14px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-daily button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-daily button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+
+    .readout .row b.ok { color: var(--ok); }
+
+    @media (max-width: 560px) {
+      .stage-tools {
+        top: 10px;
+        right: 10px;
+      }
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M16 4C11 11 8 15.5 8 19.5a8 8 0 0 0 16 0C24 15.5 21 11 16 4Z" fill="#38bdf8"/>
+        <path d="M16 12c3.8 0 7 2.8 7 6.5-3.8 0-7-2.8-7-6.5Z" fill="#FFC20E"/>
+        <circle cx="16" cy="21" r="3" fill="#002147"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 2 Exploring Substances</p>
+      <h1>Neutralisation in Daily Life</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Neutralisation in Daily Life">
+    <button role="tab" data-tab="ant" aria-selected="true"><span class="num">1</span>Ant Bite Relief</button>
+    <button role="tab" data-tab="soil"><span class="num">2</span>Farm Soil Treatment</button>
+    <button role="tab" data-tab="factory"><span class="num">3</span>Factory Waste Treatment</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Ant Bite Relief -->
+    <section class="act" id="act-ant" role="tabpanel">
+      <div class="stage" id="stage-ant">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry bench for Neutralisation in Daily Life. Click the 3D eye dropper to release drops, and drag empty space to rotate the 3D view."></canvas>
+        <div class="bottle-chip" id="lab3d-chip">Click dropper to apply remedy</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Click the 3D dropper to apply remedy · Drag empty space to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Ant Bite Relief (Formic Acid)</h2>
+          <ol class="steps" id="ant-steps">
+            <li><span>Pick a <b>household remedy</b> below to load the 3D eye dropper and display jar</span></li>
+            <li><span>Click the <b>3D eye dropper</b> (or press <b>Apply remedy</b>) to drop it onto the red ant bite</span></li>
+            <li><span>Compare how a <b>mild base</b> soothes the acidic bite versus an <b>acid</b> or <b>plain water</b></span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Remedy to apply:</p>
+          <div class="seg seg-grid" id="ant-remedy">
+            <button data-v="baking" aria-pressed="true">Baking soda paste</button>
+            <button data-v="calamine">Calamine lotion</button>
+            <button data-v="lemon">Lemon juice</button>
+            <button data-v="water">Plain water</button>
+          </div>
+
+          <div class="btns btns-daily">
+            <button id="ant-apply" class="primary">Apply remedy</button>
+            <button id="ant-reset" class="secondary">Reset bite</button>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Skin pH &amp; relief readout</h2>
+          <div class="row"><span>Ant bite acid</span><b>Formic acid (pH 3.5)</b></div>
+          <div class="row"><span>Selected remedy</span><b id="ant-cur-remedy">Baking soda paste — ready</b></div>
+          <div class="row"><span>Bite spot pH</span><b id="ant-ph" class="pos">pH 3.5 (Acidic)</b></div>
+          <div class="row total"><span>Skin status</span><b id="ant-result" class="pos">Irritated — apply remedy</b></div>
+          <div class="formula" id="ant-table"><span class="sub">No remedies tested yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="ant-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Farm Soil Treatment -->
+    <section class="act" id="act-soil" role="tabpanel" hidden>
+      <div class="stage" id="stage-soil">
+        <p class="hint">Click the 3D dropper to treat the farm soil · Drag empty space to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Farm Soil Treatment</h2>
+          <ol class="steps" id="soil-steps">
+            <li><span>Toggle the <b>soil condition</b> below to test overly acidic or overly basic farm soil</span></li>
+            <li><span>Pick a <b>soil treatment</b> to fill the 3D applicator above the planter</span></li>
+            <li><span>Click the <b>3D dropper</b> (or press <b>Treat soil</b>) to balance soil to <b>pH 7.0</b> and help the sprout thrive</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Starting soil condition:</p>
+          <div class="seg" id="soil-cond">
+            <button data-v="acidic" aria-pressed="true">Too Acidic (pH 4.5)</button>
+            <button data-v="basic">Too Basic (pH 9.5)</button>
+          </div>
+
+          <p class="sub" style="margin:6px 0 6px;font-weight:700;color:var(--oxford)">Treatment in dropper:</p>
+          <div class="seg seg-stack" id="soil-treat">
+            <button data-v="lime" aria-pressed="true">Slaked lime (Base)</button>
+            <button data-v="compost">Organic compost (Acidic)</button>
+            <button data-v="water">Plain water</button>
+          </div>
+
+          <div class="btns btns-daily">
+            <button id="soil-apply" class="primary">Treat soil</button>
+            <button id="soil-reset" class="secondary">Reset planter</button>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Soil &amp; crop observation</h2>
+          <div class="row"><span>Starting soil</span><b id="soil-initial">Too Acidic (pH 4.5)</b></div>
+          <div class="row"><span>Treatment chosen</span><b id="soil-cur-treat">Slaked lime (Base) — ready</b></div>
+          <div class="row"><span>Soil pH gauge</span><b id="soil-ph" class="pos">pH 4.5 (Too acidic)</b></div>
+          <div class="row total"><span>Crop sprout</span><b id="soil-result">Stressed — treat soil</b></div>
+          <div class="formula" id="soil-table"><span class="sub">No soil treatments tested yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="soil-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 3: Factory Waste Treatment -->
+    <section class="act" id="act-factory" role="tabpanel" hidden>
+      <div class="stage" id="stage-factory">
+        <p class="hint">Click the 3D dropper to add treatment drops to the tank · Drag to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Factory Waste Treatment</h2>
+          <ol class="steps" id="fac-steps">
+            <li><span>Observe the reddish <b>acidic factory effluent (pH 2.5)</b> and cautious fish in the tank</span></li>
+            <li><span>Choose a <b>treatment chemical</b> below to fill the 3D glass eye dropper</span></li>
+            <li><span>Click the <b>3D dropper</b> (or press <b>Add treatment drops</b>) to neutralise the waste to safe <b>pH 7.0</b></span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Treatment in dropper:</p>
+          <div class="seg seg-stack" id="fac-treat">
+            <button data-v="lime" aria-pressed="true">Slaked lime (Base)</button>
+            <button data-v="vinegar">Vinegar (Acid)</button>
+            <button data-v="water">Plain water</button>
+          </div>
+
+          <div class="btns btns-daily">
+            <button id="fac-apply" class="primary">Add treatment drops</button>
+            <button id="fac-reset" class="secondary">Reset tank</button>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Effluent tank readout</h2>
+          <div class="row"><span>Raw effluent</span><b>Acidic waste (pH 2.5)</b></div>
+          <div class="row"><span>Treatment chosen</span><b id="fac-cur-treat">Slaked lime (Base) — ready</b></div>
+          <div class="row"><span>Tank water pH</span><b id="fac-ph" class="pos">pH 2.5 (Acidic)</b></div>
+          <div class="row total"><span>Aquatic safety</span><b id="fac-result" class="pos">Unsafe — acidic waste</b></div>
+          <div class="formula" id="fac-table"><span class="sub">No effluent treatments tested yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="fac-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/daily.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
