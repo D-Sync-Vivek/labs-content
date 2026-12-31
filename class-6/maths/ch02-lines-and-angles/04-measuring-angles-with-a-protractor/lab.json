@@ -1,0 +1,30 @@
+{
+  "slug": "measuring-angles-with-a-protractor-c6",
+  "title": "Measuring angles with a protractor",
+  "description": "Place the protractor on the vertex and on one arm, choose the right row of numbers, measure a gap for a new window pane, and train your eye with a carrom game.",
+  "subject": "Maths",
+  "class": 6,
+  "curriculum": {
+    "book": "Ganita Prakash",
+    "chapterNo": 2,
+    "chapter": "Lines and Angles",
+    "topicNo": 4,
+    "topic": "Measuring angles with a protractor"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Protractor Pro",
+    "description": "Lays the protractor down correctly and always reads the right row.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Slide and turn a protractor until it lies correctly on an angle",
+    "Measure the gap in a round window and cut a pane that fits",
+    "Estimate an angle for a carrom shot and then measure it",
+    "Solve five missions about reading a protractor"
+  ]
+}

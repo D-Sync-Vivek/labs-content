@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Which one opens wider?",
+    "content": "Two crocodiles open their mouths. The big one opens its mouth only a little. The small one opens its mouth very wide. Whose angle is greater? 🐊\n\nThe **small** crocodile wins! The size of an angle tells you **how far the arms are turned apart**. It does not tell you how long they are.\n\n- more turn → greater angle\n- less turn → smaller angle\n- the same turn → equal angles\n\nRemember: the arms of an angle are rays. They go on without end. In a drawing you see only a part of them. So the length you draw does not matter."
+  },
+  {
+    "title": "Lay one on the other",
+    "content": "Draw both angles on thin paper and cut them out. Now compare them. ✂️\n\n1. Put **vertex on vertex**.\n2. Put **one arm on one arm**.\n3. Look at the **other arms**. Both must point to the same side.\n\n| The other arm of A | Result |\n|---|---|\n| lies outside B | angle A is greater |\n| lies on the arm of B | the angles are equal |\n| lies inside B | angle B is greater |\n\n**Example:** red has arms of 10 cm, blue has arms of 21 cm. You lay red on blue. The other arm of red lies outside. So **red** is greater, with shorter arms!"
+  },
+  {
+    "title": "The clear circle",
+    "content": "Sometimes you cannot cut an angle out. It may be drawn in a book or on a wall. Then take a **transparent circle**: you can see through it. ⭕\n\n1. Lay its **centre on the vertex** of the first angle.\n2. **Mark** the two points where the arms cross the circle.\n3. Carry the circle to the second angle. Centre on vertex, first mark on one arm.\n4. Look at the second mark.\n\n- The mark lies **on** the other arm: the angles are equal.\n- The mark lies **inside** the second angle: the second angle is greater.\n- The mark lies **outside**: the first angle is greater.\n\nTracing paper works in the same way."
+  },
+  {
+    "title": "Turning does not change it",
+    "content": "Take your book and open it a little. Now turn the whole book upside down. Did the angle change? No! 📖\n\nYou may **move** an angle, **turn** it or **draw longer arms**. Its size stays the same. Only one thing changes the size: turning one arm **about the vertex**.\n\n**A clock helps you.** The long hand moves from 12 to 2. It passes 2 spaces.\n\n| The hand moves | Spaces | Compared with 12 to 2 |\n|---|---|---|\n| 5 to 7 | 2 | equal |\n| 3 to 4 | 1 | smaller |\n| 8 to 12 | 4 | greater |\n\nSo the start is not important. Only the turn counts."
+  },
+  {
+    "title": "Slopes and toy cars",
+    "content": "Put one end of a board on some books. The board and the table make an **angle**. A toy car rolls down. 🚗\n\n- More books → greater angle → the car rolls **faster**.\n- Longer board on the same books → smaller angle → the car rolls **slower**.\n\nWhen are two boards **equally steep**? Test it:\n\n| Board | Books | Angle |\n|---|---|---|\n| 30 cm | 1 | equal |\n| 60 cm | 2 | equal |\n| 90 cm | 3 | equal |\n\nTwice as long needs twice as many books. Then the angles are equal, and two cars with the same way to go arrive together.\n\n**You see such slopes** at ramps for wheelchairs. They are long, so that the angle is small and the way is easy."
+  },
+  {
+    "title": "Tips and practice",
+    "content": "**Three checks before you answer:** 🔎\n\n1. Are the vertices together?\n2. Does one arm lie on one arm?\n3. Which other arm is outside?\n\n**Try first, then check:**\n\n- **A has arms of 3 cm, B has arms of 8 cm. All arms fall together. Which is greater?** None. They are equal.\n- **P lies inside Q. Which is greater?** Q.\n- **A fan opens from 3 folds to 5 folds. Is its angle greater?** Yes, it has turned further.\n- **The hand moves from 12 to 3. Where does it stop after an equal turn from 6?** At 9.\n\n⚠️ Do not say \"greater\" only because an angle looks big on the page. Look at the opening near the vertex.\n\n**In the lab:** lay red on blue, copy an angle with a clear circle and make a toy car race end in a tie."
+  }
+]

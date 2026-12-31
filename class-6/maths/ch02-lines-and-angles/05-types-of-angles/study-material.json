@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Every angle has a name",
+    "content": "Open a book slowly. 📖 First it is nearly closed, then half open, then flat on the table. The angle grows, and its **type** changes:\n\n| Type | Size | Example |\n|---|---|---|\n| acute | less than 90° | a slice of pizza |\n| right | exactly 90° | the corner of a page |\n| obtuse | between 90° and 180° | the back of an easy chair |\n| straight | exactly 180° | a book that lies flat |\n| reflex | more than 180° | the outside of a page corner |\n\nYou need only two numbers for this: **90** and **180**."
+  },
+  {
+    "title": "Test it with a paper corner",
+    "content": "You do not always need a protractor. Take the **corner of a sheet of paper**. It is a right angle. 📄 Put it on the vertex, along one arm.\n\n- The paper covers the other arm → **acute**\n- The other arm lies on the edge of the paper → **right**\n- You see the other arm beside the paper → **obtuse**\n- Two paper corners fit in exactly → **straight**\n- Two paper corners and something is left → **reflex**\n\nBe careful: 80° looks almost like 90°. Your eye can be fooled. The paper corner is honest!"
+  },
+  {
+    "title": "Angles on the clock",
+    "content": "From one number to the next the hand of a clock turns **30°**. ⏰ At full hours the long hand is at 12.\n\n| Time | Smaller side | Type |\n|---|---|---|\n| 1 o'clock | 30° | acute |\n| 3 o'clock | 90° | right |\n| 5 o'clock | 150° | obtuse |\n| 6 o'clock | 180° | straight |\n| 8 o'clock | 120° | obtuse |\n\nAt 9 o'clock you find a right angle again. The hands show 90° twice at full hours: at 3 and at 9."
+  },
+  {
+    "title": "The straight angle",
+    "content": "A straight angle looks like no angle at all. It is a **line** with a vertex on it. ⚖️\n\nLook at a see-saw. The plank is tilted, one child is up and one is down. But the plank is still one line. So the angle at the middle is 180°, always.\n\nTwo right angles side by side make one straight angle:\n\n90° + 90° = 180°\n\nTo turn an angle or to tilt it does **not** change its size."
+  },
+  {
+    "title": "The forgotten side",
+    "content": "Every angle has **two sides**. Most people see only the smaller one. 🐐\n\nA goat is tied to the corner of a shed. The shed takes 90° of the full turn. The goat can walk on the other side:\n\n360° − 90° = **270°**\n\nThis is a **reflex angle**. Both sides together always make a full turn: 360°.\n\n**Try it:** the smaller side has 120°. The other side has 360° − 120° = 240°."
+  },
+  {
+    "title": "Be a detective",
+    "content": "Look around you. Where do you see angles? 🔍\n\n- Scissors, a little open: **acute**\n- Door frame, window, tile: **right**\n- The roof of many houses, inside at the top: **obtuse**\n- The edge of a table, at any point on it: **straight**\n- Yoga: raise one straight arm to the side. Between arm and body it is about a **right** angle.\n\n**Trick question:** you cut an obtuse angle into two equal parts. What are the parts? Always acute! 170° gives 85° and 85°.\n\n**In the lab:** hunt the five types on a clock, test a playground with paper corners and find out how far a goat can walk."
+  }
+]

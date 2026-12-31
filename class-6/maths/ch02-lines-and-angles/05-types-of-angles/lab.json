@@ -1,0 +1,30 @@
+{
+  "slug": "types-of-angles-c6",
+  "title": "Types of angles",
+  "description": "Turn the hands of a clock to find acute, right, obtuse, straight and reflex angles, test angles on a playground with a paper corner, and discover the angle on the other side.",
+  "subject": "Maths",
+  "class": 6,
+  "curriculum": {
+    "book": "Ganita Prakash",
+    "chapterNo": 2,
+    "chapter": "Lines and Angles",
+    "topicNo": 5,
+    "topic": "Types of angles — acute, right, obtuse, straight, reflex"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Angle Detective",
+    "description": "Finds and names all five types of angles.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find a clock time for each of the five types of angles",
+    "Guess the type of an angle on the playground and test it with a paper corner",
+    "Predict how far a goat can walk round a corner",
+    "Solve five missions about types of angles"
+  ]
+}

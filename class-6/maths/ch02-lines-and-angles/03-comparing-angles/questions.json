@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What tells you the size of an angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Where it is drawn"
+        },
+        {
+          "label": "B",
+          "text": "How thick the lines are"
+        },
+        {
+          "label": "C",
+          "text": "How long the arms are"
+        },
+        {
+          "label": "D",
+          "text": "How far the arms are turned apart"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The size of an angle is the amount of turn about the vertex."
+    },
+    {
+      "type": "single_choice",
+      "question": "You lay angle A on angle B. What must lie together first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only the ends of the arms"
+        },
+        {
+          "label": "B",
+          "text": "The vertices and one arm"
+        },
+        {
+          "label": "C",
+          "text": "The names"
+        },
+        {
+          "label": "D",
+          "text": "The longest arms"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Vertex on vertex and one arm on one arm. Then you look at the other arms."
+    },
+    {
+      "type": "single_choice",
+      "question": "You lay angle P on angle Q. The other arm of P lies outside Q. Which is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "You cannot know"
+        },
+        {
+          "label": "B",
+          "text": "Q is greater"
+        },
+        {
+          "label": "C",
+          "text": "P is greater"
+        },
+        {
+          "label": "D",
+          "text": "They are equal"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "P is turned further than Q."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where do you put the centre of the clear circle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "On the end of an arm"
+        },
+        {
+          "label": "B",
+          "text": "On the vertex"
+        },
+        {
+          "label": "C",
+          "text": "In the middle of an arm"
+        },
+        {
+          "label": "D",
+          "text": "Beside the angle"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Both arms start at the vertex, so the circle must be centred there."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does NOT change the size of an angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Drawing longer arms"
+        },
+        {
+          "label": "B",
+          "text": "Closing the arms a little"
+        },
+        {
+          "label": "C",
+          "text": "Turning the whole paper"
+        },
+        {
+          "label": "D",
+          "text": "Opening the arms wider"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Only a turn of one arm about the vertex changes the size."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The long hand of a clock turns from 12 to 2. Which turns are equal to it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "From 5 to 7"
+        },
+        {
+          "label": "B",
+          "text": "From 9 to 11"
+        },
+        {
+          "label": "C",
+          "text": "From 6 to 10"
+        },
+        {
+          "label": "D",
+          "text": "From 3 to 4"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "From 12 to 2 the hand passes 2 spaces."
+    },
+    {
+      "type": "true_false",
+      "question": "An angle with longer arms is always greater than an angle with shorter arms.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Only the opening counts, not the length of the arms."
+    },
+    {
+      "type": "fill_blank",
+      "question": "If all arms fall together when you lay one angle on another, the angles are ______.",
+      "correct_answer": [
+        "equal"
+      ],
+      "marks": 1,
+      "explanation": "Both have the same amount of turn."
+    },
+    {
+      "type": "short_answer",
+      "question": "A board of 30 cm lies on 1 book. How many books of the same kind make a board of 90 cm equally steep?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Three times as long needs three times as high."
+    },
+    {
+      "type": "short_answer",
+      "question": "The hand of a clock turns from 12 to 3. Then it starts at 6 and makes an equal turn. At which number does it stop?",
+      "correct_answer": [
+        "9"
+      ],
+      "marks": 1,
+      "explanation": "3 spaces on from 6 is 9."
+    }
+  ]
+}

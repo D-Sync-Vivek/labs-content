@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "How many end points does a line segment have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Endless"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The segment AB ends at A and at B."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which figure starts at one point and goes on without end in one direction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line"
+        },
+        {
+          "label": "B",
+          "text": "Line segment"
+        },
+        {
+          "label": "C",
+          "text": "Point"
+        },
+        {
+          "label": "D",
+          "text": "Ray"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A ray has a starting point but no end, like the light of a torch."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many different lines pass through two given points?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Exactly 1"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "Endless"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Two points fix one single line."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the starting point of ray KM?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both K and M"
+        },
+        {
+          "label": "B",
+          "text": "It has none"
+        },
+        {
+          "label": "C",
+          "text": "K"
+        },
+        {
+          "label": "D",
+          "text": "M"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The first letter names the starting point."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things remind you of a line segment?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The edge of a ruler"
+        },
+        {
+          "label": "B",
+          "text": "A thread pulled tight"
+        },
+        {
+          "label": "C",
+          "text": "A loose, curved rope"
+        },
+        {
+          "label": "D",
+          "text": "The tip of a needle"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A segment is straight and has two ends. The tip of a needle is like a point."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A line has no end points"
+        },
+        {
+          "label": "B",
+          "text": "A point has no size"
+        },
+        {
+          "label": "C",
+          "text": "Ray AB and ray BA are the same"
+        },
+        {
+          "label": "D",
+          "text": "You can measure the length of a ray"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A ray goes on without end, and ray BA starts at another point than ray AB."
+    },
+    {
+      "type": "true_false",
+      "question": "Only one line can pass through one given point.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "You can turn the ruler about the point: endless lines pass through it."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The shortest way from A to B is the line ______ AB.",
+      "correct_answer": [
+        "segment"
+      ],
+      "marks": 1,
+      "explanation": "It is straight and ends at A and at B."
+    },
+    {
+      "type": "short_answer",
+      "question": "Points P, Q and R lie on one line, in this order. How many line segments have two of them as end points?",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "PQ, QR and PR."
+    },
+    {
+      "type": "short_answer",
+      "question": "Three strings go from nail A to nail B. Two of them are loose: 45 cm and 52 cm. The third is pulled tight: 40 cm. How long is the segment AB, in cm?",
+      "correct_answer": [
+        "40"
+      ],
+      "marks": 1,
+      "explanation": "The tight string is straight. It shows the segment."
+    }
+  ]
+}
