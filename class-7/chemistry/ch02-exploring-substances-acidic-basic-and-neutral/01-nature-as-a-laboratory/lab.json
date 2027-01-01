@@ -1,0 +1,26 @@
+{
+  "slug": "nature-as-a-laboratory-c7",
+  "title": "Nature as a Laboratory",
+  "description": "Investigate naturally occurring acids, bases, and water samples in three interactive 3D chemistry bench experiments: extract juices from lemons, oranges, and tamarind; test natural bases like wood ash, lime water, and baking soda; and compare rainwater and pond water pH with universal indicator and litmus.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Exploring Substances: Acidic, Basic, and Neutral",
+    "topicNo": 1,
+    "topic": "Nature as a laboratory"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Nature Chemist",
+    "description": "Can explore natural sources of acids, bases, and water in nature's laboratory and classify them using natural and universal indicators.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Experiment 1 — Discovering Natural Acids: extract juices from lemons, oranges, and tamarind, test with China rose extract or litmus, and identify acidic substances",
+    "Experiment 2 — Finding Natural Bases: test wood ash extract, lime water, and baking soda with China rose, turmeric, and litmus to identify natural bases",
+    "Experiment 3 — Testing Natural Water: test rainwater and pond water with universal indicator (pH) and litmus to compare and classify samples by pH"
+  ]
+}
