@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Combustion | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .stage-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.86);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+    }
+
+    .tri-toggles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin: 8px 0 4px;
+    }
+    .tri-tog {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      padding: 8px 6px;
+      border-radius: 11px;
+      border: 1.5px solid var(--line-2);
+      background: #fff;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .15s, border-color .15s, color .15s, transform .12s;
+    }
+    .tri-tog small {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .tri-tog[aria-pressed="true"] {
+      background: #eef4fc;
+      border-color: var(--oxford);
+      color: var(--oxford);
+    }
+    .tri-tog[aria-pressed="true"] small {
+      color: var(--ok);
+    }
+    .tri-tog[aria-pressed="false"] {
+      background: #fdf2f4;
+      border-color: #eab3be;
+      color: #8c1d35;
+    }
+    .tri-tog:active { transform: scale(.97); }
+
+    .seg.seg-zones {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      padding: 4px;
+    }
+    .seg.seg-zones button {
+      padding: 8px 5px;
+      font-size: 12.5px;
+    }
+
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack > button {
+      width: 100%;
+      padding: 10px 14px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btns-pair button {
+      width: 100%;
+      padding: 9px 10px;
+      text-align: center;
+      justify-content: center;
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-pair button:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <polygon points="16,4 28,26 4,26" fill="none" stroke="#FFC20E" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M16 9 C20.5 14 20.5 21 16 23 C11.5 21 11.5 14 16 9 Z" fill="#1f74d6" opacity="0.85"/>
+        <path d="M16 12.5 C19 16 19 20.8 16 22.3 C13 20.8 13 16 16 12.5 Z" fill="#FFC20E"/>
+        <path d="M16 16.5 C17.6 18.5 17.6 21 16 22 C14.4 21 14.4 18.5 16 16.5 Z" fill="#DC143C"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 5 Changes Around Us</p>
+      <h1>Combustion</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Combustion Activities">
+    <button role="tab" data-tab="triangle" aria-selected="true"><span class="num">1</span>Fire Triangle</button>
+    <button role="tab" data-tab="zones"><span class="num">2</span>Candle Flame Zones</button>
+    <button role="tab" data-tab="ignition"><span class="num">3</span>Ignition Temperature</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Fire Triangle -->
+    <section class="act" id="act-triangle" role="tabpanel">
+      <div class="stage" id="stage-triangle">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry workbench showing combustion experiments. Click the 3D bell jar, tongs, or drag empty space to rotate the 3D view."></canvas>
+        <div class="stage-chip" id="lab3d-chip">O₂: 21.0% · Click glass bell jar to lower</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Click the 3D glass bell jar to lower or lift · Drag to orbit · Scroll or pinch to zoom</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Fire Triangle</h2>
+          <ol class="steps" id="tri-steps">
+            <li><span>Observe the burning candle with all three essentials: <b>Fuel</b>, <b>Oxygen</b>, and <b>Heat</b></span></li>
+            <li><span>Click the <b>3D glass bell jar</b> (or button below) to cut off fresh air and watch O₂ fall</span></li>
+            <li><span>Lift the jar and click <b>Ignite</b> (or toggle Fuel) to test each side of the Fire Triangle</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 4px;font-weight:700;color:var(--oxford)">3 Essentials of Combustion:</p>
+          <div class="tri-toggles">
+            <button type="button" id="tri-tog-fuel" class="tri-tog" aria-pressed="true"><span>Fuel</span><small id="tri-tog-fuel-st">Wax ON</small></button>
+            <button type="button" id="tri-tog-oxy" class="tri-tog" aria-pressed="true"><span>Oxygen</span><small id="tri-tog-oxy-st">Open Air</small></button>
+            <button type="button" id="tri-tog-heat" class="tri-tog" aria-pressed="true"><span>Heat</span><small id="tri-tog-heat-st">Lit</small></button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="tri-jar-btn" class="primary">Lower glass bell jar</button>
+            <div class="btns-pair">
+              <button id="tri-ignite" type="button">Ignite candle</button>
+              <button id="tri-reset" type="button">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Fire Triangle readout</h2>
+          <div class="row"><span>Fuel (Wax candle)</span><b id="tri-r-fuel">Present</b></div>
+          <div class="row"><span>Oxygen (O<sub>2</sub>) level</span><b id="tri-r-o2" class="neg">21.0% (Open air)</b></div>
+          <div class="row"><span>Heat / Flame</span><b id="tri-r-heat" class="pos">Burning steadily</b></div>
+          <div class="row total"><span>Combustion state</span><b id="tri-verdict">All 3 present — Burning!</b></div>
+          <div class="formula">Fuel + O<sub>2</sub> + Heat → CO<sub>2</sub> + H<sub>2</sub>O + Heat &amp; Light</div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="tri-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Candle Flame Zones -->
+    <section class="act" id="act-zones" role="tabpanel" hidden>
+      <div class="stage" id="stage-zones">
+        <p class="hint">Pick a flame zone and click the 3D steel tongs to hold the glass slide inside · Drag to orbit</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Candle Flame Zones</h2>
+          <ol class="steps" id="zone-steps">
+            <li><span>Inspect the 3 layers: <b>Outer blue</b>, <b>Middle yellow</b>, and <b>Inner dark</b> zone</span></li>
+            <li><span>Select a zone and press <b>Hold glass slide in zone</b> (or click the 3D steel tongs)</span></li>
+            <li><span>Test both the <b>Middle yellow</b> and <b>Outer blue</b> zones to compare soot deposit</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Target flame zone:</p>
+          <div class="seg seg-zones" id="zone-sel">
+            <button data-v="outer" aria-pressed="true">Outer blue</button>
+            <button data-v="middle">Middle yellow</button>
+            <button data-v="inner">Inner dark</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="zone-hold" class="primary">Hold glass slide in zone</button>
+            <div class="btns-pair">
+              <button id="zone-clean" type="button">Clean slide</button>
+              <button id="zone-reset" type="button">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Flame zone analysis</h2>
+          <div class="row"><span>Selected zone</span><b id="zone-name">Outer zone (Faint blue)</b></div>
+          <div class="row"><span>Combustion</span><b id="zone-comb">Complete combustion</b></div>
+          <div class="row"><span>Temperature</span><b id="zone-temp" class="pos">~1400 °C (Hottest)</b></div>
+          <div class="row total"><span>Glass slide result</span><b id="zone-obs">Click Hold slide to test</b></div>
+          <div class="formula" id="zone-table"><span class="sub">No flame zones tested yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="zone-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 3: Ignition Temperature -->
+    <section class="act" id="act-ignition" role="tabpanel" hidden>
+      <div class="stage" id="stage-ignition">
+        <p class="hint">Click either 3D spirit lamp (or press Ignite) to start burning · Drag to orbit</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Ignition Temperature</h2>
+          <ol class="steps" id="ign-steps">
+            <li><span>Compare both paper cups above spirit lamps: <b>Left = Dry</b>, <b>Right = Water-filled</b></span></li>
+            <li><span>Press <b>Ignite both spirit lamps</b> to heat both cups at the exact same rate</span></li>
+            <li><span>Watch why the dry cup ignites past <b>233 °C</b> while the water cup boils at <b>100 °C</b></span></li>
+          </ol>
+
+          <div class="btns btns-stack">
+            <button id="ign-start" class="primary">Ignite both spirit lamps</button>
+            <div class="btns-pair">
+              <button id="ign-pause" type="button">Pause heating</button>
+              <button id="ign-reset" type="button">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Dual temperature readout</h2>
+          <div class="row"><span>Dry paper cup (Left)</span><b id="ign-t-dry">25 °C</b></div>
+          <div class="row"><span>Dry cup state</span><b id="ign-s-dry">Room temperature</b></div>
+          <div class="row"><span>Water-filled cup (Right)</span><b id="ign-t-wet">25 °C</b></div>
+          <div class="row total"><span>Water cup state</span><b id="ign-s-wet">Room temperature</b></div>
+          <div class="formula">Paper ignition temp.: <b>~233 °C</b> · Water boiling point: <b>100 °C</b></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="ign-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/combustion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "slug": "rusting-c7",
+  "title": "Rusting",
+  "description": "Investigate the conditions required for rusting of iron (air, water, and salt) across four 3D test tubes over 10 days, then test real-world rust prevention coatings including oil, red-oxide paint, zinc galvanisation, and stainless steel.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Changes Around Us: Physical and Chemical",
+    "topicNo": 3,
+    "topic": "Rusting"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Rust Guardian",
+    "description": "Understands that iron requires both oxygen and moisture to rust, why salt accelerates rusting, and how coatings and alloys protect iron.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Conditions for Rusting — observe iron nails in tap water, boiled water with an oil seal, dry air with anhydrous CaCl₂, and salty water over 10 days",
+    "Activity 2: Rust Prevention Lab — spray moist air onto bare iron, oil-coated iron, painted iron, galvanised zinc, and stainless steel to compare protection"
+  ]
+}

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Physical Changes | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .stage-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.84);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+    }
+
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack > button {
+      width: 100%;
+      padding: 10px 12px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+    .btns-pair button {
+      width: 100%;
+      padding: 9px 10px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <polygon points="10,7 15,10 15,16 10,19 5,16 5,10" fill="none" stroke="#FFC20E" stroke-width="2.2"/>
+        <path d="M22 8 C26 14 27 17 27 20 A5 5 0 0 1 17 20 C17 17 18 14 22 8 Z" fill="#60b0ff"/>
+        <path d="M12 24 H20" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 5 Changes Around Us</p>
+      <h1>Physical Changes</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Physical Change Activities">
+    <button role="tab" data-tab="ice" aria-selected="true"><span class="num">1</span>Ice &amp; Boiling</button>
+    <button role="tab" data-tab="dissolve"><span class="num">2</span>Dissolving &amp; Salt</button>
+    <button role="tab" data-tab="shape"><span class="num">3</span>Paper Folding</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Ice & Boiling -->
+    <section class="act" id="act-ice" role="tabpanel">
+      <div class="stage" id="stage-ice">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry workbench demonstrating physical changes on a wooden table. Drag to orbit and scroll or pinch to zoom."></canvas>
+        <div class="stage-chip" id="lab3d-chip">Ice cubes at −10 °C</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Drag to orbit 3D lab bench · Scroll or pinch to zoom</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Change of State (Water)</h2>
+          <ol class="steps" id="ice-steps">
+            <li><span>Heat the <b>ice cubes</b> past 0 °C to watch them melt into liquid water</span></li>
+            <li><span>Boil the water at <b>100 °C</b> so steam condenses on the cool watch glass and drips back</span></li>
+            <li><span>Cool back to <b>−10 °C</b> to freeze the same water into ice again</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Temperature presets:</p>
+          <div class="seg" id="ice-preset">
+            <button data-v="-10" aria-pressed="true">Freeze −10 °C</button>
+            <button data-v="25">Melt 25 °C</button>
+            <button data-v="100">Boil 100 °C</button>
+          </div>
+
+          <label class="field" for="ice-temp">
+            <span>Hotplate / cooler temperature</span>
+            <output id="ice-temp-out">−10 °C</output>
+            <input type="range" id="ice-temp" min="-10" max="105" step="1" value="-10">
+          </label>
+
+          <div class="btns btns-stack">
+            <button type="button" id="ice-cycle" class="primary">Run full cycle (Ice → Water → Steam → Water)</button>
+            <div class="btns-pair">
+              <button type="button" id="ice-cool" class="secondary">Cool back to ice</button>
+              <button type="button" id="ice-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>State observation</h2>
+          <div class="row"><span>Thermometer reading</span><b id="ice-rd-temp">−10 °C</b></div>
+          <div class="row"><span>Physical state</span><b id="ice-rd-state">Solid (Ice)</b></div>
+          <div class="row"><span>Condensation on watch glass</span><b id="ice-rd-cond">None</b></div>
+          <div class="row total"><span>Substance present</span><b id="ice-rd-sub">Water (H₂O) — unchanged</b></div>
+          <div class="formula" id="ice-formula">Ice (solid) ⇌ Liquid water ⇌ Water vapour (steam)</div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="ice-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Dissolving & Salt -->
+    <section class="act" id="act-dissolve" role="tabpanel" hidden>
+      <div class="stage" id="stage-dissolve">
+        <p class="hint">Watch crystals dissolve in water and reappear upon evaporation · Drag to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Dissolving &amp; Evaporation</h2>
+          <ol class="steps" id="dis-steps">
+            <li><span>Choose <b>Salt</b> or <b>Sugar</b> crystals in the porcelain boat</span></li>
+            <li><span>Click <b>Add &amp; stir crystals</b> to watch them dissolve cleanly in water</span></li>
+            <li><span>Click <b>Evaporate water</b> to heat the beaker and recover solid crystals</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Solute in porcelain boat:</p>
+          <div class="seg" id="dis-solute">
+            <button data-v="salt" aria-pressed="true">Common Salt</button>
+            <button data-v="sugar">Sugar Crystals</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button type="button" id="dis-add" class="primary">Add &amp; stir crystals</button>
+            <div class="btns-pair">
+              <button type="button" id="dis-evap" class="secondary">Evaporate water</button>
+              <button type="button" id="dis-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Solution observation</h2>
+          <div class="row"><span>Solute chosen</span><b id="dis-rd-solute">Common Salt</b></div>
+          <div class="row"><span>Stage</span><b id="dis-rd-stage">Ready in porcelain boat</b></div>
+          <div class="row"><span>Water level</span><b id="dis-rd-water">100%</b></div>
+          <div class="row total"><span>New substance formed?</span><b id="dis-rd-new">No — physical change</b></div>
+          <div class="formula" id="dis-formula">Salt (solid) + Water ⇌ Salt solution</div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="dis-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 3: Paper Folding -->
+    <section class="act" id="act-shape" role="tabpanel" hidden>
+      <div class="stage" id="stage-shape">
+        <p class="hint">Fold and unfold the origami paper boat · Drag to inspect 3D shape change</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Paper Folding (Change of Shape)</h2>
+          <ol class="steps" id="shp-steps">
+            <li><span>Start with the flat square <b>origami paper sheet</b> on the porcelain tray</span></li>
+            <li><span>Press <b>Fold into paper boat</b> (or drag the fold slider) to change its 3D shape</span></li>
+            <li><span>Press <b>Unfold flat</b> to return to the exact same sheet — <b>no new substance</b> is created</span></li>
+          </ol>
+
+          <label class="field" for="shp-fold" id="shp-fold-wrap">
+            <span>Origami fold progress</span>
+            <output id="shp-fold-out">0% (Flat sheet)</output>
+            <input type="range" id="shp-fold" min="0" max="100" step="1" value="0">
+          </label>
+
+          <div class="btns btns-stack">
+            <button type="button" id="shp-action" class="primary">Fold into paper boat</button>
+            <div class="btns-pair">
+              <button type="button" id="shp-reverse" class="secondary">Unfold flat</button>
+              <button type="button" id="shp-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Material observation</h2>
+          <div class="row"><span>Object</span><b id="shp-rd-obj">Origami paper sheet</b></div>
+          <div class="row"><span>Property changed</span><b id="shp-rd-prop">None yet (flat square)</b></div>
+          <div class="row"><span>Reversibility</span><b id="shp-rd-rev">Easily reversible</b></div>
+          <div class="row total"><span>Substance identity</span><b id="shp-rd-id">Still paper — no new substance</b></div>
+          <div class="formula" id="shp-formula">Flat paper sheet ⇌ Folded paper boat (same paper)</div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="shp-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/physical.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slow Natural Changes — Weathering and Erosion | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.12);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .lab-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.86);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.42);
+    }
+
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    @media (max-width: 560px) {
+      .hint { margin: 10px 112px 6px 10px; max-width: calc(100% - 122px); }
+    }
+
+    .seg.seg-agents {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 4px;
+      padding: 4px;
+    }
+    .seg.seg-agents button {
+      text-align: left;
+      padding: 8px 11px;
+      font-size: 13px;
+    }
+    .seg.seg-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      padding: 4px;
+    }
+    .seg.seg-3 button {
+      padding: 8px 4px;
+      font-size: 12.5px;
+    }
+    .seg.seg-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px;
+      padding: 4px;
+    }
+    .seg.seg-2 button {
+      padding: 8px 6px;
+      font-size: 12.5px;
+    }
+
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .btns-stack > button.primary {
+      width: 100%;
+      padding: 11px 14px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btns-pair > button {
+      width: 100%;
+      padding: 9px 10px;
+      text-align: center;
+      justify-content: center;
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-pair > button:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+
+    .field-label {
+      margin: 10px 0 6px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--oxford);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="28" height="28">
+        <path d="M4 25 L11 10 L16 14 L15 25 Z" fill="#FFC20E"/>
+        <path d="M18 11 L23 8 L28 25 L19 25 Z" fill="#e2b43b"/>
+        <path d="M15 15 Q19 19 16 25 L23 27 Q16 29 10 27 Z" fill="#38bdf8"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 5 Changes Around Us</p>
+      <h1>Slow Natural Changes — Weathering and Erosion</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Weathering and Erosion Lab Activities">
+    <button role="tab" data-tab="weathering" aria-selected="true"><span class="num">1</span>Rock Weathering Tray</button>
+    <button role="tab" data-tab="stream"><span class="num">2</span>Water Erosion Stream-Table</button>
+    <button role="tab" data-tab="wind"><span class="num">3</span>Wind Erosion &amp; Plants</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Rock Weathering Tray -->
+    <section class="act" id="act-weathering" role="tabpanel">
+      <div class="stage" id="stage-weathering">
+        <canvas id="c-lab3d" aria-label="Interactive 3D wooden lab bench with tabletop rock weathering tray, water erosion stream-table, and wind erosion sand tunnel. Drag to rotate and scroll or pinch to zoom."></canvas>
+        <div class="lab-chip" id="lab3d-chip">Freeze-Thaw Weathering · 0 years</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Drag to orbit the 3D lab bench · Scroll or pinch to zoom</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Rock Weathering Tray</h2>
+          <ol class="steps" id="w-steps">
+            <li><span>Choose a <b>weathering agent</b> (freeze-thaw, plant roots, or acid rain)</span></li>
+            <li><span>Press <b>Run weathering</b> or drag the <b>Time</b> slider from 0 to 1,000 years</span></li>
+            <li><span>Log and <b>compare agents</b> to see physical vs chemical weathering</span></li>
+          </ol>
+
+          <p class="field-label">Weathering agent:</p>
+          <div class="seg seg-agents" id="w-agent">
+            <button data-v="freeze" aria-pressed="true">Temperature / Freeze-Thaw</button>
+            <button data-v="roots">Plant Root Wedging</button>
+            <button data-v="acid">Acid Rain (Chemical)</button>
+          </div>
+
+          <label class="field" for="w-time">
+            <span>Simulated time</span>
+            <output id="w-time-out">0 years</output>
+            <input type="range" id="w-time" min="0" max="1000" step="10" value="0">
+          </label>
+
+          <div class="btns btns-stack">
+            <button type="button" id="w-run" class="primary">Run weathering</button>
+            <div class="btns-pair">
+              <button type="button" id="w-reset">Reset</button>
+              <button type="button" id="w-log-btn">Compare agents</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Weathering observation</h2>
+          <div class="row"><span>Active agent</span><b id="w-cur-agent">Temperature / Freeze-Thaw</b></div>
+          <div class="row"><span>Type of change</span><b id="w-change-type">Physical weathering</b></div>
+          <div class="row"><span>Rock breakdown</span><b id="w-progress">Intact (0%)</b></div>
+          <div class="row total"><span>Tray evidence</span><b id="w-debris">Unweathered rock</b></div>
+          <div class="formula" id="w-compare-table"><span class="sub">Run or log agents to compare their effects over 1,000 years.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="w-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Water Erosion Stream-Table -->
+    <section class="act" id="act-stream" role="tabpanel" hidden>
+      <div class="stage" id="stage-stream">
+        <p class="hint">Drag to inspect the carved river channel &amp; delta · Scroll or pinch to zoom</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Water Erosion Stream-Table</h2>
+          <ol class="steps" id="s-steps">
+            <li><span>Set <b>water flow</b> speed and tilt the tray using the <b>slope angle</b> blocks</span></li>
+            <li><span>Click <b>Run water stream</b> to watch water carve a winding channel and roll pebbles</span></li>
+            <li><span>Observe the fan-shaped <b>sediment delta</b> growing in the downhill catch basin</span></li>
+          </ol>
+
+          <p class="field-label">Water flow:</p>
+          <div class="seg seg-3" id="s-flow">
+            <button data-v="gentle">Gentle</button>
+            <button data-v="moderate" aria-pressed="true">Moderate</button>
+            <button data-v="fast">Fast flood</button>
+          </div>
+
+          <p class="field-label">Slope angle:</p>
+          <div class="seg seg-3" id="s-slope">
+            <button data-v="low">Low (5°)</button>
+            <button data-v="medium" aria-pressed="true">Medium (11°)</button>
+            <button data-v="steep">Steep (18°)</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button type="button" id="s-run" class="primary">Run water stream</button>
+            <div class="btns-pair">
+              <button type="button" id="s-reset">Reset tray</button>
+              <button type="button" id="s-log-btn">Record trial</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Stream-table measurements</h2>
+          <div class="row"><span>Channel depth</span><b id="s-depth">0.0 cm</b></div>
+          <div class="row"><span>Sediment moved</span><b id="s-sediment">0 g</b></div>
+          <div class="row"><span>Erosion speed</span><b id="s-rate">Moderate</b></div>
+          <div class="row total"><span>Delta size</span><b id="s-delta">None yet</b></div>
+          <div class="formula" id="s-table"><span class="sub">Run a water stream trial and record it to compare slopes and flows.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="s-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 3: Wind Erosion & Plants -->
+    <section class="act" id="act-wind" role="tabpanel" hidden>
+      <div class="stage" id="stage-wind">
+        <p class="hint">Drag to inspect the wind tunnel &amp; underground roots · Scroll or pinch to zoom</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Wind Erosion &amp; Plants</h2>
+          <ol class="steps" id="wn-steps">
+            <li><span>Start with <b>Bare loose soil</b> and click <b>Turn on wind fan</b></span></li>
+            <li><span>Watch sand grains blow downwind and flatten the bare mound</span></li>
+            <li><span>Switch to <b>Grass &amp; plant roots</b> and run the fan again to compare soil loss</span></li>
+          </ol>
+
+          <p class="field-label">Surface cover:</p>
+          <div class="seg seg-2" id="wn-cover">
+            <button data-v="bare" aria-pressed="true">Bare loose soil</button>
+            <button data-v="grass">Grass &amp; plant roots</button>
+          </div>
+
+          <p class="field-label">Wind strength:</p>
+          <div class="seg seg-2" id="wn-speed">
+            <button data-v="breeze">Steady breeze</button>
+            <button data-v="strong" aria-pressed="true">Strong wind</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button type="button" id="wn-fan" class="primary">Turn on wind fan</button>
+            <div class="btns-pair">
+              <button type="button" id="wn-reset">Reset mound</button>
+              <button type="button" id="wn-log-btn">Record trial</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Wind tunnel observation</h2>
+          <div class="row"><span>Surface cover</span><b id="wn-cur-cover">Bare loose soil</b></div>
+          <div class="row"><span>Mound height kept</span><b id="wn-height">100%</b></div>
+          <div class="row"><span>Topsoil blown away</span><b id="wn-loss">0 g</b></div>
+          <div class="row total"><span>Soil protection</span><b id="wn-verdict">Fan off — ready</b></div>
+          <div class="formula" id="wn-table"><span class="sub">Test both bare soil and grassy soil to compare wind erosion.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="wn-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/weathering.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
