@@ -1,0 +1,30 @@
+[
+  {
+    "title": "The metals in the middle",
+    "content": "Look at the periodic table. On the left are soft metals that burn in water. On the right are gases and non-metals. In the wide middle stand the metals that we build with: iron, copper, titanium, chromium. 🏗️\n\nThey form the **d-block**: groups 3 to 12.\n\nThe name *transition metals* comes from their place. They make the transition from the s-block on the left to the p-block on the right."
+  },
+  {
+    "title": "Four rows of ten",
+    "content": "In the d-block the last electrons go into a d subshell of the **second outermost** shell, $(n-1)d$.\n\n| Row | Period | First and last | Elements |\n|---|---|---|---|\n| 3d | 4 | Sc (21) to Zn (30) | 10 |\n| 4d | 5 | Y (39) to Cd (48) | 10 |\n| 5d | 6 | La (57), then Hf (72) to Hg (80) | 10 |\n| 6d | 7 | Ac (89), then Rf (104) to Cn (112) | 10 |\n\nWhy ten? A d subshell has 5 orbitals, and each one holds 2 electrons: $5 \\times 2 = 10$.\n\n**Common mistake:** period 4 does not fill 4d, but **3d**."
+  },
+  {
+    "title": "The two rows below",
+    "content": "After lanthanum (57) the electrons start to fill **4f**. 14 elements follow, from cerium (58) to lutetium (71). These are the **lanthanoids**.\n\nOne period below, thorium (90) to lawrencium (103) fill **5f**. These are the **actinoids**.\n\nTogether they form the **f-block**. Seven f orbitals hold $7 \\times 2 = 14$ electrons.\n\nIn the long form of the table, with 32 columns, they stand between group 3 and group 4. A page would be too narrow for this, so they are printed below."
+  },
+  {
+    "title": "Which ones are transition metals?",
+    "content": "The chemists of the world (IUPAC) agreed on this rule:\n\n> A transition metal has a **partly filled d subshell**, in its atom or in one of its common ions.\n\nPartly filled means $d^1$ to $d^9$.\n\n| Metal | Atom | Ion | Transition metal? |\n|---|---|---|---|\n| Fe | $3d^6 4s^2$ | Fe³⁺: $3d^5$ | yes |\n| Sc | $3d^1 4s^2$ | Sc³⁺: $3d^0$ | yes, the atom counts |\n| Cu | $3d^{10} 4s^1$ | Cu²⁺: $3d^9$ | yes, the ion counts |\n| Zn | $3d^{10} 4s^2$ | Zn²⁺: $3d^{10}$ | **no** |"
+  },
+  {
+    "title": "Zinc, cadmium and mercury",
+    "content": "The three metals of **group 12** have a full d subshell, in the atom **and** in their common ions. So they are d-block elements, but **not** transition metals.\n\nYou can see it in their behaviour:\n\n- They melt easily: zinc at 420 °C, cadmium at 321 °C. Mercury is even liquid in a warm room! 🌡️\n- Zn²⁺ is colourless in water. Most ions of transition metals have a colour.\n\nThey are still studied together with the transition metals, because they end their rows."
+  },
+  {
+    "title": "Between soft and hard",
+    "content": "Heat the metals of period 4, one after the other:\n\n| Metal | Block | Melts at |\n|---|---|---|\n| Potassium | s | 64 °C |\n| Calcium | s | 842 °C |\n| Chromium | d | 1907 °C |\n| Iron | d | 1538 °C |\n| Zinc | d | 420 °C |\n| Gallium | p | 30 °C |\n\nIn the d-block the **d electrons** help to bind the atoms together, not only the s electrons. The more unpaired d electrons there are, the stronger this bond can be. That is why the top lies near the middle of the row."
+  },
+  {
+    "title": "Where the names come from",
+    "content": "Some d- and f-block metals have been known for thousands of years. Copper, silver, gold, iron and mercury have names and signs from old times: Cu from *cuprum*, Fe from *ferrum*. 🏺\n\nOthers were found only with modern methods. All elements after uranium (92) were first made by people, in reactors and accelerators.\n\n**In the lab:** in Transition or not?, open the cards of iron one after the other. Which electrons are missing first in the ions: 4s or 3d?"
+  }
+]

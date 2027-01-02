@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The spin-only magnetic moment of an ion with two unpaired electrons is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.73 BM"
+        },
+        {
+          "label": "B",
+          "text": "2.00 BM"
+        },
+        {
+          "label": "C",
+          "text": "2.83 BM"
+        },
+        {
+          "label": "D",
+          "text": "3.87 BM"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "√(2 × 4) = √8 = 2.83 BM. The NCERT table prints 2.84."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which ion is colourless in water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sc³⁺"
+        },
+        {
+          "label": "B",
+          "text": "V³⁺"
+        },
+        {
+          "label": "C",
+          "text": "Co²⁺"
+        },
+        {
+          "label": "D",
+          "text": "Cr³⁺"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Sc³⁺ has no d electron at all, so nothing can jump."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which element of the 3d row shows the largest number of oxidation states?",
+      "options": [
+        {
+          "label": "A",
+          "text": "iron"
+        },
+        {
+          "label": "B",
+          "text": "chromium"
+        },
+        {
+          "label": "C",
+          "text": "copper"
+        },
+        {
+          "label": "D",
+          "text": "manganese"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Manganese shows all states from +2 to +7."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does copper not set free hydrogen from dilute hydrochloric acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has no free electrons at all in the solid metal."
+        },
+        {
+          "label": "B",
+          "text": "Its electrode potential is positive."
+        },
+        {
+          "label": "C",
+          "text": "It is a non-metal."
+        },
+        {
+          "label": "D",
+          "text": "It forms a layer of zinc."
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "E° (Cu²⁺/Cu) is +0.34 V, above that of hydrogen."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which ions have five unpaired electrons?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fe²⁺"
+        },
+        {
+          "label": "B",
+          "text": "Mn²⁺"
+        },
+        {
+          "label": "C",
+          "text": "Cr²⁺"
+        },
+        {
+          "label": "D",
+          "text": "Fe³⁺"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Mn²⁺ and Fe³⁺ both have 3d⁵. Fe²⁺ and Cr²⁺ have four unpaired electrons."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about interstitial compounds are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are very hard"
+        },
+        {
+          "label": "B",
+          "text": "They melt at low temperatures"
+        },
+        {
+          "label": "C",
+          "text": "They still conduct electricity"
+        },
+        {
+          "label": "D",
+          "text": "Their guests are large atoms"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Small atoms fill the gaps. The compounds are very hard, melt at high temperatures and still conduct."
+    },
+    {
+      "type": "true_false",
+      "question": "Cr²⁺ and Fe²⁺ have the same number of unpaired electrons.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "3d⁴ has 4 single electrons. 3d⁶ has one pair and 4 single electrons."
+    },
+    {
+      "type": "true_false",
+      "question": "Iron reaches the oxidation state +8, because it has eight electrons in 4s and 3d.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The rule works only up to manganese. Iron reaches +6, and +2 and +3 are the usual states."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The highest oxidation state of chromium is + ______.",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "Cr has 3d⁵ 4s¹: 5 + 1 = 6, as in K₂Cr₂O₇."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ti³⁺ is purple in water, but Ti⁴⁺ is colourless. Why?",
+      "correct_answer": [
+        "Ti³⁺ has one d electron. It can jump to a higher d orbital and takes a part of the white light. Ti⁴⁺ has no d electron, so no such jump is possible."
+      ],
+      "marks": 1,
+      "explanation": "Colour of this kind needs at least one d electron and one free place for it."
+    }
+  ]
+}

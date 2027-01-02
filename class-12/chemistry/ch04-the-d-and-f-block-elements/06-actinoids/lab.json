@@ -1,0 +1,31 @@
+{
+  "slug": "06-actinoids-c12",
+  "title": "Actinoids: radioactive heavy metals",
+  "description": "Find nine half-lives with a time machine, compare the many charges of the actinoids with the lanthanoids, and make elements beyond uranium.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 4,
+    "chapter": "The d- and f-Block Elements",
+    "topicNo": 6,
+    "topic": "Actinoids"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Actinoid Expert",
+    "description": "Can read half-lives, explain the many oxidation states of the actinoids and follow the way from uranium to plutonium.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Race of decay",
+    "Many charges",
+    "Beyond uranium",
+    "Challenge"
+  ]
+}

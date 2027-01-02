@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The steady decrease of the ionic radii from La³⁺ to Lu³⁺ is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "shielding effect"
+        },
+        {
+          "label": "B",
+          "text": "lanthanoid contraction"
+        },
+        {
+          "label": "C",
+          "text": "periodic expansion"
+        },
+        {
+          "label": "D",
+          "text": "f-block transition"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The ions shrink from 106 pm to 85 pm along the row."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the main reason for the lanthanoid contraction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ions lose more and more electrons."
+        },
+        {
+          "label": "B",
+          "text": "The number of shells becomes smaller."
+        },
+        {
+          "label": "C",
+          "text": "The 6s electrons repel the nucleus."
+        },
+        {
+          "label": "D",
+          "text": "The 4f electrons shield each other poorly."
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The nuclear charge grows by one at each step, and the new 4f electron hides it only badly."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which pair of metals has almost the same atomic radius because of the lanthanoid contraction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zr and Hf"
+        },
+        {
+          "label": "B",
+          "text": "Ti and Zr"
+        },
+        {
+          "label": "C",
+          "text": "Sc and Y"
+        },
+        {
+          "label": "D",
+          "text": "Na and K"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Zirconium has 160 pm and hafnium 159 pm. 14 lanthanoids stand before hafnium."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which hydroxide is the WEAKEST base?",
+      "options": [
+        {
+          "label": "A",
+          "text": "La(OH)₃"
+        },
+        {
+          "label": "B",
+          "text": "Ce(OH)₃"
+        },
+        {
+          "label": "C",
+          "text": "Lu(OH)₃"
+        },
+        {
+          "label": "D",
+          "text": "Gd(OH)₃"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Lu³⁺ is the smallest ion and holds OH⁻ most tightly."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these ions are good reducing agents?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Eu²⁺"
+        },
+        {
+          "label": "B",
+          "text": "Ce⁴⁺"
+        },
+        {
+          "label": "C",
+          "text": "Tb⁴⁺"
+        },
+        {
+          "label": "D",
+          "text": "Yb²⁺"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Eu²⁺ and Yb²⁺ give one electron and reach 3+. Ce⁴⁺ and Tb⁴⁺ take an electron, so they are oxidising agents."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about zirconium and hafnium are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hafnium atoms are much larger than zirconium atoms"
+        },
+        {
+          "label": "B",
+          "text": "They are hard to separate from each other"
+        },
+        {
+          "label": "C",
+          "text": "Hafnium has about twice the density of zirconium"
+        },
+        {
+          "label": "D",
+          "text": "They belong to the same group"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Their atoms have nearly the same size, so their chemistry is similar. But hafnium atoms are about twice as heavy."
+    },
+    {
+      "type": "true_false",
+      "question": "The most common oxidation state of the lanthanoids is +3.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "All of them form Ln³⁺. Only some also show +2 or +4."
+    },
+    {
+      "type": "true_false",
+      "question": "The ions Ln³⁺ become larger from left to right, because each one has one more electron.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They become smaller. The extra proton wins, because 4f electrons shield badly."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Europium has Z = 63. How many 4f electrons does the ion Eu²⁺ have? Answer: ______.",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "63 − 54 − 2 = 7. The 4f subshell is half filled."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is Ce⁴⁺ a strong oxidising agent, although its 4f subshell is empty and stable?",
+      "correct_answer": [
+        "The common and most stable charge of all lanthanoids is 3+. So Ce⁴⁺ easily takes one electron from a partner and becomes Ce³⁺. The partner is oxidised."
+      ],
+      "marks": 1,
+      "explanation": "An oxidising agent takes electrons. 4f⁰ explains why Ce⁴⁺ can exist at all."
+    }
+  ]
+}

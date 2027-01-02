@@ -1,0 +1,31 @@
+{
+  "slug": "02-electronic-configurations-c12",
+  "title": "Electronic configurations of the d-block",
+  "description": "Build the ten atoms from scandium to zinc, count why chromium and copper break the rule, and find the atoms behind mystery ions.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 4,
+    "chapter": "The d- and f-Block Elements",
+    "topicNo": 2,
+    "topic": "Electronic configurations"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Shell Builder",
+    "description": "Can write the electronic configurations of d-block atoms and ions and explain chromium and copper.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill the row",
+    "Why half or full?",
+    "Whose ion is it?",
+    "Challenge"
+  ]
+}

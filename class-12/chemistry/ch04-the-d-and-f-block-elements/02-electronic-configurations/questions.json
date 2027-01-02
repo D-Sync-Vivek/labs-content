@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The electronic configuration of the chromium atom (Z = 24) is",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Ar] 3d⁴ 4s²"
+        },
+        {
+          "label": "B",
+          "text": "[Ar] 3d⁶ 4s⁰"
+        },
+        {
+          "label": "C",
+          "text": "[Ar] 3d⁵ 4s¹"
+        },
+        {
+          "label": "D",
+          "text": "[Ar] 3d³ 4s² 4p¹"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "One electron moves from 4s to 3d, so that the 3d subshell is half filled."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which electrons does an iron atom lose first, when it becomes Fe²⁺?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The two 4s electrons"
+        },
+        {
+          "label": "B",
+          "text": "Two 3d electrons"
+        },
+        {
+          "label": "C",
+          "text": "One 4s and one 3d electron"
+        },
+        {
+          "label": "D",
+          "text": "Two 3p electrons"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Ions of the d-block lose the outer s electrons first. So Fe²⁺ is 3d⁶."
+    },
+    {
+      "type": "single_choice",
+      "question": "An ion M³⁺ of the 3d row has the configuration [Ar] 3d⁶. Which metal is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iron"
+        },
+        {
+          "label": "B",
+          "text": "Chromium"
+        },
+        {
+          "label": "C",
+          "text": "Nickel"
+        },
+        {
+          "label": "D",
+          "text": "Cobalt"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Z = 18 + 6 + 3 = 27, and this is cobalt."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is the copper atom 3d¹⁰ 4s¹ and not 3d⁹ 4s²?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper has only 28 electrons."
+        },
+        {
+          "label": "B",
+          "text": "A full 3d subshell is extra stable."
+        },
+        {
+          "label": "C",
+          "text": "The 4s orbital can hold only one electron."
+        },
+        {
+          "label": "D",
+          "text": "The 3d electrons are the outermost ones."
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The energies of 3d and 4s are close, so one electron moves and completes the 3d subshell."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which atoms have only ONE electron in their outer s subshell?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chromium"
+        },
+        {
+          "label": "B",
+          "text": "Manganese"
+        },
+        {
+          "label": "C",
+          "text": "Silver"
+        },
+        {
+          "label": "D",
+          "text": "Zinc"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Cr is 3d⁵ 4s¹ and Ag is 4d¹⁰ 5s¹. Manganese and zinc have 4s²."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these ions have the configuration [Ar] 3d⁵?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fe²⁺"
+        },
+        {
+          "label": "B",
+          "text": "Mn²⁺"
+        },
+        {
+          "label": "C",
+          "text": "Cr³⁺"
+        },
+        {
+          "label": "D",
+          "text": "Fe³⁺"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Mn is 25: 25 − 2 − 18 = 5. Fe is 26: 26 − 3 − 18 = 5. Fe²⁺ has 3d⁶ and Cr³⁺ has 3d³."
+    },
+    {
+      "type": "true_false",
+      "question": "Tungsten stands below chromium, and its atom is 5d⁵ 6s¹, just like chromium.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Tungsten is 5d⁴ 6s². The rule of half filled subshells is no strict law."
+    },
+    {
+      "type": "true_false",
+      "question": "In the general form (n − 1)d¹⁻¹⁰ ns¹⁻², the d electrons stand one shell further inside than the s electrons.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "For period 4, n = 4: the electrons stand in 3d and 4s."
+    },
+    {
+      "type": "fill_blank",
+      "question": "How many pairs of parallel spins do the five electrons of a half filled 3d subshell form? Answer: ______.",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "5 × 4 ÷ 2 = 10."
+    },
+    {
+      "type": "short_answer",
+      "question": "Mn²⁺ and Fe³⁺ both have the configuration [Ar] 3d⁵. How can they be two different metals?",
+      "correct_answer": [
+        "They have different atomic numbers. Manganese has 25 protons and has lost 2 electrons, iron has 26 protons and has lost 3 electrons. In both cases 23 electrons are left."
+      ],
+      "marks": 1,
+      "explanation": "The number of protons decides which element it is: 25 − 2 = 23 and 26 − 3 = 23."
+    }
+  ]
+}

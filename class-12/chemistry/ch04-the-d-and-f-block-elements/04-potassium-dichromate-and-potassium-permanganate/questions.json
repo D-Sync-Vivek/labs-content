@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is the colour of a chromate solution after you add plenty of acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "green"
+        },
+        {
+          "label": "B",
+          "text": "yellow"
+        },
+        {
+          "label": "C",
+          "text": "orange"
+        },
+        {
+          "label": "D",
+          "text": "colourless"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Acid turns yellow chromate into orange dichromate."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many electrons does one MnO₄⁻ ion take in acidic solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Manganese goes from +7 to +2."
+    },
+    {
+      "type": "single_choice",
+      "question": "Permanganate is reduced in neutral solution. Which product do you see?",
+      "options": [
+        {
+          "label": "A",
+          "text": "green MnO₄²⁻"
+        },
+        {
+          "label": "B",
+          "text": "brown MnO₂"
+        },
+        {
+          "label": "C",
+          "text": "violet Mn³⁺"
+        },
+        {
+          "label": "D",
+          "text": "silvery Mn metal"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Manganese takes three electrons and stops at +4."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is hydrochloric acid not used for titrations with KMnO₄?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is too weak an acid."
+        },
+        {
+          "label": "B",
+          "text": "It gives a white solid with iron."
+        },
+        {
+          "label": "C",
+          "text": "It is purple itself."
+        },
+        {
+          "label": "D",
+          "text": "Permanganate oxidises it to chlorine."
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Then too much permanganate is used and the result is wrong."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the dichromate ion are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two tetrahedra share one oxygen atom"
+        },
+        {
+          "label": "B",
+          "text": "It is stable in strong alkali"
+        },
+        {
+          "label": "C",
+          "text": "Both chromium atoms have +6"
+        },
+        {
+          "label": "D",
+          "text": "It takes five electrons in acid"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Two tetrahedra share one oxygen atom, and both chromium atoms have +6. In alkali it turns into chromate."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these does acidic KMnO₄ oxidise?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fe³⁺"
+        },
+        {
+          "label": "B",
+          "text": "Fe²⁺"
+        },
+        {
+          "label": "C",
+          "text": "iodide, I⁻"
+        },
+        {
+          "label": "D",
+          "text": "oxalate, C₂O₄²⁻"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Fe²⁺ becomes Fe³⁺, iodide becomes iodine and oxalate becomes carbon dioxide. Fe³⁺ has no electron to give easily."
+    },
+    {
+      "type": "true_false",
+      "question": "When chromate changes into dichromate, chromium is reduced.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Chromium stays at +6 in both ions."
+    },
+    {
+      "type": "true_false",
+      "question": "In a titration with KMnO₄, no extra indicator is needed.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The first drop too many stays pink."
+    },
+    {
+      "type": "fill_blank",
+      "question": "One dichromate ion oxidises ______ Fe²⁺ ions in acidic solution.",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "Each of the two chromium atoms takes three electrons."
+    },
+    {
+      "type": "short_answer",
+      "question": "Green manganate is put into acid. What do you see, and why?",
+      "correct_answer": [
+        "The solution turns purple and a brown solid forms. Manganate reacts with itself: 3 MnO₄²⁻ + 4 H⁺ → 2 MnO₄⁻ + MnO₂ + 2 H₂O."
+      ],
+      "marks": 1,
+      "explanation": "Manganese at +6 goes partly up to +7 and partly down to +4. This is a disproportionation."
+    }
+  ]
+}

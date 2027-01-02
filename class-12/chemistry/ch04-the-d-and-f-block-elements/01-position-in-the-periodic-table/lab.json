@@ -1,0 +1,31 @@
+{
+  "slug": "01-position-in-the-periodic-table-c12",
+  "title": "d- and f-block: their place in the table",
+  "description": "Unfold the periodic table and hunt for elements, judge six metals by their atoms and ions, and heat a whole row of metals.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 4,
+    "chapter": "The d- and f-Block Elements",
+    "topicNo": 1,
+    "topic": "Position in the periodic table"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Table Explorer",
+    "description": "Can find the rows of the d- and f-block and tell which d-block elements are transition metals.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Unfold the table",
+    "Transition or not?",
+    "Cross the row",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which subshell is filled in the actinoid row?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4f"
+        },
+        {
+          "label": "B",
+          "text": "5d"
+        },
+        {
+          "label": "C",
+          "text": "6d"
+        },
+        {
+          "label": "D",
+          "text": "5f"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The actinoids fill 5f. The lanthanoids fill 4f."
+    },
+    {
+      "type": "single_choice",
+      "question": "What part of a radioactive sample is left after three half-lives?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12.5 %"
+        },
+        {
+          "label": "B",
+          "text": "25 %"
+        },
+        {
+          "label": "C",
+          "text": "33 %"
+        },
+        {
+          "label": "D",
+          "text": "0 %"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "100 → 50 → 25 → 12.5."
+    },
+    {
+      "type": "single_choice",
+      "question": "Actinoids show more oxidation states than lanthanoids because",
+      "options": [
+        {
+          "label": "A",
+          "text": "their atoms are heavier than all lanthanoid atoms together"
+        },
+        {
+          "label": "B",
+          "text": "they are all liquid metals"
+        },
+        {
+          "label": "C",
+          "text": "their 5f, 6d and 7s levels have nearly the same energy"
+        },
+        {
+          "label": "D",
+          "text": "they have no s electrons"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Then many electrons can take part in bonds."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which elements of the actinoid row reach +7?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Th and Pa"
+        },
+        {
+          "label": "B",
+          "text": "Np and Pu"
+        },
+        {
+          "label": "C",
+          "text": "Cm and Bk"
+        },
+        {
+          "label": "D",
+          "text": "No and Lr"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The highest state rises up to neptunium and plutonium, then it falls again."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens in a beta decay of U-239?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number of protons grows by 1"
+        },
+        {
+          "label": "B",
+          "text": "The mass number falls by 4"
+        },
+        {
+          "label": "C",
+          "text": "The nucleus catches a neutron"
+        },
+        {
+          "label": "D",
+          "text": "Neptunium-239 is formed"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A neutron turns into a proton and an electron flies out. Z grows from 92 to 93, and A stays 239."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about actinoids are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All of them are radioactive"
+        },
+        {
+          "label": "B",
+          "text": "All of them are found in large amounts in rocks"
+        },
+        {
+          "label": "C",
+          "text": "The most common oxidation state is +3"
+        },
+        {
+          "label": "D",
+          "text": "They do not show any contraction"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All are radioactive, and +3 is the most common state. Only thorium and uranium are common in rocks."
+    },
+    {
+      "type": "true_false",
+      "question": "The late actinoids, such as nobelium, have longer half-lives than uranium.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Uranium-238 has 4.5 billion years. Nobelium-259 has only 58 minutes."
+    },
+    {
+      "type": "true_false",
+      "question": "When a nucleus catches a neutron, it is still the same element.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The number of protons does not change, only the mass number grows by 1."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A sample of Cm-244 (half-life 18 years) has 80 mg. After 36 years ______ mg are left.",
+      "correct_answer": [
+        "20"
+      ],
+      "marks": 1,
+      "explanation": "36 years are two half-lives: 80 → 40 → 20."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why do we still find uranium in rocks, but no natural curium?",
+      "correct_answer": [
+        "The half-life of uranium-238 is 4.5 billion years, about as long as the age of the Earth, so about half of it is still there. Curium isotopes live much shorter, so all of it decayed long ago."
+      ],
+      "marks": 1,
+      "explanation": "Compare the half-life with the age of the Earth."
+    }
+  ]
+}

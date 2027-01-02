@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Fourteen heavy metals",
+    "content": "After actinium (89) the electrons start to fill the **5f** subshell. 14 elements follow, from thorium (90) to lawrencium (103). These are the **actinoids**.\n\nThey are silvery metals, very reactive, and **all of them are radioactive**. ☢️\n\nYou may know two of them from the news: uranium and plutonium. Thorium is found in the sands of Kerala."
+  },
+  {
+    "title": "Half-life",
+    "content": "The nuclei of radioactive atoms break up, one after the other. Nobody can say which one is next. But for many atoms there is a clear rule:\n\n> After one **half-life**, half of the atoms are left.\n\n$$N = N_0 \\cdot \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$$\n\n| Time | Left |\n|---|---|\n| 1 half-life | 50 % |\n| 2 half-lives | 25 % |\n| 3 half-lives | 12.5 % |\n\n**Common mistake:** after two half-lives not everything has gone. One quarter is still there."
+  },
+  {
+    "title": "Long life, short life",
+    "content": "| Isotope | Half-life |\n|---|---|\n| Thorium-232 | 14 billion years |\n| Uranium-238 | 4.5 billion years |\n| Plutonium-239 | 24 100 years |\n| Americium-241 | 432 years |\n| Einsteinium-253 | 20.5 days |\n| Nobelium-259 | 58 minutes |\n\nThe Earth is about 4.5 billion years old. So thorium and uranium are still in the rocks.\n\nThe last members of the row live only for days or minutes. People can make only very small amounts of them, and this makes them hard to study."
+  },
+  {
+    "title": "Electrons: 5f, 6d and 7s",
+    "content": "All actinoids have $7s^2$. The other electrons go into 5f and 6d, for example uranium: $[\\mathrm{Rn}]\\,5f^3 6d^1 7s^2$.\n\nThe three levels 5f, 6d and 7s lie **very close in energy**. So many electrons can take part in bonds.\n\nThe 5f orbitals also reach further out than the 4f orbitals, which are hidden deep in the atom. That is why 5f electrons can help in bonds and 4f electrons hardly can."
+  },
+  {
+    "title": "Many oxidation states",
+    "content": "The most common state is +3, as for the lanthanoids. But the first half of the row climbs much higher:\n\n| Element | Highest state |\n|---|---|\n| Th | +4 |\n| Pa | +5 |\n| U | +6 |\n| Np, Pu | +7 |\n| Am | +6 |\n| Cm, Bk | +4 |\n\nFrom californium on the table shows only +3. There the actinoids behave like the lanthanoids."
+  },
+  {
+    "title": "Actinoid contraction",
+    "content": "From left to right the M³⁺ ions become smaller, step by step. The same happens in the 4f row. It is called the **actinoid contraction**.\n\nThe steps are even larger than for the lanthanoids, because 5f electrons shield the nucleus very poorly.\n\n| | Lanthanoids | Actinoids |\n|---|---|---|\n| Subshell | 4f | 5f |\n| States | mostly +3 | +3 to +7 |\n| Radioactive | only promethium | all |"
+  },
+  {
+    "title": "Beyond uranium",
+    "content": "Elements after uranium (Z > 92) are called **transuranium elements**. Almost all of them were first made by people. 🔬\n\n$$^{238}_{92}\\mathrm{U} + n \\rightarrow\\ ^{239}_{92}\\mathrm{U} \\rightarrow\\ ^{239}_{93}\\mathrm{Np} \\rightarrow\\ ^{239}_{94}\\mathrm{Pu}$$\n\n- Neutron caught: the mass number A grows by 1.\n- Beta decay: a neutron becomes a proton, and Z grows by 1.\n\n**In the lab:** in Beyond uranium, try to reach Am-241 in six steps."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Fourteen quiet metals",
+    "content": "After lanthanum (Z = 57) come 14 elements that are hard to tell apart: cerium (58) to lutetium (71). They are the **lanthanoids**, often written **Ln**.\n\nTheir new electrons go into **4f**, deep inside the atom. The outside stays almost the same. That is why they behave so much alike. 👯\n\nThe atoms have the outer configuration $4f^{1-14}\\,5d^{0-1}\\,6s^2$. Their ions Ln³⁺ are simply $4f^n$, from $4f^0$ in La³⁺ to $4f^{14}$ in Lu³⁺."
+  },
+  {
+    "title": "The lanthanoid contraction",
+    "content": "Along the row, the ions Ln³⁺ become steadily smaller:\n\n| Ion | 4f electrons | Radius |\n|---|---|---|\n| La³⁺ | 0 | 106 pm |\n| Gd³⁺ | 7 | 94 pm |\n| Lu³⁺ | 14 | 85 pm |\n\nThis is called the **lanthanoid contraction**. Each step is only 1 to 3 pm, but together they make 21 pm.\n\nThe atoms shrink too, but less regularly. Europium and ytterbium are larger than their neighbours."
+  },
+  {
+    "title": "Why do they shrink?",
+    "content": "Two things happen at every step:\n\n1. One more proton pulls all electrons inwards.\n2. One more 4f electron should shield the others from this pull.\n\nBut 4f orbitals are spread out and have a complicated shape. One 4f electron **shields another very badly**. So the outer electrons feel a stronger pull at each step. 🧲\n\n**Common mistake:** more electrons do not always mean a larger ion. Here the protons win."
+  },
+  {
+    "title": "The twins",
+    "content": "Down a group, atoms usually grow. From 4d to 5d this growth is missing, because the 14 lanthanoids stand in between:\n\n| Group | 4d metal | 5d metal |\n|---|---|---|\n| 4 | Zr 160 pm | Hf 159 pm |\n| 5 | Nb 146 pm | Ta 146 pm |\n| 6 | Mo 139 pm | W 139 pm |\n\nZirconium and hafnium are almost perfect **twins**. They are found together in nature, and it is very hard to separate them.\n\nBut a hafnium atom is about twice as heavy. So its density is 13.3 g/cm³, and that of zirconium only 6.5 g/cm³."
+  },
+  {
+    "title": "Home is +3, but some travel",
+    "content": "All lanthanoids prefer the charge 3+. Some also show 2+ or 4+, mostly when this gives an empty, half filled or full 4f subshell:\n\n| Ion | 4f | It wants to | So it is |\n|---|---|---|---|\n| Ce⁴⁺ | $4f^0$ | take an electron | an oxidising agent |\n| Tb⁴⁺ | $4f^7$ | take an electron | an oxidising agent |\n| Eu²⁺ | $4f^7$ | give an electron | a reducing agent |\n| Yb²⁺ | $4f^{14}$ | give an electron | a reducing agent |\n\nAll of them come back to 3+. Cerium(IV) is used in the laboratory to measure amounts of iron(II)."
+  },
+  {
+    "title": "How they react",
+    "content": "Lanthanoids are silvery, rather soft metals. They tarnish quickly in air. The first ones react almost like calcium, the later ones more like aluminium.\n\n- With acids they give **hydrogen**.\n- They burn in oxygen to $Ln_2O_3$ and in halogens to $LnX_3$. 🔥\n- With hot nitrogen they form nitrides $LnN$.\n- With water they give $Ln(OH)_3$ and hydrogen.\n\nThe hydroxides are **bases**. The larger the ion, the more easily it gives OH⁻ away. So $La(OH)_3$ is the strongest base and $Lu(OH)_3$ the weakest."
+  },
+  {
+    "title": "Counting 4f electrons",
+    "content": "For the ions you need only one line. Xenon has 54 electrons, so\n\n$$\\text{4f electrons} = Z - 54 - \\text{charge}$$\n\n- Gd³⁺: $64 - 54 - 3 = 7$, half filled\n- Eu²⁺: $63 - 54 - 2 = 7$, half filled\n- Yb²⁺: $70 - 54 - 2 = 14$, full\n\n**In the lab:** in Home is +3, two metals are happy at home from the start, because their 4f subshell is already empty or full. Which ones?"
+  }
+]

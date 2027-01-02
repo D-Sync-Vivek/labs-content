@@ -1,0 +1,31 @@
+{
+  "slug": "07-applications-of-d-and-f-block-elements-c12",
+  "title": "d- and f-block metals at work",
+  "description": "Mix steel for a sink, a drill and a rail crossing, find the right catalyst for four factories, and mix colours with the light of lanthanoids.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 4,
+    "chapter": "The d- and f-Block Elements",
+    "topicNo": 7,
+    "topic": "Applications of d- and f-block elements"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Metal Engineer",
+    "description": "Knows the jobs of d- and f-block metals in steel, catalysts, lamps and magnets.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Mix the steel",
+    "Speed it up",
+    "Paint with light",
+    "Challenge"
+  ]
+}

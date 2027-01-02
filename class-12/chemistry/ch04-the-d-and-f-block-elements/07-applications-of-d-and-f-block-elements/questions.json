@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which metal protects stainless steel from rust?",
+      "options": [
+        {
+          "label": "A",
+          "text": "carbon"
+        },
+        {
+          "label": "B",
+          "text": "manganese"
+        },
+        {
+          "label": "C",
+          "text": "chromium"
+        },
+        {
+          "label": "D",
+          "text": "tungsten"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Chromium forms a thin, tight oxide skin on the steel."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which catalyst is used in the Haber process for ammonia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "finely divided iron"
+        },
+        {
+          "label": "B",
+          "text": "vanadium pentoxide"
+        },
+        {
+          "label": "C",
+          "text": "nickel powder"
+        },
+        {
+          "label": "D",
+          "text": "titanium tetrachloride"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Iron holds N₂ and H₂ on its surface and weakens their bonds."
+    },
+    {
+      "type": "single_choice",
+      "question": "Polythene is made from ethene with the help of",
+      "options": [
+        {
+          "label": "A",
+          "text": "V₂O₅ in hot air"
+        },
+        {
+          "label": "B",
+          "text": "fine iron powder"
+        },
+        {
+          "label": "C",
+          "text": "MnO₂ with KOH"
+        },
+        {
+          "label": "D",
+          "text": "TiCl₄ with Al(CH₃)₃"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "This is the Ziegler and Natta catalyst."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the main part of mischmetall?",
+      "options": [
+        {
+          "label": "A",
+          "text": "iron and carbon"
+        },
+        {
+          "label": "B",
+          "text": "lanthanoid metals"
+        },
+        {
+          "label": "C",
+          "text": "copper and tin"
+        },
+        {
+          "label": "D",
+          "text": "noble metals"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "About 95 % lanthanoid metals and about 5 % iron."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why are transition metals often good catalysts?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They change their oxidation number easily"
+        },
+        {
+          "label": "B",
+          "text": "They are used up quickly"
+        },
+        {
+          "label": "C",
+          "text": "Molecules can stick to their surface"
+        },
+        {
+          "label": "D",
+          "text": "They always have a full d subshell"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They can change their oxidation number, and their surface holds molecules."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which pairs of metal compound and use are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "TiO₂ and white paint"
+        },
+        {
+          "label": "B",
+          "text": "MnO₂ and dry cells"
+        },
+        {
+          "label": "C",
+          "text": "Zinc and the strongest magnets"
+        },
+        {
+          "label": "D",
+          "text": "Europium and red light in lamps"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Zinc is used in batteries and in brass. The strongest permanent magnets contain neodymium."
+    },
+    {
+      "type": "true_false",
+      "question": "Brass is an alloy of copper and zinc.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Copper and tin give bronze."
+    },
+    {
+      "type": "true_false",
+      "question": "A catalyst gives more product at equilibrium than the same reaction without it.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It only makes the reaction reach the equilibrium faster."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Stainless steel for sinks often contains 18 % chromium and 8 % nickel. A sink of 10 kg contains ______ g of nickel.",
+      "correct_answer": [
+        "800"
+      ],
+      "marks": 1,
+      "explanation": "8 % of 10 000 g are 800 g."
+    },
+    {
+      "type": "short_answer",
+      "question": "How does V₂O₅ help in the Contact process? Use oxidation numbers.",
+      "correct_answer": [
+        "V₂O₅ gives oxygen to SO₂ and vanadium falls from +5 to +4. Then oxygen from the air oxidises it back to +5, so it is not used up."
+      ],
+      "marks": 1,
+      "explanation": "V₂O₅ + SO₂ → 2 VO₂ + SO₃, then 4 VO₂ + O₂ → 2 V₂O₅."
+    }
+  ]
+}

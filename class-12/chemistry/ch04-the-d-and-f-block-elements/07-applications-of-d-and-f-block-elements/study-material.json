@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Metals that run the world",
+    "content": "Look around you. The building stands on **iron**, the wires are **copper**, the phone vibrates with a **neodymium** magnet. 📱🏗️\n\nIron and steel are the most important building materials. They are made by reducing iron oxides, removing impurities, and adding carbon and other metals such as chromium, manganese and nickel."
+  },
+  {
+    "title": "Steel made to order",
+    "content": "An *alloy* is a mix of metals. Transition metals mix easily, because their atoms have similar sizes.\n\n| Steel | Added | Used for |\n|---|---|---|\n| Stainless | 18 % Cr, 8 % Ni | sinks, knives, medical tools |\n| High-speed | 18 % W, 4 % Cr | drills, cutting tools |\n| Manganese | 13 % Mn | rail crossings, stone crushers |\n\nStainless steel does not stay bright because chromium is *noble*. Chromium reacts at once with oxygen and builds a thin, tight **oxide skin**."
+  },
+  {
+    "title": "Helpers that are not used up",
+    "content": "A catalyst makes a reaction faster and comes out unchanged.\n\n| Catalyst | Reaction |\n|---|---|\n| Iron | $N_2 + 3\\,H_2 \\rightleftharpoons 2\\,NH_3$ (Haber) |\n| V₂O₅ | $2\\,SO_2 + O_2 \\rightleftharpoons 2\\,SO_3$ (Contact process) |\n| Nickel | hydrogen is added to oils |\n| TiCl₄ with Al(CH₃)₃ | ethene becomes polythene |\n| PdCl₂ | Wacker process: ethanal is made |"
+  },
+  {
+    "title": "Why d metals are good at this",
+    "content": "Two reasons:\n\n1. **They change their oxidation number.** In the Contact process, $V_2O_5$ gives oxygen to SO₂ and becomes $VO_2$: vanadium falls from +5 to +4. Oxygen from the air brings it back.\n2. **They offer a surface.** Gas molecules stick to the metal for a moment. Their bonds become weaker, and they meet partners more often.\n\n**Common mistake:** a catalyst does not give more product in the end. It only gets there faster."
+  },
+  {
+    "title": "White paint, batteries, coins",
+    "content": "- **TiO₂** is the white pigment in paint, paper and toothpaste.\n- **MnO₂** is used in dry cells. Zinc and nickel with cadmium are also battery materials. 🔋\n- **Coins:** “silver” coins are mostly copper with nickel. “Copper” coins are often steel with a thin copper coat.\n- **Brass** is copper with zinc, **bronze** is copper with tin.\n- **AgBr** made photos on film possible: light splits it into silver."
+  },
+  {
+    "title": "Lanthanoids in your pocket",
+    "content": "Lanthanoids are used in small amounts, but almost everywhere:\n\n- **Mischmetall**: about 95 % lanthanoid metals and 5 % iron, with traces of S, C, Ca and Al. With magnesium it makes strong alloys, and it gives the spark of a lighter. ✨\n- **Glowing powders**: Eu³⁺ red, Tb³⁺ green, Eu²⁺ blue, in lamps and screens.\n- **Magnets**: $Nd_2Fe_{14}B$ in earphones, hard disks, motors and wind turbines.\n- **Mixed oxides** help to crack petroleum."
+  },
+  {
+    "title": "Actinoids: energy from atoms",
+    "content": "The most important uses of actinoids come from their atomic nuclei:\n\n- **Uranium** is the fuel in most nuclear power stations. Plutonium can be used too.\n- **Thorium** is found in large amounts in the sands of Kerala. It is important for India's nuclear plans.\n- **Americium** has been used in many smoke detectors, in tiny amounts.\n\n**In the lab:** in Mix the steel, find out at which share of chromium the sink stops rusting."
+  }
+]

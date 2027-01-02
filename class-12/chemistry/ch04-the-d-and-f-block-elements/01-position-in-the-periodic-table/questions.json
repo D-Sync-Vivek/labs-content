@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The d-block contains the groups",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 and 2"
+        },
+        {
+          "label": "B",
+          "text": "3 to 12"
+        },
+        {
+          "label": "C",
+          "text": "13 to 18"
+        },
+        {
+          "label": "D",
+          "text": "2 to 11"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The d-block stands between group 2 of the s-block and group 13 of the p-block."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which row of the d-block is filled in period 5?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5d"
+        },
+        {
+          "label": "B",
+          "text": "3d"
+        },
+        {
+          "label": "C",
+          "text": "5p"
+        },
+        {
+          "label": "D",
+          "text": "4d"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The number of the d subshell is one less than the period: (n − 1)d."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is zinc NOT a transition metal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its atom and its common ion both have a full d subshell."
+        },
+        {
+          "label": "B",
+          "text": "It does not belong to the d-block."
+        },
+        {
+          "label": "C",
+          "text": "It is not a metal."
+        },
+        {
+          "label": "D",
+          "text": "It has no d electrons."
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Zn has 3d¹⁰ 4s² and Zn²⁺ has 3d¹⁰. A transition metal needs a partly filled d subshell."
+    },
+    {
+      "type": "single_choice",
+      "question": "In the long form of the table with 32 columns, the lanthanoids stand between",
+      "options": [
+        {
+          "label": "A",
+          "text": "barium and lanthanum"
+        },
+        {
+          "label": "B",
+          "text": "hafnium and tantalum"
+        },
+        {
+          "label": "C",
+          "text": "lanthanum and hafnium"
+        },
+        {
+          "label": "D",
+          "text": "mercury and thallium"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "La is 57 and Hf is 72. The 14 lanthanoids 58 to 71 lie between them."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are transition metals?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper"
+        },
+        {
+          "label": "B",
+          "text": "Cadmium"
+        },
+        {
+          "label": "C",
+          "text": "Mercury"
+        },
+        {
+          "label": "D",
+          "text": "Scandium"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Cu²⁺ has 3d⁹ and the scandium atom has 3d¹. Cadmium and mercury have d¹⁰ in the atom and in the ion."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the f-block are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each of its rows has 10 elements"
+        },
+        {
+          "label": "B",
+          "text": "The lanthanoids fill the 4f subshell"
+        },
+        {
+          "label": "C",
+          "text": "The actinoids belong to period 7"
+        },
+        {
+          "label": "D",
+          "text": "It stands between group 12 and group 13"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It has two rows of 14 elements: 4f in period 6 and 5f in period 7. It has no group numbers of its own."
+    },
+    {
+      "type": "true_false",
+      "question": "Every element of the d-block is a transition metal.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Zinc, cadmium and mercury belong to the d-block, but their d subshell is always full."
+    },
+    {
+      "type": "true_false",
+      "question": "Each row of the d-block has 10 elements because five d orbitals hold 10 electrons.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "5 × 2 = 10."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Hafnium stands directly after lutetium (Z = 71). The atomic number of hafnium is ______.",
+      "correct_answer": [
+        "72"
+      ],
+      "marks": 1,
+      "explanation": "71 + 1 = 72. It is the second element of the 5d row, after lanthanum (57)."
+    },
+    {
+      "type": "short_answer",
+      "question": "The copper atom has a full 3d subshell. Why is copper still a transition metal?",
+      "correct_answer": [
+        "Its common ion Cu²⁺ has the configuration 3d⁹, which is a partly filled d subshell. One such common ion is enough."
+      ],
+      "marks": 1,
+      "explanation": "The rule asks for a partly filled d subshell in the atom or in one of the common ions."
+    }
+  ]
+}

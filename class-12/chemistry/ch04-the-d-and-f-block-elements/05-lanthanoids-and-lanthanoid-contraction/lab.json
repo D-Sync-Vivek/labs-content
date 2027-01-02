@@ -1,0 +1,31 @@
+{
+  "slug": "05-lanthanoids-and-lanthanoid-contraction-c12",
+  "title": "Lanthanoids and the lanthanoid contraction",
+  "description": "Watch fifteen ions shrink step by step, discover the twins zirconium and hafnium, and find out which lanthanoids leave the charge 3+.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 4,
+    "chapter": "The d- and f-Block Elements",
+    "topicNo": 5,
+    "topic": "Lanthanoids and lanthanoid contraction"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Lanthanoid Hunter",
+    "description": "Can explain the lanthanoid contraction, its effect on the 5d metals and the oxidation states of the lanthanoids.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "The great squeeze",
+    "The twins",
+    "Home is +3",
+    "Challenge"
+  ]
+}

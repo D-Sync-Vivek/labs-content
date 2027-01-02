@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Two subshells that compete",
+    "content": "An atom of the d-block has a noble gas core and a few more electrons outside. These few electrons decide almost everything: colour, magnetism, charges. 🧲\n\nThey stand in two subshells:\n\n- $ns$, the outermost shell\n- $(n-1)d$, one shell further inside\n\nThe general form is $$(n-1)d^{1-10}\\,ns^{1-2}$$\n\nPalladium is the one exception: $4d^{10}\\,5s^0$."
+  },
+  {
+    "title": "The first row, one by one",
+    "content": "Argon has 18 electrons. So an atom of the 3d row has $Z - 18$ electrons for 3d and 4s.\n\n| Atom | Z | 3d | 4s |\n|---|---|---|---|\n| Sc | 21 | 1 | 2 |\n| Ti | 22 | 2 | 2 |\n| V | 23 | 3 | 2 |\n| **Cr** | 24 | **5** | **1** |\n| Mn | 25 | 5 | 2 |\n| Fe | 26 | 6 | 2 |\n| Co | 27 | 7 | 2 |\n| Ni | 28 | 8 | 2 |\n| **Cu** | 29 | **10** | **1** |\n| Zn | 30 | 10 | 2 |\n\nEight atoms follow the simple rule: first $4s^2$, then 3d."
+  },
+  {
+    "title": "Chromium and copper",
+    "content": "By the simple rule chromium would be $3d^4 4s^2$ and copper $3d^9 4s^2$. The real atoms are\n\n- Cr: $[Ar]\\,3d^5\\,4s^1$, a **half filled** 3d subshell\n- Cu: $[Ar]\\,3d^{10}\\,4s^1$, a **full** 3d subshell\n\nHalf filled and full sets of d orbitals are extra stable. And the energies of 3d and 4s are close to each other. So one electron can move over.\n\n**Common mistake:** to write $4s^2$ for chromium and copper, because all the others have it."
+  },
+  {
+    "title": "Counting pairs",
+    "content": "Electrons with parallel spins in the same subshell lower the energy. It is called **exchange energy**. The more parallel pairs, the more stable.\n\nFor $n$ electrons with the same spin there are $\\frac{n(n-1)}{2}$ pairs.\n\n| 3d electrons | Parallel pairs |\n|---|---|\n| 4 | 6 |\n| 5 | 10 |\n| 9 | 10 + 6 = 16 |\n| 10 | 10 + 10 = 20 |\n\nChromium and copper each win 4 pairs, more than any other atom of the row. This is a simple model, but it finds the right two atoms."
+  },
+  {
+    "title": "No strict law",
+    "content": "In the rows below, the distance between $ns$ and $(n-1)d$ is different. So more atoms surprise us:\n\n| Atom | Real configuration |\n|---|---|\n| Molybdenum | $4d^5\\,5s^1$, like chromium |\n| Tungsten | $5d^4\\,6s^2$, **not** like chromium |\n| Silver | $4d^{10}\\,5s^1$, like copper |\n| Gold | $5d^{10}\\,6s^1$, like copper |\n| Palladium | $4d^{10}\\,5s^0$ |\n\nConfigurations are **measured**, with the light that hot atoms send out. Rules help us to remember them."
+  },
+  {
+    "title": "Ions: last in, but first out",
+    "content": "When a d-block atom becomes an ion, it loses the **outer s electrons first**, and only then d electrons. 🚪\n\n| Atom | Ion |\n|---|---|\n| Fe: $3d^6 4s^2$ | Fe²⁺: $3d^6$ |\n| Fe: $3d^6 4s^2$ | Fe³⁺: $3d^5$ |\n| Cu: $3d^{10} 4s^1$ | Cu²⁺: $3d^9$ |\n| Mn: $3d^5 4s^2$ | Mn²⁺: $3d^5$ |\n\nWhy? In the ion, the 3d electrons lie closer to the nucleus and lower in energy than 4s."
+  },
+  {
+    "title": "Work like a detective",
+    "content": "You know an ion M³⁺ of the first row with $3d^3$. Which metal is it?\n\n1. Argon core: 18 electrons.\n2. In 3d: 3 electrons.\n3. Lost: 3 electrons.\n\n$$Z = 18 + 3 + 3 = 24$$\n\nIt is chromium. 🔍\n\n**In the lab:** in Whose ion is it?, two ions in a row have $3d^5$. Find out why they are not the same metal."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "One row, similar metals",
+    "content": "Transition metals are real metals: hard, shiny, good conductors, with high melting points. 🔩\n\nFrom scandium to zinc the number of protons rises by ten. But the **atomic size** does not shrink by much. The new electrons go into 3d, and they shield the outer 4s electrons only partly.\n\nSo the radius falls at first, then stays nearly the same from Cr to Cu, and rises a little at zinc. Similar sizes are the reason why these metals mix so well."
+  },
+  {
+    "title": "Giving away electrons",
+    "content": "The **first ionisation enthalpy** rises only slowly along the row, from 631 kJ/mol (Sc) to 906 kJ/mol (Zn).\n\n| Metal | $E^\\ominus$ (M²⁺/M) in V |\n|---|---|\n| Mn | −1.18 |\n| Fe | −0.44 |\n| Ni | −0.25 |\n| Cu | **+0.34** |\n| Zn | −0.76 |\n\nCopper is the only one with a positive value. That is why it does **not** set free hydrogen from dilute acids.\n\n**Common mistake:** copper does react with nitric acid and hot concentrated sulphuric acid. They are oxidising acids, and no hydrogen comes out."
+  },
+  {
+    "title": "Many oxidation states",
+    "content": "The 4s and 3d electrons have almost the same energy. So a metal can use two of them, or three, or more.\n\n- Scandium: only +3\n- Manganese: every state from +2 to +7\n- Zinc: only +2\n\n**Rule:** up to manganese, the highest state is the number of 4s and 3d electrons. After manganese the high states become unstable.\n\nOxygen and fluorine bring out the highest states, for example in $\\mathrm{KMnO_4}$ (+7) and $\\mathrm{CrF_5}$ (+5)."
+  },
+  {
+    "title": "Small magnets inside",
+    "content": "Every electron spins and acts like a tiny magnet. 🧲 In a pair, two spins cancel each other. An **unpaired** electron does not get cancelled.\n\n$$\\mu = \\sqrt{n(n+2)}\\ \\text{BM}$$\n\nHere $n$ is the number of unpaired electrons, and BM is the Bohr magneton.\n\n**Example:** Mn²⁺ has $3d^5$, so $n = 5$ and $\\mu = \\sqrt{35} = 5.92$ BM.\n\n- *Paramagnetic*: unpaired electrons, attracted by a magnet\n- *Diamagnetic*: all electrons paired, very weakly pushed away\n- *Ferromagnetic*: very strongly attracted, like iron"
+  },
+  {
+    "title": "Why so colourful?",
+    "content": "White light contains all colours. In an ion with water around it, the five d orbitals no longer have exactly the same energy. A d electron can jump to a higher one. For this jump it takes one part of the light.\n\nWe see what is **left**: the complementary colour. 🎨\n\n| Ion | 3d | Colour |\n|---|---|---|\n| Sc³⁺ | 0 | none |\n| Ti³⁺ | 1 | purple |\n| Cu²⁺ | 9 | blue |\n| Zn²⁺ | 10 | none |\n\n**Common mistake:** the purple of $\\mathrm{MnO_4^-}$ does not come from a d electron, because Mn(+7) has none. There an electron moves from oxygen to manganese."
+  },
+  {
+    "title": "Partners and helpers",
+    "content": "**Complexes.** The ions are small, have a high charge and free d orbitals. So they bind water, ammonia, cyanide and many other partners: $[\\mathrm{Fe(CN)_6}]^{4-}$, $[\\mathrm{Cu(NH_3)_4}]^{2+}$.\n\n**Catalysts.** They can change their oxidation state and change it back. And their surfaces hold molecules for a moment, so that these can react. Iron helps to make ammonia, and $\\mathrm{V_2O_5}$ helps to make sulphuric acid. ⚗️"
+  },
+  {
+    "title": "Guests and mixtures",
+    "content": "**Interstitial compounds.** Small atoms such as H, C or N sit in the gaps between the metal atoms, for example in TiC, Mn₄N or Fe₃H. Such compounds are very hard, melt at very high temperatures and still conduct electricity.\n\n**Alloys.** Two metals mix well when their radii differ by less than about 15 %. Transition metals have similar radii, so they form many alloys: steel with chromium, or brass from copper and zinc.\n\n**In the lab:** in Weigh magnetism, find the unknown ion X. First find $n$ from $n(n+2)$."
+  }
+]

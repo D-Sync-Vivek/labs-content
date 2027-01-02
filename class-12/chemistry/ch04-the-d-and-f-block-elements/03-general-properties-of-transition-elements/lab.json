@@ -1,0 +1,31 @@
+{
+  "slug": "03-general-properties-of-transition-elements-c12",
+  "title": "General properties of transition elements",
+  "description": "Lift the lids of thirteen coloured ions, count unpaired electrons with a magnet, and build the towers of oxidation states from scandium to zinc.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 4,
+    "chapter": "The d- and f-Block Elements",
+    "topicNo": 3,
+    "topic": "General properties of transition elements"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Property Detective",
+    "description": "Can predict colour, magnetic moment and highest oxidation state of a transition metal from its d electrons.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Colours of ions",
+    "Weigh magnetism",
+    "Ladder of charges",
+    "Challenge"
+  ]
+}
