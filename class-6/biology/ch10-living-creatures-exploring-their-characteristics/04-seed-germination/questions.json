@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which three things does a bean seed need to sprout?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water, light and soil"
+        },
+        {
+          "label": "B",
+          "text": "Light, air and soil"
+        },
+        {
+          "label": "C",
+          "text": "Warmth, light and soil"
+        },
+        {
+          "label": "D",
+          "text": "Water, air and warmth"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A bean sprouts in the dark, too, and even in damp cotton wool without soil."
+    },
+    {
+      "type": "single_choice",
+      "question": "A field is under water for many days. Why do the seeds rot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The seeds have too much warmth"
+        },
+        {
+          "label": "B",
+          "text": "The soil is too dry"
+        },
+        {
+          "label": "C",
+          "text": "No air was left in the soil"
+        },
+        {
+          "label": "D",
+          "text": "The soil is too dark"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The water fills all the gaps between the crumbs of soil. No air is left for the seeds."
+    },
+    {
+      "type": "single_choice",
+      "question": "What comes out of a bean seed first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The root"
+        },
+        {
+          "label": "B",
+          "text": "The leaves"
+        },
+        {
+          "label": "C",
+          "text": "The pod"
+        },
+        {
+          "label": "D",
+          "text": "The flower"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "First the root comes out and grows down. Then the shoot comes out."
+    },
+    {
+      "type": "single_choice",
+      "question": "You want to test if seeds need warmth. What must be different in the two pots?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Warmth and light"
+        },
+        {
+          "label": "B",
+          "text": "Only the warmth"
+        },
+        {
+          "label": "C",
+          "text": "Warmth and water"
+        },
+        {
+          "label": "D",
+          "text": "Nothing at all"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "In a fair test only one thing is different."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "How does a bean plant look after ten days in the dark?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Long and thin"
+        },
+        {
+          "label": "B",
+          "text": "Dark green"
+        },
+        {
+          "label": "C",
+          "text": "Pale"
+        },
+        {
+          "label": "D",
+          "text": "Short and strong"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It grows long and thin, and without light it does not turn green."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is inside a bean seed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A tiny young plant"
+        },
+        {
+          "label": "B",
+          "text": "Stored food"
+        },
+        {
+          "label": "C",
+          "text": "A small flower"
+        },
+        {
+          "label": "D",
+          "text": "A ripe fruit"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The young plant lives on the stored food until it can make its own food."
+    },
+    {
+      "type": "true_false",
+      "question": "If a seed lies upside down, its root grows up and stays up.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The root bends and grows down, whichever way the seed lies."
+    },
+    {
+      "type": "true_false",
+      "question": "Most seeds can sprout in the dark.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Under the soil it is dark. The seedling needs light afterwards."
+    },
+    {
+      "type": "fill_blank",
+      "question": "When a seed sprouts, the root grows down and the ______ (5 letters: sh...) grows up.",
+      "correct_answer": [
+        "shoot"
+      ],
+      "marks": 1,
+      "explanation": "The shoot carries the leaves up to the light."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ravi sows 10 healthy bean seeds in warm, damp soil. 6 lie on their sides and 4 lie upside down. All sprout. How many roots grow down? Write only the number.",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "Every root turns down, whichever way the seed lies."
+    }
+  ]
+}

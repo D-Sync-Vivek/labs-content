@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A drop of iodine solution falls on boiled rice. Which colour do you see?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Blue-black"
+        },
+        {
+          "label": "B",
+          "text": "Green"
+        },
+        {
+          "label": "C",
+          "text": "Violet"
+        },
+        {
+          "label": "D",
+          "text": "Light blue"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Rice is rich in starch, and starch turns iodine blue-black."
+    },
+    {
+      "type": "single_choice",
+      "question": "The drop of iodine stays yellow-brown on a food. What does this show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The food has a lot of starch"
+        },
+        {
+          "label": "B",
+          "text": "The food is mostly fat"
+        },
+        {
+          "label": "C",
+          "text": "The food is not fresh"
+        },
+        {
+          "label": "D",
+          "text": "The food has no starch"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Yellow-brown is only the colour of the iodine itself."
+    },
+    {
+      "type": "single_choice",
+      "question": "You press a food on paper. Why must the paper dry before you look?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A wet water spot shines, too"
+        },
+        {
+          "label": "B",
+          "text": "Dry paper is heavier"
+        },
+        {
+          "label": "C",
+          "text": "The oil goes into the air"
+        },
+        {
+          "label": "D",
+          "text": "The paper turns violet"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The water goes into the air. Only an oily spot is left and still shines."
+    },
+    {
+      "type": "single_choice",
+      "question": "Who adds copper sulfate and caustic soda to the test tubes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The youngest student"
+        },
+        {
+          "label": "B",
+          "text": "Only the teacher"
+        },
+        {
+          "label": "C",
+          "text": "Every student in turn"
+        },
+        {
+          "label": "D",
+          "text": "Anybody without goggles"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Both liquids are harmful. Caustic soda burns the skin and the eyes."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two foods leave an oily spot on paper?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cucumber"
+        },
+        {
+          "label": "B",
+          "text": "Groundnut"
+        },
+        {
+          "label": "C",
+          "text": "Butter"
+        },
+        {
+          "label": "D",
+          "text": "Boiled rice"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Groundnut and butter are rich in fat. Cucumber leaves only a water spot, and it dries."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two foods turn violet in the protein test?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Soya bean"
+        },
+        {
+          "label": "B",
+          "text": "Potato"
+        },
+        {
+          "label": "C",
+          "text": "Boiled egg"
+        },
+        {
+          "label": "D",
+          "text": "Butter"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Egg and soya bean are rich in protein. Potato and butter have almost none."
+    },
+    {
+      "type": "true_false",
+      "question": "After the test you may eat the food if it looks clean.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Never eat food from a test. Harmful liquids may be on it."
+    },
+    {
+      "type": "true_false",
+      "question": "One food can have both fat and protein.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Soya bean, groundnut and egg have both."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In the protein test, a lot of protein turns the liquid ______. (The colour begins with v.)",
+      "correct_answer": [
+        "violet"
+      ],
+      "marks": 1,
+      "explanation": "Light blue changes to violet after a few minutes."
+    },
+    {
+      "type": "short_answer",
+      "question": "Potato, roti, butter, sugar, boiled rice: one drop of iodine solution falls on each. How many of these foods turn blue-black? Write only the number.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Potato, roti and boiled rice have starch. Butter and sugar have none."
+    }
+  ]
+}

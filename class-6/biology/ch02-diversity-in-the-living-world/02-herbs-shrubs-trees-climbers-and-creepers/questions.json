@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A plant is as tall as you are. It has several hard stems that branch near the ground. What is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a herb"
+        },
+        {
+          "label": "B",
+          "text": "a shrub"
+        },
+        {
+          "label": "C",
+          "text": "a tree"
+        },
+        {
+          "label": "D",
+          "text": "a creeper"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Several hard, woody stems from near the ground: that is a shrub, such as a rose plant."
+    },
+    {
+      "type": "single_choice",
+      "question": "What do the tendrils of a pea plant do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They carry the plant along the ground."
+        },
+        {
+          "label": "B",
+          "text": "They take in water from the soil."
+        },
+        {
+          "label": "C",
+          "text": "They make the stem hard and woody."
+        },
+        {
+          "label": "D",
+          "text": "They hold on to a thin support."
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Tendrils are thin green threads. They curl round a thin stick or string."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a watermelon plant grow well on the ground and not on a thin stick?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its stem is hard and woody."
+        },
+        {
+          "label": "B",
+          "text": "Its leaves are too small."
+        },
+        {
+          "label": "C",
+          "text": "Its fruits are very heavy."
+        },
+        {
+          "label": "D",
+          "text": "It needs no light at all."
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The ground carries the heavy fruits. A thin stick would fall over."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dadi wants shade over her bench in some years. Which young plant should she choose?",
+      "options": [
+        {
+          "label": "A",
+          "text": "neem"
+        },
+        {
+          "label": "B",
+          "text": "tomato"
+        },
+        {
+          "label": "C",
+          "text": "pumpkin"
+        },
+        {
+          "label": "D",
+          "text": "coriander"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "A neem plant becomes a tall tree. The other three stay low."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two plants are herbs?",
+      "options": [
+        {
+          "label": "A",
+          "text": "coriander"
+        },
+        {
+          "label": "B",
+          "text": "mango"
+        },
+        {
+          "label": "C",
+          "text": "hibiscus"
+        },
+        {
+          "label": "D",
+          "text": "tomato"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Tomato and coriander have soft green stems. Hibiscus is a shrub and mango is a tree."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two sentences are true for climbers and also for creepers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They cannot stand up without help."
+        },
+        {
+          "label": "B",
+          "text": "Their stem is weak."
+        },
+        {
+          "label": "C",
+          "text": "They always need a stick to grow."
+        },
+        {
+          "label": "D",
+          "text": "They have one thick trunk."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Both have weak stems. Only the climber needs a support. The creeper spreads along the ground."
+    },
+    {
+      "type": "true_false",
+      "question": "Every small plant is a herb.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A young mango plant is small, but its stem is hard and woody. It is a young tree."
+    },
+    {
+      "type": "true_false",
+      "question": "A money plant is a climber.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its stem is weak. With a support it grows up."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The one thick, hard stem of a tree is called the ______.",
+      "correct_answer": [
+        "trunk"
+      ],
+      "marks": 1,
+      "explanation": "A tree has one trunk. The branches usually start higher up on it."
+    },
+    {
+      "type": "short_answer",
+      "question": "Asha is 140 cm tall. She fits 6 times into the height of a tree. How tall is the tree in cm? Write only the number.",
+      "correct_answer": [
+        "840"
+      ],
+      "marks": 1,
+      "explanation": "6 × 140 = 840. The tree is 840 cm tall, that is 8.4 m."
+    }
+  ]
+}

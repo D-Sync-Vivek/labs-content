@@ -1,0 +1,30 @@
+{
+  "slug": "seed-germination-c6",
+  "title": "Seed germination and the conditions it needs",
+  "description": "Give two bean seeds water, darkness, ice or dry soil and change only one thing: which conditions does a seed need? Turn a round glass with a sprouting chana seed and draw a corner, a hook and a step with its root. Then build a box maze with shelves and a hole and see if the shoot finds the light before its stored food is used up.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Living Creatures: Exploring their Characteristics",
+    "topicNo": 4,
+    "topic": "Seed germination and the conditions it needs"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Seed Waker",
+    "description": "Knows what wakes up a seed and tests it in a fair way.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Set up two pots that differ in only one thing and find out if a bean seed needs water, air, warmth and light to sprout",
+    "Turn a sprouting seed in a round glass day by day and draw shapes with its root",
+    "Build a maze in a dark box and see if the shoot reaches the light before its stored food is used up",
+    "Solve five problems about sprouting seeds"
+  ]
+}

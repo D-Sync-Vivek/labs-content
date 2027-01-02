@@ -1,0 +1,30 @@
+{
+  "slug": "life-cycles-of-animals-c6",
+  "title": "Life cycles of animals",
+  "description": "Put tail, legs, gills and lungs on a clay tadpole week by week and compare it with the real one in the pond. Search a yard with a magnifying glass, pour out standing water and find out how often you must do it. Lay the stages of a butterfly, a hen and a dog in a circle and turn the life wheel by hand: does it jam?",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Living Creatures: Exploring their Characteristics",
+    "topicNo": 3,
+    "topic": "Life cycles of animals"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Life Circle Expert",
+    "description": "Knows how frogs, mosquitoes, butterflies, hens and dogs begin, grow up and have young ones.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build a young frog from clay for four different weeks and compare it with the real one in the pond",
+    "Find standing water in a yard, pour it out or cover it, and choose how often to go round",
+    "Lay the stages of a butterfly, a hen and a dog in a circle and turn the life wheel by hand",
+    "Solve five problems about life cycles"
+  ]
+}

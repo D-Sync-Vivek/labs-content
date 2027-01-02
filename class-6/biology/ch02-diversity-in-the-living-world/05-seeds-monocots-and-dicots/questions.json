@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What do you get when you open a soaked chana seed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One piece that does not split"
+        },
+        {
+          "label": "B",
+          "text": "Two halves"
+        },
+        {
+          "label": "C",
+          "text": "Three equal parts"
+        },
+        {
+          "label": "D",
+          "text": "Many small grains"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Chana is a dicot. Its two halves are its two seed leaves."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these is a monocot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajma"
+        },
+        {
+          "label": "B",
+          "text": "Pea"
+        },
+        {
+          "label": "C",
+          "text": "Mustard"
+        },
+        {
+          "label": "D",
+          "text": "Maize"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Maize has one seed leaf. The other three have two."
+    },
+    {
+      "type": "single_choice",
+      "question": "A pea was sown ten days ago. Where are its seed leaves?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the soil"
+        },
+        {
+          "label": "B",
+          "text": "In the flower"
+        },
+        {
+          "label": "C",
+          "text": "On the lowest part of the green stem"
+        },
+        {
+          "label": "D",
+          "text": "At the top of the plant"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The pea keeps its two seed leaves in the soil."
+    },
+    {
+      "type": "single_choice",
+      "question": "The veins of a leaf run side by side. What is the seed of this plant mostly like?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has two seed leaves"
+        },
+        {
+          "label": "B",
+          "text": "It has four seed leaves"
+        },
+        {
+          "label": "C",
+          "text": "It has one seed leaf"
+        },
+        {
+          "label": "D",
+          "text": "It has no baby plant"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Plants with parallel veins are mostly monocots."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these seeds are dicots?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chana"
+        },
+        {
+          "label": "B",
+          "text": "Mango"
+        },
+        {
+          "label": "C",
+          "text": "Rice"
+        },
+        {
+          "label": "D",
+          "text": "Wheat"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Chana and mango have two seed leaves. Wheat and rice have one."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do most dicot plants have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A taproot"
+        },
+        {
+          "label": "B",
+          "text": "Fibrous roots"
+        },
+        {
+          "label": "C",
+          "text": "Leaves with a net of veins"
+        },
+        {
+          "label": "D",
+          "text": "Leaves with parallel veins"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "In most plants two seed leaves, a net of veins and a taproot go together."
+    },
+    {
+      "type": "true_false",
+      "question": "A wheat grain has a groove, so it splits into two equal halves.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The groove is not a gap. A wheat grain stays in one piece and has one seed leaf."
+    },
+    {
+      "type": "true_false",
+      "question": "Rajma lifts its two seed leaves out of the soil when it grows.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The seed leaves of rajma come up into the light and open there."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A plant whose seed has two seed leaves is called a ______.",
+      "correct_answer": [
+        "dicot"
+      ],
+      "marks": 1,
+      "explanation": "Di means two. Chana, rajma and pea are dicots."
+    },
+    {
+      "type": "short_answer",
+      "question": "Each chana seed splits into 2 pieces of dal. How many pieces do you get from 9 seeds? Write only the number.",
+      "correct_answer": [
+        "18"
+      ],
+      "marks": 1,
+      "explanation": "Two pieces from each seed: 9 × 2 = 18."
+    }
+  ]
+}

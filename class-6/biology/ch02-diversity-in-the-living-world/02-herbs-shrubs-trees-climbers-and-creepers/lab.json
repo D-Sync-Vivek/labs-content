@@ -1,0 +1,30 @@
+{
+  "slug": "herbs-shrubs-trees-climbers-and-creepers-c6",
+  "title": "Herbs, shrubs, trees, climbers and creepers",
+  "description": "Push stems with your finger, use Asha as a ruler, look for the first branches and put the right name sign beside each plant. Give a weak stem a support and lead it up, or let it creep along the ground. Choose plants for the shade, the hedge, the pot, the arch and the bare ground of a garden.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Diversity in the Living World",
+    "topicNo": 2,
+    "topic": "Herbs, shrubs, trees, climbers and creepers"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Stem Detective",
+    "description": "Names herbs, shrubs, trees, climbers and creepers by their stems.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Push the stem, measure the height with a child and find the first branches, then name the plant",
+    "Give a weak stem a stick, a post or no support and lead it up or along the ground",
+    "Put five young plants in the right places of a garden and see what they become",
+    "Solve five problems about herbs, shrubs, trees, climbers and creepers"
+  ]
+}

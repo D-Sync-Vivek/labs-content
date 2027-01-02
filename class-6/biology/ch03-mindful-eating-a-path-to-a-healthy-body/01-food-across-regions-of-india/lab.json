@@ -1,0 +1,30 @@
+{
+  "slug": "food-across-regions-of-india-c6",
+  "title": "Food across regions of India",
+  "description": "Drag dishes from Punjab, Karnataka, Manipur, Gujarat and West Bengal to a thali and follow them back to their crops. Shape wheat, maize and bajra dough with a rolling pin or a flat hand and see which roti puffs up. Grind chutney on a sil-batta or in a mixer before the guests come.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Mindful Eating: A Path to a Healthy Body",
+    "topicNo": 1,
+    "topic": "Food across regions of India"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Thali Explorer",
+    "description": "Finds the crop behind every dish and knows why food differs across India.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill the thalis of families in five states with dishes from their own fields",
+    "Shape wheat, maize and bajra dough with a rolling pin or a flat hand and bake it",
+    "Grind chutney on a sil-batta or in a mixer before the guests come",
+    "Solve five puzzles about crops and food"
+  ]
+}

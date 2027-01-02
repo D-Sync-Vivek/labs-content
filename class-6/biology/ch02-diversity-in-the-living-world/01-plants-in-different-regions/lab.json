@@ -1,0 +1,30 @@
+{
+  "slug": "plants-in-different-regions-c6",
+  "title": "Plants in different regions",
+  "description": "Drag young plants to the mountain, the desert, the rainforest, the pond and the shore and see where they grow well. Pull a rain cloud over dry land and move the Sun until the weather is like in a village, and find out what grows there. Walk along two paths, note every kind of plant and compare the two lists.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Diversity in the Living World",
+    "topicNo": 1,
+    "topic": "Plants in different regions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Region Ranger",
+    "description": "Knows which plants grow in the mountains, the desert, the rainforest, the pond and on the coast.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Plant young plants in six places and see where each one grows well",
+    "Make rain and warmth like in a village and find out which plants grow there",
+    "Walk through two regions, note every kind of plant and compare the lists",
+    "Solve five problems about plants and regions"
+  ]
+}

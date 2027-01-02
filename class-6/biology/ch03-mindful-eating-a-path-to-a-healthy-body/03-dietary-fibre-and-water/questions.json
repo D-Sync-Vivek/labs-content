@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is another name for dietary fibre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fat"
+        },
+        {
+          "label": "B",
+          "text": "Roughage"
+        },
+        {
+          "label": "C",
+          "text": "Starch"
+        },
+        {
+          "label": "D",
+          "text": "Vitamin"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Dietary fibre and roughage are two names for the same thing."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which food has no fibre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Atta"
+        },
+        {
+          "label": "B",
+          "text": "Chana"
+        },
+        {
+          "label": "C",
+          "text": "Milk"
+        },
+        {
+          "label": "D",
+          "text": "Apple"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Fibre comes only from plants. Milk comes from animals."
+    },
+    {
+      "type": "single_choice",
+      "question": "A mill makes white flour from atta. Where does most of the fibre go?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Into the white flour"
+        },
+        {
+          "label": "B",
+          "text": "Into the air"
+        },
+        {
+          "label": "C",
+          "text": "Into the water"
+        },
+        {
+          "label": "D",
+          "text": "Into the bran"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Bran is the outer skin of the grain. It has most of the fibre."
+    },
+    {
+      "type": "single_choice",
+      "question": "Asha plays in the sun for two hours. What is the best way to drink?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A little again and again"
+        },
+        {
+          "label": "B",
+          "text": "Six glasses at once"
+        },
+        {
+          "label": "C",
+          "text": "Only after the game"
+        },
+        {
+          "label": "D",
+          "text": "Nothing until the evening"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The body loses water all the time. So she fills it up again and again."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does water do in the body?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It turns into fibre"
+        },
+        {
+          "label": "B",
+          "text": "It carries nutrients"
+        },
+        {
+          "label": "C",
+          "text": "It gives a lot of energy"
+        },
+        {
+          "label": "D",
+          "text": "It takes waste out with urine and sweat"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Water gives no energy, but the body needs it all day long."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two foods have a lot of fibre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Boiled egg"
+        },
+        {
+          "label": "B",
+          "text": "Ghee"
+        },
+        {
+          "label": "C",
+          "text": "Whole apple with peel"
+        },
+        {
+          "label": "D",
+          "text": "Boiled rajma"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Fruit with peel and pulses are rich in fibre. Ghee and eggs have none."
+    },
+    {
+      "type": "true_false",
+      "question": "Bran works well in the gut only when we also drink enough water.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Fibre holds the water and gets soft. Dry bran stays stiff."
+    },
+    {
+      "type": "true_false",
+      "question": "A glass of strained orange juice has as much fibre as the whole oranges.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Nearly all the fibre stays behind in the strainer."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The long soft tube in the belly that squeezes the food along is called the ______ (3 letters).",
+      "correct_answer": [
+        "gut"
+      ],
+      "marks": 1,
+      "explanation": "The gut comes after the stomach."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ravi wants to drink 8 glasses today. He had 2 in the morning and 3 at school. How many glasses are still missing? Write only the number.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "2 + 3 = 5, and 8 − 5 = 3."
+    }
+  ]
+}

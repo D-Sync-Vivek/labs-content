@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which nutrients build and repair the body?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Roughage"
+        },
+        {
+          "label": "B",
+          "text": "Carbohydrates"
+        },
+        {
+          "label": "C",
+          "text": "Fats"
+        },
+        {
+          "label": "D",
+          "text": "Proteins"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Proteins are the building material of the body."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which food is rich in carbohydrates?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ghee"
+        },
+        {
+          "label": "B",
+          "text": "Paneer"
+        },
+        {
+          "label": "C",
+          "text": "Rice"
+        },
+        {
+          "label": "D",
+          "text": "Egg"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Rice has about 78 g of carbohydrates in 100 g."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these foods has the most vitamin C in 100 g?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Amla"
+        },
+        {
+          "label": "B",
+          "text": "Rice"
+        },
+        {
+          "label": "C",
+          "text": "Ghee"
+        },
+        {
+          "label": "D",
+          "text": "Orange"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Amla has about 500 mg, orange about 50 mg."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the best sentence about dal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is mostly fat."
+        },
+        {
+          "label": "B",
+          "text": "It is rich in proteins and has other nutrients, too."
+        },
+        {
+          "label": "C",
+          "text": "It has only proteins."
+        },
+        {
+          "label": "D",
+          "text": "It has no carbohydrates."
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Most foods contain several nutrients. Dry dal has even more carbohydrates than proteins."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two nutrients mainly give us energy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fats"
+        },
+        {
+          "label": "B",
+          "text": "Minerals"
+        },
+        {
+          "label": "C",
+          "text": "Carbohydrates"
+        },
+        {
+          "label": "D",
+          "text": "Vitamins"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Vitamins and minerals help to protect the body. Carbohydrates and fats give energy."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two foods are rich in proteins?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sugar"
+        },
+        {
+          "label": "B",
+          "text": "Dal"
+        },
+        {
+          "label": "C",
+          "text": "Orange"
+        },
+        {
+          "label": "D",
+          "text": "Paneer"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Sugar gives only energy. An orange has much vitamin C, but little protein."
+    },
+    {
+      "type": "true_false",
+      "question": "We need vitamins only in very small amounts, but they are important.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Even 500 mg of vitamin C is only half a gram."
+    },
+    {
+      "type": "true_false",
+      "question": "Water gives us a lot of energy.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The body needs water every day, but water gives no energy."
+    },
+    {
+      "type": "fill_blank",
+      "question": "100 g of ghee gives more energy than 100 g of potatoes, because ghee is almost all ______.",
+      "correct_answer": [
+        "fat"
+      ],
+      "marks": 1,
+      "explanation": "Fats give more energy than any other nutrient."
+    },
+    {
+      "type": "short_answer",
+      "question": "100 g of guava has about 200 mg of vitamin C, 100 g of orange about 50 mg. How many 100 g portions of orange have as much vitamin C as 100 g of guava? Write only the number.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "4 × 50 = 200."
+    }
+  ]
+}

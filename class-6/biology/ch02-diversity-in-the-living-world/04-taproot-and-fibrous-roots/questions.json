@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does a taproot look like?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A net of veins"
+        },
+        {
+          "label": "B",
+          "text": "One thick main root with small side roots"
+        },
+        {
+          "label": "C",
+          "text": "A round bulb with green leaves"
+        },
+        {
+          "label": "D",
+          "text": "Many thin roots of about the same size"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "In a taproot one root is much thicker than the others."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these plants has fibrous roots?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hibiscus"
+        },
+        {
+          "label": "B",
+          "text": "Mustard"
+        },
+        {
+          "label": "C",
+          "text": "Carrot"
+        },
+        {
+          "label": "D",
+          "text": "Wheat"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Wheat has a bunch of thin roots. The other three have a taproot."
+    },
+    {
+      "type": "single_choice",
+      "question": "Asha pulls quickly at a plant in hard soil. What will probably happen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The soil gets loose by itself"
+        },
+        {
+          "label": "B",
+          "text": "The root tears and a part stays in the soil"
+        },
+        {
+          "label": "C",
+          "text": "The root gets thicker"
+        },
+        {
+          "label": "D",
+          "text": "The whole root comes out clean"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Loosen the soil first and pull slowly. Then the root comes out whole."
+    },
+    {
+      "type": "single_choice",
+      "question": "The veins of a leaf make a net. What kind of root does the plant mostly have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fibrous roots"
+        },
+        {
+          "label": "B",
+          "text": "A bulb"
+        },
+        {
+          "label": "C",
+          "text": "No root"
+        },
+        {
+          "label": "D",
+          "text": "A taproot"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Plants with a net of veins mostly have a taproot."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these roots do we eat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carrot"
+        },
+        {
+          "label": "B",
+          "text": "The bulb of an onion"
+        },
+        {
+          "label": "C",
+          "text": "Grains of wheat"
+        },
+        {
+          "label": "D",
+          "text": "Radish"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Carrot and radish are thick taproots. An onion bulb and wheat grains are not roots."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do roots do for a plant?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They take in water"
+        },
+        {
+          "label": "B",
+          "text": "They make its flowers red"
+        },
+        {
+          "label": "C",
+          "text": "They hold it in the soil"
+        },
+        {
+          "label": "D",
+          "text": "They catch sunlight"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Roots hold the plant and take in water from the soil."
+    },
+    {
+      "type": "true_false",
+      "question": "The round bulb of an onion is its root.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The thin threads below the bulb are the roots of the onion."
+    },
+    {
+      "type": "true_false",
+      "question": "Grass can help to hold the soil on a slope when it rains.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Its many thin roots hold the top soil like a net."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A bunch of thin roots of about the same size is called ______ roots.",
+      "correct_answer": [
+        "fibrous"
+      ],
+      "marks": 1,
+      "explanation": "Grass, wheat, maize, rice and onion have fibrous roots."
+    },
+    {
+      "type": "short_answer",
+      "question": "In a field there are 5 maize, 4 mustard and 3 radish plants. How many of these plants have a taproot? Write only the number.",
+      "correct_answer": [
+        "7"
+      ],
+      "marks": 1,
+      "explanation": "Mustard and radish have a taproot: 4 + 3 = 7."
+    }
+  ]
+}
