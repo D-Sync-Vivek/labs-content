@@ -1,0 +1,30 @@
+{
+  "slug": "living-and-non-living-things-c6",
+  "title": "Living and non-living things",
+  "description": "Drag six sign testers onto a car, a cloud, a flame, a robot dog, a snail, a seed, a tree and a sleeping cat and decide who is living. Put two dots of paste on things, turn a cart wheel through 60 days and find out who grows from within. Trace a chair, a shirt or a spoon back to the place where it comes from.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Living Creatures: Exploring their Characteristics",
+    "topicNo": 1,
+    "topic": "Living and non-living things"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Life Spotter",
+    "description": "Looks for all the signs of life and is not fooled by only one.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Test eight puzzling things in a yard with six sign testers and decide which are living",
+    "Mark things with two dots, turn through 60 days and see what grows from within",
+    "Trace things of everyday life back step by step and find out which were once part of a living thing",
+    "Solve five problems about living and non-living things"
+  ]
+}

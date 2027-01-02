@@ -1,0 +1,30 @@
+{
+  "slug": "characteristics-of-living-things-c6",
+  "title": "Characteristics of living things",
+  "description": "Touch a touch-me-not with a finger, water it, beat a drum beside it and let the Sun go down: what makes it fold? Turn a pot on the window table while the days go by and keep the stem straight. Count the breaths of a child at rest and after running, then find the breathing pores of a leaf under a microscope.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 10,
+    "chapter": "Living Creatures: Exploring their Characteristics",
+    "topicNo": 2,
+    "topic": "Characteristics of living things — movement, nutrition, respiration, growth, reproduction, excretion, response"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sign Finder",
+    "description": "Finds the signs of life, also where nobody expects them: in quiet green plants.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Use a finger, water, a drum and the evening on a touch-me-not and find out what makes it respond",
+    "Turn a pot while eight days go by and make the stem bend or stay straight",
+    "Count breaths at rest and after running, then find the stomata of a leaf under a microscope",
+    "Solve five problems about the signs of life"
+  ]
+}

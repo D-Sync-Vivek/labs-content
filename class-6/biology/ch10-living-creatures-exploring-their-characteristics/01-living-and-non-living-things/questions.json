@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which of these is a living thing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A cloud"
+        },
+        {
+          "label": "B",
+          "text": "A mango tree"
+        },
+        {
+          "label": "C",
+          "text": "A robot dog"
+        },
+        {
+          "label": "D",
+          "text": "A river"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The tree grows, makes its food and has seeds. A river and a cloud take no food, and a robot never grows."
+    },
+    {
+      "type": "single_choice",
+      "question": "A toy car moves and needs a battery. Why is it not living?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It never grows"
+        },
+        {
+          "label": "B",
+          "text": "It is red"
+        },
+        {
+          "label": "C",
+          "text": "It is too fast"
+        },
+        {
+          "label": "D",
+          "text": "It has wheels"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Two signs are not enough. A living thing shows all the signs at some time in its life."
+    },
+    {
+      "type": "single_choice",
+      "question": "You put two dots on a small pumpkin. What happens to the dots after some weeks?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are under new skin"
+        },
+        {
+          "label": "B",
+          "text": "They come closer together"
+        },
+        {
+          "label": "C",
+          "text": "They change their places"
+        },
+        {
+          "label": "D",
+          "text": "They move apart"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The pumpkin grows from within. The skin between the dots grows, too."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which thing was once part of a living thing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A steel spoon"
+        },
+        {
+          "label": "B",
+          "text": "A drinking glass"
+        },
+        {
+          "label": "C",
+          "text": "A cotton shirt"
+        },
+        {
+          "label": "D",
+          "text": "A pebble"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Cotton grows on the cotton plant. Steel, glass and pebbles come from rock or sand."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these things are living, even if they seem to do nothing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A heap of sand"
+        },
+        {
+          "label": "B",
+          "text": "A dry bean seed that can still sprout"
+        },
+        {
+          "label": "C",
+          "text": "A parked car"
+        },
+        {
+          "label": "D",
+          "text": "A sleeping cat"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The seed rests and the cat sleeps. Both show the signs of life at another time."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things get bigger only from outside?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A brick wall"
+        },
+        {
+          "label": "B",
+          "text": "A bean plant"
+        },
+        {
+          "label": "C",
+          "text": "A snowball"
+        },
+        {
+          "label": "D",
+          "text": "A puppy"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The mason adds bricks, and the snowball picks up snow. The puppy and the plant grow from within."
+    },
+    {
+      "type": "true_false",
+      "question": "A flame moves, needs air and gets bigger, but it is not living.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It shows some signs of life, but not all of them. It notices nothing."
+    },
+    {
+      "type": "true_false",
+      "question": "A dry seed in a jar does not move, so it cannot be living.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It rests. With water, air and warmth it can sprout."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Planks are sawn from logs. Logs are cut from the trunk of a ______.",
+      "correct_answer": [
+        "tree"
+      ],
+      "marks": 1,
+      "explanation": "Chair, planks, logs, tree: go back step by step."
+    },
+    {
+      "type": "short_answer",
+      "question": "In a yard there are a hen, a bicycle, a rose plant, a stone, an ant and a bucket. How many of these six things are living? Write only the number.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "The hen, the rose plant and the ant are living."
+    }
+  ]
+}

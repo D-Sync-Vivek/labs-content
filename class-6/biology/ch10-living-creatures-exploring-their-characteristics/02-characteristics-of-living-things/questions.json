@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Sana rings a bell, and her cat runs to its bowl. What is the stimulus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The fur of the cat"
+        },
+        {
+          "label": "B",
+          "text": "The running of the cat"
+        },
+        {
+          "label": "C",
+          "text": "The sound of the bell"
+        },
+        {
+          "label": "D",
+          "text": "The colour of the bowl"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The stimulus makes the animal do something. Running to the bowl is the response."
+    },
+    {
+      "type": "single_choice",
+      "question": "Through what does air go in and out of a leaf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lungs"
+        },
+        {
+          "label": "B",
+          "text": "Stomata"
+        },
+        {
+          "label": "C",
+          "text": "Gills"
+        },
+        {
+          "label": "D",
+          "text": "Roots"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Stomata are tiny pores in the leaf. You can see them only with a microscope."
+    },
+    {
+      "type": "single_choice",
+      "question": "A pot stands beside a window for some days. Nobody turns it. What does the stem do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It bends to the window"
+        },
+        {
+          "label": "B",
+          "text": "It grows down into the soil"
+        },
+        {
+          "label": "C",
+          "text": "It gets shorter"
+        },
+        {
+          "label": "D",
+          "text": "It bends away from the window"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Light is the stimulus. The stem bends to the light."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which part of a potato can grow into a new plant?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A boiled piece"
+        },
+        {
+          "label": "B",
+          "text": "Peel without an eye"
+        },
+        {
+          "label": "C",
+          "text": "A piece of potato chips"
+        },
+        {
+          "label": "D",
+          "text": "A piece with an eye"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A new shoot grows from an eye of the potato. This makes a new plant."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the leaves of a touch-me-not fold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The light of the morning"
+        },
+        {
+          "label": "B",
+          "text": "The beat of a drum"
+        },
+        {
+          "label": "C",
+          "text": "Darkness in the evening"
+        },
+        {
+          "label": "D",
+          "text": "A gentle touch"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Touch and darkness are stimuli for this plant. In the morning its leaves open."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two are examples of excretion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Eating a banana"
+        },
+        {
+          "label": "B",
+          "text": "Sweating after a run"
+        },
+        {
+          "label": "C",
+          "text": "A bud opens"
+        },
+        {
+          "label": "D",
+          "text": "A tree lets out gum"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Excretion means getting rid of wastes. Plants do it, too."
+    },
+    {
+      "type": "true_false",
+      "question": "Plants respire only during the day.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Plants respire day and night, just like animals and people."
+    },
+    {
+      "type": "true_false",
+      "question": "After running you breathe faster than at rest.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The body needs more energy, so it needs more air."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Living things make new ones of their own kind. This sign of life is called ______.",
+      "correct_answer": [
+        "reproduction"
+      ],
+      "marks": 1,
+      "explanation": "Hens lay eggs and most plants make seeds. A piece of potato with an eye can grow into a new plant."
+    },
+    {
+      "type": "short_answer",
+      "question": "Ravi counts 6 breaths in 15 seconds. How many breaths is this in one minute? Write only the number.",
+      "correct_answer": [
+        "24"
+      ],
+      "marks": 1,
+      "explanation": "15 seconds fit 4 times into a minute: 6 × 4 = 24."
+    }
+  ]
+}
