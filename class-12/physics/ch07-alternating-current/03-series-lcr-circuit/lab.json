@@ -1,0 +1,31 @@
+{
+  "slug": "03-series-lcr-circuit-c12",
+  "title": "Series LCR circuit",
+  "description": "Find out why 8 V, 12 V and 6 V can make 10 V, build the impedance triangle, and name the part in a closed box.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Alternating Current",
+    "topicNo": 3,
+    "topic": "AC voltage across a series LCR circuit"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Circuit Detective",
+    "description": "Can add AC voltages as arrows, work out the impedance and phase of an LCR circuit and identify a hidden part.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Three voltages",
+    "The Z triangle",
+    "The hidden box",
+    "Challenge"
+  ]
+}

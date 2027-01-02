@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In a series LCR circuit at resonance, the impedance is equal to",
+      "options": [
+        {
+          "label": "A",
+          "text": "XL + XC"
+        },
+        {
+          "label": "B",
+          "text": "zero"
+        },
+        {
+          "label": "C",
+          "text": "R + XL"
+        },
+        {
+          "label": "D",
+          "text": "R"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "XL and XC cancel, so only R is left."
+    },
+    {
+      "type": "single_choice",
+      "question": "A circuit with 2.0 H and 2.0 µF has the resonance frequency (angular) of",
+      "options": [
+        {
+          "label": "A",
+          "text": "250 rad/s"
+        },
+        {
+          "label": "B",
+          "text": "500 rad/s"
+        },
+        {
+          "label": "C",
+          "text": "1000 rad/s"
+        },
+        {
+          "label": "D",
+          "text": "80 rad/s"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "ω₀ = 1 ÷ √(2.0 × 2.0 × 10⁻⁶) = 1 ÷ (2.0 × 10⁻³) = 500 rad/s."
+    },
+    {
+      "type": "single_choice",
+      "question": "You double the resistance of a series LCR circuit. The resonance frequency",
+      "options": [
+        {
+          "label": "A",
+          "text": "stays the same"
+        },
+        {
+          "label": "B",
+          "text": "doubles"
+        },
+        {
+          "label": "C",
+          "text": "is halved"
+        },
+        {
+          "label": "D",
+          "text": "becomes zero"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "f₀ depends only on L and C. But the peak gets lower and wider."
+    },
+    {
+      "type": "single_choice",
+      "question": "A circuit has ω₀ = 5000 rad/s, L = 20 mH and R = 4.0 Ω. Its quality factor is",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "100"
+        },
+        {
+          "label": "C",
+          "text": "25"
+        },
+        {
+          "label": "D",
+          "text": "400"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Q = ω₀L ÷ R = 5000 × 0.020 ÷ 4.0 = 25."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true for a series LCR circuit at resonance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "XL and XC are both zero"
+        },
+        {
+          "label": "B",
+          "text": "The current is in step with the voltage"
+        },
+        {
+          "label": "C",
+          "text": "The impedance is largest"
+        },
+        {
+          "label": "D",
+          "text": "The current is largest"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The current is largest and in step with the source. XL and XC are equal, but not zero."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A radio is tuned to 1000 kHz. What can you do to tune it to a higher frequency?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Make the capacitor smaller"
+        },
+        {
+          "label": "B",
+          "text": "Make the capacitor larger"
+        },
+        {
+          "label": "C",
+          "text": "Make the inductance smaller"
+        },
+        {
+          "label": "D",
+          "text": "Make the resistance smaller"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "f₀ = 1 ÷ (2π√(LC)). A smaller C or a smaller L raises it. R does not move the peak."
+    },
+    {
+      "type": "true_false",
+      "question": "At resonance the voltage on the capacitor can be larger than the voltage of the source.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is Q times as large. The coil has the same voltage, but opposite."
+    },
+    {
+      "type": "true_false",
+      "question": "A circuit with only R and C also shows resonance.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Resonance needs both L and C, so that their voltages can cancel."
+    },
+    {
+      "type": "fill_blank",
+      "question": "At resonance a circuit with Q = 30 is connected to 4 V. The voltage on the coil is ______ V.",
+      "correct_answer": [
+        "120"
+      ],
+      "marks": 1,
+      "explanation": "VL = Q × V = 30 × 4 V = 120 V."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does a radio with a small Q play two stations at the same time?",
+      "correct_answer": [
+        "With a small Q the resonance curve is wide, so a neighbouring station also makes a large current in the circuit."
+      ],
+      "marks": 1,
+      "explanation": "A large Q gives a narrow curve that lets only one station through."
+    }
+  ]
+}

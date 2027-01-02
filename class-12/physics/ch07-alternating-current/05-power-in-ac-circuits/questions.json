@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A circuit takes 3.0 A from 200 V. The phase difference is 60°. The mean power is",
+      "options": [
+        {
+          "label": "A",
+          "text": "600 W"
+        },
+        {
+          "label": "B",
+          "text": "300 W"
+        },
+        {
+          "label": "C",
+          "text": "520 W"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "P = V I cos φ = 200 × 3.0 × 0.50 = 300 W."
+    },
+    {
+      "type": "single_choice",
+      "question": "The mean power in an ideal coil connected to AC is",
+      "options": [
+        {
+          "label": "A",
+          "text": "V × I"
+        },
+        {
+          "label": "B",
+          "text": "½ V × I"
+        },
+        {
+          "label": "C",
+          "text": "zero"
+        },
+        {
+          "label": "D",
+          "text": "always negative"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "cos 90° = 0. The coil gives back all the energy that it takes."
+    },
+    {
+      "type": "single_choice",
+      "question": "A series circuit has R = 40 Ω and Z = 50 Ω. Its power factor is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.25"
+        },
+        {
+          "label": "B",
+          "text": "0.60"
+        },
+        {
+          "label": "C",
+          "text": "0.20"
+        },
+        {
+          "label": "D",
+          "text": "0.80"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "cos φ = R ÷ Z = 40 ÷ 50 = 0.80."
+    },
+    {
+      "type": "single_choice",
+      "question": "A factory improves its power factor from 0.5 to 1. Power and voltage stay the same. The loss in the line becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "one quarter"
+        },
+        {
+          "label": "B",
+          "text": "one half"
+        },
+        {
+          "label": "C",
+          "text": "twice as large"
+        },
+        {
+          "label": "D",
+          "text": "the same"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "I = P ÷ (V cos φ) falls to one half, and the loss I²R to one quarter."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the power p = v × i at one moment are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It can be negative in a coil"
+        },
+        {
+          "label": "B",
+          "text": "It can be negative in a resistor"
+        },
+        {
+          "label": "C",
+          "text": "If it is negative, energy flows back to the source"
+        },
+        {
+          "label": "D",
+          "text": "In an ideal capacitor it is always zero"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "In a resistor p is never negative. A negative p means that energy flows back. In an ideal capacitor p is positive for half of the time."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "How can you raise the power factor of a motor whose current lags?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Put a coil beside it"
+        },
+        {
+          "label": "B",
+          "text": "Put a capacitor of the right size beside it"
+        },
+        {
+          "label": "C",
+          "text": "Use a longer line"
+        },
+        {
+          "label": "D",
+          "text": "Raise a capacitor that is still too small"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A capacitor brings a leading current. Both raising C up to the best value and adding the first capacitor help. A coil makes the lag larger, and a longer line only adds loss."
+    },
+    {
+      "type": "true_false",
+      "question": "A current can flow in an AC circuit without doing any work on average.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This is wattless current, with a phase difference of 90°."
+    },
+    {
+      "type": "true_false",
+      "question": "A resistor and a choke that dim a lamp equally also waste the same power.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The resistor turns energy into heat. A good choke gives its energy back."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A heater is a pure resistor. It takes 4 A from 230 V. Its mean power is ______ W.",
+      "correct_answer": [
+        "920"
+      ],
+      "marks": 1,
+      "explanation": "cos φ = 1, so P = 230 × 4 = 920 W."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why do power companies want factories to have a power factor close to 1?",
+      "correct_answer": [
+        "With a small power factor the line must carry a larger current for the same useful power, and the larger current wastes more energy as heat in the wires."
+      ],
+      "marks": 1,
+      "explanation": "The loss in the line is I²R, and I = P ÷ (V cos φ)."
+    }
+  ]
+}

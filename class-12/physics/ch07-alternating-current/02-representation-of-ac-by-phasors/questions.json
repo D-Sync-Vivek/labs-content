@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The length of a voltage phasor shows",
+      "options": [
+        {
+          "label": "A",
+          "text": "the voltage at this moment"
+        },
+        {
+          "label": "B",
+          "text": "the frequency"
+        },
+        {
+          "label": "C",
+          "text": "the phase difference"
+        },
+        {
+          "label": "D",
+          "text": "the peak value"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The height of the tip is the voltage at one moment. The full length is the largest height."
+    },
+    {
+      "type": "single_choice",
+      "question": "A phasor of 200 V turns with 50 Hz. What is the voltage when it stands at 30°?",
+      "options": [
+        {
+          "label": "A",
+          "text": "173 V"
+        },
+        {
+          "label": "B",
+          "text": "100 V"
+        },
+        {
+          "label": "C",
+          "text": "200 V"
+        },
+        {
+          "label": "D",
+          "text": "50 V"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "v = 200 × sin 30° = 100 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two voltages with the peaks 5 V and 12 V have a phase difference of 90°. The peak of their sum is",
+      "options": [
+        {
+          "label": "A",
+          "text": "17 V"
+        },
+        {
+          "label": "B",
+          "text": "7 V"
+        },
+        {
+          "label": "C",
+          "text": "13 V"
+        },
+        {
+          "label": "D",
+          "text": "8.5 V"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "√(5² + 12²) = √169 = 13 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "At 50 Hz the current reaches its peak 5 ms before the voltage. The current",
+      "options": [
+        {
+          "label": "A",
+          "text": "leads by 90°"
+        },
+        {
+          "label": "B",
+          "text": "lags by 90°"
+        },
+        {
+          "label": "C",
+          "text": "leads by 45°"
+        },
+        {
+          "label": "D",
+          "text": "lags by 5°"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "5 ms is a quarter of 20 ms, so 90°. Earlier means it leads."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about phasors are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They turn with the angular speed ω"
+        },
+        {
+          "label": "B",
+          "text": "Their direction is a direction in space"
+        },
+        {
+          "label": "C",
+          "text": "A longer phasor turns faster"
+        },
+        {
+          "label": "D",
+          "text": "The height of the tip is the voltage at this moment"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Phasors turn anticlockwise with ω. Their height is the value at one moment. They are no directions in space."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Two AC voltages have peaks of 30 V and 40 V. Which peaks can their sum have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 V"
+        },
+        {
+          "label": "B",
+          "text": "50 V"
+        },
+        {
+          "label": "C",
+          "text": "65 V"
+        },
+        {
+          "label": "D",
+          "text": "80 V"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The sum lies between 40 − 30 = 10 V and 40 + 30 = 70 V."
+    },
+    {
+      "type": "true_false",
+      "question": "Two phasors with different frequencies keep the same angle between them.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The faster one runs away, so the angle changes all the time."
+    },
+    {
+      "type": "true_false",
+      "question": "If the current lags the voltage, its peak comes later.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Lagging means to be behind in time."
+    },
+    {
+      "type": "fill_blank",
+      "question": "At 50 Hz a time gap of 2.5 ms is a phase difference of ______ degrees.",
+      "correct_answer": [
+        "45"
+      ],
+      "marks": 1,
+      "explanation": "2.5 ÷ 20 × 360° = 45°."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why can you not simply add the peak values of two AC voltages that are out of step?",
+      "correct_answer": [
+        "Their peaks come at different times, so they are never both at their peak at the same moment. You must add the arrows as vectors."
+      ],
+      "marks": 1,
+      "explanation": "Only voltages in step have a sum of peaks."
+    }
+  ]
+}

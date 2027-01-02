@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A voltage that swings",
+    "content": "The voltage of a battery stays the same. The voltage in your wall socket does not: it swings up and down **50 times in each second**. 🔌\n\n$$v = v_m \\sin \\omega t, \\qquad \\omega = 2\\pi f$$\n\n- $v_m$ is the **peak**, the largest value.\n- $f$ is the **frequency**. In India $f = 50$ Hz.\n\nThis is **AC**, alternating current. One full wave at 50 Hz lasts 20 ms. Now let us see what three simple parts do with it."
+  },
+  {
+    "title": "Resistor: in step",
+    "content": "For a resistor Ohm’s law is true at every moment:\n\n$$i = \\frac{v_m}{R}\\sin\\omega t$$\n\nVoltage and current rise together, reach the top together and pass zero together. They are **in phase**.\n\n**Example:** $v_m = 10$ V and $R = 100\\ \\Omega$ give a peak current of 0.10 A.\n\nThe resistor gets warm in both halves of the wave. The direction of the current does not matter for the heat."
+  },
+  {
+    "title": "Coil: the current is late",
+    "content": "A coil makes an emf against every change of its current. So $v = L\\,\\frac{di}{dt}$, and the current is\n\n$$i = \\frac{v_m}{\\omega L}\\sin\\left(\\omega t - \\frac{\\pi}{2}\\right)$$\n\nThe current comes a **quarter wave after** the voltage. At 50 Hz this is 5 ms.\n\nThe opposition is the **inductive reactance**:\n\n$$X_L = \\omega L = 2\\pi f L$$\n\n**Example:** 0.20 H at 50 Hz: $X_L = 2\\pi \\times 50 \\times 0.20 = 63\\ \\Omega$. At 100 Hz it is 126 Ω."
+  },
+  {
+    "title": "Capacitor: the current is early",
+    "content": "Before a capacitor has a voltage, charge must flow on to its plates. So the current comes first:\n\n$$i = \\omega C v_m \\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)$$\n\nThe current is a **quarter wave ahead** of the voltage. Its opposition is the **capacitive reactance**:\n\n$$X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi f C}$$\n\n**Example:** 50 µF at 50 Hz: $X_C = \\frac{1}{2\\pi \\times 50 \\times 50 \\times 10^{-6}} = 64\\ \\Omega$.\n\n**A help for your memory:** *CIVIL*. In C, I comes before V. V comes before I in L."
+  },
+  {
+    "title": "Fast and slow waves",
+    "content": "| Part | Slow waves | Fast waves |\n|---|---|---|\n| Resistor | same | same |\n| Coil | pass easily | **blocked** |\n| Capacitor | **blocked** | pass easily |\n\nAt $f = 0$, which is DC, a coil is just a piece of wire, and a capacitor blocks the current completely.\n\nLoudspeaker boxes use this. 🔊 A coil sends the low notes to the large speaker. A capacitor sends the high notes to the small one.\n\n**Common mistake:** thinking that a reactance makes heat. Ideal coils and capacitors take energy and give it back. Only resistance makes heat."
+  },
+  {
+    "title": "What does 230 V mean?",
+    "content": "An AC voltage is different at every moment. Which number should stand on the label?\n\nWe use the DC voltage that gives the **same heat**. It is called the **rms value**:\n\n$$V = \\frac{v_m}{\\sqrt2} = 0.707\\,v_m \\qquad I = \\frac{i_m}{\\sqrt2}$$\n\n**Example:** the mains in India has 230 V rms. Its peak is $230 \\times 1.41 = 325$ V.\n\nRms means *root mean square*: square the values, take the mean, then the root. The mean of the voltage itself would be zero!"
+  },
+  {
+    "title": "Work with rms values",
+    "content": "With rms values everything looks like Ohm’s law:\n\n$$I = \\frac{V}{R} \\qquad I = \\frac{V}{X_L} \\qquad I = \\frac{V}{X_C}$$\n\n**Example:** a capacitor of 15 µF on 220 V, 50 Hz. $X_C = 212\\ \\Omega$, so $I = 220 \\div 212 = 1.04$ A. The peak current is $1.41 \\times 1.04 = 1.47$ A.\n\nIf the frequency is doubled, $X_C$ is halved and the current is doubled.\n\n**In the lab:** in Change the rhythm, find the frequency at which the full coil and the full capacitor have the same reactance."
+  }
+]

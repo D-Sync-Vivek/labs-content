@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Volts times amperes, and yet no work?",
+    "content": "A coil is connected to 230 V, and 2 A flow. So it takes 460 W, right? You feel the coil: it stays cool. The energy meter hardly moves. 🤔\n\nIn an AC circuit, volts times amperes is not always the power. It matters **when** the voltage and the current have their peaks.\n\nLet us look at the power moment by moment."
+  },
+  {
+    "title": "Power at one moment",
+    "content": "At each moment the power is $p = v \\times i$.\n\n- $v$ and $i$ have the same sign: $p$ is positive. Energy flows **to** the circuit.\n- $v$ and $i$ have opposite signs: $p$ is negative. Energy flows **back** to the source!\n\nIn a resistor both are in step, so $p$ is never negative. In a coil or a capacitor they are out of step. Energy goes into the magnetic or electric field and comes out again."
+  },
+  {
+    "title": "Mean power",
+    "content": "Averaged over whole waves, the power is\n\n$$P = V I \\cos\\phi$$\n\n$V$ and $I$ are rms values and $\\phi$ is the phase difference. The number $\\cos\\phi$ is called the **power factor**.\n\n**Example:** 230 V, 2.0 A and $\\phi = 60°$:\n\n$$P = 230 \\times 2.0 \\times 0.50 = 230\\ \\text{W}$$\n\nThe product $VI$ = 460 is given in **volt-amperes** (VA), to avoid a mix-up with the real power."
+  },
+  {
+    "title": "Four cases",
+    "content": "| Circuit | $\\phi$ | $\\cos\\phi$ | Mean power |\n|---|---|---|---|\n| only R | 0° | 1 | $VI$ |\n| only L | 90° | 0 | **0** |\n| only C | 90° | 0 | **0** |\n| R, L and C | between | $R/Z$ | $I^2R$ |\n\nOnly the **resistance** uses up energy. So you can also write $P = I^2R$.\n\nA current with $\\cos\\phi = 0$ is called **wattless current**. It flows, but it does no work."
+  },
+  {
+    "title": "Why a small power factor is bad",
+    "content": "A factory needs a certain power $P$ at a fixed voltage $V$. Its current is\n\n$$I = \\frac{P}{V\\cos\\phi}$$\n\nWith $\\cos\\phi = 0.5$ the current is **twice** as large as with $\\cos\\phi = 1$. The loss in the wires is $I^2R$, so it is **four times** as large!\n\n**Common mistake:** thinking that the wattless current costs nothing. It does no work in the motor, but it heats the line."
+  },
+  {
+    "title": "A capacitor helps the motor",
+    "content": "The current of a motor lags, because of its coils. The current of a capacitor leads. Put a capacitor **beside** the motor, and the two late and early parts cancel.\n\n**Example:** a motor takes 11.5 A with $\\cos\\phi = 0.60$. Its wattless part is $11.5 \\times 0.80 = 9.2$ A. The capacitor must carry the same: $V\\omega C = 9.2$ A, so\n\n$$C = \\frac{9.2}{230 \\times 314} = 1.27 \\times 10^{-4}\\ \\text{F} = 127\\ \\mu\\text{F}$$\n\nNow the line carries only $11.5 \\times 0.60 = 6.9$ A. The motor does not notice any change. 🏭"
+  },
+  {
+    "title": "A choke saves energy",
+    "content": "How do you lower the current of an AC lamp?\n\n- With a **resistor**: it works, but the resistor gets hot and wastes $I^2r$.\n- With a **choke**, a coil with a large reactance and very little resistance: the same current, and nearly no heat.\n\n**Example:** a lamp of 115 Ω at 230 V should carry 1.0 A. A resistor of 115 Ω would waste 115 W. A choke needs $X = \\sqrt{230^2 - 115^2} = 199\\ \\Omega$ and wastes almost nothing.\n\n**In the lab:** in Dim the lamp, find the lamp power at which the resistor wastes most."
+  }
+]

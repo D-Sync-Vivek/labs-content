@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Push at the right moment",
+    "content": "Push a child on a swing. If you push at just any time, little happens. If you push in the rhythm of the swing, it goes higher and higher. 🎠\n\nThis is **resonance**: a small push in the right rhythm gives a large motion.\n\nAn electric circuit with a coil and a capacitor has its own rhythm too. At this frequency the current becomes very large."
+  },
+  {
+    "title": "When two enemies cancel",
+    "content": "In a series LCR circuit the impedance is\n\n$$Z = \\sqrt{R^2 + (X_L - X_C)^2}$$\n\nwith $X_L = \\omega L$ and $X_C = \\frac{1}{\\omega C}$.\n\n| Frequency | Stronger | Current |\n|---|---|---|\n| low | capacitor, $X_C$ | small |\n| **resonance** | equal | **largest** |\n| high | coil, $X_L$ | small |\n\nAt resonance $X_L = X_C$. They cancel, and $Z = R$. So $I = V \\div R$, and the current is in step with the voltage."
+  },
+  {
+    "title": "The resonance frequency",
+    "content": "From $\\omega_0 L = \\frac{1}{\\omega_0 C}$ follows\n\n$$\\omega_0 = \\frac{1}{\\sqrt{LC}} \\qquad f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$$\n\n**Example:** $L = 100$ mH and $C = 10$ µF:\n\n$$\\omega_0 = \\frac{1}{\\sqrt{0.10 \\times 10^{-5}}} = 1000\\ \\text{rad/s}, \\quad f_0 = 159\\ \\text{Hz}$$\n\n**Common mistake:** four times $C$ does not give a quarter of $f_0$, but **half** of it. Look at the root!\n\n$R$ is not in the formula. It does not move the peak."
+  },
+  {
+    "title": "Sharp or flat?",
+    "content": "$R$ changes the **shape** of the peak. Small $R$: high and narrow. Large $R$: low and wide.\n\nWe measure the width where the current is $\\frac{I_{max}}{\\sqrt2}$, about 71 %. There the power is one half:\n\n$$\\Delta\\omega = \\frac{R}{L}$$\n\nThe **quality factor** tells how sharp the peak is:\n\n$$Q = \\frac{\\omega_0}{\\Delta\\omega} = \\frac{\\omega_0 L}{R}$$\n\n**Example:** $\\omega_0 = 1000$ rad/s, $L = 0.10$ H, $R = 20\\ \\Omega$: $Q = 100 \\div 20 = 5$."
+  },
+  {
+    "title": "More volts than the source",
+    "content": "At resonance something strange happens. The source gives 10 V, but a voltmeter on the coil can show 50 V! ⚡\n\n$$V_L = I X_L = \\frac{V}{R}\\,\\omega_0 L = Q\\,V$$\n\nThe capacitor has the same voltage, but exactly **opposite** at each moment. Together they give zero. So no law is broken.\n\n**Be careful:** a circuit with $Q = 50$ on 230 V would put 11 500 V on the capacitor.\n\nYou need both, $L$ and $C$. A circuit with only one of them has no resonance."
+  },
+  {
+    "title": "How a radio finds its station",
+    "content": "All stations reach the aerial at the same time. Each one makes a tiny voltage with its own frequency.\n\nIn the radio a coil and a **variable capacitor** form an LCR circuit. You turn the knob, $C$ changes, and $f_0$ moves. Only the station with $f = f_0$ makes a large current. 📻\n\n**Example:** $L = 200$ µH, station on 990 kHz:\n\n$$C = \\frac{1}{\\omega_0^2 L} = \\frac{1}{(6.22 \\times 10^6)^2 \\times 2.0 \\times 10^{-4}} = 1.29 \\times 10^{-10}\\ \\text{F} = 129\\ \\text{pF}$$\n\nIf $Q$ is too small, the next station gets through as well."
+  },
+  {
+    "title": "Resonance around you",
+    "content": "- 📡 Phones and Wi-Fi pick their channel with resonance.\n- 🏥 MRI scanners let atoms in your body answer to one exact frequency.\n- 🛍️ The security tag in a shop is a small LC circuit. The gate at the door finds its resonance.\n\nResonance can also be a problem: in a power line an unwanted peak can destroy machines.\n\n**In the lab:** in Sharp or flat, mark both edges for all three resistors. Does the width grow in step with $R$?"
+  }
+]

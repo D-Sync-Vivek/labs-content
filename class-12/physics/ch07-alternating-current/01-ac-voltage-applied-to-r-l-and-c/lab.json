@@ -1,0 +1,31 @@
+{
+  "slug": "01-ac-voltage-applied-to-r-l-and-c-c12",
+  "title": "AC through R, L and C",
+  "description": "Find out if the current comes early, late or in step, change the frequency, and discover what 230 V really means.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Alternating Current",
+    "topicNo": 1,
+    "topic": "AC voltage applied to a resistor, an inductor and a capacitor"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Wave Rider",
+    "description": "Can tell how resistors, coils and capacitors answer an AC voltage and can work with reactance and rms values.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Three parts",
+    "Change the rhythm",
+    "Peak and rms",
+    "Challenge"
+  ]
+}

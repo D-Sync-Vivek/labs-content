@@ -1,0 +1,31 @@
+{
+  "slug": "04-resonance-c12",
+  "title": "Resonance",
+  "description": "Find the frequency at which the current jumps up, compare sharp and flat peaks, and tune a radio to one station.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Alternating Current",
+    "topicNo": 4,
+    "topic": "Resonance"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Resonance Hunter",
+    "description": "Can find the resonance frequency of an LCR circuit, work out its quality factor and explain how a radio picks one station.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the peak",
+    "Sharp or flat",
+    "Tune a radio",
+    "Challenge"
+  ]
+}

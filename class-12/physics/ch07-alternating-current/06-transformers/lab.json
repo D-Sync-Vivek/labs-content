@@ -1,0 +1,31 @@
+{
+  "slug": "06-transformers-c12",
+  "title": "Transformers",
+  "description": "Wind two coils to get any voltage you like, find out where the power goes, and send electricity to a far village.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Alternating Current",
+    "topicNo": 6,
+    "topic": "Transformers"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Voltage Wizard",
+    "description": "Can work out voltages and currents of a transformer and explain why power lines use a high voltage.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Wind the coils",
+    "Nothing for free",
+    "Send it far",
+    "Challenge"
+  ]
+}

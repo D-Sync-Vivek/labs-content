@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In a series LCR circuit the meters show VR = 30 V, VL = 90 V and VC = 50 V. The source has",
+      "options": [
+        {
+          "label": "A",
+          "text": "170 V"
+        },
+        {
+          "label": "B",
+          "text": "70 V"
+        },
+        {
+          "label": "C",
+          "text": "50 V"
+        },
+        {
+          "label": "D",
+          "text": "130 V"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "VL − VC = 40 V. √(30² + 40²) = 50 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "R = 60 Ω, XL = 100 Ω and XC = 20 Ω. The impedance is",
+      "options": [
+        {
+          "label": "A",
+          "text": "180 Ω"
+        },
+        {
+          "label": "B",
+          "text": "140 Ω"
+        },
+        {
+          "label": "C",
+          "text": "80 Ω"
+        },
+        {
+          "label": "D",
+          "text": "100 Ω"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "XL − XC = 80 Ω. √(60² + 80²) = 100 Ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "In a series circuit XL is larger than XC. Then the current",
+      "options": [
+        {
+          "label": "A",
+          "text": "lags behind the source voltage"
+        },
+        {
+          "label": "B",
+          "text": "leads the source voltage"
+        },
+        {
+          "label": "C",
+          "text": "is in step with the source voltage"
+        },
+        {
+          "label": "D",
+          "text": "is zero"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The coil wins, and in a coil the current is late."
+    },
+    {
+      "type": "single_choice",
+      "question": "The impedance of a circuit is 40 Ω. The source has 20 V (rms). The rms current is",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.0 A"
+        },
+        {
+          "label": "B",
+          "text": "0.50 A"
+        },
+        {
+          "label": "C",
+          "text": "800 A"
+        },
+        {
+          "label": "D",
+          "text": "0.71 A"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "I = V ÷ Z = 20 ÷ 40 = 0.50 A."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true for a series LCR circuit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The current is the same in all parts"
+        },
+        {
+          "label": "B",
+          "text": "The three rms voltages always add up to the source voltage"
+        },
+        {
+          "label": "C",
+          "text": "VL and VC work against each other"
+        },
+        {
+          "label": "D",
+          "text": "No part can have more voltage than the source"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "There is one path, so the current is the same. VL and VC are half a wave apart. The numbers of the three voltages do not simply add, and one of them can be larger than the source voltage."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "An unknown part lies in series with a resistor. Which results show that it is a capacitor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The current falls when the frequency is raised"
+        },
+        {
+          "label": "B",
+          "text": "The current grows when the frequency is raised"
+        },
+        {
+          "label": "C",
+          "text": "The current lags behind the voltage"
+        },
+        {
+          "label": "D",
+          "text": "The current leads the voltage"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The reactance of a capacitor falls with the frequency, so the current grows. And the current comes before the voltage."
+    },
+    {
+      "type": "true_false",
+      "question": "If XL = XC, the impedance of a series LCR circuit is equal to R.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The difference XL − XC is zero, so Z = √(R²) = R."
+    },
+    {
+      "type": "true_false",
+      "question": "The impedance can be smaller than the resistance R.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Z = √(R² + (XL − XC)²). The square can never be negative, so Z is at least R."
+    },
+    {
+      "type": "fill_blank",
+      "question": "R = 12 Ω and XL − XC = 5 Ω. The impedance is ______ Ω.",
+      "correct_answer": [
+        "13"
+      ],
+      "marks": 1,
+      "explanation": "√(12² + 5²) = √169 = 13 Ω."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why can you not simply add the meter readings of R, L and C to get the source voltage?",
+      "correct_answer": [
+        "The three voltages reach their tops at different moments. VL and VC are even opposite to each other, so they must be added as arrows with their phase."
+      ],
+      "marks": 1,
+      "explanation": "The rule is V² = VR² + (VL − VC)²."
+    }
+  ]
+}

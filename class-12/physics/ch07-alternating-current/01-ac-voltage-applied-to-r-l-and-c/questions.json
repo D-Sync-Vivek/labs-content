@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In a pure coil on an AC source the current",
+      "options": [
+        {
+          "label": "A",
+          "text": "is in step with the voltage"
+        },
+        {
+          "label": "B",
+          "text": "comes a quarter wave before the voltage"
+        },
+        {
+          "label": "C",
+          "text": "comes a quarter wave after the voltage"
+        },
+        {
+          "label": "D",
+          "text": "comes half a wave after the voltage"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The coil resists the change of its current, so the current is late by 90°."
+    },
+    {
+      "type": "single_choice",
+      "question": "A capacitor has a reactance of 80 Ω at 50 Hz. At 200 Hz its reactance is",
+      "options": [
+        {
+          "label": "A",
+          "text": "20 Ω"
+        },
+        {
+          "label": "B",
+          "text": "320 Ω"
+        },
+        {
+          "label": "C",
+          "text": "80 Ω"
+        },
+        {
+          "label": "D",
+          "text": "40 Ω"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "XC = 1 ÷ (2πfC). Four times the frequency gives one quarter of the reactance."
+    },
+    {
+      "type": "single_choice",
+      "question": "The peak of an AC voltage is 14.1 V. Its rms value is",
+      "options": [
+        {
+          "label": "A",
+          "text": "20 V"
+        },
+        {
+          "label": "B",
+          "text": "14.1 V"
+        },
+        {
+          "label": "C",
+          "text": "7.05 V"
+        },
+        {
+          "label": "D",
+          "text": "10 V"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "14.1 ÷ √2 = 14.1 ÷ 1.41 = 10 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "A coil of 0.10 H is connected to 50 Hz. Its reactance is about",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 Ω"
+        },
+        {
+          "label": "B",
+          "text": "31 Ω"
+        },
+        {
+          "label": "C",
+          "text": "310 Ω"
+        },
+        {
+          "label": "D",
+          "text": "0.5 Ω"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "XL = 2π × 50 × 0.10 = 31.4 Ω."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The frequency of an AC source is raised, its voltage stays the same. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The current through a coil grows"
+        },
+        {
+          "label": "B",
+          "text": "The current through a capacitor grows"
+        },
+        {
+          "label": "C",
+          "text": "The current through a resistor stays the same"
+        },
+        {
+          "label": "D",
+          "text": "The reactance of a capacitor grows"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "XL grows, so the coil gets less current. XC falls, so the capacitor gets more. A resistor does not change."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about the 230 V of the mains in India are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is the rms value"
+        },
+        {
+          "label": "B",
+          "text": "It is the highest value that is ever reached"
+        },
+        {
+          "label": "C",
+          "text": "The mean of the voltage over one wave is 230 V"
+        },
+        {
+          "label": "D",
+          "text": "A DC voltage of 230 V would heat a lamp just as much"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "230 V is the rms value. The peak is 325 V, and the voltage changes its direction 100 times a second."
+    },
+    {
+      "type": "true_false",
+      "question": "A capacitor lets a steady direct current pass.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "At f = 0 its reactance is endless. After the plates are full, no current flows."
+    },
+    {
+      "type": "true_false",
+      "question": "In a resistor the AC voltage and the AC current pass zero at the same moment.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They are in phase."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A coil with a reactance of 50 Ω is connected to 200 V AC (rms). The rms current is ______ A.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "I = V ÷ XL = 200 ÷ 50 = 4 A."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does a lamp get darker when you connect a large coil in series with it and use AC, but not with DC?",
+      "correct_answer": [
+        "With AC the current changes all the time, and the coil makes an emf against this change. This reactance makes the current smaller. With steady DC nothing changes, so the coil acts like a plain wire."
+      ],
+      "marks": 1,
+      "explanation": "XL = 2πfL is zero for f = 0."
+    }
+  ]
+}

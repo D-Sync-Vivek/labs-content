@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A wave hidden in a wheel",
+    "content": "Look at one cabin of a giant wheel at a fair. It goes up, down and up again. Draw its height against time, and you get a **sine wave**! 🎡\n\nThe voltage of an AC socket also goes up and down like a sine wave. So we can describe it with a turning arrow.\n\nSuch an arrow is called a **phasor**. It makes hard sums with waves very easy."
+  },
+  {
+    "title": "What the arrow tells you",
+    "content": "| The phasor | The voltage |\n|---|---|\n| length | peak value $V_0$ |\n| turns per second | frequency $f$ |\n| height of the tip | voltage at this moment |\n\nIt turns **anticlockwise** with the angular speed $\\omega = 2\\pi f$. So the height is\n\n$$v = V_0 \\sin\\omega t$$\n\n**Example:** $f = 50$ Hz gives $\\omega = 2\\pi \\times 50 = 314$ rad/s. One turn takes 20 ms."
+  },
+  {
+    "title": "The voltage at any moment",
+    "content": "**Example:** a voltage has the peak 300 V. What is it when the arrow stands at 30°?\n\n$$v = 300 \\times \\sin 30° = 150\\ \\text{V}$$\n\nAt 150° it is also 150 V, but now the voltage is falling. At 210° it is −150 V.\n\n**Common mistake:** reading the sideways part of the arrow. With $v = V_0\\sin\\omega t$ only the **height** counts."
+  },
+  {
+    "title": "Phase gap: lead and lag",
+    "content": "Two waves with the same frequency can be out of step. The angle between their arrows is the **phase difference** $\\phi$. It never changes, because both arrows turn with the same speed.\n\n- The arrow that is **ahead** (anticlockwise) **leads**. Its peak comes earlier.\n- The arrow that is **behind** **lags**. Its peak comes later.\n\nOn a screen you see time, not angle. Change it like this:\n\n$$\\phi = \\frac{\\Delta t}{T} \\times 360°$$\n\n**Example:** $T = 20$ ms and a gap of 2 ms: $\\phi = \\frac{2}{20} \\times 360° = 36°$."
+  },
+  {
+    "title": "Adding two voltages",
+    "content": "Two AC voltages are in a row. Their peaks are 30 V and 40 V. Is the peak of the sum 70 V? Only if they are in step!\n\nPut the arrows tip to tail. For a phase difference $\\phi$:\n\n$$V = \\sqrt{V_1^2 + V_2^2 + 2V_1V_2\\cos\\phi}$$\n\n| Phase difference | Peak of the sum |\n|---|---|\n| 0° | 70 V |\n| 90° | 50 V |\n| 180° | 10 V |"
+  },
+  {
+    "title": "Is it a real vector?",
+    "content": "A phasor looks like a vector, and it is added like a vector. But a voltage has **no direction in space**! 🤔\n\nThe arrow is only a clever drawing. Its direction shows the **phase**, the moment in the cycle.\n\nAnd remember: you may draw two phasors in one picture only if they have the **same frequency**. With different frequencies the gap between them would change all the time."
+  },
+  {
+    "title": "The three basic parts",
+    "content": "Phasors show at a glance what a part does to the current:\n\n| Part | Current and voltage |\n|---|---|\n| Resistor | in step, 0° |\n| Ideal coil | current **lags** by 90° |\n| Ideal capacitor | current **leads** by 90° |\n\nWith a mix of parts the gap lies somewhere between.\n\n**In the lab:** in Read the gap, find out what is in box B. Which way does its current arrow point?"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "The box that hums",
+    "content": "Your phone needs 5 V, the fridge 230 V, and a power line 400 000 V. Who changes one voltage into another? The **transformer**! 🔌\n\nIt has no moving part. It is only two coils on one iron core:\n\n- The **primary** coil takes the power.\n- The **secondary** coil gives it out again.\n\nThere is no wire between them. Only the changing magnetic flux in the iron joins them. That is **mutual induction**."
+  },
+  {
+    "title": "The rule of the turns",
+    "content": "The same flux goes through every turn of both coils. So each turn gets the same small voltage:\n\n$$\\frac{V_s}{V_p} = \\frac{N_s}{N_p}$$\n\n| | Turns | Voltage |\n|---|---|---|\n| **Step-up** | $N_s > N_p$ | larger |\n| **Step-down** | $N_s < N_p$ | smaller |\n\n**Example:** 230 V, 1150 turns on the primary, 60 turns on the secondary. Each turn has $230 \\div 1150 = 0.20$ V, so $V_s = 60 \\times 0.20 = 12$ V."
+  },
+  {
+    "title": "And the current?",
+    "content": "An ideal transformer loses nothing. The power is the same on both sides:\n\n$$V_p I_p = V_s I_s \\quad\\Rightarrow\\quad \\frac{I_s}{I_p} = \\frac{N_p}{N_s}$$\n\nSo if the voltage gets 10 times smaller, the current gets 10 times larger.\n\n**Example:** 240 V and 0.50 A go in, 24 V comes out. Then $I_s = \\frac{240 \\times 0.50}{24} = 5.0$ A.\n\n**Common mistake:** thinking that a step-up transformer makes energy. More volts always means fewer amperes."
+  },
+  {
+    "title": "Why not with a battery?",
+    "content": "A battery gives a steady current. It makes a steady flux in the iron. But an emf needs a **change** of the flux:\n\n$$V_s = -N_s\\,\\frac{d\\Phi}{dt} = 0$$\n\nOnly when you switch the battery on or off is there a short kick.\n\n**Warning:** never connect a mains transformer to a strong DC source. Without the back emf a very large current flows, and the coil burns."
+  },
+  {
+    "title": "Where the heat comes from",
+    "content": "Real transformers get warm. There are four reasons:\n\n| Loss | How to make it small |\n|---|---|\n| resistance of the wire, $I^2R$ | thick copper wire |\n| eddy currents in the iron | thin sheets with a coat of varnish |\n| hysteresis: turning the iron's magnetism again and again | soft iron |\n| flux that misses the other coil | wind the coils over each other |\n\n$$\\text{efficiency} = \\frac{\\text{power out}}{\\text{power in}}$$\n\nLarge transformers reach more than 98 %."
+  },
+  {
+    "title": "Long lines need high voltage",
+    "content": "A station sends the power $P$ at the voltage $U$. The current is $I = P \\div U$, and the line wastes\n\n$$P_{loss} = I^2 R = \\frac{P^2 R}{U^2}$$\n\n**Example:** 100 kW over a line of 10 Ω:\n\n| Line voltage | Current | Loss |\n|---|---|---|\n| 2 kV | 50 A | 25 kW |\n| 20 kV | 5 A | 0.25 kW |\n\nTen times the voltage, one **hundredth** of the loss!"
+  },
+  {
+    "title": "From the station to your socket",
+    "content": "The journey of the electricity: ⚡\n\n1. The generator makes about 11 kV.\n2. A **step-up** transformer raises it to 220 kV or more.\n3. The power line brings it to your region.\n4. **Step-down** transformers lower it: first to 33 kV, then to 11 kV, and in your street to 230 V.\n\nHigh voltage is deadly, so the lines hang high up. Never fly a kite near them!\n\n**In the lab:** in Send it far, find the lowest voltage for which less than 1 % is lost over 20 km."
+  }
+]

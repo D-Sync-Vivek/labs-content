@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Three parts in a row",
+    "content": "Connect a resistor, a coil and a capacitor one after the other to an AC source. This is a **series LCR circuit**. You find such circuits in radios, filters and phone chargers. 📻\n\nThere is only one path, so at every moment the **current is the same** in all three parts.\n\nBut the voltages are not in step with each other. That leads to a surprise."
+  },
+  {
+    "title": "The sum that does not work",
+    "content": "The meters may show: resistor 8 V, coil 12 V, capacitor 6 V. Together 26 V? The source has only **10 V**!\n\nNo meter is broken. The meters show rms values, but the three voltages reach their tops at **different moments**.\n\n| Voltage | Compared with the current |\n|---|---|\n| $V_R$ | in step |\n| $V_L$ | a quarter wave ahead |\n| $V_C$ | a quarter wave behind |\n\nSo $V_L$ and $V_C$ are half a wave apart. When one is at the top, the other is at the bottom. They always work against each other."
+  },
+  {
+    "title": "Add arrows",
+    "content": "Draw each voltage as an arrow: $V_R$ to the right, $V_L$ up, $V_C$ down. Then use the rule of Pythagoras:\n\n$$V = \\sqrt{V_R^2 + (V_L - V_C)^2}$$\n\n**Example:** 8 V, 12 V and 6 V:\n\n$$V = \\sqrt{8^2 + (12 - 6)^2} = \\sqrt{100} = 10\\ \\text{V}$$\n\n**Common mistake:** adding the three numbers. This works only for DC, or when all voltages are in step."
+  },
+  {
+    "title": "Impedance",
+    "content": "Divide all voltages by the current $I$. You get a triangle of resistances:\n\n$$Z = \\sqrt{R^2 + (X_L - X_C)^2}$$\n\n$Z$ is the **impedance**, the opposition of the whole circuit. Its unit is the ohm. Then\n\n$$I = \\frac{V}{Z}$$\n\n**Example:** $R = 40\\ \\Omega$, $X_L = 60\\ \\Omega$, $X_C = 30\\ \\Omega$ on 10 V. $Z = \\sqrt{40^2 + 30^2} = 50\\ \\Omega$, so $I = 10 \\div 50 = 0.20$ A."
+  },
+  {
+    "title": "The phase",
+    "content": "The angle of the triangle tells how far the current is behind the voltage of the source:\n\n$$\\tan\\varphi = \\frac{X_L - X_C}{R}$$\n\n| Case | Current | The circuit acts like |\n|---|---|---|\n| $X_L > X_C$ | lags | a coil |\n| $X_L < X_C$ | leads | a capacitor |\n| $X_L = X_C$ | in step | a resistor |\n\nIn the last case $Z = R$, the smallest possible value. The current is then as large as it can be. You will explore this in the lab on **resonance**."
+  },
+  {
+    "title": "More voltage than the source",
+    "content": "Look at $R = 10\\ \\Omega$ and $X_L = X_C = 50\\ \\Omega$ on 10 V. Then $Z = 10\\ \\Omega$ and $I = 1.0$ A.\n\n- Resistor: $1.0 \\times 10 = 10$ V\n- Coil: $1.0 \\times 50 = 50$ V\n- Capacitor: $1.0 \\times 50 = 50$ V\n\nThe coil alone has **five times** the source voltage! ⚡ Energy is not created. It only swings back and forth between coil and capacitor.\n\nThis can be dangerous: a capacitor for 20 V would be destroyed in this circuit."
+  },
+  {
+    "title": "Detective work",
+    "content": "You have a closed box with one unknown part. Connect it in series with a known resistor $R$, and measure the current.\n\n1. $Z = V \\div I$\n2. $X = \\sqrt{Z^2 - R^2}$\n3. Raise the frequency. $X$ grows: a **coil**. $X$ falls: a **capacitor**.\n4. $L = \\dfrac{X}{2\\pi f}$ or $C = \\dfrac{1}{2\\pi f X}$\n\n**Example:** at 50 Hz $X = 31.4\\ \\Omega$, at 100 Hz $X = 62.8\\ \\Omega$. It is a coil with $L = 31.4 \\div (2\\pi \\times 50) = 0.10$ H.\n\n**In the lab:** solve all four boxes in The hidden box."
+  }
+]

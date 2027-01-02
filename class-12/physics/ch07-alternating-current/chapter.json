@@ -1,0 +1,20 @@
+{
+  "slug": "alternating-current-c12",
+  "title": "Alternating Current",
+  "description": "Class 12 Physics virtual labs on alternating current.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Alternating Current",
+    "topics": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "05-power-in-ac-circuits-c12",
+  "title": "Power in an AC circuit",
+  "description": "See energy flow back to the source, help a motor with capacitors, and dim a lamp without waste.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Alternating Current",
+    "topicNo": 5,
+    "topic": "Power in an AC circuit, power factor"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Power Saver",
+    "description": "Can work out the mean power from V, I and the power factor and knows how to waste less energy.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Power that returns",
+    "Help the motor",
+    "Dim the lamp",
+    "Challenge"
+  ]
+}

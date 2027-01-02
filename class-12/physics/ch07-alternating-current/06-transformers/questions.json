@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A transformer has 500 turns on the primary and 25 turns on the secondary. With 240 V AC on the primary, the secondary gives",
+      "options": [
+        {
+          "label": "A",
+          "text": "4800 V"
+        },
+        {
+          "label": "B",
+          "text": "12 V"
+        },
+        {
+          "label": "C",
+          "text": "24 V"
+        },
+        {
+          "label": "D",
+          "text": "6 V"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "240 × 25 ÷ 500 = 12 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "The primary coil of a transformer is connected to a car battery of 12 V. After a few seconds the secondary coil gives",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 V"
+        },
+        {
+          "label": "B",
+          "text": "24 V"
+        },
+        {
+          "label": "C",
+          "text": "6 V"
+        },
+        {
+          "label": "D",
+          "text": "0 V"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The current is steady, so the flux does not change and there is no emf."
+    },
+    {
+      "type": "single_choice",
+      "question": "The core of a transformer is made of thin insulated sheets. This",
+      "options": [
+        {
+          "label": "A",
+          "text": "makes the eddy currents smaller"
+        },
+        {
+          "label": "B",
+          "text": "makes the wire thinner"
+        },
+        {
+          "label": "C",
+          "text": "raises the voltage of the secondary coil"
+        },
+        {
+          "label": "D",
+          "text": "stops the flux from changing"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The varnish between the sheets cuts the paths of the eddy currents."
+    },
+    {
+      "type": "single_choice",
+      "question": "The same power is sent through the same line with 5 times the voltage. The loss in the line becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 times smaller"
+        },
+        {
+          "label": "B",
+          "text": "10 times smaller"
+        },
+        {
+          "label": "C",
+          "text": "25 times smaller"
+        },
+        {
+          "label": "D",
+          "text": "5 times larger"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The current is 5 times smaller, and the loss is I²R: 5² = 25."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is larger on the secondary side of an ideal step-up transformer than on the primary side?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The current"
+        },
+        {
+          "label": "B",
+          "text": "The voltage"
+        },
+        {
+          "label": "C",
+          "text": "The number of turns"
+        },
+        {
+          "label": "D",
+          "text": "The power"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More turns give more voltage. The current gets smaller, and the power stays the same."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which things reduce the losses of a transformer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Thick copper wire"
+        },
+        {
+          "label": "B",
+          "text": "A core of one solid block"
+        },
+        {
+          "label": "C",
+          "text": "Thinner wire"
+        },
+        {
+          "label": "D",
+          "text": "A core of soft iron"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Thick wire has less resistance, and soft iron needs less energy to turn its magnetism. A solid core has large eddy currents, and thin wire has more resistance."
+    },
+    {
+      "type": "true_false",
+      "question": "A step-up transformer gives out more power than it takes in.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The voltage is higher, but the current is smaller. Energy is conserved."
+    },
+    {
+      "type": "true_false",
+      "question": "A transformer that is plugged in but not used still takes a little power.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The flux in the core goes on changing, so eddy currents and hysteresis make heat."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An ideal transformer takes 2 A at 230 V and gives 46 V. The current of the secondary coil is ______ A.",
+      "correct_answer": [
+        "10"
+      ],
+      "marks": 1,
+      "explanation": "230 × 2 = 460 W. 460 ÷ 46 = 10 A."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is electric power sent over long distances at a very high voltage?",
+      "correct_answer": [
+        "For the same power a high voltage needs only a small current. The heat in the wires grows with the square of the current, so much less energy is lost."
+      ],
+      "marks": 1,
+      "explanation": "Loss = I²R and I = P ÷ U."
+    }
+  ]
+}

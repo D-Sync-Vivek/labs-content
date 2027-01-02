@@ -1,0 +1,31 @@
+{
+  "slug": "02-representation-of-ac-by-phasors-c12",
+  "title": "AC and phasors",
+  "description": "Let a turning arrow draw a wave, add two voltages that are out of step, and read the phase gap of an unknown box.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 7,
+    "chapter": "Alternating Current",
+    "topicNo": 2,
+    "topic": "Representation of AC by phasors"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Arrow Master",
+    "description": "Can draw AC voltages as phasors, add them and read a phase gap from two waves.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Spin the arrow",
+    "Add two arrows",
+    "Read the gap",
+    "Challenge"
+  ]
+}
