@@ -1,0 +1,30 @@
+{
+  "slug": "tests-for-starch-protein-and-fat-c6",
+  "title": "Tests for starch, protein and fat",
+  "description": "Guess first, then test on the bench. Drop iodine solution on foods and look for blue-black. Press foods on paper, dry the paper and hold it against a lamp: water spots go, oily spots stay. Put on goggles, let the teacher add the dangerous liquids, wait and look for violet.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Mindful Eating: A Path to a Healthy Body",
+    "topicNo": 4,
+    "topic": "Tests for starch, protein and fat"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Food Detective",
+    "description": "Finds starch, fat and protein in food with drops, paper and patience.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Drop iodine solution on foods and find out which ones have starch",
+    "Press foods on paper, dry it and hold it against the light to find fat",
+    "Prepare test tubes for the teacher, wait and find out which foods have protein",
+    "Solve five problems about food tests"
+  ]
+}

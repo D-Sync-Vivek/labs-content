@@ -1,0 +1,30 @@
+{
+  "slug": "healthy-eating-habits-c6",
+  "title": "Healthy eating habits",
+  "description": "Rub vegetables clean in a bowl, before or after they are cut, and see where the vitamins go. Move a model jaw up and down and find out how small the pieces must be. Turn packets round, read the label and the date, and show the added sugar with spoons.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Mindful Eating: A Path to a Healthy Body",
+    "topicNo": 8,
+    "topic": "Healthy eating habits"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mindful Eater",
+    "description": "Washes first, chews well and reads the back of the packet.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Rub muddy vegetables clean in a bowl, before or after they are cut, and find the vitamins",
+    "Chew a bite with a model of back teeth until the pieces get soft",
+    "Turn packets round, read label and date, and lay out the added sugar in spoons",
+    "Solve five problems about healthy eating habits"
+  ]
+}

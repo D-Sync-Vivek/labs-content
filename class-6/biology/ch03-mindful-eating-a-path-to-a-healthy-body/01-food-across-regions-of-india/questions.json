@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which crop do you need for makki di roti?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Maize"
+        },
+        {
+          "label": "B",
+          "text": "Wheat"
+        },
+        {
+          "label": "C",
+          "text": "Ragi"
+        },
+        {
+          "label": "D",
+          "text": "Rice"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Makki means maize. The bread is made from maize flour."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does traditional food differ from region to region in India?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They have different plates"
+        },
+        {
+          "label": "B",
+          "text": "Rice grows only in one state"
+        },
+        {
+          "label": "C",
+          "text": "Different crops grow there"
+        },
+        {
+          "label": "D",
+          "text": "They have different stoves"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The crops of a region shape its food. Taste and tradition matter, too."
+    },
+    {
+      "type": "single_choice",
+      "question": "You roll maize dough with a rolling pin. What happens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It puffs up at once"
+        },
+        {
+          "label": "B",
+          "text": "It becomes wheat dough"
+        },
+        {
+          "label": "C",
+          "text": "It melts"
+        },
+        {
+          "label": "D",
+          "text": "It cracks at the edge"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Maize dough does not stretch. So most people pat it with a flat hand."
+    },
+    {
+      "type": "single_choice",
+      "question": "There is a power cut. What can you use to grind chutney?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A tawa"
+        },
+        {
+          "label": "B",
+          "text": "A sil-batta"
+        },
+        {
+          "label": "C",
+          "text": "A gas stove"
+        },
+        {
+          "label": "D",
+          "text": "A mixer"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The sil-batta needs only strong arms. A mixer needs electricity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A family has rice, urad and coconuts. Which dishes can it make from them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chhole"
+        },
+        {
+          "label": "B",
+          "text": "Coconut chutney"
+        },
+        {
+          "label": "C",
+          "text": "Idli"
+        },
+        {
+          "label": "D",
+          "text": "Makki di roti"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Idli needs rice and urad. The chutney needs coconut. Makki di roti needs maize, chhole needs chickpeas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which sentences about the sil-batta are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It needs strong arms"
+        },
+        {
+          "label": "B",
+          "text": "It is faster than a mixer"
+        },
+        {
+          "label": "C",
+          "text": "It bakes the roti"
+        },
+        {
+          "label": "D",
+          "text": "It needs no electricity"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "You push a stone roller over a flat stone. That takes time and strong arms, but no electricity."
+    },
+    {
+      "type": "true_false",
+      "question": "The crops of a region shape its traditional food.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "People cook what grows near them, for example ragi mudde in Karnataka."
+    },
+    {
+      "type": "true_false",
+      "question": "Ragi mudde is made from wheat flour.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Ragi mudde is made from ragi flour. Ragi is a millet."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A plant that farmers grow in large numbers is called a ______.",
+      "correct_answer": [
+        "crop"
+      ],
+      "marks": 1,
+      "explanation": "Wheat, rice and maize are crops."
+    },
+    {
+      "type": "short_answer",
+      "question": "A family grows wheat, maize and chickpea. It wants wheat roti, makki di roti, chhole and idli. How many of these dishes can it make from its own crops? Write only the number.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Wheat roti, makki di roti and chhole. Idli needs rice and urad."
+    }
+  ]
+}

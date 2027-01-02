@@ -1,0 +1,30 @@
+{
+  "slug": "millets-and-traditional-foods-c6",
+  "title": "Millets and traditional foods",
+  "description": "Sow three plots and carry water from the pond: which crop gives a full harvest with little rain, and which one likes a lot? Look at five bowls of grains through a lens and give jowar, bajra, ragi and sanwa their right names. Rub one large grain with a pestle until the husk is gone, but keep the good bran.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Mindful Eating: A Path to a Healthy Body",
+    "topicNo": 7,
+    "topic": "Millets and traditional foods"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Millet Master",
+    "description": "Knows jowar, bajra, ragi and sanwa, and the water they need.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sow rice, wheat or bajra on three plots and share the water of the pond",
+    "Look at grains through a lens and give the millets their right names",
+    "Rub the husk off a large grain and keep the bran",
+    "Solve five problems about millets and water"
+  ]
+}

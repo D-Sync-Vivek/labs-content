@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is a balanced diet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Food with all nutrients, roughage and water in the right amounts"
+        },
+        {
+          "label": "B",
+          "text": "Only fruit and vegetables"
+        },
+        {
+          "label": "C",
+          "text": "Food without any fat"
+        },
+        {
+          "label": "D",
+          "text": "The same amount of food for everybody"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The body needs all of them, also some fat."
+    },
+    {
+      "type": "single_choice",
+      "question": "A lunch has rice, roti and potatoes. What should be added most of all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More rice"
+        },
+        {
+          "label": "B",
+          "text": "Dal and vegetables"
+        },
+        {
+          "label": "C",
+          "text": "A laddoo"
+        },
+        {
+          "label": "D",
+          "text": "Chips"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Energy food is there already. Building and protective food are missing."
+    },
+    {
+      "type": "single_choice",
+      "question": "Who needs the most energy food?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A man who reads on his day off"
+        },
+        {
+          "label": "B",
+          "text": "A grandmother who waters her plants"
+        },
+        {
+          "label": "C",
+          "text": "A man who drives a car all day"
+        },
+        {
+          "label": "D",
+          "text": "A porter who carries bags all day"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Hard work with the body needs a lot of energy."
+    },
+    {
+      "type": "single_choice",
+      "question": "How often should we eat chips and sweets?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Every time we are thirsty"
+        },
+        {
+          "label": "B",
+          "text": "Instead of lunch"
+        },
+        {
+          "label": "C",
+          "text": "Sometimes"
+        },
+        {
+          "label": "D",
+          "text": "At every meal"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They have a lot of sugar or fat, but few vitamins and little protein."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What decides how much food a person needs?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The day of the week"
+        },
+        {
+          "label": "B",
+          "text": "Work and play"
+        },
+        {
+          "label": "C",
+          "text": "The colour of the plate"
+        },
+        {
+          "label": "D",
+          "text": "Age"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Health is important, too."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Meera’s tiffin has roti and carrots. Which foods would bring the missing building food?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Orange"
+        },
+        {
+          "label": "B",
+          "text": "Chips"
+        },
+        {
+          "label": "C",
+          "text": "Paneer"
+        },
+        {
+          "label": "D",
+          "text": "Dal"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Paneer and dal are rich in proteins."
+    },
+    {
+      "type": "true_false",
+      "question": "A day can be balanced without egg, fish and meat.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Dal, milk, curd, paneer and nuts bring proteins, too."
+    },
+    {
+      "type": "true_false",
+      "question": "A grandmother needs no proteins, because she does not grow any more.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Her body must repair itself every day. Proteins are needed for this."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Chips, candy and fizzy drinks have a lot of energy but very few other nutrients. They are called ______ food (the word begins with J).",
+      "correct_answer": [
+        "junk"
+      ],
+      "marks": 1,
+      "explanation": "Eat junk food only sometimes, not every day."
+    },
+    {
+      "type": "short_answer",
+      "question": "Kabir wants to eat 5 portions of fruit and vegetables today. He had papaya, palak and an orange so far. How many portions are still missing? Write only the number.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "He had 3 portions. 5 − 3 = 2."
+    }
+  ]
+}

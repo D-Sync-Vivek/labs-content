@@ -1,0 +1,30 @@
+{
+  "slug": "balanced-diet-c6",
+  "title": "Balanced diet",
+  "description": "Drag food to the thalis of a day until energy, building, protection, roughage and water are all enough. Serve rice, dal, vegetables and water to three people who do different things today. Swap one food between two tiffin boxes so that both get better.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Mindful Eating: A Path to a Healthy Body",
+    "topicNo": 5,
+    "topic": "Balanced diet"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Thali Planner",
+    "description": "Plans balanced meals for a day and for different people.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fill three thalis for a day until all five bars are full",
+    "Serve the same meal to three people and change what each of them needs",
+    "Swap one food between two tiffin boxes so that both are balanced",
+    "Solve five problems about a balanced diet"
+  ]
+}

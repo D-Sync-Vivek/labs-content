@@ -1,0 +1,30 @@
+{
+  "slug": "deficiency-diseases-c6",
+  "title": "Deficiency diseases",
+  "description": "Help a doctor: look at eyes, gums, neck, hand and legs with a lens, let the evening come, and choose the food that helps. Give remedies to six pairs of sailors and find out what stops scurvy. Plan sunshine and food for three months and press a model bone.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Mindful Eating: A Path to a Healthy Body",
+    "topicNo": 6,
+    "topic": "Deficiency diseases"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Health Detective",
+    "description": "Finds out what is missing and which food helps.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Look at a patient with a lens and in the evening light, and find out what is missing",
+    "Give remedies to six pairs of sailors and find out what stops scurvy",
+    "Plan sunshine and food for three months, then press a model bone with your hand",
+    "Solve five problems about deficiency diseases"
+  ]
+}

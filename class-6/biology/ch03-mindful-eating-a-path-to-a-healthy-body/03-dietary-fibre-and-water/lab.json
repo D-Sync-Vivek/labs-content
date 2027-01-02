@@ -1,0 +1,30 @@
+{
+  "slug": "dietary-fibre-and-water-c6",
+  "title": "Dietary fibre and water",
+  "description": "Put bran and water into a soft tube and squeeze the food along it with your hand. Press an orange, shake atta in a sieve and pull off an apple peel, and find the fibre again. Give a playing child water, chhachh and melon all day long, so that the water level in the body stays right.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Mindful Eating: A Path to a Healthy Body",
+    "topicNo": 3,
+    "topic": "Dietary fibre and water"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Fibre Friend",
+    "description": "Knows where fibre hides and why the body needs water.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Squeeze food through a soft model tube with your hand, with and without bran and water",
+    "Press an orange, sieve atta and peel an apple, then find out where the fibre is",
+    "Give a playing child drinks and fruit through a cool or a hot day and keep the water level right",
+    "Solve five problems about fibre and water"
+  ]
+}
