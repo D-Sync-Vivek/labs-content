@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A loop of 200 cm² lies in a field of 0.50 T. Its normal points along the field. The flux is",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 mWb"
+        },
+        {
+          "label": "B",
+          "text": "100 mWb"
+        },
+        {
+          "label": "C",
+          "text": "1.0 mWb"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Φ = B A = 0.50 × 0.020 = 0.010 Wb = 10 mWb."
+    },
+    {
+      "type": "single_choice",
+      "question": "The plane of a loop makes an angle of 30° with an even field. Which angle belongs in Φ = B A cos θ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30°"
+        },
+        {
+          "label": "B",
+          "text": "120°"
+        },
+        {
+          "label": "C",
+          "text": "60°"
+        },
+        {
+          "label": "D",
+          "text": "90°"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "θ is measured from the normal: 90° − 30° = 60°."
+    },
+    {
+      "type": "single_choice",
+      "question": "A loop has the flux +4 mWb. It is turned over by 180°. The change ΔΦ is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "−4 mWb"
+        },
+        {
+          "label": "C",
+          "text": "+4 mWb"
+        },
+        {
+          "label": "D",
+          "text": "−8 mWb"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The flux goes from +4 to −4 mWb. End minus start: −4 − 4 = −8 mWb."
+    },
+    {
+      "type": "single_choice",
+      "question": "The unit weber is the same as",
+      "options": [
+        {
+          "label": "A",
+          "text": "T/m²"
+        },
+        {
+          "label": "B",
+          "text": "T m²"
+        },
+        {
+          "label": "C",
+          "text": "A m²"
+        },
+        {
+          "label": "D",
+          "text": "T m"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Flux is field times area: 1 Wb = 1 T × 1 m²."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A loop lies in an even magnetic field that points straight through it. Which actions change its flux?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Squeezing the loop"
+        },
+        {
+          "label": "B",
+          "text": "Turning the loop"
+        },
+        {
+          "label": "C",
+          "text": "Sliding the loop sideways inside the field"
+        },
+        {
+          "label": "D",
+          "text": "Switching the field off"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Squeezing changes A, turning changes θ, and switching off changes B. Sliding inside the even field changes nothing."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For which positions is the flux through a loop in an even field zero?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The normal points along the field"
+        },
+        {
+          "label": "B",
+          "text": "The normal is at right angles to the field"
+        },
+        {
+          "label": "C",
+          "text": "The field is zero"
+        },
+        {
+          "label": "D",
+          "text": "The normal points against the field"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "cos θ = 0 only at 90°. Then the field runs along the plane of the loop. Without a field there is no flux either."
+    },
+    {
+      "type": "true_false",
+      "question": "A strong magnetic field always gives a large flux through a loop.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "If the loop stands with its edge to the field, the flux is zero, however strong the field is."
+    },
+    {
+      "type": "true_false",
+      "question": "Two equal loops lie beside a long straight wire with a current. The nearer one has the larger flux.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The field of the wire is stronger near the wire, and the areas are equal."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A coil has 50 turns. The flux through each turn is 4 mWb. The flux linkage is ______ mWb.",
+      "correct_answer": [
+        "200"
+      ],
+      "marks": 1,
+      "explanation": "N Φ = 50 × 4 mWb = 200 mWb."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why can you not use Φ = B A for a large loop close to a long wire?",
+      "correct_answer": [
+        "The field of the wire gets weaker with the distance, so it is not the same everywhere in the loop. You must add up the flux of small patches."
+      ],
+      "marks": 1,
+      "explanation": "Φ = B A cos θ is only right if B is even over the whole area."
+    }
+  ]
+}

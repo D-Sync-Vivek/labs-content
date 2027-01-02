@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The N pole of a magnet moves towards a closed coil. Seen from the magnet, the induced current runs",
+      "options": [
+        {
+          "label": "A",
+          "text": "clockwise"
+        },
+        {
+          "label": "B",
+          "text": "anticlockwise"
+        },
+        {
+          "label": "C",
+          "text": "first one way, then the other"
+        },
+        {
+          "label": "D",
+          "text": "there is no current"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The coil must show an N pole to push the magnet away. An anticlockwise current makes an N pole towards you."
+    },
+    {
+      "type": "single_choice",
+      "question": "Lenz’s law follows from the conservation of",
+      "options": [
+        {
+          "label": "A",
+          "text": "charge"
+        },
+        {
+          "label": "B",
+          "text": "mass"
+        },
+        {
+          "label": "C",
+          "text": "momentum"
+        },
+        {
+          "label": "D",
+          "text": "energy"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "If the current helped the change, you would get energy from nothing."
+    },
+    {
+      "type": "single_choice",
+      "question": "You pull a closed loop out of a field at a steady speed and do 80 mJ of work. Without friction, the heat in the loop is",
+      "options": [
+        {
+          "label": "A",
+          "text": "40 mJ"
+        },
+        {
+          "label": "B",
+          "text": "0"
+        },
+        {
+          "label": "C",
+          "text": "80 mJ"
+        },
+        {
+          "label": "D",
+          "text": "160 mJ"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All the work becomes electric energy and then heat."
+    },
+    {
+      "type": "single_choice",
+      "question": "A magnet falls through a long copper tube. After a short time its speed",
+      "options": [
+        {
+          "label": "A",
+          "text": "stays the same"
+        },
+        {
+          "label": "B",
+          "text": "keeps growing as in free fall"
+        },
+        {
+          "label": "C",
+          "text": "falls to zero"
+        },
+        {
+          "label": "D",
+          "text": "goes up and down"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The brake force of the eddy currents grows with the speed until it is as large as the weight."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The flux through a coil shrinks. Which statements about the induced current are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its field points along the outer field"
+        },
+        {
+          "label": "B",
+          "text": "Its field points against the outer field"
+        },
+        {
+          "label": "C",
+          "text": "It flows only while the flux changes"
+        },
+        {
+          "label": "D",
+          "text": "It makes the flux shrink faster"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "It makes a field along the outer field and so works against the loss of flux. It stops when the flux stays the same."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the brake force of eddy currents weaker?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A stronger magnet"
+        },
+        {
+          "label": "B",
+          "text": "Slits in the metal"
+        },
+        {
+          "label": "C",
+          "text": "A higher speed"
+        },
+        {
+          "label": "D",
+          "text": "A metal that conducts badly"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Slits cut the current rings, and a metal that conducts badly carries smaller currents. Speed and a strong magnet make the brake stronger."
+    },
+    {
+      "type": "true_false",
+      "question": "When a magnet moves away from a closed coil, the coil pulls it back.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The coil works against the change, so it tries to hold the leaving magnet."
+    },
+    {
+      "type": "true_false",
+      "question": "You need the same work to pull a loop out of a field, whether its switch is open or closed.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "With an open switch no current flows. Then there is no magnetic force and no work."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A loop is pulled out of a field with a steady force of 0.4 N over 25 cm. The heat in the loop is ______ mJ.",
+      "correct_answer": [
+        "100"
+      ],
+      "marks": 1,
+      "explanation": "Heat = work = 0.4 N × 0.25 m = 0.1 J = 100 mJ."
+    },
+    {
+      "type": "short_answer",
+      "question": "A magnet is dropped through a copper ring and through an equal copper ring with a gap. Through which one does it fall more slowly, and why?",
+      "correct_answer": [
+        "Through the closed ring. A current can flow there, and it works against the motion of the magnet. In the ring with a gap no current can flow around."
+      ],
+      "marks": 1,
+      "explanation": "No closed path, no current, no brake force."
+    }
+  ]
+}

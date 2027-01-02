@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A rod becomes a battery",
+    "content": "Take a metal rod and move it across a magnetic field. No battery, no wire, and still there is a voltage between its ends! ⚡\n\nWhy? The rod is full of charges, and you carry them along with the speed $v$. A moving charge in a magnetic field feels a force:\n\n$$\\vec F = q\\,(\\vec v \\times \\vec B)$$\n\nIt pushes the charges **along the rod**. One end becomes +, the other −. This voltage is called **motional emf**."
+  },
+  {
+    "title": "How large is it?",
+    "content": "The push on each charge is $qvB$. Along the whole rod of length $l$ it does the work $qvB\\,l$. The work for each coulomb is the emf:\n\n$$\\varepsilon = B\\,l\\,v$$\n\nThis is true if the rod, the field and the speed are at right angles to each other.\n\n**Example:** $B = 0.50$ T, $l = 0.20$ m, $v = 4.0$ m/s:\n\n$$\\varepsilon = 0.50 \\times 0.20 \\times 4.0 = 0.40\\ \\text{V}$$\n\n**The same with flux:** on rails, the loop grows by the area $l\\,v$ in each second. So the flux grows by $B\\,l\\,v$ in each second."
+  },
+  {
+    "title": "Which end is plus?",
+    "content": "Use your **right hand**: ✋\n\n1. Point the fingers along $\\vec v$.\n2. Curl them towards $\\vec B$.\n3. The thumb shows where the + charges go.\n\n**Example:** the rod moves to the right, the field points towards you. The thumb points **down**. So the lower end is +.\n\nInside the rod the current runs from − to +, just like inside a battery.\n\n**Common mistake:** turning the hand from $\\vec B$ to $\\vec v$. Then the answer is upside down."
+  },
+  {
+    "title": "Nothing is free",
+    "content": "Close the circuit with a resistor $R$. A current $I = \\dfrac{Blv}{R}$ flows. Now the field pushes on this current, **against** the motion:\n\n$$F = B\\,I\\,l = \\frac{B^2 l^2 v}{R}$$\n\nYou must pull with the same force to keep the speed. Your power is\n\n$$P = F v = \\frac{B^2 l^2 v^2}{R} = I^2 R$$\n\nExactly this power appears as heat in the resistor. With an **open** circuit there is an emf, but no current, no force and no work."
+  },
+  {
+    "title": "A spinning spoke",
+    "content": "Turn a rod of length $L$ round one end, across a field. The end at the axle does not move. The outer end moves with $\\omega L$. On average the rod has the speed $\\tfrac12 \\omega L$:\n\n$$\\varepsilon = B\\,L \\cdot \\tfrac12 \\omega L = \\tfrac12 B \\omega L^2$$\n\n**Example:** a wheel with spokes of 0.40 m makes 2 turns per second in 0.20 T. $\\omega = 2\\pi \\times 2 = 12.6$ rad/s:\n\n$$\\varepsilon = \\tfrac12 \\times 0.20 \\times 12.6 \\times 0.40^2 = 0.20\\ \\text{V}$$\n\n**More spokes?** They all connect the same two points, axle and rim, like equal batteries side by side. The emf stays the same. 🚲"
+  },
+  {
+    "title": "The rod that brakes itself",
+    "content": "Let a rod fall between two upright rails that are joined at the top by a resistor. At first it speeds up. But more speed means more current, and more push upwards.\n\nAt last the push is as large as the weight:\n\n$$\\frac{B^2 L^2 v}{R} = mg \\quad\\Rightarrow\\quad v = \\frac{mgR}{B^2 L^2}$$\n\nThis is the **final speed**.\n\n**Example:** 20 g, 0.50 Ω, 1.0 T, 0.30 m:\n\n$$v = \\frac{0.020 \\times 9.8 \\times 0.50}{1.0^2 \\times 0.30^2} = 1.1\\ \\text{m/s}$$\n\nNow the energy of the fall turns completely into heat."
+  },
+  {
+    "title": "Where you meet it",
+    "content": "| Where | What moves in which field |\n|---|---|\n| Aeroplane ✈️ | the wings through the field of the Earth |\n| Train brakes | metal discs between strong magnets |\n| Flow meters | salty water or blood between magnet poles |\n\n**Example:** wings of 50 m, 250 m/s, upright field 40 µT:\n\n$$\\varepsilon = 40 \\times 10^{-6} \\times 50 \\times 250 = 0.50\\ \\text{V}$$\n\nYou cannot use it in the plane. The wires to the lamp fly along and have the same emf!\n\n**In the lab:** in Fall and brake, find the setting with the slowest rod."
+  }
+]

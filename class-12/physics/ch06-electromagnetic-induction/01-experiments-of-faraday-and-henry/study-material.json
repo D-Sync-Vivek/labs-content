@@ -1,0 +1,30 @@
+[
+  {
+    "title": "The big question of 1831",
+    "content": "In 1820 Oersted found that a current makes a magnetic field. Michael Faraday asked the opposite question: can a **magnet make a current**? 🧲⚡\n\nHe tried for about ten years. A strong magnet beside a wire gave nothing. Then, in 1831, he saw the needle of his galvanometer jump. In America, Joseph Henry found the same.\n\nThe secret was a small word: **change**.\n\nThe effect is called **electromagnetic induction**. Without it there would be no power stations."
+  },
+  {
+    "title": "A magnet and a coil",
+    "content": "Connect a coil to a galvanometer. There is **no battery** in the circuit. Now move a bar magnet:\n\n| What you do | The needle |\n|---|---|\n| N pole comes closer | goes to one side |\n| magnet at rest | stays at 0 |\n| N pole moves away | goes to the other side |\n| S pole comes closer | goes to the other side |\n| faster motion | goes further |\n\nThe current is called the **induced current**. It flows only while something changes."
+  },
+  {
+    "title": "Who has to move?",
+    "content": "Hold the magnet still and move the **coil**. The needle moves in exactly the same way!\n\nOnly the **relative motion** counts. If you carry the magnet and the coil together through the room, nothing is induced.\n\n**Common mistake:** thinking that a very strong magnet inside a coil gives a current all the time. At rest it gives nothing, however strong it is."
+  },
+  {
+    "title": "A coil in place of the magnet",
+    "content": "A coil with a steady current acts like a bar magnet. So let it take the place of the magnet!\n\nFaraday's second experiment:\n\n1. Coil 1 is connected to a battery.\n2. Coil 2 is connected to a galvanometer.\n3. Move coil 1 closer: a current is induced in coil 2.\n4. Move it away: the current in coil 2 is reversed.\n\nThere is no wire between the two coils. Only the **magnetic field** reaches from one to the other."
+  },
+  {
+    "title": "Nothing moves at all",
+    "content": "The third experiment is the most surprising. Both coils stay at rest. You only press a **tapping key** in the first circuit.\n\n- Key pressed: the needle kicks and comes back to 0.\n- Key held down: the needle rests at 0.\n- Key opened: the needle kicks to the **other** side.\n\nSo motion is not needed. It is enough that the current in the first coil **changes**. With an **iron rod** through both coils the kicks are much larger, because iron makes the field stronger."
+  },
+  {
+    "title": "What do all three have in common?",
+    "content": "In each experiment the **magnetic field in the second coil changes**:\n\n| Experiment | Why the field changes |\n|---|---|\n| moving magnet | the magnet comes closer or goes away |\n| moving battery coil | the coil comes closer or goes away |\n| tapping key | the current starts or stops |\n\nFaraday found the right quantity to describe this: the **magnetic flux**. You will meet it in the next lab."
+  },
+  {
+    "title": "Where you use it",
+    "content": "Induction is all around you:\n\n- 🔌 **Power stations** turn big coils and magnets against each other.\n- 📱 A **wireless charger** has one coil in the pad and one in the phone. The current in the pad changes all the time.\n- 🎸 In an **electric guitar** a moving steel string changes the field in a small coil.\n- 🍳 An **induction cooker** makes currents in the bottom of the pan.\n\n**In the lab:** in Switch on, off, put the iron rod in while the key is pressed. Nothing is switched, and yet the needle kicks. Why?"
+  }
+]

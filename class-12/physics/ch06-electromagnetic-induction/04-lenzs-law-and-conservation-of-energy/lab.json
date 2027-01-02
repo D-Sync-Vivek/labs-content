@@ -1,0 +1,31 @@
+{
+  "slug": "04-lenzs-law-and-conservation-of-energy-c12",
+  "title": "Lenz’s law and energy",
+  "description": "Predict the direction of an induced current, let magnets race through metal tubes, and find out who pays for the electric energy.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "Electromagnetic Induction",
+    "topicNo": 4,
+    "topic": "Lenz's law and conservation of energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Lenz Detective",
+    "description": "Can predict the direction of an induced current and explain it with the conservation of energy.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Which way?",
+    "The slow fall",
+    "Who pays?",
+    "Challenge"
+  ]
+}

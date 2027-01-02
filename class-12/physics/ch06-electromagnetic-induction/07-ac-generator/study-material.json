@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Where the light comes from",
+    "content": "Switch on a lamp. Far away, something is turning for you! 💡\n\nWater, steam or wind turns a wheel, the wheel turns a coil in a magnetic field, and an emf appears. This machine is the **AC generator**. It turns the energy of motion into electric energy.\n\nAC means **alternating current**: it changes its direction again and again."
+  },
+  {
+    "title": "Flux through a turning coil",
+    "content": "A coil with $N$ turns and the area $A$ turns in an even field $B$. Let $\\theta$ be the angle between the field and the **normal** of the coil. The flux through all turns together is\n\n$$N\\Phi = N B A \\cos\\theta$$\n\nIf the coil turns with the steady angular speed $\\omega$, then $\\theta = \\omega t$. The speed $\\omega$ is $2\\pi$ times the number of turns per second.\n\n**Example:** 5 turns per second give $\\omega = 2\\pi \\times 5 = 31.4$ rad/s."
+  },
+  {
+    "title": "The emf",
+    "content": "Faraday's law tells us that a changing flux makes an emf:\n\n$$\\varepsilon = -\\frac{d(N\\Phi)}{dt} = N B A\\,\\omega \\sin\\omega t$$\n\nThe largest value is\n\n$$\\varepsilon_0 = N B A\\,\\omega$$\n\n**Example:** 100 turns, 0.20 T, 40 cm² and 5 turns per second:\n\n$$\\varepsilon_0 = 100 \\times 0.20 \\times 0.0040 \\times 31.4 = 2.5\\ \\text{V}$$"
+  },
+  {
+    "title": "A quarter turn apart",
+    "content": "| Angle θ | Flux | emf |\n|---|---|---|\n| 0° | largest | **0** |\n| 90° | 0 | **largest** |\n| 180° | largest, other way | **0** |\n| 270° | 0 | **largest**, other way |\n\nWhy? The emf follows the **change** of the flux, not the flux itself. At 0° the long sides move along the field lines and cut none. At 90° they cut straight across them.\n\n**Common mistake:** thinking that a large flux means a large emf."
+  },
+  {
+    "title": "Slip rings and brushes",
+    "content": "The coil turns, but the wires to your house do not. How do you connect them without a knot? 🎀\n\n- Each end of the coil is joined to its own metal **slip ring** on the axle.\n- Two fixed carbon **brushes** slide on the rings.\n\nEach brush always touches the same ring. So the voltage outside changes its direction just as in the coil: this gives AC.\n\nIn a DC machine there is a **split ring** instead. It swaps the contacts every half turn."
+  },
+  {
+    "title": "Frequency: the rhythm of the mains",
+    "content": "One turn of the coil gives one full wave. The number of waves in each second is the **frequency** $f$, measured in **hertz** (Hz):\n\n$$\\omega = 2\\pi f$$\n\nIn India the mains has 50 Hz. In each second the current changes its direction 100 times.\n\nThe 230 V on the label is a kind of average. The top of the wave is about **325 V**. You will learn why in the next chapter.\n\n**Turn faster:** the waves get higher **and** come more often."
+  },
+  {
+    "title": "Big generators",
+    "content": "| Power station | What turns the wheel |\n|---|---|\n| Hydro 💧 | falling water |\n| Coal, gas, nuclear | hot steam |\n| Wind 🌬️ | moving air |\n\nIn large machines the coils stand still and a strong electromagnet turns inside them. Then the large currents need no brushes. The law stays the same.\n\nThe energy is not free: the more lamps you switch on, the harder it is to turn the generator.\n\n**In the lab:** in Power a village, find three different designs with the same product $N B A$."
+  }
+]

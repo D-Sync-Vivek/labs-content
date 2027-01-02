@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A rod of 0.50 m moves at 3.0 m/s at right angles to a field of 0.20 T. The emf between its ends is",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.030 V"
+        },
+        {
+          "label": "B",
+          "text": "0.30 V"
+        },
+        {
+          "label": "C",
+          "text": "3.0 V"
+        },
+        {
+          "label": "D",
+          "text": "1.2 V"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "emf = B l v = 0.20 × 0.50 × 3.0 = 0.30 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "A metal wheel turns in a field along its axle. You put in twice as many spokes. The emf between axle and rim",
+      "options": [
+        {
+          "label": "A",
+          "text": "doubles"
+        },
+        {
+          "label": "B",
+          "text": "becomes four times as large"
+        },
+        {
+          "label": "C",
+          "text": "is halved"
+        },
+        {
+          "label": "D",
+          "text": "stays the same"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The spokes are like equal batteries side by side. Their voltages do not add."
+    },
+    {
+      "type": "single_choice",
+      "question": "A rod slides along rails with the speed v and gives a power P in the resistor. With the speed 2v the power is",
+      "options": [
+        {
+          "label": "A",
+          "text": "4P"
+        },
+        {
+          "label": "B",
+          "text": "2P"
+        },
+        {
+          "label": "C",
+          "text": "P"
+        },
+        {
+          "label": "D",
+          "text": "½P"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "I = B l v ÷ R doubles, and P = I²R becomes four times as large."
+    },
+    {
+      "type": "single_choice",
+      "question": "A rod falls down upright rails and has reached its final speed. Then",
+      "options": [
+        {
+          "label": "A",
+          "text": "no current flows"
+        },
+        {
+          "label": "B",
+          "text": "the emf is zero"
+        },
+        {
+          "label": "C",
+          "text": "the push of the field is as large as the weight"
+        },
+        {
+          "label": "D",
+          "text": "the weight of the rod is zero"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The speed is steady, so the net force is zero. The current is not zero: it makes the push."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A rod moves at right angles to a field. Which changes double its emf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Twice the speed"
+        },
+        {
+          "label": "B",
+          "text": "Twice the thickness"
+        },
+        {
+          "label": "C",
+          "text": "Twice the mass"
+        },
+        {
+          "label": "D",
+          "text": "Twice the length"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "emf = B l v. It does not depend on the thickness or the mass of the rod."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A rod is pulled along rails and the circuit is open. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The field pushes the rod back"
+        },
+        {
+          "label": "B",
+          "text": "There is an emf between the ends"
+        },
+        {
+          "label": "C",
+          "text": "No current flows"
+        },
+        {
+          "label": "D",
+          "text": "Heat appears in the resistor"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The charges are pushed to the ends, so there is an emf. Without a current the field does not push on the rod and no heat appears."
+    },
+    {
+      "type": "true_false",
+      "question": "A rod that moves along its own length in a magnetic field has an emf between its ends.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Then v × B points across the rod, not along it. The charges are not pushed to the ends."
+    },
+    {
+      "type": "true_false",
+      "question": "Your pull on the sliding rod does the work that becomes heat in the resistor.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "F v = I²R when the speed is steady."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Upright rails with a resistor: a rod of 10 g has a final speed of 2 m/s. A rod of 40 g in the same set-up has a final speed of ______ m/s.",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "v = m g R ÷ (B²L²) grows with the mass: 4 × 2 m/s = 8 m/s."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is the emf of a spinning rod only half of B L times the speed of its outer end?",
+      "correct_answer": [
+        "The parts of the rod near the axle move slowly and the axle does not move at all, so on average the rod has only half the speed of its outer end."
+      ],
+      "marks": 1,
+      "explanation": "The average speed is ½ωL, so emf = ½BωL²."
+    }
+  ]
+}

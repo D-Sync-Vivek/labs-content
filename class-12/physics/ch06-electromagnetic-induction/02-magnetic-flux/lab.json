@@ -1,0 +1,31 @@
+{
+  "slug": "02-magnetic-flux-c12",
+  "title": "Magnetic flux",
+  "description": "Turn a loop in a field, add up the flux of small strips beside a wire, and find three ways to change a flux.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "Electromagnetic Induction",
+    "topicNo": 2,
+    "topic": "Magnetic flux"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Flux Master",
+    "description": "Can work out the magnetic flux through a tilted loop and in an uneven field, and knows three ways to change it.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Tilt the loop",
+    "Patch by patch",
+    "Change the flux",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "The law behind every socket",
+    "content": "Nearly all the electricity you use starts with one discovery. In 1831 Michael Faraday found that a **changing** magnetic flux makes a voltage in a coil. ⚡\n\nWe call this voltage an **induced emf**. Generators, transformers, wireless chargers and the pickup of an electric guitar all work with it.\n\nBut how large is the emf? For that, Faraday’s idea was put into a formula."
+  },
+  {
+    "title": "The formula",
+    "content": "The induced emf is the rate at which the flux changes:\n\n$$\\varepsilon = -\\frac{d\\Phi_B}{dt}$$\n\nA coil with $N$ turns that lie close together adds up the emf of all turns:\n\n$$\\varepsilon = -N\\,\\frac{d\\Phi_B}{dt}$$\n\nIf the flux changes evenly, use $\\Delta\\Phi \\div \\Delta t$. One weber per second gives one volt.\n\nThe **minus sign** says that the emf acts against the change. That is Lenz’s law."
+  },
+  {
+    "title": "Work out an emf",
+    "content": "**Example:** a coil has 200 turns of 20 cm². The field grows evenly from 0 to 0.40 T in 0.50 s.\n\n1. Change of flux in one turn: $\\Delta\\Phi = 0.40 \\times 2.0 \\times 10^{-3} = 8.0 \\times 10^{-4}$ Wb\n2. Per second: $8.0 \\times 10^{-4} \\div 0.50 = 1.6 \\times 10^{-3}$ Wb/s\n3. All turns: $200 \\times 1.6 \\times 10^{-3} = 0.32$ V\n\n| Change | Emf |\n|---|---|\n| Half the time | double |\n| Twice the turns | double |\n| Strong but steady field | **zero** |"
+  },
+  {
+    "title": "Read it from a graph",
+    "content": "Draw the flux against time. The emf is $-N$ times the **slope** of this curve.\n\n- Curve goes up: emf negative\n- Curve goes down: emf positive\n- Curve is flat: **no emf**, even if the flux is large\n\n**Common mistake:** thinking that the emf is largest where the flux is largest. At the top of a hill the slope is zero!\n\nIf the flux is a sine wave, the emf is a cosine wave. One is at its peak when the other passes zero."
+  },
+  {
+    "title": "A magnet falls through a coil",
+    "content": "Drop a magnet through a coil. While it comes, the flux grows; while it leaves, the flux falls. So you see **two kicks** in opposite directions. 🧲\n\n- The second kick is higher, because the magnet has become faster.\n- A faster magnet makes higher but shorter kicks.\n\nThe **area** under one kick is\n\n$$\\int \\varepsilon\\,dt = N\\,\\Delta\\Phi$$\n\nIt does not depend on the speed."
+  },
+  {
+    "title": "How much charge flows?",
+    "content": "Close the coil with a total resistance $R$. The current is $I = \\varepsilon \\div R$, and the charge that flows is\n\n$$q = \\frac{N\\,\\Delta\\Phi}{R}$$\n\nThe time has gone! Fast or slow, the same charge flows.\n\n**Example:** $N = 100$, $\\Delta\\Phi = 4.0$ mWb, $R = 2.0\\ \\Omega$:\n\n$$q = \\frac{100 \\times 4.0 \\times 10^{-3}}{2.0} = 0.20\\ \\text{C}$$\n\nWith this trick you can measure a magnetic field by pulling a small coil out of it."
+  },
+  {
+    "title": "Three ways to change the flux",
+    "content": "Remember $\\Phi = B A \\cos\\theta$. So you can induce an emf by changing\n\n1. the **field** $B$: move a magnet or change a current\n2. the **area** $A$: stretch a loop or slide a rod\n3. the **angle** $\\theta$: turn the coil, as in a generator\n\n**In the lab:** in Read the graph, choose the Arch. Record five times. Which shape does the emf have?"
+  }
+]

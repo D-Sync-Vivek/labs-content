@@ -1,0 +1,31 @@
+{
+  "slug": "01-experiments-of-faraday-and-henry-c12",
+  "title": "Experiments of Faraday and Henry",
+  "description": "Make a current without a battery: move a magnet, move a coil, and switch a current on and off.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "Electromagnetic Induction",
+    "topicNo": 1,
+    "topic": "Experiments of Faraday and Henry"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Spark Finder",
+    "description": "Can show three ways to induce a current and explain that a change is always needed.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Move the magnet",
+    "Coil against coil",
+    "Switch on, off",
+    "Challenge"
+  ]
+}

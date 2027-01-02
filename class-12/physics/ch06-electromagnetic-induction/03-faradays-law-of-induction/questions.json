@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The flux through each turn of a coil with 500 turns falls from 6.0 mWb to 2.0 mWb in 0.20 s. The size of the emf is",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0 V"
+        },
+        {
+          "label": "B",
+          "text": "10 V"
+        },
+        {
+          "label": "C",
+          "text": "15 V"
+        },
+        {
+          "label": "D",
+          "text": "0.40 V"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "500 × 4.0 × 10⁻³ ÷ 0.20 = 10 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "A coil lies at rest in a very strong, steady magnetic field. The induced emf is",
+      "options": [
+        {
+          "label": "A",
+          "text": "very large"
+        },
+        {
+          "label": "B",
+          "text": "small but steady"
+        },
+        {
+          "label": "C",
+          "text": "growing slowly"
+        },
+        {
+          "label": "D",
+          "text": "zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The flux is large, but it does not change."
+    },
+    {
+      "type": "single_choice",
+      "question": "On a graph of flux against time, the size of the emf of one turn is given by",
+      "options": [
+        {
+          "label": "A",
+          "text": "the slope of the curve"
+        },
+        {
+          "label": "B",
+          "text": "the height of the curve"
+        },
+        {
+          "label": "C",
+          "text": "the area under the curve"
+        },
+        {
+          "label": "D",
+          "text": "the length of the curve"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "ε = −dΦ/dt. The derivative is the slope."
+    },
+    {
+      "type": "single_choice",
+      "question": "A magnet is dropped through a coil from a greater height. The area under the first voltage kick",
+      "options": [
+        {
+          "label": "A",
+          "text": "gets larger"
+        },
+        {
+          "label": "B",
+          "text": "gets smaller"
+        },
+        {
+          "label": "C",
+          "text": "stays the same"
+        },
+        {
+          "label": "D",
+          "text": "becomes zero"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The kick gets higher but shorter. The area is N ΔΦ, and ΔΦ is the same."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the emf twice as large?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Twice as many turns"
+        },
+        {
+          "label": "B",
+          "text": "The same change in twice the time"
+        },
+        {
+          "label": "C",
+          "text": "Half as many turns"
+        },
+        {
+          "label": "D",
+          "text": "The same change in half the time"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "ε = N ΔΦ ÷ Δt. Double N or halve the time. Half the turns halve the emf, and twice the time halves it too."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which cases is an emf induced in a closed loop?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The loop is moved along inside an even field without turning"
+        },
+        {
+          "label": "B",
+          "text": "The loop is turned in an even field"
+        },
+        {
+          "label": "C",
+          "text": "The field through the loop gets weaker"
+        },
+        {
+          "label": "D",
+          "text": "The loop rests beside a strong magnet at rest"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The flux must change: by a changing field or by turning the loop. Moving along an even field changes nothing."
+    },
+    {
+      "type": "true_false",
+      "question": "When the flux through a coil has its largest value in a smooth wave, the emf is zero.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "At the top of the wave the slope is zero."
+    },
+    {
+      "type": "true_false",
+      "question": "If the same flux change happens faster, more charge flows through a closed coil.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The charge is N ΔΦ ÷ R. The time does not matter."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A coil should give an emf of 6 V. The flux of each turn changes by 0.02 Wb every second. The coil needs ______ turns.",
+      "correct_answer": [
+        "300"
+      ],
+      "marks": 1,
+      "explanation": "N = 6 ÷ 0.02 = 300."
+    },
+    {
+      "type": "short_answer",
+      "question": "A magnet falls through a coil. Why do the two voltage kicks have opposite signs?",
+      "correct_answer": [
+        "When the magnet comes, the flux through the coil grows, and when it leaves, the flux falls. The emf depends on the sign of the change, so it reverses."
+      ],
+      "marks": 1,
+      "explanation": "ε = −N dΦ/dt changes its sign when the flux stops growing and begins to fall."
+    }
+  ]
+}

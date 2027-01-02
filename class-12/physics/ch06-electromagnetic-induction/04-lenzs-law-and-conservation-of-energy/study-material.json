@@ -1,0 +1,30 @@
+[
+  {
+    "title": "The stubborn coil",
+    "content": "Push a magnet towards a closed coil. The coil pushes back. Pull the magnet away, and the coil tries to hold it. It behaves like a stubborn child: whatever you do, it is against it! 🙃\n\nIn 1834 Heinrich Lenz put this into one sentence:\n\n> The induced current always flows so that it **works against the change** that makes it.\n\nThis is **Lenz's law**. With it you can find the direction of any induced current."
+  },
+  {
+    "title": "How to find the direction",
+    "content": "Take four small steps:\n\n1. Which way does the outer field point through the coil?\n2. Does the flux **grow or shrink**?\n3. Grows: the coil makes a field **against** it. Shrinks: the coil makes a field **along** it.\n4. Use your **right hand**: the thumb along the coil's own field, the fingers show the current.\n\n| Magnet | Coil shows | Current, seen from the magnet |\n|---|---|---|\n| N closer | N | anticlockwise |\n| N away | S | clockwise |\n| S closer | S | clockwise |\n| S away | N | anticlockwise |"
+  },
+  {
+    "title": "Against the change, not the field",
+    "content": "**Common mistake:** thinking that the induced field is always opposite to the outer field.\n\nIt is opposite only when the flux **grows**. When the flux **shrinks**, the coil helps the outer field and tries to keep it alive.\n\nIn Faraday's law the minus sign stands for Lenz's law:\n\n$$\\varepsilon = -\\frac{\\Delta\\Phi}{\\Delta t}$$"
+  },
+  {
+    "title": "What if it were the other way?",
+    "content": "Imagine that the coil **pulled** a coming magnet. Then the magnet would get faster without any push. It would make a larger current, which pulls even more...\n\nYou would get speed **and** electric energy out of nothing. That breaks the **conservation of energy**, one of the safest laws of nature.\n\nSo Lenz's law must be true. The coil has to push back, and you have to do **work** against this push. This work becomes electric energy."
+  },
+  {
+    "title": "Who pays?",
+    "content": "A loop with $N$ turns and height $l$ is pulled out of a field $B$ with the speed $v$. Your force is as large as the magnetic force:\n\n$$F = N B I l \\qquad I = \\frac{N B l v}{R}$$\n\n**Example:** 20 turns, 0.50 T, 0.10 m, 0.50 m/s, 2.0 Ω. Then $I = 0.25$ A and $F = 0.25$ N. Over 0.20 m your work is\n\n$$W = 0.25 \\times 0.20 = 0.050\\ \\text{J}$$\n\nThe heat is $I^2Rt = 0.25^2 \\times 2.0 \\times 0.40 = 0.050$ J. Exactly the same! 💡"
+  },
+  {
+    "title": "Eddy currents",
+    "content": "Induced currents do not need a wire. In a piece of metal they flow in rings, like eddies in a river. They are called **eddy currents**.\n\nA magnet that falls through a copper tube makes such rings above and below itself. Both brake it. Soon the brake force is as large as the weight, and the speed stays the same.\n\n| Useful | Not wanted |\n|---|---|\n| brakes of trains | heat in the iron of a transformer |\n| induction cookers | heat in motors |\n\nTo stop eddy currents, engineers cut slits or build the iron from thin sheets."
+  },
+  {
+    "title": "A brake that never wears out",
+    "content": "The brake force of eddy currents grows with the speed. So a magnetic brake is strong at high speed and weak at low speed. It can slow a train down, but it cannot hold it at rest. 🚆\n\nThe energy does not disappear: the metal gets warm.\n\n**Example:** a magnet of 15 g at a height of 1 m has $mgh = 0.015 \\times 9.8 \\times 1 = 0.147$ J. In a copper tube nearly all of it becomes heat.\n\n**In the lab:** in The slow fall, compare copper with slit copper. One small cut makes a huge difference."
+  }
+]

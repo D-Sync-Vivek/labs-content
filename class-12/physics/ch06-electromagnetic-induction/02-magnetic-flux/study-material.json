@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Rain through a ring",
+    "content": "Hold a ring in the rain. 🌧️ Face up, a lot of rain falls through it. Tilt it, and less rain goes through. Hold it upright, and no drop goes through at all.\n\nThe same is true for a magnetic field and a wire loop. The **magnetic flux** $\\Phi$ (say: fie) tells how much field goes through an area.\n\nFlux is the key to Faraday's discovery. A current is induced when the **flux** through a coil changes."
+  },
+  {
+    "title": "The formula",
+    "content": "In an even field $B$, a flat area $A$ has the flux\n\n$$\\Phi = \\vec B \\cdot \\vec A = B A \\cos\\theta$$\n\n$\\theta$ is the angle between the field and the **normal** $n$. The normal is the line at right angles to the area.\n\nThe unit is the **weber**: $1\\ \\text{Wb} = 1\\ \\text{T m}^2$.\n\n**Example:** $B = 0.40$ T, $A = 100$ cm² = 0.010 m², $\\theta = 60°$:\n\n$$\\Phi = 0.40 \\times 0.010 \\times 0.5 = 2.0 \\times 10^{-3}\\ \\text{Wb} = 2.0\\ \\text{mWb}$$"
+  },
+  {
+    "title": "Which angle?",
+    "content": "**Common mistake:** measuring the angle from the *plane* of the loop. The formula needs the angle from the **normal**.\n\n| Position of the loop | θ | Flux |\n|---|---|---|\n| face to the field | 0° | $+BA$, largest |\n| tilted | 60° | $+\\frac12 BA$ |\n| edge to the field | 90° | 0 |\n| turned over | 180° | $-BA$ |\n\nA question may say: *the plane of the coil makes 30° with the field.* Then the normal makes 90° − 30° = 60° with it."
+  },
+  {
+    "title": "Plus or minus",
+    "content": "Flux is a number without a direction, but it has a **sign**. You choose one side of the loop as the front. The normal $n$ points out of it.\n\n- Field leaves through the front: flux **positive**.\n- Field leaves through the back: flux **negative**.\n\nThe choice is free. But keep it while you calculate a change! When a loop is turned over, its normal turns with it. The flux goes from $+BA$ to $-BA$, a change of $2BA$."
+  },
+  {
+    "title": "An uneven field",
+    "content": "$B \\times A$ works only if the field is even. Beside a long wire it is not: $B = \\frac{\\mu_0 I}{2\\pi r}$ falls with the distance.\n\nSo cut the area into narrow strips. On each strip the field is almost even. Add up:\n\n$$\\Phi = B_1 \\Delta A_1 + B_2 \\Delta A_2 + \\dots \\quad\\rightarrow\\quad \\Phi = \\int \\vec B \\cdot d\\vec A$$\n\nFor a loop of height $h$ from $r = a$ to $r = b$ beside the wire, the exact result is\n\n$$\\Phi = \\frac{\\mu_0 I h}{2\\pi} \\ln\\frac{b}{a}$$"
+  },
+  {
+    "title": "Three ways to change it",
+    "content": "Look at $\\Phi = BA\\cos\\theta$ again. There are three things you can change:\n\n1. the **field** $B$: move a magnet or switch a current,\n2. the **area** $A$: squeeze or stretch the loop,\n3. the **angle** $\\theta$: turn the loop, as in a generator.\n\nThe change is always *end minus start*: $\\Delta\\Phi = \\Phi_2 - \\Phi_1$.\n\n**Example:** a loop with $+2.0$ mWb is turned by 90°. Then $\\Delta\\Phi = 0 - 2.0 = -2.0$ mWb.\n\nMoving a loop sideways in an even field changes none of the three. So its flux stays the same."
+  },
+  {
+    "title": "Flux and many turns",
+    "content": "A coil has many turns, and the same field lines go through each of them. For $N$ turns we use the **flux linkage**:\n\n$$N\\Phi$$\n\n**Example:** 200 turns with 2.0 mWb each have a flux linkage of $200 \\times 2.0 = 400$ mWb = 0.40 Wb.\n\nThis is why coils in generators and transformers have so many turns. 🔄\n\n**In the lab:** in Change the flux, find three different ways to get $\\Delta\\Phi = -1.0$ mWb."
+  }
+]

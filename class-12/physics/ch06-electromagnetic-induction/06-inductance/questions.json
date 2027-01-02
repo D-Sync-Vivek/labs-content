@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The mutual inductance of two coils is 0.20 H. The current in the first changes by 15 A in 0.50 s. The emf in the second is",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.0 V"
+        },
+        {
+          "label": "B",
+          "text": "1.5 V"
+        },
+        {
+          "label": "C",
+          "text": "6.0 V"
+        },
+        {
+          "label": "D",
+          "text": "12 V"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "ΔI ÷ Δt = 30 A/s. 0.20 × 30 = 6.0 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "The number of turns of a long coil is doubled. Length and area stay the same. Its self-inductance becomes",
+      "options": [
+        {
+          "label": "A",
+          "text": "four times as large"
+        },
+        {
+          "label": "B",
+          "text": "twice as large"
+        },
+        {
+          "label": "C",
+          "text": "half as large"
+        },
+        {
+          "label": "D",
+          "text": "eight times as large"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "L is proportional to N²."
+    },
+    {
+      "type": "single_choice",
+      "question": "A coil of 0.50 H carries a steady current of 4.0 A. The energy in its magnetic field is",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.0 J"
+        },
+        {
+          "label": "B",
+          "text": "8.0 J"
+        },
+        {
+          "label": "C",
+          "text": "2.0 J"
+        },
+        {
+          "label": "D",
+          "text": "4.0 J"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "U = ½ L I² = ½ × 0.50 × 16 = 4.0 J."
+    },
+    {
+      "type": "single_choice",
+      "question": "A steady current flows through an ideal coil without resistance. The voltage across the coil is",
+      "options": [
+        {
+          "label": "A",
+          "text": "very large"
+        },
+        {
+          "label": "B",
+          "text": "zero"
+        },
+        {
+          "label": "C",
+          "text": "equal to L × I"
+        },
+        {
+          "label": "D",
+          "text": "slowly growing"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The emf of a coil depends on the change of the current. Here nothing changes."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the mutual inductance of two coils larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A larger current in the first coil"
+        },
+        {
+          "label": "B",
+          "text": "An iron core through both coils"
+        },
+        {
+          "label": "C",
+          "text": "More turns on the second coil"
+        },
+        {
+          "label": "D",
+          "text": "A faster change of the current"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More turns and an iron core through both coils give more flux in coil 2. The current and its slope change the emf, but not M."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these have the unit henry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Self-inductance"
+        },
+        {
+          "label": "B",
+          "text": "Magnetic flux"
+        },
+        {
+          "label": "C",
+          "text": "Induced emf"
+        },
+        {
+          "label": "D",
+          "text": "Mutual inductance"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "L and M are measured in henry. Flux is measured in weber, emf in volt."
+    },
+    {
+      "type": "true_false",
+      "question": "When a switch in a circuit with a large coil is opened, a spark can appear because the coil gives back its stored energy.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The current must fall very fast, so the coil makes a very large emf."
+    },
+    {
+      "type": "true_false",
+      "question": "The mutual inductance M₁₂ is always larger than M₂₁ if coil 1 has more turns.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Both are always equal."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A coil with L = 8 H is in a circuit with R = 2 Ω. The time constant is ______ s.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "τ = L ÷ R = 8 ÷ 2 = 4 s."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does a lamp in series with a large coil light up slowly?",
+      "correct_answer": [
+        "The growing current changes the flux in the coil, and the coil makes an emf against this change. So the current, and with it the light, can grow only slowly."
+      ],
+      "marks": 1,
+      "explanation": "This is self-induction: the back emf is largest at the start and gets smaller as the current settles."
+    }
+  ]
+}

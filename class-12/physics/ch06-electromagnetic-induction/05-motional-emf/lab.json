@@ -1,0 +1,31 @@
+{
+  "slug": "05-motional-emf-c12",
+  "title": "Motional emf",
+  "description": "Pull a rod through a magnetic field, turn a wheel into a battery, and watch a falling rod brake itself.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "Electromagnetic Induction",
+    "topicNo": 5,
+    "topic": "Motional emf"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Rail Rider",
+    "description": "Can work out the emf of a moving rod and of a turning spoke, and explain why a falling rod reaches a steady speed.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Slide the rod",
+    "Spin the rod",
+    "Fall and brake",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "A strong bar magnet lies at rest inside a coil that is connected to a galvanometer. The galvanometer shows",
+      "options": [
+        {
+          "label": "A",
+          "text": "a large steady current"
+        },
+        {
+          "label": "B",
+          "text": "no current"
+        },
+        {
+          "label": "C",
+          "text": "a small steady current"
+        },
+        {
+          "label": "D",
+          "text": "a current that slowly grows"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A current is induced only while the magnetic field in the coil changes. At rest nothing changes."
+    },
+    {
+      "type": "single_choice",
+      "question": "The N pole of a magnet moves towards a coil and the needle goes to the right. In which case does it also go to the right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The N pole moves away from the coil"
+        },
+        {
+          "label": "B",
+          "text": "The S pole moves towards the coil"
+        },
+        {
+          "label": "C",
+          "text": "The magnet rests in the coil"
+        },
+        {
+          "label": "D",
+          "text": "The S pole moves away from the coil"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Reversing the pole and reversing the motion are two reversals. Together they give the first direction again."
+    },
+    {
+      "type": "single_choice",
+      "question": "Two coils stand side by side. In the first one a steady current of 5 A flows. The current induced in the second coil is",
+      "options": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "5 A"
+        },
+        {
+          "label": "C",
+          "text": "2.5 A"
+        },
+        {
+          "label": "D",
+          "text": "more than 5 A"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The current is steady, so the magnetic field in the second coil does not change."
+    },
+    {
+      "type": "single_choice",
+      "question": "A magnet is pushed into a coil at 0.3 m/s and the largest current is 24 µA. The same push at 0.1 m/s gives",
+      "options": [
+        {
+          "label": "A",
+          "text": "72 µA"
+        },
+        {
+          "label": "B",
+          "text": "24 µA"
+        },
+        {
+          "label": "C",
+          "text": "8 µA"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The induced current grows in step with the speed: 24 ÷ 3 = 8 µA."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which cases is a current induced in the coil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magnet and coil move together with the same velocity"
+        },
+        {
+          "label": "B",
+          "text": "The coil moves towards a magnet at rest"
+        },
+        {
+          "label": "C",
+          "text": "The magnet is pulled out of the coil"
+        },
+        {
+          "label": "D",
+          "text": "The magnet rests very close to the coil"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Only relative motion counts. If both move together, or if both rest, nothing changes."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the kick of the needle larger when you press the tapping key?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A larger current in the first coil"
+        },
+        {
+          "label": "B",
+          "text": "Holding the key down longer"
+        },
+        {
+          "label": "C",
+          "text": "Moving the two coils further apart"
+        },
+        {
+          "label": "D",
+          "text": "An iron rod through both coils"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A larger current and an iron rod both make a larger change of the field. Holding the key longer changes nothing."
+    },
+    {
+      "type": "true_false",
+      "question": "A current can be induced in a coil even if nothing moves.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is enough that the current in a coil next to it changes, for example when it is switched on."
+    },
+    {
+      "type": "true_false",
+      "question": "Opening and closing the tapping key makes the needle kick in the same direction.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The field grows when the key is closed and disappears when it is opened. So the two kicks are opposite."
+    },
+    {
+      "type": "fill_blank",
+      "question": "You press the key of the first coil, hold it, and open it again. You do this 4 times. The needle of the second coil kicks ______ times.",
+      "correct_answer": [
+        "8"
+      ],
+      "marks": 1,
+      "explanation": "Each time there is one kick when the key is pressed and one when it is opened: 4 × 2 = 8."
+    },
+    {
+      "type": "short_answer",
+      "question": "What do Faraday’s three experiments have in common?",
+      "correct_answer": [
+        "In each of them the magnetic field in the coil with the galvanometer changes, and a current is induced only while it changes."
+      ],
+      "marks": 1,
+      "explanation": "The change can come from a moving magnet, a moving coil with a current, or a current that is switched."
+    }
+  ]
+}

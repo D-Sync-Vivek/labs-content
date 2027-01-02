@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "The coil of an AC generator turns steadily. The emf is largest when",
+      "options": [
+        {
+          "label": "A",
+          "text": "the flux through the coil is largest"
+        },
+        {
+          "label": "B",
+          "text": "the coil is at rest"
+        },
+        {
+          "label": "C",
+          "text": "the normal of the coil points along the field"
+        },
+        {
+          "label": "D",
+          "text": "the flux through the coil is zero"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "At this moment the flux changes fastest, because the long sides cut straight across the field lines."
+    },
+    {
+      "type": "single_choice",
+      "question": "A coil of 50 turns and 0.010 m² turns in 0.40 T with ω = 100 rad/s. Its largest emf is",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.0 V"
+        },
+        {
+          "label": "B",
+          "text": "20 V"
+        },
+        {
+          "label": "C",
+          "text": "200 V"
+        },
+        {
+          "label": "D",
+          "text": "0.20 V"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "N B A ω = 50 × 0.40 × 0.010 × 100 = 20 V."
+    },
+    {
+      "type": "single_choice",
+      "question": "You turn the coil of a generator three times as fast. Then",
+      "options": [
+        {
+          "label": "A",
+          "text": "the largest emf and the frequency are both three times as large"
+        },
+        {
+          "label": "B",
+          "text": "only the frequency is three times as large"
+        },
+        {
+          "label": "C",
+          "text": "only the largest emf is three times as large"
+        },
+        {
+          "label": "D",
+          "text": "nothing changes"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The largest emf is N B A ω and f = ω ÷ 2π. Both grow with ω."
+    },
+    {
+      "type": "single_choice",
+      "question": "What do the slip rings of an AC generator do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They make the magnetic field"
+        },
+        {
+          "label": "B",
+          "text": "They reverse the current every half turn"
+        },
+        {
+          "label": "C",
+          "text": "They connect the turning coil with the fixed wires"
+        },
+        {
+          "label": "D",
+          "text": "They slow the coil down"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Brushes slide on the rings, so the contact stays while the coil turns."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which changes make the largest emf of a generator larger, if the speed stays the same?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More turns of wire"
+        },
+        {
+          "label": "B",
+          "text": "A lamp with more resistance"
+        },
+        {
+          "label": "C",
+          "text": "A stronger magnet"
+        },
+        {
+          "label": "D",
+          "text": "Turning the other way round"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The largest emf is N B A ω. The resistance of the lamp and the direction of turning are not in it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The normal of the coil points along the field (θ = 0°) while the coil turns steadily. Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The emf is largest"
+        },
+        {
+          "label": "B",
+          "text": "The flux is largest"
+        },
+        {
+          "label": "C",
+          "text": "The long sides cut across the field lines"
+        },
+        {
+          "label": "D",
+          "text": "The emf is zero"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The flux is largest and hardly changes for a moment, so the emf is zero. The long sides move along the field lines."
+    },
+    {
+      "type": "true_false",
+      "question": "In one full turn of the coil the current reverses its direction twice.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It changes its sign at 0° and at 180°."
+    },
+    {
+      "type": "true_false",
+      "question": "A larger flux through the coil always means a larger emf.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The emf depends on how fast the flux changes. When the flux is largest, the emf is zero."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The coil of a simple generator makes 3000 turns in one minute. The frequency is ______ Hz.",
+      "correct_answer": [
+        "50"
+      ],
+      "marks": 1,
+      "explanation": "3000 ÷ 60 = 50 turns per second, and each turn is one wave."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why does it get harder to turn a generator when you switch on more lamps?",
+      "correct_answer": [
+        "More lamps take a larger current. The field pushes on this current against the motion, so you must do more work for the extra electric energy."
+      ],
+      "marks": 1,
+      "explanation": "Energy is conserved: the electric energy comes from the work of the hand or the water."
+    }
+  ]
+}

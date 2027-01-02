@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A voltage without a wire",
+    "content": "Your phone charges on a pad, and nothing is plugged in. How does the energy get in? 📱\n\nIn the pad there is a coil with a changing current. It makes a changing magnetic field. In the phone there is a second coil. The flux through it changes, so it gets an **induced emf**.\n\nThis is **mutual induction**: a changing current in one coil makes an emf in another coil."
+  },
+  {
+    "title": "Mutual inductance",
+    "content": "The flux through coil 2 is proportional to the current in coil 1: $N_2\\Phi_2 = M I_1$. So\n\n$$\\varepsilon_2 = -M\\,\\frac{dI_1}{dt}$$\n\n$M$ is the **mutual inductance**. Its unit is the **henry** (H): 1 V for 1 A per second.\n\nFor a long coil with $n_1$ turns per metre and $N_2$ turns wound over it:\n\n$$M = \\mu_0\\mu_r\\,n_1 N_2 A$$\n\n**Example:** $n_1 = 1000$ per metre, $N_2 = 400$, $A = 10$ cm², air: $M = 4\\pi \\times 10^{-7} \\times 1000 \\times 400 \\times 10^{-3} = 0.50$ mH."
+  },
+  {
+    "title": "The same both ways",
+    "content": "Send the changing current through coil 2 instead, and measure the emf in coil 1. You find the **same** $M$!\n\n$$M_{12} = M_{21} = M$$\n\nThis is very useful. Sometimes one direction is hard to work out and the other is easy.\n\n$M$ gets larger if\n\n- the coils have more turns,\n- they are close together with their axes in line,\n- an iron core leads the flux through both."
+  },
+  {
+    "title": "A coil alone: self-induction",
+    "content": "The flux of a coil also passes through the coil **itself**. If its current changes, it makes an emf in its own turns:\n\n$$\\varepsilon = -L\\,\\frac{dI}{dt}$$\n\n$L$ is the **self-inductance**. For a long coil of length $\\ell$:\n\n$$L = \\frac{\\mu_0\\mu_r N^2 A}{\\ell}$$\n\n**Example:** 200 turns on 20 cm, 10 cm², air:\n\n$$L = \\frac{4\\pi \\times 10^{-7} \\times 200^2 \\times 10^{-3}}{0.20} = 0.25\\ \\text{mH}$$\n\n**Common mistake:** doubling the turns does not double $L$. It makes it **four** times as large."
+  },
+  {
+    "title": "Inertia for currents",
+    "content": "The self-induced emf always acts against the **change** of the current. It is called **back emf**.\n\n| Current | Emf of the coil |\n|---|---|\n| grows | against the current |\n| steady | none |\n| falls | along the current |\n\nSo a coil acts for currents as mass does for motion. A heavy cart starts slowly and is hard to stop. A coil does the same with a current. 🛒"
+  },
+  {
+    "title": "Energy in the field",
+    "content": "To push a current through a coil you must work against the back emf. This work is stored in the magnetic field:\n\n$$U = \\frac12 L I^2$$\n\n**Example:** $L = 6.0$ H and $I = 2.0$ A: $U = \\frac12 \\times 6.0 \\times 4.0 = 12$ J.\n\nWhen you open the switch, the field breaks down and the energy must go somewhere. Often you see a **spark**. The ignition of a petrol engine uses this on purpose."
+  },
+  {
+    "title": "Slow to start",
+    "content": "A coil with inductance $L$ in a circuit with resistance $R$: the current cannot jump. It grows as\n\n$$I = \\frac{V}{R}\\left(1 - e^{-t/\\tau}\\right), \\qquad \\tau = \\frac{L}{R}$$\n\nAfter one **time constant** $\\tau$ it has reached 63 % of its final value. After 5 $\\tau$ it is almost complete.\n\n**In the lab:** in Slow to start, use 12 H and 6 Ω. Work out $\\tau$ first. When does the lamp get half of its current? (Half is reached after $0.69\\,\\tau$.)"
+  }
+]

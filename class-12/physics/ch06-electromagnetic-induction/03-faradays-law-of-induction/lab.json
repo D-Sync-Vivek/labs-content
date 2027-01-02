@@ -1,0 +1,31 @@
+{
+  "slug": "03-faradays-law-of-induction-c12",
+  "title": "Faraday’s law of induction",
+  "description": "Change a magnetic field and measure the voltage, read an emf from a flux graph, and drop a magnet through a coil.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "Electromagnetic Induction",
+    "topicNo": 3,
+    "topic": "Faraday's law of induction"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Flux Changer",
+    "description": "Can work out an induced emf from a change of flux and read it from the slope of a flux graph.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Ramp the field",
+    "Read the graph",
+    "Drop a magnet",
+    "Challenge"
+  ]
+}

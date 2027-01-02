@@ -1,0 +1,31 @@
+{
+  "slug": "07-ac-generator-c12",
+  "title": "AC generator",
+  "description": "Turn a coil between two poles, freeze it at any angle, and design a water power generator for a village.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "Electromagnetic Induction",
+    "topicNo": 7,
+    "topic": "AC generator"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Power Maker",
+    "description": "Can explain how a turning coil makes an alternating voltage and design a generator for a wanted voltage and frequency.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Turn the crank",
+    "Flux and emf",
+    "Power a village",
+    "Challenge"
+  ]
+}

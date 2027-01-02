@@ -1,0 +1,31 @@
+{
+  "slug": "06-inductance-c12",
+  "title": "Inductance",
+  "description": "Send a voltage from coil to coil without a wire, measure the inductance of your own coils, and watch a coil delay a lamp.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 6,
+    "chapter": "Electromagnetic Induction",
+    "topicNo": 6,
+    "topic": "Inductance — mutual and self-inductance"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Coil Engineer",
+    "description": "Can find mutual and self-inductance, the energy in a coil and the time constant L ÷ R.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Two coils",
+    "One coil alone",
+    "Slow to start",
+    "Challenge"
+  ]
+}
