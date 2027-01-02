@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nature as a Laboratory | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .stage canvas {
+      position: relative;
+      inset: auto;
+      width: 100%;
+      height: auto;
+      flex: 1 1 auto;
+      min-height: 0;
+      display: block;
+    }
+
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 5;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    /* Mobile-safe hint: reserves top-right space for Reset view and wraps cleanly */
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+      .stage-tools {
+        top: 10px;
+        right: 10px;
+      }
+    }
+
+    .bench-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      max-width: calc(100% - 24px);
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.86);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+    .stage.has-dock .bench-chip {
+      bottom: 84px;
+    }
+
+    /* Frosted classification dock below 3D scene on experiment tabs */
+    .classify-dock {
+      flex: 0 0 auto;
+      z-index: 4;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      padding: 10px 14px;
+      background: rgba(255, 255, 255, 0.94);
+      border-top: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .dock-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 140px;
+    }
+    .dock-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-3);
+    }
+    .dock-fb {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--oxford);
+    }
+    .dock-fb.ok { color: #166534; }
+    .dock-fb.bad { color: #b91c1c; }
+
+    .dock-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .dock-btn {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1.5px solid var(--line-2);
+      background: #fff;
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .15s, border-color .15s, transform .12s, color .15s;
+    }
+    .dock-btn:hover:not(:disabled) {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+    .dock-btn:active:not(:disabled) { transform: scale(.97); }
+    .dock-btn:disabled { opacity: 0.48; cursor: not-allowed; }
+    .dock-btn.picked-ok {
+      background: #166534;
+      border-color: #166534;
+      color: #fff;
+    }
+    .dock-btn.picked-bad {
+      background: #dc2626;
+      border-color: #dc2626;
+      color: #fff;
+    }
+
+    .seg.seg-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
+      padding: 5px;
+    }
+    .seg.seg-grid button {
+      padding: 8px 6px;
+      font-size: 12.5px;
+    }
+    .seg.seg-grid button:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack > button.primary,
+    .btns-stack > button.secondary {
+      width: 100%;
+      padding: 11px 14px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+    .btns-pair button {
+      width: 100%;
+      padding: 10px 10px;
+      text-align: center;
+      justify-content: center;
+      font-size: 13px;
+    }
+    .btns-pair button.full-span {
+      grid-column: 1 / -1;
+    }
+    .btns-stack button.secondary,
+    .btns-pair button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-stack button.secondary:hover:not(:disabled),
+    .btns-pair button.secondary:hover:not(:disabled) {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+    .btns-stack button:disabled,
+    .btns-pair button:disabled {
+      opacity: 0.48;
+      cursor: not-allowed;
+    }
+
+    @media (max-width: 680px) {
+      .stage.has-dock .bench-chip {
+        bottom: 112px;
+      }
+      .classify-dock {
+        padding: 8px 10px;
+      }
+      .dock-btns {
+        width: 100%;
+      }
+      .dock-btn {
+        flex: 1 1 0;
+        text-align: center;
+        padding: 7px 6px;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M16 4C11 9 8 14 8 19a8 8 0 0 0 16 0c0-5-3-10-8-15Z" fill="none" stroke="#FFC20E" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M16 11v14M16 18l4-3.5M16 21l-4-3" stroke="#FFC20E" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 2 Exploring Substances: Acidic, Basic, and Neutral</p>
+      <h1>Nature as a Laboratory</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Nature Laboratory Activities">
+    <button role="tab" data-tab="acids" aria-selected="true"><span class="num">1</span>Natural Acids</button>
+    <button role="tab" data-tab="bases"><span class="num">2</span>Natural Bases</button>
+    <button role="tab" data-tab="water"><span class="num">3</span>Natural Water</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Experiment 1 — Discovering Natural Acids -->
+    <section class="act" id="act-acids" role="tabpanel">
+      <div class="stage has-dock" id="stage-acids">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry laboratory bench for testing natural acids, natural bases, and natural water pH. Click the 3D press or eye dropper to run tests, drag to rotate, and scroll to zoom."></canvas>
+        <div class="bench-chip" id="lab3d-chip">Step 1: Press Extract juice (or click 3D press) for Lemon</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Extract juice from collected fruits, then click the 3D eye dropper · Drag to rotate</p>
+        <div class="classify-dock" id="ac-dock">
+          <div class="dock-meta">
+            <span class="dock-label">Classify tested sample</span>
+            <span class="dock-fb" id="ac-fb">Extract juice &amp; add indicator first</span>
+          </div>
+          <div class="dock-btns" id="ac-classify">
+            <button type="button" class="dock-btn" data-cls="acidic" disabled>Acidic</button>
+            <button type="button" class="dock-btn" data-cls="basic" disabled>Basic</button>
+            <button type="button" class="dock-btn" data-cls="neutral" disabled>Neutral</button>
+          </div>
+        </div>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Experiment 1: Natural Acids</h2>
+          <ol class="steps" id="ac-steps">
+            <li><span>Pick a collected fruit (<b>Lemon</b>, <b>Orange</b>, or <b>Tamarind</b>) and press <b>Extract juice</b></span></li>
+            <li><span>Add <b>China rose extract</b> or test on <b>Litmus</b> by pressing <b>Add indicator</b> (or clicking the dropper)</span></li>
+            <li><span>Observe the colour change and <b>classify</b> whether the substance is acidic below the scene</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Collected sample from garden:</p>
+          <div class="seg seg-grid" id="ac-sample">
+            <button data-v="lemon" aria-pressed="true">Lemon</button>
+            <button data-v="orange">Orange</button>
+            <button data-v="tamarind">Tamarind</button>
+            <button data-v="water">Plain water</button>
+          </div>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Natural indicator:</p>
+          <div class="seg" id="ac-ind">
+            <button data-v="rose" aria-pressed="true">China rose extract</button>
+            <button data-v="litmus">Blue &amp; Red litmus</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="ac-extract" class="primary">Extract juice in lab</button>
+            <div class="btns-pair">
+              <button id="ac-test" class="secondary" disabled>Add indicator</button>
+              <button id="ac-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Acid test observation</h2>
+          <div class="row"><span>Sample</span><b id="ac-cur">Lemon</b></div>
+          <div class="row"><span>Juice extraction</span><b id="ac-ext-state">Fresh fruit ready</b></div>
+          <div class="row"><span>Indicator change</span><b id="ac-color">Not tested yet</b></div>
+          <div class="row total"><span>Classification</span><b id="ac-result">Extract &amp; test first</b></div>
+          <div class="formula" id="ac-table"><span class="sub">No garden fruits classified yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="ac-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 3: Experiment 2 — Finding Natural Bases -->
+    <section class="act" id="act-bases" role="tabpanel" hidden>
+      <div class="stage has-dock" id="stage-bases">
+        <p class="hint">Click the 3D eye dropper (or press Add indicator) · Classify below · Drag to rotate</p>
+        <div class="classify-dock" id="bs-dock">
+          <div class="dock-meta">
+            <span class="dock-label">Classify tested sample</span>
+            <span class="dock-fb" id="bs-fb">Add indicator to observe colour change first</span>
+          </div>
+          <div class="dock-btns" id="bs-classify">
+            <button type="button" class="dock-btn" data-cls="acidic" disabled>Acidic</button>
+            <button type="button" class="dock-btn" data-cls="basic" disabled>Basic</button>
+            <button type="button" class="dock-btn" data-cls="neutral" disabled>Neutral</button>
+          </div>
+        </div>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Experiment 2: Natural Bases</h2>
+          <ol class="steps" id="bs-steps">
+            <li><span>Select a collected sample (start with <b>Wood ash extract</b> from the soil area)</span></li>
+            <li><span>Choose <b>China rose</b>, <b>Turmeric</b>, or <b>Litmus</b> and press <b>Add indicator drops</b></span></li>
+            <li><span>Observe the colour change and <b>identify the basic substances</b> below the 3D bench</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Collected natural sample:</p>
+          <div class="seg seg-grid" id="bs-sample">
+            <button data-v="ash" aria-pressed="true">Wood ash extract</button>
+            <button data-v="lime">Lime water (Chuna)</button>
+            <button data-v="soda">Baking soda</button>
+            <button data-v="lemon">Lemon juice (Ctrl)</button>
+          </div>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Indicator:</p>
+          <div class="seg" id="bs-ind">
+            <button data-v="rose" aria-pressed="true">China rose</button>
+            <button data-v="turmeric">Turmeric</button>
+            <button data-v="litmus">Litmus</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="bs-test" class="primary">Add indicator drops</button>
+            <div class="btns-pair">
+              <button id="bs-next" class="secondary">Next sample</button>
+              <button id="bs-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Base test observation</h2>
+          <div class="row"><span>Sample</span><b id="bs-cur">Wood ash extract</b></div>
+          <div class="row"><span>Natural source</span><b id="bs-src">Burnt wood &amp; soil hearth</b></div>
+          <div class="row"><span>Indicator change</span><b id="bs-color">Not tested yet</b></div>
+          <div class="row total"><span>Classification</span><b id="bs-result">Test sample first</b></div>
+          <div class="formula" id="bs-table"><span class="sub">No natural base samples classified yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="bs-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 4: Experiment 3 — Testing Natural Water -->
+    <section class="act" id="act-water" role="tabpanel" hidden>
+      <div class="stage has-dock" id="stage-water">
+        <p class="hint">Click the 3D eye dropper to test natural water · Compare pH &amp; classify below</p>
+        <div class="classify-dock" id="wt-dock">
+          <div class="dock-meta">
+            <span class="dock-label">Classify by observed pH</span>
+            <span class="dock-fb" id="wt-fb">Test water sample with indicator first</span>
+          </div>
+          <div class="dock-btns" id="wt-classify">
+            <button type="button" class="dock-btn" data-cls="acidic" disabled>Acidic (pH &lt; 7)</button>
+            <button type="button" class="dock-btn" data-cls="neutral" disabled>Neutral (pH = 7)</button>
+            <button type="button" class="dock-btn" data-cls="basic" disabled>Basic (pH &gt; 7)</button>
+          </div>
+        </div>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Experiment 3: Testing Natural Water</h2>
+          <ol class="steps" id="wt-steps">
+            <li><span>Pick a collected water sample (<b>Rainwater</b>, <b>Pond water</b>, <b>Pure water</b>, or <b>Polluted rain</b>)</span></li>
+            <li><span>Choose <b>Universal indicator (pH)</b> or <b>Litmus</b> and press <b>Test water sample</b></span></li>
+            <li><span>Compare the strip colour against the <b>3D pH chart</b> and classify the sample by pH</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Collected water sample:</p>
+          <div class="seg seg-grid" id="wt-sample">
+            <button data-v="rain" aria-pressed="true">Fresh rainwater</button>
+            <button data-v="pond">Pond water</button>
+            <button data-v="pure">Pure water (Ref.)</button>
+            <button data-v="acidrain">Polluted rain</button>
+          </div>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Indicator:</p>
+          <div class="seg" id="wt-ind">
+            <button data-v="universal" aria-pressed="true">Universal indicator (pH)</button>
+            <button data-v="litmus">Blue &amp; Red litmus</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="wt-test" class="primary">Test water sample</button>
+            <div class="btns-pair">
+              <button id="wt-next" class="secondary">Next water sample</button>
+              <button id="wt-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Water pH observation</h2>
+          <div class="row"><span>Water sample</span><b id="wt-cur">Fresh rainwater</b></div>
+          <div class="row"><span>Indicator result</span><b id="wt-color">Not tested yet</b></div>
+          <div class="row"><span>Observed pH</span><b id="wt-ph">—</b></div>
+          <div class="row total"><span>Classification</span><b id="wt-result">Test sample first</b></div>
+          <div class="formula" id="wt-table"><span class="sub">No water samples compared yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="wt-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/nature.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

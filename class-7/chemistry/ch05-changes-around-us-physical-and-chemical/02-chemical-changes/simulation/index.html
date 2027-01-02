@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chemical Changes | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .stage-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.84);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+    }
+
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack > button {
+      width: 100%;
+      padding: 10px 12px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+    .btns-pair button {
+      width: 100%;
+      padding: 9px 10px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M13 6 H19 V12 L25 23 A2.5 2.5 0 0 1 22.8 26.5 H9.2 A2.5 2.5 0 0 1 7 23 L13 12 Z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M10.2 21 H21.8 L24 24.5 H8 Z" fill="#FFC20E"/>
+        <circle cx="15" cy="17" r="1.5" fill="#DC143C"/>
+        <circle cx="18" cy="14" r="1.2" fill="#FFC20E"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 5 Changes Around Us</p>
+      <h1>Chemical Changes</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Chemical Change Activities">
+    <button role="tab" data-tab="gas" aria-selected="true"><span class="num">1</span>Vinegar + Baking Soda</button>
+    <button role="tab" data-tab="lime"><span class="num">2</span>Lime Water CO₂ Test</button>
+    <button role="tab" data-tab="copper"><span class="num">3</span>Copper Sulfate + Iron</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Vinegar + Baking Soda -->
+    <section class="act" id="act-gas" role="tabpanel">
+      <div class="stage" id="stage-gas">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry workbench demonstrating chemical changes on a wooden table. Click the 3D flask or balloon to mix reactants, drag to orbit, and scroll or pinch to zoom."></canvas>
+        <div class="stage-chip" id="lab3d-chip">Click flask/balloon or Mix to start reaction</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Click the 3D flask or balloon to lift &amp; mix · Drag empty space to orbit 3D bench</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Gas Evolution (CO₂ Balloon)</h2>
+          <ol class="steps" id="gas-steps">
+            <li><span>Observe <b>vinegar</b> in the flask and <b>baking soda</b> inside the deflated balloon</span></li>
+            <li><span>Click <b>Mix baking soda &amp; vinegar</b> (or tap the 3D balloon) to drop powder into the flask</span></li>
+            <li><span>Watch vigorous <b>CO₂ foam &amp; bubbles</b> inflate the rubber balloon!</span></li>
+          </ol>
+
+          <div class="btns btns-stack">
+            <button type="button" id="gas-mix" class="primary">Mix baking soda &amp; vinegar</button>
+            <div class="btns-pair">
+              <button type="button" id="gas-replay" class="secondary">Replay reaction</button>
+              <button type="button" id="gas-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Reaction observation</h2>
+          <div class="row"><span>Reactants</span><b>Vinegar + Baking soda</b></div>
+          <div class="row"><span>Gas evolved</span><b id="gas-rd-gas">None yet</b></div>
+          <div class="row"><span>Balloon volume</span><b id="gas-rd-vol">0% (Deflated)</b></div>
+          <div class="row total"><span>Sign of chemical change</span><b id="gas-rd-sign">Ready to mix</b></div>
+          <div class="formula" id="gas-formula">Acetic acid + NaHCO₃ → CO₂ ↑ + Salt + Water</div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="gas-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Lime Water CO₂ Test -->
+    <section class="act" id="act-lime" role="tabpanel" hidden>
+      <div class="stage" id="stage-lime">
+        <p class="hint">Pass CO₂ gas through the delivery tube into clear lime water · Drag to orbit</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Lime Water Test for CO₂</h2>
+          <ol class="steps" id="lime-steps">
+            <li><span>Inspect the <b>reaction flask</b> (left) linked via a glass tube to clear <b>lime water</b> (right)</span></li>
+            <li><span>Click <b>Bubble CO₂ into lime water</b> to generate gas and pass it into the test tube</span></li>
+            <li><span>Observe clear lime water turn <b>milky white</b> due to insoluble calcium carbonate (CaCO₃)</span></li>
+          </ol>
+
+          <div class="btns btns-stack">
+            <button type="button" id="lime-start" class="primary">Bubble CO₂ into lime water</button>
+            <div class="btns-pair">
+              <button type="button" id="lime-pause" class="secondary">Pause</button>
+              <button type="button" id="lime-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Lime water observation</h2>
+          <div class="row"><span>Gas passing in tube</span><b id="lime-rd-gas">Waiting</b></div>
+          <div class="row"><span>Lime water appearance</span><b id="lime-rd-look">Crystal clear</b></div>
+          <div class="row"><span>Precipitate formed</span><b id="lime-rd-ppt">None yet</b></div>
+          <div class="row total"><span>Result</span><b id="lime-rd-res">Ready to test CO₂</b></div>
+          <div class="formula" id="lime-formula">CO₂ + Ca(OH)₂ → CaCO₃ ↓ (milky white) + H₂O</div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="lime-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 3: Copper Sulfate + Iron -->
+    <section class="act" id="act-copper" role="tabpanel" hidden>
+      <div class="stage" id="stage-copper">
+        <p class="hint">Dip the iron nail into blue copper sulfate &amp; compare with the clean nail on the dish · Drag to orbit</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Displacement: CuSO₄ + Iron</h2>
+          <ol class="steps" id="cu-steps">
+            <li><span>Compare the suspended <b>iron nail</b> with the clean reference nail on the porcelain dish</span></li>
+            <li><span>Click <b>Dip iron nail &amp; react</b> (or scrub reaction time) to immerse the nail in blue CuSO₄</span></li>
+            <li><span>Watch the solution turn <b>pale green (FeSO₄)</b> as reddish-brown <b>copper</b> coats the nail</span></li>
+          </ol>
+
+          <label class="field" for="cu-time">
+            <span>Reaction time</span>
+            <output id="cu-time-out">0 min</output>
+            <input type="range" id="cu-time" min="0" max="30" step="1" value="0">
+          </label>
+
+          <div class="btns btns-stack">
+            <button type="button" id="cu-dip" class="primary">Dip iron nail &amp; react</button>
+            <div class="btns-pair">
+              <button type="button" id="cu-lift" class="secondary">Lift nail to inspect</button>
+              <button type="button" id="cu-reset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Displacement observation</h2>
+          <div class="row"><span>Solution colour</span><b id="cu-rd-sol" class="neg">Bright Blue (CuSO₄)</b></div>
+          <div class="row"><span>Submerged nail surface</span><b id="cu-rd-nail">Shiny silver-grey iron</b></div>
+          <div class="row"><span>Reference nail (dish)</span><b>Unchanged silver iron</b></div>
+          <div class="row total"><span>New substances formed</span><b id="cu-rd-new">Ready to react</b></div>
+          <div class="formula" id="cu-formula">CuSO₄ (blue) + Fe → FeSO₄ (pale green) + Cu (red-brown)</div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="cu-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/chemical.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

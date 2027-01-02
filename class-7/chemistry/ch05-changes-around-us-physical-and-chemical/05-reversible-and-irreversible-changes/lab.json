@@ -1,0 +1,24 @@
+{
+  "slug": "reversible-and-irreversible-changes-c7",
+  "title": "Reversible and Irreversible Changes",
+  "description": "Test 8 everyday NCERT changes on an interactive 3D porcelain lab pedestal: run each transformation, try to reverse it back to its original form, and classify every change as reversible or irreversible.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Changes Around Us: Physical and Chemical",
+    "topicNo": 5,
+    "topic": "Reversible and irreversible changes"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Change Classifier",
+    "description": "Can test everyday physical and chemical transformations and classify them accurately as reversible or irreversible changes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 5.5: Run 8 everyday changes in 3D, test whether each change can be reversed, and classify them as reversible or irreversible"
+  ]
+}

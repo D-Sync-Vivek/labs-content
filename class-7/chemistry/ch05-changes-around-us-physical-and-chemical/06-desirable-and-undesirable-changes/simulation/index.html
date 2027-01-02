@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desirable and Undesirable Changes | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Single-activity lab: hide redundant single-tab bar & remove wasted top gap */
+    .tabs { display: none; }
+    main { padding-top: 14px; }
+
+    /* Flex stage so the frosted classification dock sits cleanly BELOW the 3D scene */
+    .stage {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    @media (min-width: 901px) {
+      .stage {
+        position: sticky;
+        top: 14px;
+        height: calc(100vh - 148px);
+        max-height: 760px;
+      }
+    }
+    .stage canvas {
+      position: relative;
+      inset: auto;
+      flex: 1 1 auto;
+      min-height: 0;
+      width: 100%;
+      height: auto;
+      display: block;
+      touch-action: none;
+    }
+
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 5;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    /* Mobile-safe hint: reserves right-hand space for Reset view and wraps cleanly */
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+
+    /* Frosted classification dock cleanly below the 3D scene */
+    .classify-dock {
+      flex: 0 0 auto;
+      z-index: 4;
+      background: rgba(255, 255, 255, 0.94);
+      border-top: 1px solid var(--line);
+      padding: 10px 14px 12px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .classify-dock-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--oxford);
+    }
+    .classify-dock-head .badge-fb {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .classify-dock-head .badge-fb.ok { color: #0f7b4b; }
+    .classify-dock-head .badge-fb.err { color: var(--crimson); }
+
+    .classify-btns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .classify-btns button {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1.5px solid var(--line-2);
+      background: #fff;
+      color: var(--oxford);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      transition: background .15s, border-color .15s, color .15s, transform .12s, opacity .15s;
+    }
+    .classify-btns button:not(:disabled):hover { transform: translateY(-1px); }
+    .classify-btns button:disabled {
+      opacity: 0.46;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .classify-btns button[data-choice="desirable"]:not(:disabled):hover,
+    .classify-btns button[data-choice="desirable"].picked-ok {
+      background: #ecfdf5; border-color: #0f7b4b; color: #0f7b4b;
+    }
+    .classify-btns button[data-choice="undesirable"]:not(:disabled):hover,
+    .classify-btns button[data-choice="undesirable"].picked-ok {
+      background: #fff1f3; border-color: var(--crimson); color: var(--crimson);
+    }
+    .classify-btns button.picked-wrong {
+      background: #fef2f2; border-color: #ef4444; color: #b91c1c;
+    }
+
+    /* Right panel button layout: Primary full-width above Next + Start over side-by-side */
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btn-full {
+      width: 100%;
+      padding: 11px 14px;
+      justify-content: center;
+      text-align: center;
+    }
+    .btns-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btns-row.single {
+      grid-template-columns: 1fr;
+    }
+    .btns-row button {
+      width: 100%;
+      padding: 10px 12px;
+      justify-content: center;
+      text-align: center;
+    }
+    .btns-row button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-row button.secondary:hover:not(:disabled) {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+
+    .tag-des { color: #0f7b4b; font-weight: 700; }
+    .tag-undes { color: var(--crimson); font-weight: 700; }
+
+    .ncert-context {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed #e6c670;
+      font-size: 13px;
+      line-height: 1.55;
+      color: #4b3a16;
+    }
+    .ncert-context b { color: var(--oxford); }
+
+    @media (max-width: 560px) {
+      .stage { height: clamp(360px, 60vh, 470px); }
+      .stage-tools { top: 10px; right: 10px; }
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+      .classify-dock { padding: 8px 10px 10px; }
+      .classify-btns { gap: 6px; }
+      .classify-btns button { padding: 9px 8px; font-size: 12.5px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M16 5C10 9.5 8 15 9.5 21.5c5.5 1 11-1.5 13-7.5C24 9.5 20.5 6.5 16 5Z" fill="none" stroke="#FFC20E" stroke-width="2.1" stroke-linejoin="round"/>
+        <path d="M9.5 21.5L18.5 13M8 26h16" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 5 Changes Around Us: Physical and Chemical</p>
+      <h1>Desirable and Undesirable Changes</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="desirable" aria-selected="true"><span class="num">5.6</span>Real-World Change Showcase</button>
+  </nav>
+
+  <main>
+    <section class="act" id="act-desirable" role="tabpanel">
+      <div class="stage" id="stage-desirable">
+        <canvas id="c-lab3d" aria-label="Interactive 3D rotating exhibition turntable pedestal on a warm oak lab bench displaying real-world changes from Before to After. Drag to rotate, scroll to zoom, or click the 3D showcase to observe the change."></canvas>
+        <div class="stage-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint" id="des-hint">Click the 3D turntable showcase (or Observe change) to watch Before → After, then classify below</p>
+
+        <div class="classify-dock" id="des-dock" aria-label="Classify change">
+          <div class="classify-dock-head">
+            <span>Classify this change:</span>
+            <span class="badge-fb" id="des-feedback">Observe Before → After change first</span>
+          </div>
+          <div class="classify-btns">
+            <button type="button" id="des-btn-des" data-choice="desirable" disabled>Desirable change</button>
+            <button type="button" id="des-btn-undes" data-choice="undesirable" disabled>Undesirable change</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="card">
+          <h2>Activity 5.6: Observe &amp; Classify</h2>
+          <ol class="steps" id="des-steps">
+            <li><span>Press <b>Observe change (Before → After)</b> (or click the <b>3D showcase</b>) to watch the transformation</span></li>
+            <li><span>Use the buttons below the scene to classify it as <b>Desirable</b> or <b>Undesirable</b></span></li>
+            <li><span>Press <b>Next change</b> to examine all <b>8 real-world changes</b></span></li>
+          </ol>
+
+          <div class="btns-stack">
+            <div class="btns" style="margin:0">
+              <button type="button" id="des-observe" class="primary btn-full">Observe change (Before → After)</button>
+            </div>
+            <div class="btns btns-row" id="des-nav-row" style="margin:0">
+              <button type="button" id="des-next" class="secondary">Next change</button>
+              <button type="button" id="des-reset" class="secondary">Start over</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Observation Log</h2>
+          <div class="row"><span>Current item</span><b id="des-cur">Ripening of Mangoes (1 / 8)</b></div>
+          <div class="row"><span>Showcase view</span><b id="des-stage">Before change</b></div>
+          <div class="row total"><span>Correct classifications</span><b id="des-score">0 / 8</b></div>
+          <div class="formula" id="des-table"><span class="sub">No changes classified yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="des-explain"></p>
+          <p class="ncert-context"><b>NCERT Context Note:</b> Some changes are not strictly desirable or undesirable — it depends on the situation! For example, <b>burning fuel</b> is desirable in a kitchen stove or engine, but uncontrolled burning (like a forest fire or thick smoke) is undesirable because it causes damage and air pollution.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/desirable.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

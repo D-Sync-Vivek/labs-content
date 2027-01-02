@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reversible and Irreversible Changes | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Single-activity lab: hide redundant single-tab bar & remove wasted top gap */
+    .tabs { display: none; }
+    main { padding-top: 14px; }
+
+    /* Flex stage so the frosted classification dock sits cleanly BELOW the 3D scene */
+    .stage {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    @media (min-width: 901px) {
+      .stage {
+        position: sticky;
+        top: 14px;
+        height: calc(100vh - 148px);
+        max-height: 760px;
+      }
+    }
+    .stage canvas {
+      position: relative;
+      inset: auto;
+      flex: 1 1 auto;
+      min-height: 0;
+      width: 100%;
+      height: auto;
+      display: block;
+      touch-action: none;
+    }
+
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 5;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    /* Mobile-safe hint: reserves right-hand space for Reset view and wraps cleanly */
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+
+    /* Frosted classification dock cleanly below the 3D scene */
+    .classify-dock {
+      flex: 0 0 auto;
+      z-index: 4;
+      background: rgba(255, 255, 255, 0.94);
+      border-top: 1px solid var(--line);
+      padding: 10px 14px 12px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .classify-dock-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--oxford);
+    }
+    .classify-dock-head .badge-fb {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .classify-dock-head .badge-fb.ok { color: #0f7b4b; }
+    .classify-dock-head .badge-fb.err { color: var(--crimson); }
+
+    .classify-btns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .classify-btns button {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1.5px solid var(--line-2);
+      background: #fff;
+      color: var(--oxford);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      transition: background .15s, border-color .15s, color .15s, transform .12s, opacity .15s;
+    }
+    .classify-btns button:not(:disabled):hover { transform: translateY(-1px); }
+    .classify-btns button:disabled {
+      opacity: 0.46;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .classify-btns button[data-choice="reversible"]:not(:disabled):hover,
+    .classify-btns button[data-choice="reversible"].picked-ok {
+      background: #ecfdf5; border-color: #0f7b4b; color: #0f7b4b;
+    }
+    .classify-btns button[data-choice="irreversible"]:not(:disabled):hover,
+    .classify-btns button[data-choice="irreversible"].picked-ok {
+      background: #fff1f3; border-color: var(--crimson); color: var(--crimson);
+    }
+    .classify-btns button.picked-wrong {
+      background: #fef2f2; border-color: #ef4444; color: #b91c1c;
+    }
+
+    /* Right panel button layout: Primary full-width above Next + Start over side-by-side */
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btn-full {
+      width: 100%;
+      padding: 11px 14px;
+      justify-content: center;
+      text-align: center;
+    }
+    .btns-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btns-row.single {
+      grid-template-columns: 1fr;
+    }
+    .btns-row button {
+      width: 100%;
+      padding: 10px 12px;
+      justify-content: center;
+      text-align: center;
+    }
+    .btns-row button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-row button.secondary:hover:not(:disabled) {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+
+    .tag-rev { color: #0f7b4b; font-weight: 700; }
+    .tag-irrev { color: var(--crimson); font-weight: 700; }
+
+    @media (max-width: 560px) {
+      .stage { height: clamp(360px, 60vh, 470px); }
+      .stage-tools { top: 10px; right: 10px; }
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+      .classify-dock { padding: 8px 10px 10px; }
+      .classify-btns { gap: 6px; }
+      .classify-btns button { padding: 9px 8px; font-size: 12.5px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M9 12a8 8 0 0 1 13.5-3.2M23 20a8 8 0 0 1-13.5 3.2" fill="none" stroke="#FFC20E" stroke-width="2.3" stroke-linecap="round"/>
+        <path d="M22.5 5.8v3.6h-3.6M9.5 26.2v-3.6h3.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 5 Changes Around Us: Physical and Chemical</p>
+      <h1>Reversible and Irreversible Changes</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="reversible" aria-selected="true"><span class="num">5.5</span>Reversibility Testing Bench</button>
+  </nav>
+
+  <main>
+    <section class="act" id="act-reversible" role="tabpanel">
+      <div class="stage" id="stage-reversible">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry bench with a porcelain testing pedestal holding everyday objects to test reversible and irreversible changes. Drag to rotate, scroll to zoom, or click the 3D apparatus to run and reverse the change."></canvas>
+        <div class="stage-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint" id="rev-hint">Click the 3D apparatus (or Run change), then press Try to reverse and classify below</p>
+
+        <div class="classify-dock" id="rev-dock" aria-label="Classify change">
+          <div class="classify-dock-head">
+            <span>Classify this change:</span>
+            <span class="badge-fb" id="rev-feedback">Run change &amp; try to reverse first</span>
+          </div>
+          <div class="classify-btns">
+            <button type="button" id="rev-btn-rev" data-choice="reversible" disabled>Reversible change</button>
+            <button type="button" id="rev-btn-irrev" data-choice="irreversible" disabled>Irreversible change</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="card">
+          <h2>Activity 5.5: Test Reversibility</h2>
+          <ol class="steps" id="rev-steps">
+            <li><span>Press <b>Run change</b> (or click the <b>3D apparatus</b>) to observe the transformation</span></li>
+            <li><span>Press <b>Try to reverse</b> to test whether the original material can be restored</span></li>
+            <li><span>Classify the change below the scene, then press <b>Next change</b> for all <b>8 items</b></span></li>
+          </ol>
+
+          <div class="btns-stack">
+            <div class="btns" style="margin:0">
+              <button type="button" id="rev-action" class="primary btn-full">Run change</button>
+            </div>
+            <div class="btns btns-row" id="rev-nav-row" style="margin:0">
+              <button type="button" id="rev-next" class="secondary">Next change</button>
+              <button type="button" id="rev-reset" class="secondary">Start over</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Reversibility Log</h2>
+          <div class="row"><span>Current change</span><b id="rev-cur">Melting Wax Candle (1 / 8)</b></div>
+          <div class="row"><span>Test status</span><b id="rev-state">Ready to run</b></div>
+          <div class="row total"><span>Correct classifications</span><b id="rev-score">0 / 8</b></div>
+          <div class="formula" id="rev-table"><span class="sub">No changes classified yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="rev-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/reversible.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
