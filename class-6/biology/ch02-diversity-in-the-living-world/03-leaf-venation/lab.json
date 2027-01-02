@@ -1,0 +1,30 @@
+{
+  "slug": "leaf-venation-c6",
+  "title": "Leaf venation: parallel and reticulate",
+  "description": "Put paper on a hidden leaf and rub a crayon over it: the veins appear exactly where you rub. Draw the missing half of the veins and let blue water run through your own lines. Then move a lens over three leaves and find the plant that the goat nibbled.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Diversity in the Living World",
+    "topicNo": 3,
+    "topic": "Leaf venation — parallel and reticulate"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Vein Detective",
+    "description": "Reads the veins of a leaf and knows a net from lines side by side.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Rub a crayon over paper and find out if the hidden leaf has a net of veins or veins side by side",
+    "Draw the missing veins of a leaf and test them with blue water",
+    "Compare a nibbled piece with three leaves through a lens and find the plant",
+    "Solve five problems about leaf veins"
+  ]
+}

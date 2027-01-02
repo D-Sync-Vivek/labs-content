@@ -1,0 +1,30 @@
+{
+  "slug": "adaptations-c6",
+  "title": "Adaptations",
+  "description": "Shape a mountain tree with your own hand and see which one survives a snowy winter. Make a foot wider or narrower, press it into the sand and find out who gets over the dune. Build a camel for Rajasthan or Ladakh, feed it, watch its hump and send it on a trip.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Diversity in the Living World",
+    "topicNo": 7,
+    "topic": "Adaptations"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Adaptation Expert",
+    "description": "Knows how the bodies of camels, cactus plants and mountain trees fit their places.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Shape the branches of a mountain tree and test it in heavy snow",
+    "Change the width of a foot, press it into the sand and let the animal cross the dune",
+    "Build a camel for the hot or the cold desert, feed it and send it on a trip",
+    "Solve five problems about adaptations"
+  ]
+}

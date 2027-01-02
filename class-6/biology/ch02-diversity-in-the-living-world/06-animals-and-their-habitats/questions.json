@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is a habitat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The food of one day"
+        },
+        {
+          "label": "B",
+          "text": "The place where a living thing lives"
+        },
+        {
+          "label": "C",
+          "text": "The name of a bird"
+        },
+        {
+          "label": "D",
+          "text": "A cage in a zoo"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A habitat gives a living thing food, water, air and shelter."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does a dolphin come to the top of the water again and again?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To dry its skin"
+        },
+        {
+          "label": "B",
+          "text": "To sleep on the bank"
+        },
+        {
+          "label": "C",
+          "text": "To breathe air"
+        },
+        {
+          "label": "D",
+          "text": "To drink water"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A dolphin lives in water, but it breathes the air above the water."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these animals is an amphibian?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dolphin"
+        },
+        {
+          "label": "B",
+          "text": "Deer"
+        },
+        {
+          "label": "C",
+          "text": "Rohu fish"
+        },
+        {
+          "label": "D",
+          "text": "Frog"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A frog lives in water and on land."
+    },
+    {
+      "type": "single_choice",
+      "question": "Sparrows find food, water and air near a house. A nest box is put up for them. What does the nest box give?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Shelter"
+        },
+        {
+          "label": "B",
+          "text": "Water"
+        },
+        {
+          "label": "C",
+          "text": "Food"
+        },
+        {
+          "label": "D",
+          "text": "Sunlight"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Shelter is a safe place to hide, to rest or to bring up young ones."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two animals are terrestrial?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dolphin"
+        },
+        {
+          "label": "B",
+          "text": "Camel"
+        },
+        {
+          "label": "C",
+          "text": "Rohu fish"
+        },
+        {
+          "label": "D",
+          "text": "Deer"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Terrestrial animals live on land. Rohu and dolphin live in water."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You want to watch animals at a pond. What is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Catch a frog and take it home"
+        },
+        {
+          "label": "B",
+          "text": "Throw stones into the water"
+        },
+        {
+          "label": "C",
+          "text": "Move slowly"
+        },
+        {
+          "label": "D",
+          "text": "Go with a grown-up"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Quiet watchers see more, and the animals stay safe."
+    },
+    {
+      "type": "true_false",
+      "question": "A rohu fish must come up to the top again and again to breathe.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "A rohu takes its air from the water, like most fish."
+    },
+    {
+      "type": "true_false",
+      "question": "If food is missing in a place, an animal cannot stay there for long.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It needs food, water, air and shelter. If one is missing, it must look for another place."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Animals that live in water, such as fish, are called ______ animals.",
+      "correct_answer": [
+        "aquatic"
+      ],
+      "marks": 1,
+      "explanation": "Aquatic means living in water. Animals on land are called terrestrial."
+    },
+    {
+      "type": "short_answer",
+      "question": "Arif lists: squirrel, rohu fish, peacock, dolphin, camel. How many of these animals live on land? Write only the number.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Squirrel, peacock and camel live on land. Rohu and dolphin live in water."
+    }
+  ]
+}

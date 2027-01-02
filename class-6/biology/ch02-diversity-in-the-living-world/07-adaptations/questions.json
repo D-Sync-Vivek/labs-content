@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does the hump of a camel store?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fat"
+        },
+        {
+          "label": "B",
+          "text": "Sand"
+        },
+        {
+          "label": "C",
+          "text": "Air"
+        },
+        {
+          "label": "D",
+          "text": "Water"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The hump stores fat. When food is short, the camel uses it up."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why does snow slide off a deodar tree?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its branches are level."
+        },
+        {
+          "label": "B",
+          "text": "Its trunk is hollow."
+        },
+        {
+          "label": "C",
+          "text": "Its leaves are very broad."
+        },
+        {
+          "label": "D",
+          "text": "Its branches slope down."
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A deodar has the shape of a cone, and its branches slope down."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which camel fits the cold desert of Ladakh in winter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One hump, long legs, short hair"
+        },
+        {
+          "label": "B",
+          "text": "No hump, short legs, short hair"
+        },
+        {
+          "label": "C",
+          "text": "Two humps, shorter legs, long thick hair"
+        },
+        {
+          "label": "D",
+          "text": "One hump, long legs, no hair"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Long thick hair keeps it warm. Camels of the cold desert have two humps and shorter legs."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do camels not sink deep into the sand?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Their hump carries them."
+        },
+        {
+          "label": "B",
+          "text": "Their wide feet spread the load."
+        },
+        {
+          "label": "C",
+          "text": "They only walk at night."
+        },
+        {
+          "label": "D",
+          "text": "They are as light as goats."
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A camel is heavy, but its feet are wide."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two features help a cactus in the dry desert?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Spines instead of broad leaves"
+        },
+        {
+          "label": "B",
+          "text": "A thick stem that stores water"
+        },
+        {
+          "label": "C",
+          "text": "Branches that slope down for the snow"
+        },
+        {
+          "label": "D",
+          "text": "Hollow stalks that float"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It stores water in its stem and loses little water, because it has no broad leaves."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two things help a camel to lose little water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It sweats very little."
+        },
+        {
+          "label": "B",
+          "text": "Its hump is full of water."
+        },
+        {
+          "label": "C",
+          "text": "It has long legs."
+        },
+        {
+          "label": "D",
+          "text": "Its dung is dry."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "A camel gives off very little water. So it can go without drinking for many days."
+    },
+    {
+      "type": "true_false",
+      "question": "One day a camel decided to get wide feet, and then its feet grew.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "No animal can choose its features. Adaptations came over a very long time."
+    },
+    {
+      "type": "true_false",
+      "question": "A goat can walk on small feet because it is light.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "A goat weighs only about 30 kg, so its small feet carry it well."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A special feature that helps a living thing to survive in its place is called an ______.",
+      "correct_answer": [
+        "adaptation"
+      ],
+      "marks": 1,
+      "explanation": "Wide feet, thick hair and spines are examples."
+    },
+    {
+      "type": "short_answer",
+      "question": "Two camels from Rajasthan and 5 camels from the cold desert of Ladakh stand side by side. How many humps are there in all? Write only the number.",
+      "correct_answer": [
+        "12"
+      ],
+      "marks": 1,
+      "explanation": "2 × 1 + 5 × 2 = 2 + 10 = 12 humps."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "conserving-biodiversity-c6",
+  "title": "Conserving biodiversity",
+  "description": "Draw a road with your finger past a sacred grove and put a bridge where the deer walk to the water. Sort the photos of forest cameras by their stripes and find out how many tigers there really are. Sow grass, bushes and trees in a bare valley, clean its stream and watch which animals come back.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Diversity in the Living World",
+    "topicNo": 8,
+    "topic": "Conserving biodiversity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Valley Guardian",
+    "description": "Keeps the way to food and water open and brings animals back to a bare valley.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Draw a road past a sacred grove and place a bridge so that deer reach their water",
+    "Tell tigers apart by their stripes and count them without counting one twice",
+    "Sow a bare valley, clean its stream and see which animals return",
+    "Solve five problems about protecting plants and animals"
+  ]
+}
