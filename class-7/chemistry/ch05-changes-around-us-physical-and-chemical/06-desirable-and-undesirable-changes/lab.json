@@ -1,0 +1,24 @@
+{
+  "slug": "desirable-and-undesirable-changes-c7",
+  "title": "Desirable and Undesirable Changes",
+  "description": "Inspect 8 real-world NCERT changes on an interactive rotating 3D exhibition turntable: watch each Before → After transformation and classify whether the change is desirable (helpful) or undesirable (harmful).",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Changes Around Us: Physical and Chemical",
+    "topicNo": 6,
+    "topic": "Desirable and undesirable changes"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Wise Observer",
+    "description": "Can evaluate real-world physical and chemical changes as desirable or undesirable and recognise how context affects whether a change is helpful or harmful.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 5.6: Observe 8 real-world Before → After changes on a rotating 3D showcase turntable and classify each as desirable or undesirable"
+  ]
+}

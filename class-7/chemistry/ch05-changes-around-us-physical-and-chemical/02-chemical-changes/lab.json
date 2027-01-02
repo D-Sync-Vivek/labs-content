@@ -1,0 +1,26 @@
+{
+  "slug": "chemical-changes-c7",
+  "title": "Chemical Changes",
+  "description": "Explore three interactive 3D chemistry bench activities demonstrating chemical changes that produce brand-new substances: vinegar reacting with baking soda to inflate a balloon with CO₂ gas, bubbling CO₂ through clear lime water to turn it milky white (CaCO₃), and dipping an iron nail into blue copper sulfate solution to form pale green iron sulfate and reddish-brown copper deposit.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Changes Around Us: Physical and Chemical",
+    "topicNo": 2,
+    "topic": "Chemical changes"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Reaction Detective",
+    "description": "Can identify chemical changes by observing gas evolution, precipitate formation in lime water, and colour change with metal displacement.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Vinegar + Baking Soda — mix baking soda into vinegar to evolve CO₂ gas and inflate a rubber balloon",
+    "Activity 2: Lime Water CO₂ Test — pass CO₂ gas through an arched delivery tube into lime water to form milky CaCO₃",
+    "Activity 3: Copper Sulfate + Iron — dip an iron nail into blue CuSO₄ solution to form pale green FeSO₄ and copper coating"
+  ]
+}

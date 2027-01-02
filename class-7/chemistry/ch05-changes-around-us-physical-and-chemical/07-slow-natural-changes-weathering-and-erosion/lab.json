@@ -1,0 +1,26 @@
+{
+  "slug": "slow-natural-changes-weathering-and-erosion-c7",
+  "title": "Slow Natural Changes — Weathering and Erosion",
+  "description": "Explore how slow natural changes sculpt Earth's surface on a 3D wooden lab bench: break rocks in a weathering tray using freeze-thaw cycles, plant roots, and acid rain; carve winding channels and deltas in a tilted water stream-table; and test how plant roots protect topsoil in an acrylic wind-tunnel tray.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Changes Around Us: Physical and Chemical",
+    "topicNo": 7,
+    "topic": "Slow natural changes — weathering and erosion"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Earth Sculptor",
+    "description": "Can distinguish physical and chemical weathering of rocks, explain how flowing water carves channels and builds deltas, and show how plant roots protect soil from wind erosion.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Rock Weathering Tray — compare freeze-thaw, plant root wedging, and acid rain over 0 to 1,000 years",
+    "Activity 2: Water Erosion Stream-Table — adjust water flow and slope angle to carve channels and build a sediment delta",
+    "Activity 3: Wind Erosion & Plants — compare bare loose soil with grass and plant roots in a tabletop wind tunnel"
+  ]
+}

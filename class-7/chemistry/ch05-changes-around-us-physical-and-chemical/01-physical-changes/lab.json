@@ -1,0 +1,26 @@
+{
+  "slug": "physical-changes-c7",
+  "title": "Physical Changes",
+  "description": "Explore three interactive 3D chemistry bench activities demonstrating physical changes where state, appearance, or shape change without forming any new substance: melting & boiling water with condensation, dissolving & recovering salt or sugar crystals, and origami paper folding.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Changes Around Us: Physical and Chemical",
+    "topicNo": 1,
+    "topic": "Physical changes"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Physical Change Pro",
+    "description": "Can demonstrate how changes of state, dissolving, and paper folding alter physical properties without creating any new substance.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Ice & Boiling — heat and cool water through melting, boiling, and condensation on a cool watch glass",
+    "Activity 2: Dissolving & Salt — stir salt or sugar into water and evaporate the water to recover crystals",
+    "Activity 3: Paper Folding — fold and unfold an origami paper boat to show shape changes without creating a new substance"
+  ]
+}

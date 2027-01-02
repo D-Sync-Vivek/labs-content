@@ -1,0 +1,26 @@
+{
+  "slug": "combustion-c7",
+  "title": "Combustion",
+  "description": "Explore the three essentials of the Fire Triangle with a 3D candle and glass bell jar, inspect the three luminous and non-luminous zones of a candle flame using a glass slide in steel tongs, and compare heating dry vs. water-filled paper cups to understand ignition temperature.",
+  "subject": "Chemistry",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 5,
+    "chapter": "Changes Around Us: Physical and Chemical",
+    "topicNo": 4,
+    "topic": "Combustion"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Flame Scholar",
+    "description": "Masters the Fire Triangle (fuel, oxygen, and heat), identifies all three zones of a candle flame, and explains ignition temperature.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 1: Fire Triangle — lower a 3D glass bell jar over a burning candle to observe oxygen depletion, flame extinction, and rising smoke",
+    "Activity 2: Candle Flame Zones — hold a glass slide in steel tongs inside the outer blue, middle yellow, and inner dark flame zones",
+    "Activity 3: Ignition Temperature — heat a dry paper cup and a water-filled paper cup side by side over spirit lamps"
+  ]
+}

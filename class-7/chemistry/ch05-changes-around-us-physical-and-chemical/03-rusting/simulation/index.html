@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rusting | Class 7 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .stage-chip {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 4;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(0, 33, 71, 0.86);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px -4px rgba(0, 33, 71, 0.4);
+    }
+
+    .hint {
+      right: auto;
+      max-width: calc(100% - 126px);
+      border-radius: 16px;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+    @media (max-width: 560px) {
+      .hint {
+        margin: 10px 112px 6px 10px;
+        max-width: calc(100% - 122px);
+      }
+    }
+
+    .seg.seg-tubes {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
+      padding: 5px;
+    }
+    .seg.seg-tubes button {
+      padding: 8px 6px;
+      font-size: 12.5px;
+    }
+
+    .seg.seg-coats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
+      padding: 5px;
+    }
+    .seg.seg-coats button {
+      padding: 8px 6px;
+      font-size: 12.5px;
+    }
+    .seg.seg-coats button:last-child {
+      grid-column: 1 / -1;
+    }
+
+    .btns-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-stack > button {
+      width: 100%;
+      padding: 10px 14px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btns-pair button {
+      width: 100%;
+      padding: 9px 10px;
+      text-align: center;
+      justify-content: center;
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-pair button:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M16 3 L26 7 V15 C26 21.5 21.6 26.8 16 29 C10.4 26.8 6 21.5 6 15 V7 Z" fill="none" stroke="#FFC20E" stroke-width="2.3"/>
+        <path d="M16 6 L23 8.8 V15 C23 19.6 19.9 23.6 16 25.5 V6 Z" fill="#1f74d6" opacity="0.85"/>
+        <path d="M16 6 L9 8.8 V15 C9 19.6 12.1 23.6 16 25.5 V6 Z" fill="#DC143C" opacity="0.85"/>
+        <line x1="11.5" y1="11.5" x2="20.5" y2="20.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 7 · Chemistry · Ch 5 Changes Around Us</p>
+      <h1>Rusting</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Rusting Activities">
+    <button role="tab" data-tab="conditions" aria-selected="true"><span class="num">1</span>Conditions for Rusting</button>
+    <button role="tab" data-tab="prevent"><span class="num">2</span>Rust Prevention Lab</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: Conditions for Rusting -->
+    <section class="act" id="act-conditions" role="tabpanel">
+      <div class="stage" id="stage-conditions">
+        <canvas id="c-lab3d" aria-label="Interactive 3D chemistry workbench showing four glass test tubes in a wooden rack with iron nails inside. Click any tube to inspect it, or drag empty space to rotate the 3D view."></canvas>
+        <div class="stage-chip" id="lab3d-chip">Day 0 · Click any tube to inspect</div>
+        <div class="stage-tools" id="lab3d-tools">
+          <button type="button" id="btn-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Click any 3D test tube to inspect (click again to reset) · Drag to orbit · Scroll or pinch to zoom</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Conditions for Rusting</h2>
+          <ol class="steps" id="cond-steps">
+            <li><span>Inspect the 4 tubes: <b>Air + Water</b>, <b>Oil-sealed</b>, <b>Dry CaCl₂</b>, and <b>Salt Water</b></span></li>
+            <li><span>Press <b>Run 10 days</b> or drag the <b>Day slider</b> to watch rust grow over time</span></li>
+            <li><span>Click each <b>3D test tube</b> to compare why only Tubes A and D rust</span></li>
+          </ol>
+
+          <label class="field" for="cond-day" style="margin-top:12px;">
+            <span>Elapsed time</span>
+            <output id="cond-day-out">Day 0</output>
+            <input type="range" id="cond-day" min="0" max="10" step="0.1" value="0">
+          </label>
+
+          <p class="sub" style="margin:6px 0 6px;font-weight:700;color:var(--oxford)">Selected test tube:</p>
+          <div class="seg seg-tubes" id="cond-tube-seg">
+            <button data-v="A" aria-pressed="true">Tube A · Air + Water</button>
+            <button data-v="B">Tube B · Oil Seal</button>
+            <button data-v="C">Tube C · Dry CaCl₂</button>
+            <button data-v="D">Tube D · Salt + Air</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="cond-run" class="primary">Run 10 days</button>
+            <div class="btns-pair">
+              <button id="cond-inspect" type="button">Inspect tube</button>
+              <button id="cond-reset" type="button">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Tube observation</h2>
+          <div class="row"><span>Active tube</span><b id="cond-name">Tube A — Air + Tap Water</b></div>
+          <div class="row"><span>Condition</span><b id="cond-env">Oxygen + Moisture</b></div>
+          <div class="row"><span>Nail appearance</span><b id="cond-rust">Shiny silver (Day 0)</b></div>
+          <div class="row total"><span>Verdict</span><b id="cond-verdict">Advance days to observe</b></div>
+          <div class="formula" id="cond-eq">4Fe + 3O<sub>2</sub> + <i>x</i>H<sub>2</sub>O → 2Fe<sub>2</sub>O<sub>3</sub>·<i>x</i>H<sub>2</sub>O <span class="sub" style="display:block;margin-top:2px;">Iron + Oxygen + Water → Hydrated iron(III) oxide (Rust)</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="cond-explain"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Rust Prevention Lab -->
+    <section class="act" id="act-prevent" role="tabpanel" hidden>
+      <div class="stage" id="stage-prevent">
+        <p class="hint">Pick a coating and click Expose or tap the 3D mist sprayer · Drag to rotate</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Rust Prevention Lab</h2>
+          <ol class="steps" id="prev-steps">
+            <li><span>Choose a <b>surface coating or alloy</b> for the 3D iron bar</span></li>
+            <li><span>Press <b>Expose to moist air (10 days)</b> to spray water mist over the bar</span></li>
+            <li><span>Test <b>Bare Iron</b> and at least <b>2 protective methods</b> to compare results</span></li>
+          </ol>
+
+          <p class="sub" style="margin:12px 0 6px;font-weight:700;color:var(--oxford)">Protection method:</p>
+          <div class="seg seg-coats" id="prev-coat">
+            <button data-v="bare" aria-pressed="true">Bare Iron</button>
+            <button data-v="oil">Oil / Grease</button>
+            <button data-v="paint">Red-Oxide Paint</button>
+            <button data-v="zinc">Zinc Galvanisation</button>
+            <button data-v="steel">Stainless Steel Alloy</button>
+          </div>
+
+          <div class="btns btns-stack">
+            <button id="prev-expose" class="primary">Expose to moist air (10 days)</button>
+            <div class="btns-pair">
+              <button id="prev-next" type="button">Next coating</button>
+              <button id="prev-reset" type="button">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card readout">
+          <h2>Protection readout</h2>
+          <div class="row"><span>Material / Coating</span><b id="prev-name">Bare Iron (Unprotected)</b></div>
+          <div class="row"><span>Exposure time</span><b id="prev-days">Day 0 of 10</b></div>
+          <div class="row"><span>Barrier mechanism</span><b id="prev-mech">None — exposed to O₂ &amp; H₂O</b></div>
+          <div class="row total"><span>Result</span><b id="prev-result">Ready to spray moist air</b></div>
+          <div class="formula" id="prev-table"><span class="sub">No coatings tested yet.</span></div>
+        </div>
+
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="prev-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/rusting.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
