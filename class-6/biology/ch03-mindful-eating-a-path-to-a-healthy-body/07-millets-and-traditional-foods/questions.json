@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which of these grains is a millet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Til"
+        },
+        {
+          "label": "B",
+          "text": "Sabudana"
+        },
+        {
+          "label": "C",
+          "text": "Mustard"
+        },
+        {
+          "label": "D",
+          "text": "Ragi"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Ragi is a millet. Mustard and til are seeds full of oil, and sabudana is made from a root."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which crop needs the most water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rice"
+        },
+        {
+          "label": "B",
+          "text": "Bajra"
+        },
+        {
+          "label": "C",
+          "text": "Wheat"
+        },
+        {
+          "label": "D",
+          "text": "They all need the same"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Rice needs about 1200 mm, wheat about 450 mm and bajra about 350 mm."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which part of a grain is hard and must come off before we eat it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The bran"
+        },
+        {
+          "label": "B",
+          "text": "The husk"
+        },
+        {
+          "label": "C",
+          "text": "The white inside"
+        },
+        {
+          "label": "D",
+          "text": "The flour"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Nobody can bite the hard husk. The bran under it is good to eat."
+    },
+    {
+      "type": "single_choice",
+      "question": "You see tiny red-brown balls, less than 2 mm wide. Which millet is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jowar"
+        },
+        {
+          "label": "B",
+          "text": "Sanwa"
+        },
+        {
+          "label": "C",
+          "text": "Ragi"
+        },
+        {
+          "label": "D",
+          "text": "Bajra"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Ragi is the smallest of the four, and it is red-brown."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does a polished white grain have less of than a brown one?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbohydrates"
+        },
+        {
+          "label": "B",
+          "text": "Fibre"
+        },
+        {
+          "label": "C",
+          "text": "White colour"
+        },
+        {
+          "label": "D",
+          "text": "Vitamins"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Fibre and many vitamins sit in the bran. Polishing rubs the bran off."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two dishes are made from millets?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Idli from rice and urad"
+        },
+        {
+          "label": "B",
+          "text": "Wheat phulka"
+        },
+        {
+          "label": "C",
+          "text": "Ragi mudde"
+        },
+        {
+          "label": "D",
+          "text": "Bajra roti"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Bajra and ragi are millets. Rice and wheat are not."
+    },
+    {
+      "type": "true_false",
+      "question": "Bajra grows well on a field where water stands all the time.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "That is too wet: the roots of bajra get too little air. Rice likes such a field."
+    },
+    {
+      "type": "true_false",
+      "question": "Ragi has much more calcium than the same amount of rice.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "100 g of ragi has about 340 mg of calcium, rice only about 10 mg."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The thin brown coat under the husk of a grain is called the ______.",
+      "correct_answer": [
+        "bran"
+      ],
+      "marks": 1,
+      "explanation": "It has most of the fibre of the grain."
+    },
+    {
+      "type": "short_answer",
+      "question": "Wheat needs about 450 mm of water. 300 mm of rain falls. How many mm are still missing? Write only the number.",
+      "correct_answer": [
+        "150"
+      ],
+      "marks": 1,
+      "explanation": "450 − 300 = 150 mm."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is a deficiency disease?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An illness that we catch from a friend"
+        },
+        {
+          "label": "B",
+          "text": "An illness after one day without fruit"
+        },
+        {
+          "label": "C",
+          "text": "An illness because a nutrient is missing for a long time"
+        },
+        {
+          "label": "D",
+          "text": "An illness from playing outside"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Something that the body needs is missing for weeks or months."
+    },
+    {
+      "type": "single_choice",
+      "question": "Meera sees well by day but has trouble in the evening. Which vitamin may be missing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Vitamin A"
+        },
+        {
+          "label": "B",
+          "text": "Vitamin C"
+        },
+        {
+          "label": "C",
+          "text": "Vitamin D"
+        },
+        {
+          "label": "D",
+          "text": "Vitamin B1"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Night blindness can come when vitamin A is missing."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which pair of James Lind’s sailors got better quickest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The pair with cider"
+        },
+        {
+          "label": "B",
+          "text": "The pair with oranges and lemons"
+        },
+        {
+          "label": "C",
+          "text": "The pair with sea water"
+        },
+        {
+          "label": "D",
+          "text": "The pair with vinegar"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Oranges and lemons have a lot of vitamin C."
+    },
+    {
+      "type": "single_choice",
+      "question": "What protects a whole village from goitre in a simple way?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Boiled water"
+        },
+        {
+          "label": "B",
+          "text": "More sugar"
+        },
+        {
+          "label": "C",
+          "text": "Longer sleep"
+        },
+        {
+          "label": "D",
+          "text": "Iodised salt"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Iodised salt has a little iodine in it."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two foods help when vitamin C is missing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Guava"
+        },
+        {
+          "label": "B",
+          "text": "Ghee"
+        },
+        {
+          "label": "C",
+          "text": "Rice"
+        },
+        {
+          "label": "D",
+          "text": "Amla"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Amla and guava have a lot of vitamin C."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do growing bones need to become firm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Vinegar"
+        },
+        {
+          "label": "B",
+          "text": "Calcium"
+        },
+        {
+          "label": "C",
+          "text": "Vitamin D"
+        },
+        {
+          "label": "D",
+          "text": "Sugar"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Calcium builds the bone. Vitamin D helps the calcium to get in."
+    },
+    {
+      "type": "true_false",
+      "question": "When you feel tired, you should take iron tablets by yourself.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Many things can make us tired. See a doctor first."
+    },
+    {
+      "type": "true_false",
+      "question": "Food with the missing vitamin helps slowly, over weeks or months.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The body needs time. So be patient."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The disease with bleeding gums that sailors got on long journeys is called ______.",
+      "correct_answer": [
+        "scurvy"
+      ],
+      "marks": 1,
+      "explanation": "Vitamin C is missing in scurvy."
+    },
+    {
+      "type": "short_answer",
+      "question": "James Lind had 12 sailors with scurvy. He gave each remedy to two sailors. How many different remedies did he test? Write only the number.",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "12 sailors make 6 pairs, and each pair got a different remedy."
+    }
+  ]
+}

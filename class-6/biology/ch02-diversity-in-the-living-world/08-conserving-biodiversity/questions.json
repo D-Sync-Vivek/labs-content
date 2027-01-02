@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does biodiversity mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number of people in a village"
+        },
+        {
+          "label": "B",
+          "text": "The height of the trees"
+        },
+        {
+          "label": "C",
+          "text": "The weather in a region"
+        },
+        {
+          "label": "D",
+          "text": "The variety of plants and animals in a region"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Every region has its own variety of living things."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is a sacred grove?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A field where rice grows"
+        },
+        {
+          "label": "B",
+          "text": "A zoo in a big city"
+        },
+        {
+          "label": "C",
+          "text": "A patch of forest that a village protects"
+        },
+        {
+          "label": "D",
+          "text": "A shop for wood"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "People of the village have protected these trees for a very long time."
+    },
+    {
+      "type": "single_choice",
+      "question": "How can you tell two tigers apart in photos?",
+      "options": [
+        {
+          "label": "A",
+          "text": "By the grass around them"
+        },
+        {
+          "label": "B",
+          "text": "By their stripes"
+        },
+        {
+          "label": "C",
+          "text": "By the size of the photo"
+        },
+        {
+          "label": "D",
+          "text": "By the time of day"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "No two tigers have the same stripes."
+    },
+    {
+      "type": "single_choice",
+      "question": "A road cuts the way of the deer to the water. What helps them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A bridge, so that they can walk below the road"
+        },
+        {
+          "label": "B",
+          "text": "More lamps on the road"
+        },
+        {
+          "label": "C",
+          "text": "A wall beside the road"
+        },
+        {
+          "label": "D",
+          "text": "A louder horn on every bus"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Cars drive above, animals walk below. Their way stays open."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two things does an animal lose when its forest is cut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its stripes"
+        },
+        {
+          "label": "B",
+          "text": "Its food"
+        },
+        {
+          "label": "C",
+          "text": "Its shelter"
+        },
+        {
+          "label": "D",
+          "text": "Its name"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A habitat gives food and shelter. Without it the animal cannot stay."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two things bring many kinds of animals back to a bare valley?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Different kinds of plants"
+        },
+        {
+          "label": "B",
+          "text": "More roads"
+        },
+        {
+          "label": "C",
+          "text": "A clean stream"
+        },
+        {
+          "label": "D",
+          "text": "Only one kind of tree"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Many kinds of plants give many kinds of food and shelter."
+    },
+    {
+      "type": "true_false",
+      "question": "The Great Indian Bustard needs a thick forest.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It lives in open grassland and lays its egg on the ground."
+    },
+    {
+      "type": "true_false",
+      "question": "Project Tiger protects tigers together with their forests.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "A safe forest also helps deer, birds and trees."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The home of a plant or an animal in nature has a special name with 7 letters. It is called its ______.",
+      "correct_answer": [
+        "habitat"
+      ],
+      "marks": 1,
+      "explanation": "It gives food, water, air and shelter."
+    },
+    {
+      "type": "short_answer",
+      "question": "A forest camera took 10 photos of tigers. 5 photos show one pattern of stripes. 3 others show a different pattern. The last 2 show a new pattern again. How many different tigers are there? Write only the number.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Three kinds of stripes: 5, 3 and 2 photos. So there are 3 tigers."
+    }
+  ]
+}

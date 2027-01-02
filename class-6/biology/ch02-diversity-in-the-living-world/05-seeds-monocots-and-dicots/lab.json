@@ -1,0 +1,30 @@
+{
+  "slug": "seeds-monocots-and-dicots-c6",
+  "title": "Seeds: monocots and dicots",
+  "description": "Soak chana, maize, rajma, wheat, pea and rice, take the coat off and open them with your own fingers: two halves, or one piece? Sow two seeds, move the Sun through ten days and find the seed leaves of the young plants. Then turn three blocks with leaf, seed and root until they fit together.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Diversity in the Living World",
+    "topicNo": 5,
+    "topic": "Seeds — monocots and dicots"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Seed Opener",
+    "description": "Opens seeds and knows whether a plant has one or two seed leaves.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Soak a seed, take its coat off and open it with your fingers: two halves or one piece?",
+    "Sow two seeds, move the Sun through ten days and find their seed leaves",
+    "Turn three blocks until leaf, seed and root belong to one hidden plant",
+    "Solve five problems about seeds"
+  ]
+}

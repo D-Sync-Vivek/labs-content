@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What are the veins of a leaf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The drops of rain on it"
+        },
+        {
+          "label": "B",
+          "text": "The teeth on its edge"
+        },
+        {
+          "label": "C",
+          "text": "The thin lines on it"
+        },
+        {
+          "label": "D",
+          "text": "The stalk that holds it"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "You see them well when you hold a leaf against a bright window."
+    },
+    {
+      "type": "single_choice",
+      "question": "The small veins of a leaf make a net. What is this pattern called?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Straight venation"
+        },
+        {
+          "label": "B",
+          "text": "Reticulate venation"
+        },
+        {
+          "label": "C",
+          "text": "Parallel venation"
+        },
+        {
+          "label": "D",
+          "text": "Round venation"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Reticulate means: like a net."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these leaves has parallel veins?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Peepal"
+        },
+        {
+          "label": "B",
+          "text": "Hibiscus"
+        },
+        {
+          "label": "C",
+          "text": "Mango"
+        },
+        {
+          "label": "D",
+          "text": "Maize"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In a maize leaf the veins run side by side from the base to the tip."
+    },
+    {
+      "type": "single_choice",
+      "question": "You want to see the veins with paper and a crayon. How do you rub?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gently, with the crayon lying flat"
+        },
+        {
+          "label": "B",
+          "text": "Hard, with the tip of the crayon"
+        },
+        {
+          "label": "C",
+          "text": "Only at the tip of the leaf"
+        },
+        {
+          "label": "D",
+          "text": "Gently, on a thick card"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Then the wax stays only on the veins, because they stick out a little."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which leaves have a net of veins?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wheat"
+        },
+        {
+          "label": "B",
+          "text": "Grass"
+        },
+        {
+          "label": "C",
+          "text": "Hibiscus"
+        },
+        {
+          "label": "D",
+          "text": "Mango"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Hibiscus and mango are reticulate. Wheat and grass are parallel."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do veins do for a leaf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They make it smell good"
+        },
+        {
+          "label": "B",
+          "text": "They help to keep it flat"
+        },
+        {
+          "label": "C",
+          "text": "They catch insects"
+        },
+        {
+          "label": "D",
+          "text": "They bring water to all its parts"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Water runs through the veins, and they hold the leaf like the ribs of an umbrella."
+    },
+    {
+      "type": "true_false",
+      "question": "Two leaves with the same shape always have the same pattern of veins.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Mango and bamboo leaves look alike, but mango has a net and bamboo has lines side by side."
+    },
+    {
+      "type": "true_false",
+      "question": "In a blade of grass the veins run side by side.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Grass has parallel venation."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Veins that run side by side from the base to the tip are called ______ veins.",
+      "correct_answer": [
+        "parallel"
+      ],
+      "marks": 1,
+      "explanation": "Grass, wheat and maize have parallel veins."
+    },
+    {
+      "type": "short_answer",
+      "question": "Anu has 6 wheat leaves, 2 peepal leaves and 3 maize leaves. How many of them have parallel veins? Write only the number.",
+      "correct_answer": [
+        "9"
+      ],
+      "marks": 1,
+      "explanation": "Wheat and maize are parallel: 6 + 3 = 9."
+    }
+  ]
+}

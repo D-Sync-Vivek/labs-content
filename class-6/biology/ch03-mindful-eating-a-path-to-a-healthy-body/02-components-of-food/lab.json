@@ -1,0 +1,30 @@
+{
+  "slug": "components-of-food-c6",
+  "title": "Components of food",
+  "description": "Drag food to a child who runs, a child who grows and a child who needs protection. Pull up rings to guess the carbohydrates, proteins and fats in 100 g of food, then scan it. Compare the vitamin C, the protein or the energy of foods on a magic balance.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Mindful Eating: A Path to a Healthy Body",
+    "topicNo": 2,
+    "topic": "Components of food — carbohydrates, proteins, fats, vitamins, minerals"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Nutrient Finder",
+    "description": "Knows what is inside food and what it does in the body.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Give three children the food that helps with their job today",
+    "Guess what is in 100 g of a food, then scan it",
+    "Pile up food on a magic balance until both sides have the same amount of a nutrient",
+    "Solve five problems about the components of food"
+  ]
+}

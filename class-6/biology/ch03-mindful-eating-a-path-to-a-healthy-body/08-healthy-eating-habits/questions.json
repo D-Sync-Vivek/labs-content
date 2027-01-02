@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "When should we wash vegetables?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only after cooking"
+        },
+        {
+          "label": "B",
+          "text": "Before we peel and cut them"
+        },
+        {
+          "label": "C",
+          "text": "After we cut them into small pieces"
+        },
+        {
+          "label": "D",
+          "text": "Only when they look dirty"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The closed skin keeps the vitamins inside while we wash."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why do small pieces of food get soft faster in the stomach?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The juice reaches the middle sooner"
+        },
+        {
+          "label": "B",
+          "text": "They have no fibre"
+        },
+        {
+          "label": "C",
+          "text": "They are colder"
+        },
+        {
+          "label": "D",
+          "text": "They have more sugar"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The juice gets in from the outside. In a small piece the way to the middle is short."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where on a packet do you find how much sugar was added?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the picture on the front"
+        },
+        {
+          "label": "B",
+          "text": "In the colour of the packet"
+        },
+        {
+          "label": "C",
+          "text": "On the label at the back"
+        },
+        {
+          "label": "D",
+          "text": "In the name of the food"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The front wants to please you. The label at the back has the numbers."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these tomatoes has the fewest food miles?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One from another state"
+        },
+        {
+          "label": "B",
+          "text": "One that came by plane"
+        },
+        {
+          "label": "C",
+          "text": "One that was on a truck for two days"
+        },
+        {
+          "label": "D",
+          "text": "One from a field in the next village"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Food miles are the whole distance from the farmer to the plate."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps us to waste less food at lunch?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Take a little first"
+        },
+        {
+          "label": "B",
+          "text": "Take more when you are still hungry"
+        },
+        {
+          "label": "C",
+          "text": "Fill the thali to the edge at once"
+        },
+        {
+          "label": "D",
+          "text": "Throw the rest away quickly"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "So everybody gets enough, and nothing is left over."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Meera watches a cartoon while she eats. What can easily happen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "She swallows large pieces"
+        },
+        {
+          "label": "B",
+          "text": "She knows exactly how much she ate"
+        },
+        {
+          "label": "C",
+          "text": "She hardly tastes the food"
+        },
+        {
+          "label": "D",
+          "text": "She chews longer than usual"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Her eyes and her thoughts are on the screen."
+    },
+    {
+      "type": "true_false",
+      "question": "A food is still fine to buy long after its “best before” date.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Look at the date. If it has passed, leave the packet in the shop."
+    },
+    {
+      "type": "true_false",
+      "question": "Ketchup can have a lot of added sugar.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It is made from tomatoes, but sugar is often added. The label shows it."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The whole distance food travels from the farmer to the plate is called food ______.",
+      "correct_answer": [
+        "miles"
+      ],
+      "marks": 1,
+      "explanation": "Short food miles save fuel and keep food fresh."
+    },
+    {
+      "type": "short_answer",
+      "question": "A packet of biscuits has 30 g of added sugar. One spoon holds 5 g. How many spoons of sugar is this? Write only the number.",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "30 ÷ 5 = 6."
+    }
+  ]
+}

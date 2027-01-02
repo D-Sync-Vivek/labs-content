@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What do we call the stages from the beginning of a living thing to the adult that can have young ones?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Food"
+        },
+        {
+          "label": "B",
+          "text": "Season"
+        },
+        {
+          "label": "C",
+          "text": "Life cycle"
+        },
+        {
+          "label": "D",
+          "text": "Habitat"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Cycle means circle: the adult has young ones, and all begins again."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which legs of a tadpole grow first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The front legs"
+        },
+        {
+          "label": "B",
+          "text": "All four legs at once"
+        },
+        {
+          "label": "C",
+          "text": "The legs on the left side"
+        },
+        {
+          "label": "D",
+          "text": "The hind legs"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "First the hind legs come, then the front legs. At the end the tail gets shorter."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which is the right order for a butterfly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Egg, caterpillar, pupa, butterfly"
+        },
+        {
+          "label": "B",
+          "text": "Pupa, egg, caterpillar, butterfly"
+        },
+        {
+          "label": "C",
+          "text": "Egg, pupa, caterpillar, butterfly"
+        },
+        {
+          "label": "D",
+          "text": "Caterpillar, egg, pupa, butterfly"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "The caterpillar hatches from the egg, eats and grows. Then it becomes a pupa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why should a family pour out standing water once a week?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The water gets too cold"
+        },
+        {
+          "label": "B",
+          "text": "So no mosquito has time to grow up"
+        },
+        {
+          "label": "C",
+          "text": "The bucket gets too heavy"
+        },
+        {
+          "label": "D",
+          "text": "Frogs drink it"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "A mosquito needs about 7 to 12 days from egg to adult."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two stages of a mosquito live in water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adult"
+        },
+        {
+          "label": "B",
+          "text": "Chick"
+        },
+        {
+          "label": "C",
+          "text": "Larva"
+        },
+        {
+          "label": "D",
+          "text": "Pupa"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Larva and pupa live in standing water. The adult flies."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two young animals look quite different from their parents?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Puppy"
+        },
+        {
+          "label": "B",
+          "text": "Caterpillar"
+        },
+        {
+          "label": "C",
+          "text": "Tadpole"
+        },
+        {
+          "label": "D",
+          "text": "Calf"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "A tadpole has no legs at first, and a caterpillar has no wings. A puppy and a calf look like their parents."
+    },
+    {
+      "type": "true_false",
+      "question": "A tadpole that has just hatched breathes with gills.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It lives under water. Its lungs grow later."
+    },
+    {
+      "type": "true_false",
+      "question": "A puppy hatches from an egg.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Puppies grow inside their mother and are born."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A young animal with a long tail hatches from the egg of a frog. It is called a ______. (It begins with t.)",
+      "correct_answer": [
+        "tadpole"
+      ],
+      "marks": 1,
+      "explanation": "The tadpole lives in water. Later it grows legs and becomes a frog."
+    },
+    {
+      "type": "short_answer",
+      "question": "A hen has kept her egg warm for 15 days. The chick hatches after about 21 days. How many days are left? Write only the number.",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "21 − 15 = 6 days."
+    }
+  ]
+}

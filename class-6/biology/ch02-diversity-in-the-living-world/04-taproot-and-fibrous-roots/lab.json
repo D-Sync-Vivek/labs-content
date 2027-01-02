@@ -1,0 +1,30 @@
+{
+  "slug": "taproot-and-fibrous-roots-c6",
+  "title": "Taproot and fibrous roots",
+  "description": "Loosen the soil around a plant, lift it with your own finger and wash its roots in water: one main root, or a bunch of thin roots? Plant grass and mustard on a slope and see how much soil the rain washes away. Look at the leaves of three plants, put the right root under each one and open the ground.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Diversity in the Living World",
+    "topicNo": 4,
+    "topic": "Taproot and fibrous roots"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Root Explorer",
+    "description": "Knows a taproot from fibrous roots, and can guess the root from the leaf.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Loosen the soil, lift a plant slowly, wash its roots and find out what kind of root it has",
+    "Plant a bare slope, let it rain and see how well the roots hold the soil",
+    "Look at the leaves and guess the roots of three plants, then open the ground",
+    "Solve five problems about taproots and fibrous roots"
+  ]
+}

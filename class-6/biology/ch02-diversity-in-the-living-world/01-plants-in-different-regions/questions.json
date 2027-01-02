@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Where does the deodar grow in nature?",
+      "options": [
+        {
+          "label": "A",
+          "text": "On the coast of Kerala"
+        },
+        {
+          "label": "B",
+          "text": "In the Himalaya"
+        },
+        {
+          "label": "C",
+          "text": "In the Thar Desert"
+        },
+        {
+          "label": "D",
+          "text": "In a pond"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The deodar is a tree of cool mountains."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which of these places gets the least rain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Shimla"
+        },
+        {
+          "label": "B",
+          "text": "The coast of Kerala"
+        },
+        {
+          "label": "C",
+          "text": "The Western Ghats"
+        },
+        {
+          "label": "D",
+          "text": "The Thar Desert"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The Thar gets only about 20 cm of rain in a year."
+    },
+    {
+      "type": "single_choice",
+      "question": "Some roots of this plant stick up out of salty mud. Which plant is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Deodar"
+        },
+        {
+          "label": "B",
+          "text": "Lotus"
+        },
+        {
+          "label": "C",
+          "text": "Mangrove"
+        },
+        {
+          "label": "D",
+          "text": "Khejri"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Mangroves grow on muddy coasts such as the Sundarbans."
+    },
+    {
+      "type": "single_choice",
+      "question": "What does the word biodiversity mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All the different kinds of plants and animals in a region"
+        },
+        {
+          "label": "B",
+          "text": "A very large tree"
+        },
+        {
+          "label": "C",
+          "text": "The rain of one year"
+        },
+        {
+          "label": "D",
+          "text": "A list of vegetables"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Many different kinds means great biodiversity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two plants are at home on the coast?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pine"
+        },
+        {
+          "label": "B",
+          "text": "Coconut palm"
+        },
+        {
+          "label": "C",
+          "text": "Deodar"
+        },
+        {
+          "label": "D",
+          "text": "Mangrove"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Deodar and pine grow in the mountains."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is right on a nature walk?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Break off branches"
+        },
+        {
+          "label": "B",
+          "text": "Taste unknown berries"
+        },
+        {
+          "label": "C",
+          "text": "Draw the plants that you see"
+        },
+        {
+          "label": "D",
+          "text": "Go with a grown-up"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Look and draw, but leave the plants as they are."
+    },
+    {
+      "type": "true_false",
+      "question": "A desert is always hot.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Ladakh is a cold desert. A desert is always dry."
+    },
+    {
+      "type": "true_false",
+      "question": "In a warm region with very much rain, tall trees grow close together.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Such a forest is called a rainforest."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The khejri is a tree of the hot, dry ______ Desert in Rajasthan.",
+      "correct_answer": [
+        "Thar"
+      ],
+      "marks": 1,
+      "explanation": "The Thar Desert gets hardly any rain."
+    },
+    {
+      "type": "short_answer",
+      "question": "Arif sees 6 coconut palms, 3 banana plants and 1 mangrove. How many kinds of plants are these? Write only the number.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "There are 10 plants, but only 3 kinds."
+    }
+  ]
+}

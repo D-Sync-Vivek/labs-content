@@ -1,0 +1,30 @@
+{
+  "slug": "animals-and-their-habitats-c6",
+  "title": "Animals and their habitats",
+  "description": "Pour water, plant grass and put up a nest box until a fish, a frog or a sparrow finds food, water, air and shelter. Move your binoculars slowly over a pond and find out which animals live in the water, on land or in both. Lead a dolphin, a fish, a frog and a deer to all that they need.",
+  "subject": "Biology",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "Diversity in the Living World",
+    "topicNo": 6,
+    "topic": "Animals and their habitats"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Habitat Hero",
+    "description": "Knows what a habitat gives: food, water, air and shelter, in the water and on land.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Build a home with water, plants, stones and a nest box until every need of an animal is met",
+    "Watch a pond quietly and find out which animals use the water, the land or both",
+    "Lead a dolphin, a fish, a frog and a deer to food, water, air and shelter",
+    "Solve five problems about animals and their homes"
+  ]
+}
