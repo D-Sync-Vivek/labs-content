@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A push from six sides",
+    "content": "The metal ion has electrons in five **d orbitals**. In a lonely ion all five have the same energy.\n\nNow six partners sit down on the seats. They carry negative charge on the side of the metal, and negative charges push each other away. 👐\n\n- **Two** orbitals point straight at the partners: strong push, they go **up**.\n- **Three** orbitals point between the partners: weak push, they go **down**.\n\nThis is the idea of the **crystal field theory**."
+  },
+  {
+    "title": "The names for your exam",
+    "content": "| In this lab | Exam word |\n|---|---|\n| upper two | $e_g$: $d_{z^2}$ and $d_{x^2-y^2}$ |\n| lower three | $t_{2g}$: $d_{xy}$, $d_{yz}$ and $d_{zx}$ |\n| the step | crystal field splitting $\\Delta_o$ |\n\nThe small *o* means octahedral.\n\nThe upper two rise by $\\frac{3}{5}\\Delta_o$, the lower three sink by $\\frac{2}{5}\\Delta_o$. So the average stays the same: $2 \\times \\frac35 = 3 \\times \\frac25$."
+  },
+  {
+    "title": "Pair up or climb?",
+    "content": "The first three electrons sit below, each in its own orbital. Number 4 has a choice:\n\n- **climb** up: this costs the step $\\Delta_o$\n- **pair up** below: this costs the pairing energy $P$\n\nThe cheaper way wins.\n\n| Partners | Step | Electrons | Name |\n|---|---|---|---|\n| weak | $\\Delta_o < P$ | climb | high spin |\n| strong | $\\Delta_o > P$ | pair up | low spin |\n\nFe²⁺ with six H₂O has four single electrons. Fe²⁺ with six CN⁻ has none."
+  },
+  {
+    "title": "Weak and strong partners",
+    "content": "The ligands can be put in order. This order is the **spectrochemical series**. It was found by experiments with light:\n\n$$I^- < Br^- < SCN^- < Cl^- < S^{2-} < F^- < OH^- < C_2O_4^{2-} < H_2O$$\n$$< NCS^- < edta^{4-} < NH_3 < en < CN^- < CO$$\n\nOn the left: small step. On the right: large step.\n\n**Good to remember:** halides are weak, water is in the middle, ammonia is stronger, CN⁻ and CO are the strongest."
+  },
+  {
+    "title": "Where the colour comes from",
+    "content": "White light is a mix of all colours. 🌈 An electron takes the light that fits the step, and jumps from $t_{2g}$ to $e_g$. We see the rest.\n\n| Complex | Light taken | We see |\n|---|---|---|\n| $[Co(NH_3)_5Cl]^{2+}$ | yellow, 535 nm | violet |\n| $[Co(NH_3)_5(H_2O)]^{3+}$ | blue-green, 500 nm | red |\n| $[Co(NH_3)_6]^{3+}$ | blue, 475 nm | yellow-orange |\n| $[Ti(H_2O)_6]^{3+}$ | blue-green, 498 nm | violet |\n\n**Common mistake:** we do not see the colour that is taken. We see its partner on the colour wheel."
+  },
+  {
+    "title": "No partners, no colour",
+    "content": "Without ligands there is no splitting, and so no colour of this kind.\n\n- Blue copper sulphate, $CuSO_4 \\cdot 5H_2O$, turns **white** when you heat it and the water leaves. Add water, and it is blue again. 💧\n- $[Ti(H_2O)_6]Cl_3$ also loses its colour when its water is removed.\n\nIons with $d^0$ or $d^{10}$, like Sc³⁺ and Zn²⁺, are colourless too: there is no electron that can jump, or no free place for it."
+  },
+  {
+    "title": "Four seats, and the limits",
+    "content": "With **four** partners in a tetrahedron it is the other way round: three orbitals go up, two go down. The step is smaller:\n\n$$\\Delta_t = \\tfrac{4}{9}\\,\\Delta_o$$\n\nIt is too small to force pairs. So tetrahedral complexes are almost always high spin.\n\n**Limits:** the theory treats ligands as simple point charges. Then negative ions should push most. But they are at the *weak* end of the series! Real bonds are also partly covalent.\n\n**In the lab:** in Why colours?, compare H₂O and NH₃."
+  }
+]

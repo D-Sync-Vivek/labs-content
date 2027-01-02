@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is NH₃ called when it sits on a metal ion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ammonium"
+        },
+        {
+          "label": "B",
+          "text": "ammonia"
+        },
+        {
+          "label": "C",
+          "text": "ammine"
+        },
+        {
+          "label": "D",
+          "text": "nitrido"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The ligand NH₃ is called ammine, with two m."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the name of [Co(NH₃)₆]Cl₃?",
+      "options": [
+        {
+          "label": "A",
+          "text": "hexaamminecobalt(III) chloride"
+        },
+        {
+          "label": "B",
+          "text": "hexaamminecobaltate(III) chloride"
+        },
+        {
+          "label": "C",
+          "text": "hexaamminecobalt(III) trichloride"
+        },
+        {
+          "label": "D",
+          "text": "cobalt(III) hexaammine chloride"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Six NH₃, cobalt with 3+, and free chloride. We do not count the free ions."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which word do we use for copper in a negative bracket?",
+      "options": [
+        {
+          "label": "A",
+          "text": "copperate"
+        },
+        {
+          "label": "B",
+          "text": "copper"
+        },
+        {
+          "label": "C",
+          "text": "cupric"
+        },
+        {
+          "label": "D",
+          "text": "cuprate"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Copper uses its Latin name cuprum and the ending -ate."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the formula of diamminedichloridoplatinum(II)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Pt(NH₃)₂]Cl₂"
+        },
+        {
+          "label": "B",
+          "text": "[Pt(NH₃)₂Cl₂]"
+        },
+        {
+          "label": "C",
+          "text": "[Pt(NH₃)₄]Cl₂"
+        },
+        {
+          "label": "D",
+          "text": "[Pt(NH₃)Cl₂]"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Two NH₃ and two Cl⁻ sit on Pt²⁺. The charge is 2 − 2 = 0, so nothing is outside."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which names of partners on a seat are right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂O: aqua"
+        },
+        {
+          "label": "B",
+          "text": "CN⁻: cyanido"
+        },
+        {
+          "label": "C",
+          "text": "Cl⁻: chloride"
+        },
+        {
+          "label": "D",
+          "text": "CO: carbonate"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "H₂O is aqua and CN⁻ is cyanido. Cl⁻ is chlorido and CO is carbonyl."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In which of these does the metal end in -ate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Ag(NH₃)₂]Cl"
+        },
+        {
+          "label": "B",
+          "text": "K₄[Fe(CN)₆]"
+        },
+        {
+          "label": "C",
+          "text": "K₂[Ni(CN)₄]"
+        },
+        {
+          "label": "D",
+          "text": "K₂[CuCl₄]"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The brackets [Fe(CN)₆]⁴⁻, [Ni(CN)₄]²⁻ and [CuCl₄]²⁻ are negative. [Ag(NH₃)₂]⁺ is positive."
+    },
+    {
+      "type": "true_false",
+      "question": "In the name, chlorido comes before ammine, because there can be more chlorides.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The partners stand in the order of the alphabet: ammine before chlorido."
+    },
+    {
+      "type": "true_false",
+      "question": "The Roman number in the name shows the charge of the metal, not of the whole bracket.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "In [Co(NH₃)₅Cl]²⁺ we write cobalt(III), although the bracket is 2+."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Potassium hexacyanidoferrate(II) is K₄[Fe(CN)₆]. Potassium hexacyanidoferrate(III) has ______ potassium ions in its formula.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Fe³⁺ with six CN⁻ has the charge 3−. Three K⁺ balance it: K₃[Fe(CN)₆]."
+    },
+    {
+      "type": "short_answer",
+      "question": "Write the name of [Co(NH₃)₄Cl₂]Cl and explain the order of the words.",
+      "correct_answer": [
+        "Tetraamminedichloridocobalt(III) chloride. First come the ligands in alphabetical order (ammine, chlorido), then the metal with its oxidation number, and at the end the free ion chloride."
+      ],
+      "marks": 1,
+      "explanation": "Three Cl⁻ in all give cobalt the charge 3+."
+    }
+  ]
+}

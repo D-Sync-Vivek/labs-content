@@ -1,0 +1,31 @@
+{
+  "slug": "05-valence-bond-theory-c12",
+  "title": "Valence bond theory: orbitals for the partners",
+  "description": "Make room for electron pairs in the boxes of a metal ion, see how the boxes give the shape, and test the picture with a magnet.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 5,
+    "chapter": "Coordination Compounds",
+    "topicNo": 5,
+    "topic": "Valence bond theory"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Box Planner",
+    "description": "Can find the hybridisation, the shape and the magnetism of a complex with the valence bond theory.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Make room",
+    "Which shape?",
+    "Magnet test",
+    "Challenge"
+  ]
+}

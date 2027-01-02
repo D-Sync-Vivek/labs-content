@@ -1,0 +1,30 @@
+[
+  {
+    "title": "The big idea: seats",
+    "content": "Think of a metal ion as a round table with a fixed number of **seats**. 🪑 Cobalt, Co³⁺, has **six** seats.\n\nSmall partners sit down on these seats, for example ammonia, $NH_3$, or chloride, Cl⁻. They are held tightly.\n\nWhoever finds no seat swims freely in the water.\n\nThis is the idea of **Alfred Werner**. He had it in 1893, and in 1913 he won the Nobel Prize for it."
+  },
+  {
+    "title": "Free or held?",
+    "content": "How can you see who is free? Add **silver ions**, Ag⁺. They catch free chloride and make a white solid:\n\n$$Ag^+ + Cl^- \\rightarrow AgCl$$\n\nSilver cannot take a chloride away from its seat. So the white solid counts only the **free** chlorides.\n\n| Salt | Free Cl⁻ | Held Cl⁻ |\n|---|---|---|\n| yellow | 3 | 0 |\n| purple | 2 | 1 |\n| green | 1 | 2 |"
+  },
+  {
+    "title": "How to read the formula",
+    "content": "The square bracket shows who has a seat:\n\n$$[\\,Co(NH_3)_5Cl\\,]\\;Cl_2$$\n\n- **Inside** the bracket: cobalt with five NH₃ and one Cl on its seats\n- **Outside** the bracket: two free Cl⁻\n\nIn water the bracket stays together as **one** ion. So this salt gives 1 + 2 = 3 ions.\n\n**Common mistake:** to count all three chlorides as free."
+  },
+  {
+    "title": "No seat stays empty",
+    "content": "Cobalt always wants six partners. When an NH₃ is missing, a Cl⁻ sits down:\n\n| NH₃ | Cl⁻ on a seat | Free Cl⁻ | Formula |\n|---|---|---|---|\n| 6 | 0 | 3 | $[Co(NH_3)_6]Cl_3$ |\n| 5 | 1 | 2 | $[Co(NH_3)_5Cl]Cl_2$ |\n| 4 | 2 | 1 | $[Co(NH_3)_4Cl_2]Cl$ |\n| 3 | 3 | 0 | $[Co(NH_3)_3Cl_3]$ |\n\nFree ions carry the current. With three NH₃ nothing is free, and the lamp stays dark. 💡"
+  },
+  {
+    "title": "The words for your exam",
+    "content": "Werner used two words. Today we have two others:\n\n| In this lab | Werner | Today |\n|---|---|---|\n| charge of the metal ion | **primary valence** | oxidation number |\n| number of seats | **secondary valence** | coordination number |\n\n- Only negative ions can satisfy the primary valence. It can ionise.\n- Negative ions **or** neutral molecules can satisfy the secondary valence. It cannot ionise, and its number is fixed.\n\nA Cl⁻ on a seat does both jobs at the same time."
+  },
+  {
+    "title": "Two colours from the same parts",
+    "content": "Put four NH₃ and two Cl⁻ around cobalt. There are two ways:\n\n- the two Cl⁻ are **neighbours**: the salt is violet 🟣\n- the two Cl⁻ are **opposite**: the salt is green 🟢\n\nSo the seats have fixed places in space. They form an **octahedron**: one seat above, one below, and four around.\n\nIn a flat ring of six seats there would be three ways. But chemists found only two salts. That is how Werner knew the shape."
+  },
+  {
+    "title": "Double salt or complex?",
+    "content": "Some salts only look like complexes.\n\n- A **double salt**, like Mohr's salt $FeSO_4\\cdot(NH_4)_2SO_4\\cdot 6H_2O$, falls apart completely in water. Every ion is free, and you can find each one with a test.\n- A **complex**, like $K_4[Fe(CN)_6]$, keeps its bracket together. The test for Fe²⁺ finds nothing.\n\n**In the lab:** in Six seats, change to platinum. How many seats does Pt²⁺ have?"
+  }
+]

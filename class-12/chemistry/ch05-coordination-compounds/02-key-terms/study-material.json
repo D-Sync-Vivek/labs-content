@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Four words for one picture",
+    "content": "A metal ion has **seats**, and partners sit down on them. 🪑 Look at the salt $[Co(NH_3)_5Cl]Cl_2$:\n\n| Word | Meaning | Here |\n|---|---|---|\n| **central ion** | the metal in the middle | Co³⁺ |\n| **ligand** | a partner on a seat | NH₃ and one Cl⁻ |\n| **coordination sphere** | the metal with its ligands | $[Co(NH_3)_5Cl]^{2+}$ |\n| **counter ion** | a free ion outside | two Cl⁻ |\n\nIn water the sphere stays together. The counter ions swim away."
+  },
+  {
+    "title": "Hands on seats",
+    "content": "A ligand holds on to the metal with an atom that gives an electron pair. Call this atom a **hand**. ✋\n\n| Ligand | Hands | Word |\n|---|---|---|\n| Cl⁻, NH₃, H₂O | 1 | unidentate |\n| en, oxalate $C_2O_4^{2-}$ | 2 | didentate |\n| EDTA⁴⁻ | 6 | hexadentate |\n\n*en* is short for ethane-1,2-diamine, $H_2N{-}CH_2{-}CH_2{-}NH_2$. Its two hands are the two N atoms."
+  },
+  {
+    "title": "The coordination number",
+    "content": "The **coordination number** tells how many seats are taken. Count the **hands**, not the partners:\n\n- $[Co(NH_3)_6]^{3+}$: 6 × 1 = **6**\n- $[Co(en)_3]^{3+}$: 3 × 2 = **6**\n- $[Ag(NH_3)_2]^+$: 2 × 1 = **2**\n\n**Common mistake:** to say 3 for $[Co(en)_3]^{3+}$, because you see three ligands."
+  },
+  {
+    "title": "Rings that hold tight",
+    "content": "When one ligand grips the same metal ion with two or more hands, it closes a **ring**. Such a complex is called a **chelate**. 🦀 The word comes from the claw of a crab.\n\nChelates are more stable than similar complexes with one-handed ligands. If one hand lets go, the other one still holds on.\n\nEDTA⁴⁻ can grip with six hands. So it catches metal ions very well."
+  },
+  {
+    "title": "One ligand, two different hands",
+    "content": "Some ligands have two different atoms that could hold on, but they use only **one** at a time. They are called **ambidentate**.\n\n- $NO_2^-$ can hold on with N or with O.\n- $SCN^-$ can hold on with S or with N.\n\nDo not mix this up with a didentate ligand. That one uses **both** hands at the same time."
+  },
+  {
+    "title": "Find the charge of the metal",
+    "content": "The **oxidation number** is the charge that the metal brings. Use this rule:\n\n> metal + ligands = charge of the bracket\n\n**Example:** $[Fe(CN)_6]^{4-}$\n\n$$x + 6 \\cdot (-1) = -4 \\quad\\Rightarrow\\quad x = +2$$\n\nSo it is iron(II). NH₃, H₂O, CO and en count as 0. Cl⁻ and CN⁻ count as −1."
+  },
+  {
+    "title": "Shapes and mixtures",
+    "content": "Join the seats with lines, and you get a body: the **coordination polyhedron**.\n\n- 6 seats: octahedron, $[Co(NH_3)_6]^{3+}$\n- 4 seats: tetrahedron, $[Ni(CO)_4]$, or flat square, $[PtCl_4]^{2-}$\n\nTwo more words: **homoleptic** means only one kind of ligand, like $[Co(NH_3)_6]^{3+}$. **Heteroleptic** means different kinds, like $[Co(NH_3)_4Cl_2]^+$.\n\n**In the lab:** in How many hands?, compare three en with one EDTA. Which one needs fewer partners?"
+  }
+]

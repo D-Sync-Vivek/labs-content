@@ -1,0 +1,22 @@
+{
+  "slug": "coordination-compounds-c12",
+  "title": "Coordination Compounds",
+  "description": "Class 12 Chemistry virtual labs on coordination compounds.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 5,
+    "chapter": "Coordination Compounds",
+    "topics": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  }
+}

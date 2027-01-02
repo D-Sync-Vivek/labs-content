@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which substance is used to measure the hardness of water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "EDTA"
+        },
+        {
+          "label": "B",
+          "text": "cis-platin"
+        },
+        {
+          "label": "C",
+          "text": "chlorophyll"
+        },
+        {
+          "label": "D",
+          "text": "Ni(CO)₄"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It wraps around Ca²⁺ and Mg²⁺ one by one."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which metal is in chlorophyll?",
+      "options": [
+        {
+          "label": "A",
+          "text": "iron"
+        },
+        {
+          "label": "B",
+          "text": "cobalt"
+        },
+        {
+          "label": "C",
+          "text": "magnesium"
+        },
+        {
+          "label": "D",
+          "text": "platinum"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Iron is in haemoglobin, and cobalt is in vitamin B₁₂."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gold is dissolved with cyanide and air. What brings the metal back?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sand"
+        },
+        {
+          "label": "B",
+          "text": "zinc"
+        },
+        {
+          "label": "C",
+          "text": "oxygen"
+        },
+        {
+          "label": "D",
+          "text": "more cyanide"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Zinc is less noble than gold and takes its place in the complex."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is carbon monoxide so dangerous?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It dissolves the iron in the blood."
+        },
+        {
+          "label": "B",
+          "text": "It makes the blood too warm."
+        },
+        {
+          "label": "C",
+          "text": "It turns oxygen into ozone."
+        },
+        {
+          "label": "D",
+          "text": "It blocks the seats for oxygen in the blood."
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "CO holds on to iron about 200 times more strongly than oxygen."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are complexes of a metal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "haemoglobin"
+        },
+        {
+          "label": "B",
+          "text": "vitamin B₁₂"
+        },
+        {
+          "label": "C",
+          "text": "sugar"
+        },
+        {
+          "label": "D",
+          "text": "cis-platin"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Haemoglobin contains iron, vitamin B₁₂ cobalt, and cis-platin platinum. Sugar has no metal."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "For what is EDTA used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "to make leaves green"
+        },
+        {
+          "label": "B",
+          "text": "to measure the hardness of water"
+        },
+        {
+          "label": "C",
+          "text": "to help people with lead poisoning"
+        },
+        {
+          "label": "D",
+          "text": "to carry oxygen"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "EDTA measures hard water and helps against lead poisoning."
+    },
+    {
+      "type": "true_false",
+      "question": "One EDTA can hold one calcium ion with six hands.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "EDTA is a hexadentate ligand."
+    },
+    {
+      "type": "true_false",
+      "question": "cis-platin contains gold.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It contains platinum: [Pt(NH₃)₂Cl₂]."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A haemoglobin has four seats for oxygen. CO blocks two of them. It can still carry ______ oxygen molecules.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "4 − 2 = 2."
+    },
+    {
+      "type": "short_answer",
+      "question": "Explain in simple words how gold is won from sand with cyanide.",
+      "correct_answer": [
+        "Cyanide and oxygen turn the gold into the complex [Au(CN)₂]⁻, which dissolves in water. The sand is filtered off. Then zinc is added, and the gold falls out as metal."
+      ],
+      "marks": 1,
+      "explanation": "The complex makes the gold soluble, so it can be separated from the sand."
+    }
+  ]
+}

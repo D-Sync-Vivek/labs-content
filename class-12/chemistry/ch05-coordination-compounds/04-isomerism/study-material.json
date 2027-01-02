@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Same parts, different thing",
+    "content": "Take the same bricks and build two different houses. 🏠🏡 In chemistry we call such twins **isomers**: the same atoms, but another arrangement.\n\nIsomers can have another colour, another effect, or react in another way.\n\nThere are two families:\n\n- **Stereoisomers:** the same partners on the seats, but at other places in space.\n- **Structural isomers:** other bonds. For example, another partner has the seat."
+  },
+  {
+    "title": "Neighbours or opposite",
+    "content": "Platinum has four seats in a flat square. Two NH₃ and two Cl⁻ sit down:\n\n- **cis**: the two Cl⁻ are neighbours\n- **trans**: the two Cl⁻ are opposite\n\nThese are *geometrical isomers*. The cis form, **cisplatin**, is a medicine against cancer. The trans form does not help. 💊\n\n**Common mistake:** a tetrahedron has no cis and trans, because all its seats are neighbours."
+  },
+  {
+    "title": "Six seats: cis, trans, fac and mer",
+    "content": "An octahedron has neighbours and opposite seats too.\n\n- $[Co(NH_3)_4Cl_2]^+$: **cis** is violet, **trans** is green.\n\nWith three and three partners, as in $[Co(NH_3)_3(NO_2)_3]$, there are two forms:\n\n- **fac** (facial): three equal partners share one face of the octahedron\n- **mer** (meridional): three equal partners make a half ring around the metal"
+  },
+  {
+    "title": "Left hand, right hand",
+    "content": "Hold your hands in front of each other. They are mirror images, but a left glove does not fit the right hand. 🧤\n\nSome complexes are like this, for example $[Co(en)_3]^{3+}$. The two hands are **optical isomers**, or *enantiomers*.\n\nThey turn the plane of polarised light in opposite directions:\n\n- **d** form: to the right\n- **l** form: to the left\n\nThe cis form of $[Co(en)_2Cl_2]^+$ also has two hands. The trans form has not: it fits on its mirror image."
+  },
+  {
+    "title": "Who has the seat?",
+    "content": "Two salts are made of cobalt, five NH₃, one bromide and one sulphate:\n\n| Salt | Free ion | Test |\n|---|---|---|\n| $[Co(NH_3)_5Br]SO_4$ | sulphate | white solid with Ba²⁺ |\n| $[Co(NH_3)_5SO_4]Br$ | bromide | pale yellow solid with Ag⁺ |\n\nThey are **ionisation isomers**: they set free different ions in water."
+  },
+  {
+    "title": "Three more kinds",
+    "content": "- **Linkage isomers:** a partner can hold on with two different atoms. NO₂⁻ uses nitrogen (yellow complex) or oxygen (red complex): $[Co(NH_3)_5(NO_2)]Cl_2$.\n- **Coordination isomers:** two metals swap all their partners: $[Co(NH_3)_6][Cr(CN)_6]$ and $[Cr(NH_3)_6][Co(CN)_6]$.\n- **Solvate isomers:** water has a seat or is only packed in the crystal: $[Cr(H_2O)_6]Cl_3$ is violet, $[Cr(H_2O)_5Cl]Cl_2\\cdot H_2O$ is grey-green."
+  },
+  {
+    "title": "How to find isomers",
+    "content": "Ask three questions, one after the other:\n\n1. Can **another ion** go outside the bracket? Then there are structural isomers.\n2. Can two equal partners be **neighbours or opposite**? Then there are cis and trans.\n3. Does the complex fit on its **mirror image**? If not, there are two hands.\n\n**In the lab:** in Mirror hands, find the turn that makes the complex with two en and two Cl fit."
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In which form of [Pt(NH₃)₂Cl₂] are the two Cl⁻ neighbours?",
+      "options": [
+        {
+          "label": "A",
+          "text": "trans"
+        },
+        {
+          "label": "B",
+          "text": "mer"
+        },
+        {
+          "label": "C",
+          "text": "cis"
+        },
+        {
+          "label": "D",
+          "text": "fac"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "cis means on the same side. trans means opposite."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why has a tetrahedral complex with two and two partners no cis and trans forms?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has too many partners."
+        },
+        {
+          "label": "B",
+          "text": "Its partners move too fast."
+        },
+        {
+          "label": "C",
+          "text": "It has no metal in the middle."
+        },
+        {
+          "label": "D",
+          "text": "All its seats are neighbours."
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "There are no opposite seats in a tetrahedron, so nothing can be trans."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which complex has a left and a right form?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Co(NH₃)₆]³⁺"
+        },
+        {
+          "label": "B",
+          "text": "[Co(en)₃]³⁺"
+        },
+        {
+          "label": "C",
+          "text": "[Pt(NH₃)₄]²⁺"
+        },
+        {
+          "label": "D",
+          "text": "[Ni(CO)₄]"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "It does not fit on its mirror image, like a left and a right hand."
+    },
+    {
+      "type": "single_choice",
+      "question": "[Co(NH₃)₅Br]SO₄ and [Co(NH₃)₅SO₄]Br are",
+      "options": [
+        {
+          "label": "A",
+          "text": "ionisation isomers"
+        },
+        {
+          "label": "B",
+          "text": "optical isomers"
+        },
+        {
+          "label": "C",
+          "text": "linkage isomers"
+        },
+        {
+          "label": "D",
+          "text": "cis and trans forms"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "They set free different ions in water: sulphate or bromide."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements about optical isomers are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They have different formulas"
+        },
+        {
+          "label": "B",
+          "text": "They are mirror images of each other"
+        },
+        {
+          "label": "C",
+          "text": "They turn polarised light in opposite directions"
+        },
+        {
+          "label": "D",
+          "text": "They always have different colours"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "They are mirror images that do not cover each other, and they turn polarised light in opposite directions. They have the same formula."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which partners can hold on with two different atoms, one at a time?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NO₂⁻"
+        },
+        {
+          "label": "B",
+          "text": "NH₃"
+        },
+        {
+          "label": "C",
+          "text": "Cl⁻"
+        },
+        {
+          "label": "D",
+          "text": "SCN⁻"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "NO₂⁻ uses N or O, and SCN⁻ uses S or N. They give linkage isomers."
+    },
+    {
+      "type": "true_false",
+      "question": "The trans form of [Co(en)₂Cl₂]⁺ has a left and a right hand.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The trans form fits on its mirror image. Only the cis form has two hands."
+    },
+    {
+      "type": "true_false",
+      "question": "cis and trans [Co(NH₃)₄Cl₂]⁺ have the same formula, but different colours.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "cis is violet, trans is green."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A flat square complex has two NH₃ and two Cl⁻ on its seats. It has ______ geometrical isomers.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "cis and trans."
+    },
+    {
+      "type": "short_answer",
+      "question": "You have two salts with the formula CoBr(SO₄)(NH₃)₅. How can you tell them apart with barium chloride?",
+      "correct_answer": [
+        "Barium ions make a white solid, BaSO₄, only with free sulphate. So the salt that gives the solid is [Co(NH₃)₅Br]SO₄. The other one, [Co(NH₃)₅SO₄]Br, gives nothing."
+      ],
+      "marks": 1,
+      "explanation": "Sulphate on a seat is held by cobalt, and barium cannot catch it."
+    }
+  ]
+}

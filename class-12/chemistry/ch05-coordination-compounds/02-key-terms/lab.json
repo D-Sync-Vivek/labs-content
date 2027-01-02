@@ -1,0 +1,31 @@
+{
+  "slug": "02-key-terms-c12",
+  "title": "Key terms: ligand, sphere, coordination number",
+  "description": "Light up the parts of a complex, count hands on seats, and find the charge of the metal with red and blue blocks.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 5,
+    "chapter": "Coordination Compounds",
+    "topicNo": 2,
+    "topic": "Key terms"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Word Master",
+    "description": "Can name the parts of a complex, find the coordination number and the charge of the metal ion.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Who is who?",
+    "How many hands?",
+    "Find the charge",
+    "Challenge"
+  ]
+}

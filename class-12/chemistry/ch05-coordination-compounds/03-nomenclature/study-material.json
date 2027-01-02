@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A name is a train",
+    "content": "Names like *pentaamminechloridocobalt(III) chloride* look terrible. But they are built like a **train**: every wagon says one thing. 🚂\n\n| Wagon | It tells |\n|---|---|\n| penta | five |\n| ammine | NH₃ |\n| chlorido | one Cl⁻ on a seat |\n| cobalt | the metal |\n| (III) | its charge, 3+ |\n| chloride | free Cl⁻ outside |\n\nThe formula is $[Co(NH_3)_5Cl]Cl_2$."
+  },
+  {
+    "title": "Tags for the partners",
+    "content": "A partner on a seat is called a **ligand**, and it gets a special name:\n\n| Ligand | Name on a seat |\n|---|---|\n| NH₃ | ammine |\n| H₂O | aqua |\n| CO | carbonyl |\n| Cl⁻ | chlorido |\n| CN⁻ | cyanido |\n| OH⁻ | hydroxido |\n\n**Rule:** negative ligands end in **-ido**. Neutral ones keep their name, but NH₃, H₂O and CO have special names.\n\n**Common mistake:** *ammine* (the ligand NH₃) has two m. *Amine* with one m is an organic compound."
+  },
+  {
+    "title": "The order of the wagons",
+    "content": "1. The **plus ion** comes first, then the minus ion. Just like in sodium chloride.\n2. Inside the bracket: first the ligands, then the metal.\n3. Ligands stand in the order of the **alphabet**. The count word does not matter: *penta**a**mmine* comes before *di**c**hlorido*, because a comes before c.\n4. The **oxidation number** of the metal follows in brackets, as a Roman number.\n\nThere are no spaces inside the name of one ion."
+  },
+  {
+    "title": "Count words",
+    "content": "| Number | Word |\n|---|---|\n| 2 | di |\n| 3 | tri |\n| 4 | tetra |\n| 5 | penta |\n| 6 | hexa |\n\nSome ligands have a number in their own name, for example **ethane-1,2-diamine** (short: en). To avoid confusion we say **bis** for two and **tris** for three:\n\n$[Co(en)_3]^{3+}$ is tris(ethane-1,2-diamine)cobalt(III).\n\nWe never count the free ions: $Cl_2$ outside is simply chloride."
+  },
+  {
+    "title": "How to find the Roman number",
+    "content": "Add all charges. The sum must be the charge of the bracket.\n\n> Example: $[Co(NH_3)_5Cl]Cl_2$\n>\n> - Two free Cl⁻ outside, so the bracket is 2+.\n> - Inside: NH₃ has no charge, Cl⁻ has one minus.\n> - Cobalt + (−1) = +2, so cobalt is **+3**.\n\nThe number in the name is the charge of the **metal**, not of the bracket."
+  },
+  {
+    "title": "When the metal ends in -ate",
+    "content": "If the bracket is **negative**, the metal gets the ending **-ate**. Some metals use their Latin name:\n\n| Metal | In a minus bracket |\n|---|---|\n| cobalt | cobaltate |\n| nickel | nickelate |\n| iron | ferrate |\n| copper | cuprate |\n| silver | argentate |\n\n$K_4[Fe(CN)_6]$ is potassium hexacyanidoferrate(II).\n\n$[Ag(NH_3)_2]Cl$ is diamminesilver(I) chloride: the bracket is positive, so silver keeps its name."
+  },
+  {
+    "title": "From the name to the formula",
+    "content": "Now the other way. *Tetraamminedichloridocobalt(III) chloride*:\n\n1. Metal: Co, with charge 3+\n2. Ligands: four NH₃ and two Cl⁻\n3. Bracket: $3 - 2 = +1$\n4. Outside: one Cl⁻ makes it neutral\n\n$$[Co(NH_3)_4Cl_2]Cl$$\n\nIn the formula the metal comes first, in the name it comes after the ligands. ✏️\n\n**In the lab:** in Name train, choose Salt 3 and say every wagon before it arrives."
+  }
+]

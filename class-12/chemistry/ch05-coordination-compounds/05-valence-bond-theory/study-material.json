@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A box for every pair",
+    "content": "A metal ion has seats for its partners. But what is a seat made of? 🪑\n\nLinus Pauling gave a simple answer: a seat is an **empty orbital** of the metal ion. We draw it as an empty box. Every partner brings a **pair of electrons** and puts it into one box.\n\nSo six partners need six empty boxes, and four partners need four. This is the **valence bond theory**."
+  },
+  {
+    "title": "Strong and weak partners",
+    "content": "Co³⁺ has six electrons in its five 3d boxes. Four of them are alone.\n\n- A **strong** partner, like NH₃ or CN⁻, pushes them together into pairs. Two 3d boxes get free.\n- A **weak** partner, like F⁻ or Cl⁻, cannot do this. The electrons stay alone.\n\n| Complex | Electrons alone | Boxes in use |\n|---|---|---|\n| $[Co(NH_3)_6]^{3+}$ | 0 | $d^2sp^3$ |\n| $[CoF_6]^{3-}$ | 4 | $sp^3d^2$ |"
+  },
+  {
+    "title": "Mixing the boxes",
+    "content": "The boxes that are used are different: some are s, some p, some d. But all seats of the complex are equal. So the boxes must **mix** first. This is called **hybridisation**.\n\nThe name tells you what is in the mix:\n\n$$sp^3 = 1\\,s + 3\\,p = 4 \\text{ boxes}$$\n\n$$d^2sp^3 = 2\\,d + 1\\,s + 3\\,p = 6 \\text{ boxes}$$\n\n**Common mistake:** the small number 3 belongs only to p, not to s."
+  },
+  {
+    "title": "The mix gives the shape",
+    "content": "| Seats | Mix | Shape | Example |\n|---|---|---|---|\n| 4 | $sp^3$ | tetrahedron | $[NiCl_4]^{2-}$ |\n| 4 | $dsp^2$ | flat square | $[Ni(CN)_4]^{2-}$ |\n| 5 | $sp^3d$ | trigonal bipyramid | $[Fe(CO)_5]$ |\n| 6 | $d^2sp^3$ or $sp^3d^2$ | octahedron | $[Co(NH_3)_6]^{3+}$ |\n\nBoth nickel complexes have four partners. But CN⁻ is strong and sets one 3d box free. So the shape is different."
+  },
+  {
+    "title": "Ask the magnet",
+    "content": "An electron that is **alone** acts like a tiny magnet. In a pair, two electrons cancel each other. 🧲\n\n- **Paramagnetic:** some electrons are alone, a magnet pulls.\n- **Diamagnetic:** all electrons are in pairs, no pull.\n\nWith $n$ lonely electrons the magnetic moment is $\\mu = \\sqrt{n(n+2)}$ BM. For $[NiCl_4]^{2-}$ with $n = 2$ this is 2.83 BM.\n\nSo you can measure which picture of the boxes is right."
+  },
+  {
+    "title": "Inner and outer orbitals",
+    "content": "In $d^2sp^3$ the partners use **3d** boxes. They lie inside, below 4s. Such a complex is called an **inner orbital complex**, or *low spin*: few electrons are alone.\n\nIn $sp^3d^2$ they use **4d** boxes. These lie outside. The complex is an **outer orbital complex**, or *high spin*: many electrons are alone.\n\n$[Co(NH_3)_6]^{3+}$ is an inner, $[CoF_6]^{3-}$ an outer orbital complex."
+  },
+  {
+    "title": "What the theory cannot do",
+    "content": "The valence bond theory is simple and gives good pictures. But it has limits:\n\n- It does not explain the **colours** of complexes.\n- It does not say exactly **why** a partner is strong or weak.\n- It cannot always predict if four partners make a tetrahedron or a square.\n- It needs many assumptions and gives no exact numbers for the magnetism.\n\nThe next topic, crystal field theory, explains the colours. 🌈\n\n**In the lab:** in Magnet test, compare the two nickel complexes. Which one is pulled?"
+  }
+]

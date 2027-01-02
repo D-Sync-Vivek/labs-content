@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which chlorides can silver ions catch?",
+      "options": [
+        {
+          "label": "A",
+          "text": "only the held ones"
+        },
+        {
+          "label": "B",
+          "text": "all of them"
+        },
+        {
+          "label": "C",
+          "text": "only the free ones"
+        },
+        {
+          "label": "D",
+          "text": "none of them"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Silver takes only chloride that swims freely. A chloride on a seat stays with the metal."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many free Cl⁻ does one unit of [Co(NH₃)₅Cl]Cl₂ give in water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Free ions stand outside the bracket: Cl₂."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the modern name for the secondary valence?",
+      "options": [
+        {
+          "label": "A",
+          "text": "coordination number"
+        },
+        {
+          "label": "B",
+          "text": "oxidation number"
+        },
+        {
+          "label": "C",
+          "text": "atomic number"
+        },
+        {
+          "label": "D",
+          "text": "mass number"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It is the number of seats, so the number of partners bound to the metal ion."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which solution does NOT make the lamp glow?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Co(NH₃)₆]Cl₃"
+        },
+        {
+          "label": "B",
+          "text": "[Co(NH₃)₅Cl]Cl₂"
+        },
+        {
+          "label": "C",
+          "text": "[Co(NH₃)₄Cl₂]Cl"
+        },
+        {
+          "label": "D",
+          "text": "[Co(NH₃)₃Cl₃]"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "All three chlorides have a seat. There are no free ions."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Who can take a seat on cobalt?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NH₃"
+        },
+        {
+          "label": "B",
+          "text": "Na⁺"
+        },
+        {
+          "label": "C",
+          "text": "Cl⁻"
+        },
+        {
+          "label": "D",
+          "text": "Ag⁺"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Neutral molecules such as NH₃ and negative ions such as Cl⁻ can sit down. Positive ions cannot."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for [Co(NH₃)₄Cl₂]Cl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has three free chlorides"
+        },
+        {
+          "label": "B",
+          "text": "One chloride is free"
+        },
+        {
+          "label": "C",
+          "text": "It gives four ions in water"
+        },
+        {
+          "label": "D",
+          "text": "Six partners sit on cobalt"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "One Cl⁻ is free, and six partners sit on cobalt: 4 + 2. It gives two ions: the bracket and one Cl⁻."
+    },
+    {
+      "type": "true_false",
+      "question": "NH₃ has no charge, but it can still take a seat on cobalt.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "A seat (secondary valence) can be taken by a neutral molecule."
+    },
+    {
+      "type": "true_false",
+      "question": "The green and the violet salt [Co(NH₃)₄Cl₂]Cl are made of different atoms.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "They have the same atoms. Only the places of the two Cl⁻ are different."
+    },
+    {
+      "type": "fill_blank",
+      "question": "PdCl₂ with 4 NH₃ gives two AgCl with silver, so both Cl⁻ are free. How many seats does Pd²⁺ have here? Answer: ______.",
+      "correct_answer": [
+        "4"
+      ],
+      "marks": 1,
+      "explanation": "Only the four NH₃ sit on the metal: [Pd(NH₃)₄]Cl₂."
+    },
+    {
+      "type": "short_answer",
+      "question": "A cobalt salt has five NH₃ and three Cl⁻. Why does silver catch only two chlorides?",
+      "correct_answer": [
+        "Cobalt has six seats. Five are taken by NH₃, so one Cl⁻ takes the sixth seat and is held tightly. Only the other two Cl⁻ are free."
+      ],
+      "marks": 1,
+      "explanation": "The formula is [Co(NH₃)₅Cl]Cl₂."
+    }
+  ]
+}

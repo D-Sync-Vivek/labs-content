@@ -1,0 +1,31 @@
+{
+  "slug": "03-nomenclature-c12",
+  "title": "Naming complexes, step by step",
+  "description": "Give each partner its name tag, build long names like a train, and find out when the metal gets the ending -ate.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 5,
+    "chapter": "Coordination Compounds",
+    "topicNo": 3,
+    "topic": "Nomenclature (IUPAC)"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Name Engineer",
+    "description": "Can read and write the names of complexes: partners, metal, oxidation number and free ions.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Name tags",
+    "Name train",
+    "Plus or minus?",
+    "Challenge"
+  ]
+}

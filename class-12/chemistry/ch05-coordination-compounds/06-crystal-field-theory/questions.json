@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which d orbitals go up when six partners come along the axes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "all five"
+        },
+        {
+          "label": "B",
+          "text": "the three that point between the partners"
+        },
+        {
+          "label": "C",
+          "text": "only one"
+        },
+        {
+          "label": "D",
+          "text": "the two that point at the partners"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "d z² and d x²−y² point straight at the partners and feel the strongest push."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the step between the two groups of d orbitals called?",
+      "options": [
+        {
+          "label": "A",
+          "text": "crystal field splitting"
+        },
+        {
+          "label": "B",
+          "text": "pairing energy"
+        },
+        {
+          "label": "C",
+          "text": "ionisation enthalpy"
+        },
+        {
+          "label": "D",
+          "text": "lattice energy"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Its sign is Δₒ for an octahedral complex."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many single electrons has Fe²⁺ (six d electrons) with six strong CN⁻?",
+      "options": [
+        {
+          "label": "A",
+          "text": "four"
+        },
+        {
+          "label": "B",
+          "text": "two"
+        },
+        {
+          "label": "C",
+          "text": "none"
+        },
+        {
+          "label": "D",
+          "text": "six"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The step is large, so all six electrons pair up in the lower three orbitals."
+    },
+    {
+      "type": "single_choice",
+      "question": "A solution takes yellow light out of white light. Which colour can we see?",
+      "options": [
+        {
+          "label": "A",
+          "text": "yellow"
+        },
+        {
+          "label": "B",
+          "text": "violet"
+        },
+        {
+          "label": "C",
+          "text": "white"
+        },
+        {
+          "label": "D",
+          "text": "black"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "We see the light that is left: the complementary colour of yellow."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for weak partners such as F⁻ or H₂O around Fe²⁺?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The step is small"
+        },
+        {
+          "label": "B",
+          "text": "All electrons are in pairs"
+        },
+        {
+          "label": "C",
+          "text": "It is called low spin"
+        },
+        {
+          "label": "D",
+          "text": "Electrons climb to the upper two orbitals"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The step is small, so electrons climb and many stay single. This is high spin, and a magnet pulls the substance."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which ions are colourless in water, because no d electron can jump?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ti³⁺"
+        },
+        {
+          "label": "B",
+          "text": "Sc³⁺"
+        },
+        {
+          "label": "C",
+          "text": "Zn²⁺"
+        },
+        {
+          "label": "D",
+          "text": "Cu²⁺"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Sc³⁺ has no d electron, and Zn²⁺ has all ten places full."
+    },
+    {
+      "type": "true_false",
+      "question": "The step in a tetrahedral complex is larger than in an octahedral complex with the same metal and ligands.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It is only 4/9 of the octahedral step."
+    },
+    {
+      "type": "true_false",
+      "question": "White copper sulphate turns blue when water is added, because water molecules sit down on copper.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The water ligands split the d orbitals, and then an electron can take light."
+    },
+    {
+      "type": "fill_blank",
+      "question": "An ion has five d electrons and weak partners. It has ______ single electrons.",
+      "correct_answer": [
+        "5"
+      ],
+      "marks": 1,
+      "explanation": "The step is small, so every electron takes its own orbital: three below and two above."
+    },
+    {
+      "type": "short_answer",
+      "question": "[Co(NH₃)₆]³⁺ is yellow-orange and [Co(CN)₆]³⁻ is almost colourless. Explain this with the step.",
+      "correct_answer": [
+        "CN⁻ is a stronger ligand than NH₃, so the step is larger. With NH₃ the electron takes blue light and we see yellow-orange. With CN⁻ it needs ultraviolet light, which we cannot see, so nearly all visible light comes through."
+      ],
+      "marks": 1,
+      "explanation": "Larger step means light with more energy."
+    }
+  ]
+}

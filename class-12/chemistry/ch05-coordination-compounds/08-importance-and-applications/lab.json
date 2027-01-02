@@ -1,0 +1,31 @@
+{
+  "slug": "08-importance-and-applications-c12",
+  "title": "Complexes at work",
+  "description": "Measure the hardness of water with EDTA, wash gold out of sand, and see how iron carries oxygen in the blood.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 5,
+    "chapter": "Coordination Compounds",
+    "topicNo": 8,
+    "topic": "Importance and applications"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Complex Expert",
+    "description": "Knows how complexes work in water tests, mining, medicine, blood and leaves.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Catch the lime",
+    "Wash out gold",
+    "Seat in the blood",
+    "Challenge"
+  ]
+}

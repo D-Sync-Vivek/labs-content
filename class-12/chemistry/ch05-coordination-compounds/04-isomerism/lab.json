@@ -1,0 +1,31 @@
+{
+  "slug": "04-isomerism-c12",
+  "title": "Isomers: same parts, different complex",
+  "description": "Let partners change seats in platinum, compare a complex with its mirror image, and find out who swims freely in two glasses with the same recipe.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 5,
+    "chapter": "Coordination Compounds",
+    "topicNo": 4,
+    "topic": "Isomerism"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Isomer Detective",
+    "description": "Can tell cis from trans, find optical isomers and explain ionisation isomers.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Cis or trans?",
+    "Mirror hands",
+    "Who is outside?",
+    "Challenge"
+  ]
+}

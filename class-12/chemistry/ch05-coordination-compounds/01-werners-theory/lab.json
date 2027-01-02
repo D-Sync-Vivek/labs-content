@@ -1,0 +1,31 @@
+{
+  "slug": "01-werners-theory-c12",
+  "title": "Werner's theory of coordination compounds",
+  "description": "See which chlorides silver can catch, find out who takes the six seats around cobalt, and make a green and a violet salt from the same parts.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 5,
+    "chapter": "Coordination Compounds",
+    "topicNo": 1,
+    "topic": "Werner's theory"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Seat Finder",
+    "description": "Can tell which partners sit on a metal ion, which ions are free, and write the formula with a bracket.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Free or held?",
+    "Six seats",
+    "Green or violet?",
+    "Challenge"
+  ]
+}

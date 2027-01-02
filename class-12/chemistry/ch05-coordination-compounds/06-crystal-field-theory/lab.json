@@ -1,0 +1,31 @@
+{
+  "slug": "06-crystal-field-theory-c12",
+  "title": "Crystal field theory: why complexes have colours",
+  "description": "Push the five d orbitals apart, let electrons choose between climbing and pairing up, and find out which colour of light is taken.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 5,
+    "chapter": "Coordination Compounds",
+    "topicNo": 6,
+    "topic": "Crystal field theory"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Colour Detective",
+    "description": "Can explain with the crystal field why d orbitals split, why some complexes are magnetic and where their colour comes from.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "The push",
+    "Pair or climb?",
+    "Why colours?",
+    "Challenge"
+  ]
+}

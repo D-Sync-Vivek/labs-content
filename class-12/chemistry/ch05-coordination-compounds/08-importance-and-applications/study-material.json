@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Complexes are everywhere",
+    "content": "Complexes are not only for the laboratory. They carry oxygen in your blood, make leaves green, help against cancer and bring gold out of the rock. 🌿🩸\n\nThe idea is always the same: a metal ion has **seats**, and the right partner sits down."
+  },
+  {
+    "title": "Six hands against lime",
+    "content": "Hard water contains Ca²⁺ and Mg²⁺ ions. They leave white stains and waste soap.\n\n**EDTA** holds on with six hands and wraps around one metal ion. So we can count:\n\n> 1 EDTA catches 1 Ca²⁺\n\nAn indicator shows the end: red turns blue. This is how laboratories measure the **hardness of water**. 💧"
+  },
+  {
+    "title": "Gold from sand",
+    "content": "Gold does not dissolve in water or in simple acids. But with cyanide and oxygen it does:\n\n$$4\\,Au + 8\\,CN^- + O_2 + 2\\,H_2O \\rightarrow 4\\,[Au(CN)_2]^- + 4\\,OH^-$$\n\nZinc brings the metal back:\n\n$$2\\,[Au(CN)_2]^- + Zn \\rightarrow [Zn(CN)_4]^{2-} + 2\\,Au$$\n\n⚠️ Cyanide is a deadly poison. Only special plants may use it."
+  },
+  {
+    "title": "Very pure nickel",
+    "content": "Nickel is cleaned with a trick:\n\n1. Warm nickel takes four CO: $Ni + 4\\,CO \\rightarrow Ni(CO)_4$, a gas.\n2. All dirt stays behind.\n3. On a hotter surface the gas falls apart again: pure nickel stays.\n\nThis is the **Mond process**."
+  },
+  {
+    "title": "Iron, magnesium, cobalt in living things",
+    "content": "| Substance | Metal | Job |\n|---|---|---|\n| Haemoglobin | iron | carries oxygen in the blood |\n| Chlorophyll | magnesium | catches light in leaves |\n| Vitamin B₁₂ | cobalt | helps to make blood |\n\n**Danger:** carbon monoxide, CO, holds on to iron about 200 times more strongly than oxygen. It blocks the seats. That is why smoke from fires and car engines is so dangerous."
+  },
+  {
+    "title": "Complexes as medicine",
+    "content": "- **cis-platin**, $[Pt(NH_3)_2Cl_2]$, stops cancer cells from growing. 💊\n- **EDTA** helps people with lead poisoning. It wraps around the lead, and the body can wash it out.\n- **D-penicillamine** and **desferrioxime B** take away too much copper or iron.\n\n**Common mistake:** a partner that is good for the body in one place can be dangerous in another. The dose decides."
+  },
+  {
+    "title": "More jobs",
+    "content": "- **Catalysts:** the rhodium complex $[(Ph_3P)_3RhCl]$, Wilkinson's catalyst, adds hydrogen to double bonds.\n- **Shiny metal coats:** silver and gold from the complexes $[Ag(CN)_2]^-$ and $[Au(CN)_2]^-$ make very smooth layers.\n- **Black and white photos:** hypo takes the unused AgBr out of the film as $[Ag(S_2O_3)_2]^{3-}$. 📷\n- **Tests:** many metal ions show bright colours with special partners.\n\n**In the lab:** in Seat in the blood, send the blood round twice with smoke. What happens to the oxygen?"
+  }
+]

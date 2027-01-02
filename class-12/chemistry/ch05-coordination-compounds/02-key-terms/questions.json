@@ -1,0 +1,205 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "In K₃[Fe(CN)₆], which particles are the ligands?",
+      "options": [
+        {
+          "label": "A",
+          "text": "K⁺"
+        },
+        {
+          "label": "B",
+          "text": "CN⁻"
+        },
+        {
+          "label": "C",
+          "text": "Fe³⁺"
+        },
+        {
+          "label": "D",
+          "text": "K⁺ and CN⁻"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "CN⁻ sits on the seats of iron, inside the bracket."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the coordination number of cobalt in [Co(en)₃]³⁺?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Each en uses two hands: 3 × 2 = 6."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the oxidation number of copper in [CuCl₄]²⁻?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+2"
+        },
+        {
+          "label": "B",
+          "text": "−2"
+        },
+        {
+          "label": "C",
+          "text": "+4"
+        },
+        {
+          "label": "D",
+          "text": "+6"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "x + 4 × (−1) = −2, so x = +2."
+    },
+    {
+      "type": "single_choice",
+      "question": "A ligand that holds on to one metal ion with two hands at the same time is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "homoleptic"
+        },
+        {
+          "label": "B",
+          "text": "ambidentate"
+        },
+        {
+          "label": "C",
+          "text": "didentate"
+        },
+        {
+          "label": "D",
+          "text": "unidentate"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Both donor atoms sit on seats of the same metal ion."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which ligands have no charge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NH₃"
+        },
+        {
+          "label": "B",
+          "text": "Cl⁻"
+        },
+        {
+          "label": "C",
+          "text": "H₂O"
+        },
+        {
+          "label": "D",
+          "text": "CN⁻"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "NH₃ and H₂O are neutral molecules. Cl⁻ and CN⁻ have the charge −1."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What belongs to the coordination sphere of [Cr(H₂O)₄Cl₂]Cl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the Cl⁻ outside the bracket"
+        },
+        {
+          "label": "B",
+          "text": "the chromium ion"
+        },
+        {
+          "label": "C",
+          "text": "the four H₂O"
+        },
+        {
+          "label": "D",
+          "text": "the two Cl⁻ inside the bracket"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The sphere is everything inside the bracket. The Cl⁻ outside is the counter ion."
+    },
+    {
+      "type": "true_false",
+      "question": "NO₂⁻ can hold on with N or with O. It is an ambidentate ligand.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It has two different donor atoms, but it uses only one at a time."
+    },
+    {
+      "type": "true_false",
+      "question": "The complex [Co(NH₃)₄Cl₂]⁺ is homoleptic.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has two kinds of ligands, NH₃ and Cl⁻. So it is heteroleptic."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Nickel brings the charge ______ in [Ni(CO)₄].",
+      "correct_answer": [
+        "0"
+      ],
+      "marks": 1,
+      "explanation": "CO has no charge, and the complex has no charge. So nickel is 0."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why is the coordination number of [Co(en)₃]³⁺ six, although only three ligands sit on cobalt?",
+      "correct_answer": [
+        "Each en has two donor atoms, the two N atoms. Both hold on to cobalt at the same time. Three ligands with two hands each take six seats."
+      ],
+      "marks": 1,
+      "explanation": "The coordination number counts the bonds to donor atoms, not the ligands."
+    }
+  ]
+}

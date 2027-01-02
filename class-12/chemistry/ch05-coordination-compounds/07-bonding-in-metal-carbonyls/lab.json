@@ -1,0 +1,31 @@
+{
+  "slug": "07-bonding-in-metal-carbonyls-c12",
+  "title": "Metal carbonyls: give and take",
+  "description": "Count to 18 electrons with CO, watch how a metal gives electrons back, and join two halves to one molecule.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 5,
+    "chapter": "Coordination Compounds",
+    "topicNo": 7,
+    "topic": "Bonding in metal carbonyls"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Carbonyl Counter",
+    "description": "Can count the electrons of metal carbonyls and explain how CO and the metal give and take.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Count to 18",
+    "Give and take",
+    "Two share",
+    "Challenge"
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Metals and carbon monoxide",
+    "content": "Carbon monoxide, CO, likes to sit on metals. Such complexes are called **metal carbonyls**, for example $Ni(CO)_4$, a colourless liquid.\n\nCO has no charge, and the molecule has none either. So the metal has the oxidation number **0**!\n\n⚠️ Carbon monoxide and the carbonyls are very poisonous. In this lab you can work with them safely."
+  },
+  {
+    "title": "The magic number 18",
+    "content": "Many metals in carbonyls collect **18** outer electrons. Each CO brings 2.\n\n| Metal | Its own | From CO | Formula |\n|---|---|---|---|\n| Chromium | 6 | 6 × 2 = 12 | $Cr(CO)_6$ |\n| Iron | 8 | 5 × 2 = 10 | $Fe(CO)_5$ |\n| Nickel | 10 | 4 × 2 = 8 | $Ni(CO)_4$ |\n\nWith 18 electrons, all nine outer orbitals of the metal are full, as in a noble gas."
+  },
+  {
+    "title": "The shapes",
+    "content": "The CO keep as far apart as they can:\n\n- **4 CO**: tetrahedron, $Ni(CO)_4$\n- **5 CO**: trigonal bipyramid, $Fe(CO)_5$\n- **6 CO**: octahedron, $Cr(CO)_6$\n\nCO always holds on with its **carbon** atom, and the three atoms metal, C and O stand in a line."
+  },
+  {
+    "title": "CO gives",
+    "content": "The carbon atom of CO has a lone pair of electrons. It gives this pair to an empty orbital of the metal. This is the **sigma bond**: $M \\leftarrow CO$.\n\nIf that were all, the metal would collect more and more negative charge. So it does something clever: it gives some electrons back. 🤝"
+  },
+  {
+    "title": "The metal gives back",
+    "content": "The metal pushes electrons from a full d orbital into an empty orbital of CO. This is the **pi back bond**: $M \\rightarrow CO$.\n\nThis orbital of CO is *antibonding*. Electrons in it loosen the C–O bond.\n\n- metal–C bond: **stronger**\n- C–O bond: **weaker** and longer\n\nGiving and giving back help each other. This is called the **synergic effect**.\n\n**Common mistake:** the C–O bond does not get stronger when CO sits on a metal."
+  },
+  {
+    "title": "How can we see it?",
+    "content": "A bond vibrates like a spring. A strong spring vibrates fast, a weak one slowly. With infrared light we can measure it:\n\n| | C–O vibration |\n|---|---|\n| free CO | 2143 cm⁻¹ |\n| $[Mn(CO)_6]^+$ | about 2090 cm⁻¹ |\n| $Cr(CO)_6$ | about 2000 cm⁻¹ |\n| $[V(CO)_6]^-$ | about 1860 cm⁻¹ |\n\nThe more negative charge the metal has, the more it gives back, and the slower CO vibrates."
+  },
+  {
+    "title": "Two metals, one molecule",
+    "content": "Manganese with five CO has only 17 electrons. Two such halves join and share a pair. Now each one counts 18: $Mn_2(CO)_{10}$.\n\nIn $Co_2(CO)_8$ there is also a metal–metal bond, and two CO sit between the metals as **bridges**.\n\n**In the lab:** in Two share, bring the cobalt halves together and find the two bridges."
+  }
+]

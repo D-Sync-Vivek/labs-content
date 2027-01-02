@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does each partner bring when it sits down on a metal ion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "one proton"
+        },
+        {
+          "label": "B",
+          "text": "an empty orbital"
+        },
+        {
+          "label": "C",
+          "text": "a pair of electrons"
+        },
+        {
+          "label": "D",
+          "text": "a positive charge"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The pair goes into an empty orbital of the metal ion."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which shape belongs to dsp²?",
+      "options": [
+        {
+          "label": "A",
+          "text": "flat square"
+        },
+        {
+          "label": "B",
+          "text": "tetrahedron"
+        },
+        {
+          "label": "C",
+          "text": "octahedron"
+        },
+        {
+          "label": "D",
+          "text": "straight line"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "One d, one s and two p orbitals give four seats in one plane."
+    },
+    {
+      "type": "single_choice",
+      "question": "How many electrons are alone in [CoF₆]³⁻?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "F⁻ is weak. Of the six 3d electrons of Co³⁺ two form a pair and four stay alone."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why are all electrons of cobalt in pairs in [Co(NH₃)₆]³⁺?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cobalt has no 3d electrons."
+        },
+        {
+          "label": "B",
+          "text": "NH₃ is a strong partner and pushes them together."
+        },
+        {
+          "label": "C",
+          "text": "NH₃ takes the electrons away."
+        },
+        {
+          "label": "D",
+          "text": "NH₃ has a negative charge."
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Then two 3d orbitals are empty, and the complex can use d²sp³."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which complexes are NOT pulled by a magnet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Ni(CN)₄]²⁻"
+        },
+        {
+          "label": "B",
+          "text": "[NiCl₄]²⁻"
+        },
+        {
+          "label": "C",
+          "text": "[CoF₆]³⁻"
+        },
+        {
+          "label": "D",
+          "text": "[Co(NH₃)₆]³⁺"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "In both all electrons are in pairs. [NiCl₄]²⁻ has two and [CoF₆]³⁻ has four electrons alone."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for [NiCl₄]²⁻?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a tetrahedron"
+        },
+        {
+          "label": "B",
+          "text": "Its mix is sp³"
+        },
+        {
+          "label": "C",
+          "text": "All its electrons are in pairs"
+        },
+        {
+          "label": "D",
+          "text": "It has six partners"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Cl⁻ is weak, so the mix is sp³ and the shape a tetrahedron. Two electrons stay alone."
+    },
+    {
+      "type": "true_false",
+      "question": "The valence bond theory explains the colours of complexes well.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "This is one of its limits. The crystal field theory explains the colours."
+    },
+    {
+      "type": "true_false",
+      "question": "sp³d² uses 4d orbitals, d²sp³ uses 3d orbitals.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is why they are called outer and inner orbital complexes."
+    },
+    {
+      "type": "fill_blank",
+      "question": "How many orbitals take part in the mix d²sp³? Answer: ______.",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "2 + 1 + 3 = 6, one for each of the six partners."
+    },
+    {
+      "type": "short_answer",
+      "question": "[NiCl₄]²⁻ and [Ni(CN)₄]²⁻ both have four partners. Why do they have different shapes?",
+      "correct_answer": [
+        "Cl⁻ is weak, so the 3d electrons stay as they are and the partners use sp³: a tetrahedron. CN⁻ is strong and pushes the electrons into pairs. One 3d orbital gets free, and the partners use dsp²: a flat square."
+      ],
+      "marks": 1,
+      "explanation": "A magnet proves it: it pulls [NiCl₄]²⁻, but not [Ni(CN)₄]²⁻."
+    }
+  ]
+}
