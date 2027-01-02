@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which charge sends out an electromagnetic wave?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a charge at rest"
+        },
+        {
+          "label": "B",
+          "text": "a charge with constant speed on a straight line"
+        },
+        {
+          "label": "C",
+          "text": "a charge that swings up and down"
+        },
+        {
+          "label": "D",
+          "text": "every charge in a metal wire"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Only an accelerated charge radiates. A swinging charge is accelerated all the time."
+    },
+    {
+      "type": "single_choice",
+      "question": "How do the electric and the magnetic field of a wave stand to each other?",
+      "options": [
+        {
+          "label": "A",
+          "text": "at right angles"
+        },
+        {
+          "label": "B",
+          "text": "parallel"
+        },
+        {
+          "label": "C",
+          "text": "opposite to each other"
+        },
+        {
+          "label": "D",
+          "text": "at 45°"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "They also stand at right angles to the direction of the wave."
+    },
+    {
+      "type": "single_choice",
+      "question": "A radio wave has the frequency 150 MHz. How long is one wave?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5 m"
+        },
+        {
+          "label": "B",
+          "text": "1.5 m"
+        },
+        {
+          "label": "C",
+          "text": "45 m"
+        },
+        {
+          "label": "D",
+          "text": "2 m"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "300 million m/s ÷ 150 million per second = 2 m."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why can sunlight reach the Earth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There is thin air between Sun and Earth."
+        },
+        {
+          "label": "B",
+          "text": "It needs no material on its way."
+        },
+        {
+          "label": "C",
+          "text": "It is a sound wave with high frequency."
+        },
+        {
+          "label": "D",
+          "text": "The Earth pulls it with gravity."
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Electromagnetic waves run through empty space."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is true for every electromagnetic wave in empty space?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has the speed 300 000 km/s"
+        },
+        {
+          "label": "B",
+          "text": "It has the same frequency"
+        },
+        {
+          "label": "C",
+          "text": "Its fields stand at right angles to its direction"
+        },
+        {
+          "label": "D",
+          "text": "It needs air"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "All have the same speed c, and the fields stand at right angles to the direction of the wave. Their frequencies and wavelengths are different."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The frequency of a wave is doubled. What happens in empty space?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The speed is doubled"
+        },
+        {
+          "label": "B",
+          "text": "The speed stays the same"
+        },
+        {
+          "label": "C",
+          "text": "The wavelength is doubled"
+        },
+        {
+          "label": "D",
+          "text": "The wavelength is halved"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The speed stays the same, so the wavelength is halved."
+    },
+    {
+      "type": "true_false",
+      "question": "In an electromagnetic wave, E and B are largest at the same place and at the same time.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "The two fields swing in step."
+    },
+    {
+      "type": "true_false",
+      "question": "A charge that moves with constant velocity sends out electromagnetic waves.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It has an electric and a magnetic field, but it does not radiate. It must be accelerated."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A wave has the frequency 50 MHz. Its wavelength in empty space is ______ m.",
+      "correct_answer": [
+        "6"
+      ],
+      "marks": 1,
+      "explanation": "300 ÷ 50 = 6."
+    },
+    {
+      "type": "short_answer",
+      "question": "Explain in simple words why an electromagnetic wave needs no material.",
+      "correct_answer": [
+        "A changing magnetic field makes an electric field, and a changing electric field makes a magnetic field. The two fields keep each other going, so the wave can run through empty space."
+      ],
+      "marks": 1,
+      "explanation": "Nothing has to swing except the two fields."
+    }
+  ]
+}

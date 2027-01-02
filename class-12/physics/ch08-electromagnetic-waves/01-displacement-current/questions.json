@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What makes the displacement current between the plates of a capacitor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "electrons that jump over the gap"
+        },
+        {
+          "label": "B",
+          "text": "a changing electric field"
+        },
+        {
+          "label": "C",
+          "text": "the magnetic field of the Earth"
+        },
+        {
+          "label": "D",
+          "text": "heat in the wires"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "No charge crosses the gap. The electric field there changes, and this acts like a current."
+    },
+    {
+      "type": "single_choice",
+      "question": "A capacitor is fully charged, and its field stays the same. The displacement current is",
+      "options": [
+        {
+          "label": "A",
+          "text": "as large as possible"
+        },
+        {
+          "label": "B",
+          "text": "negative"
+        },
+        {
+          "label": "C",
+          "text": "zero"
+        },
+        {
+          "label": "D",
+          "text": "equal to the charge"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Without a change of the field there is no displacement current."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where is the magnetic field of a charging capacitor with round plates strongest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "at the edge of the plates"
+        },
+        {
+          "label": "B",
+          "text": "in the middle of the gap"
+        },
+        {
+          "label": "C",
+          "text": "very far outside"
+        },
+        {
+          "label": "D",
+          "text": "it is the same everywhere"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Inside it grows with the distance, outside it falls."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which formula gives the displacement current?",
+      "options": [
+        {
+          "label": "A",
+          "text": "V / R"
+        },
+        {
+          "label": "B",
+          "text": "μ₀ · N · I"
+        },
+        {
+          "label": "C",
+          "text": "½ · C · V²"
+        },
+        {
+          "label": "D",
+          "text": "ε₀ · dΦ/dt of the electric flux"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The displacement current is ε₀ times the change of the electric flux per second."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What happens in the gap while a capacitor is charging?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The electric field grows"
+        },
+        {
+          "label": "B",
+          "text": "Electrons fly across"
+        },
+        {
+          "label": "C",
+          "text": "A compass can turn there"
+        },
+        {
+          "label": "D",
+          "text": "Nothing at all"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The electric field grows and a magnetic field appears. No charge crosses the gap."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes the displacement current larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a strong field that does not change"
+        },
+        {
+          "label": "B",
+          "text": "a field that changes faster"
+        },
+        {
+          "label": "C",
+          "text": "a smaller current in the wire"
+        },
+        {
+          "label": "D",
+          "text": "a larger area with the same change of the field"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "It is ε₀ times area times the change of the field per second. A strong field that stays the same does not help."
+    },
+    {
+      "type": "true_false",
+      "question": "The displacement current in the gap is as large as the current in the wire.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "This follows from Q = ε₀ times the electric flux."
+    },
+    {
+      "type": "true_false",
+      "question": "During discharging, the needle at the gap turns in the same direction as during charging.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "The field shrinks now, so the displacement current and its magnetic field have the other direction."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A current of 3 A charges a capacitor. The displacement current between the plates is ______ A.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "Gap and wire have the same current."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why did Maxwell add a new part to the law of Ampere?",
+      "correct_answer": [
+        "At the gap of a charging capacitor no charge flows, so the old law gave no magnetic field there. But there is one. The changing electric field acts like a current, and with this part the law is right at the wire and at the gap."
+      ],
+      "marks": 1,
+      "explanation": "The new part is the displacement current, ε₀ times the change of the electric flux per second."
+    }
+  ]
+}

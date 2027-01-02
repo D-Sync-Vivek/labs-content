@@ -1,0 +1,17 @@
+{
+  "slug": "electromagnetic-waves-c12",
+  "title": "Electromagnetic Waves",
+  "description": "Class 12 Physics virtual labs on electromagnetic waves.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 8,
+    "chapter": "Electromagnetic Waves",
+    "topics": [
+      1,
+      2,
+      3
+    ]
+  }
+}

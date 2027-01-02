@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which list goes from long to short wavelength?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X-rays, infrared, microwaves"
+        },
+        {
+          "label": "B",
+          "text": "infrared, microwaves, X-rays"
+        },
+        {
+          "label": "C",
+          "text": "ultraviolet, visible, infrared"
+        },
+        {
+          "label": "D",
+          "text": "microwaves, infrared, X-rays"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays."
+    },
+    {
+      "type": "single_choice",
+      "question": "What is the same for all electromagnetic waves in empty space?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the wavelength"
+        },
+        {
+          "label": "B",
+          "text": "the speed"
+        },
+        {
+          "label": "C",
+          "text": "the frequency"
+        },
+        {
+          "label": "D",
+          "text": "the energy"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "All members move with 3 × 10⁸ m/s."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which waves does a TV remote control usually send?",
+      "options": [
+        {
+          "label": "A",
+          "text": "infrared"
+        },
+        {
+          "label": "B",
+          "text": "X-rays"
+        },
+        {
+          "label": "C",
+          "text": "gamma rays"
+        },
+        {
+          "label": "D",
+          "text": "ultraviolet"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Short flashes of infrared light. Our eyes cannot see them."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where do gamma rays come from?",
+      "options": [
+        {
+          "label": "A",
+          "text": "from warm bodies"
+        },
+        {
+          "label": "B",
+          "text": "from radio antennas"
+        },
+        {
+          "label": "C",
+          "text": "from the nuclei of atoms"
+        },
+        {
+          "label": "D",
+          "text": "from the ozone layer"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Radioactive nuclei send out gamma rays."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which waves can harm living cells because they carry much energy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "radio waves"
+        },
+        {
+          "label": "B",
+          "text": "X-rays"
+        },
+        {
+          "label": "C",
+          "text": "gamma rays"
+        },
+        {
+          "label": "D",
+          "text": "red light"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "X-rays and gamma rays have very short waves and much energy. So people protect themselves."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statements are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Microwaves are used for radar"
+        },
+        {
+          "label": "B",
+          "text": "Visible light has shorter waves than X-rays"
+        },
+        {
+          "label": "C",
+          "text": "Our eyes can see infrared"
+        },
+        {
+          "label": "D",
+          "text": "Ozone takes up ultraviolet light"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Microwaves are used for radar, and ozone takes up ultraviolet light. Visible light has longer waves than X-rays, and we cannot see infrared."
+    },
+    {
+      "type": "true_false",
+      "question": "Ordinary window glass stops most of the ultraviolet light that burns the skin.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "That is why you hardly get a sunburn behind a closed window."
+    },
+    {
+      "type": "true_false",
+      "question": "A radio wave is slower than a light wave in empty space.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Both move with 300 000 km per second."
+    },
+    {
+      "type": "fill_blank",
+      "question": "A radio station sends with 100 MHz. The speed is 3 × 10⁸ m/s. One wave is ______ m long.",
+      "correct_answer": [
+        "3"
+      ],
+      "marks": 1,
+      "explanation": "λ = c ÷ f = 3 × 10⁸ ÷ 10⁸ = 3 m."
+    },
+    {
+      "type": "short_answer",
+      "question": "Why do we see the bones on an X-ray picture, but hardly the soft parts of the hand?",
+      "correct_answer": [
+        "X-rays pass through the soft parts almost freely. Bones stop more of the X-rays, so fewer of them reach the film behind the bones. That leaves a shadow."
+      ],
+      "marks": 1,
+      "explanation": "Bones contain calcium, which takes up X-rays better than skin and muscle do."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "One big family",
+    "content": "The music in your radio, the warmth of a fire, the light of a lamp and the X-ray picture of a tooth have something in common. They all come as **electromagnetic waves**. 📻🔥💡🦷\n\nThey are one family with seven members. They differ in only one thing: the length of a single wave, the **wavelength** $\\lambda$.\n\nThe whole family together is called the **electromagnetic spectrum**."
+  },
+  {
+    "title": "The ladder",
+    "content": "From long to short waves:\n\n| Member | Wavelength |\n|---|---|\n| radio waves | longer than 0.1 m |\n| microwaves | 0.1 m to 1 mm |\n| infrared | 1 mm to 700 nm |\n| visible light | 700 nm to 400 nm |\n| ultraviolet | 400 nm to 1 nm |\n| X-rays | 1 nm to 0.001 nm |\n| gamma rays | shorter than 0.001 nm |\n\nThe borders are not sharp. Neighbours overlap a little."
+  },
+  {
+    "title": "Equally fast",
+    "content": "In empty space every member moves with the same speed:\n\n$$c = 3 \\times 10^8 \\text{ m/s} = 300\\,000 \\text{ km/s}$$\n\nSpeed = waves per second × wavelength:\n\n$$c = f\\,\\lambda$$\n\nSo a short wave has a high frequency $f$. **Example:** $f = 100$ MHz gives $\\lambda = \\frac{3 \\times 10^8}{10^8} = 3$ m.\n\n**Common mistake:** gamma rays are not faster than radio waves. There are only more waves per second."
+  },
+  {
+    "title": "How they are made",
+    "content": "| Member | It comes from |\n|---|---|\n| radio | charges that swing to and fro in an antenna |\n| microwaves | special tubes: klystron, magnetron |\n| infrared | hot bodies: shaking atoms and molecules |\n| visible, UV | electrons that jump in atoms; very hot bodies like the sun |\n| X-rays | fast electrons that hit a metal |\n| gamma | the nuclei of atoms |"
+  },
+  {
+    "title": "How we notice them",
+    "content": "- **Radio, microwaves:** an antenna or a dish with a receiver\n- **Infrared:** our skin, a thermometer, special cameras\n- **Visible light:** our eyes, a camera 👁️\n- **Ultraviolet:** photo cells, photographic film\n- **X-rays and gamma rays:** photographic film, Geiger counter, ionisation chamber\n\nOur eyes see only a very small part of the family."
+  },
+  {
+    "title": "What they are good for",
+    "content": "| Member | Use |\n|---|---|\n| radio | radio and TV programmes |\n| microwaves | radar, mobile phones, oven |\n| infrared | remote control, heat lamps, night cameras |\n| ultraviolet | kills germs in water, eye surgery |\n| X-rays | pictures of bones and teeth |\n| gamma | treatment of cancer |\n\n⚠️ Ultraviolet, X-rays and gamma rays can harm living cells. Use them only with protection."
+  },
+  {
+    "title": "The shield above us",
+    "content": "High above us, tens of kilometres up in the air, lies the **ozone layer**. It takes up most of the dangerous ultraviolet light of the sun. 🛡️\n\nGases called CFCs, from old fridges and spray cans, have damaged it. Most countries have agreed to stop using them.\n\nWindow glass also stops most of the ultraviolet light that burns the skin.\n\n**In the lab:** in Who gets through?, compare light and ultraviolet behind the same glass."
+  }
+]

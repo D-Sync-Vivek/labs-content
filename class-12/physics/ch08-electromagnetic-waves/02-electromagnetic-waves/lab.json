@@ -1,0 +1,31 @@
+{
+  "slug": "02-electromagnetic-waves-c12",
+  "title": "Electromagnetic waves: how they are made and what they are",
+  "description": "Shake a charge and send a wave, watch the electric and the magnetic field swing together, and find out what gets through empty space.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 8,
+    "chapter": "Electromagnetic Waves",
+    "topicNo": 2,
+    "topic": "Electromagnetic waves: sources and nature"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Wave Maker",
+    "description": "Can explain how an electromagnetic wave is made, what swings in it, and use speed = frequency times wavelength.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Shake a charge",
+    "Two arrows",
+    "No air needed",
+    "Challenge"
+  ]
+}

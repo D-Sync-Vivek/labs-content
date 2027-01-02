@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Waves without a rope",
+    "content": "A wave on a rope needs the rope. Sound needs air. But light from the Sun crosses empty space. 🌞\n\nWhat swings in such a wave? Two **fields**: an electric one and a magnetic one. Together they make an **electromagnetic wave**.\n\nRadio, mobile phone, light, X-rays: they are all the same kind of wave."
+  },
+  {
+    "title": "How a wave is made",
+    "content": "Take a charge and ask how it moves:\n\n| The charge | Its field | Wave? |\n|---|---|---|\n| rests | electric field, always the same | no |\n| moves steadily | electric and magnetic field, but no kinks | no |\n| shakes (accelerated) | fields that change all the time | **yes** |\n\nThe frequency of the wave is the frequency of the shaking charge. In a radio mast, electrons shake in a metal rod. 📡"
+  },
+  {
+    "title": "Fields that make each other",
+    "content": "James Clerk Maxwell found the idea around 1865:\n\n- A changing **magnetic** field makes an **electric** field (Faraday).\n- A changing **electric** field makes a **magnetic** field (displacement current).\n\nSo each field keeps the other one alive. The pair runs through space without any help. This is why no air is needed."
+  },
+  {
+    "title": "The direction of the fields",
+    "content": "Three directions stand at right angles to each other:\n\n1. the electric field $E$\n2. the magnetic field $B$\n3. the direction of the wave\n\nSuch a wave is **transverse**. Both fields swing **in step**: they are largest at the same moment and zero at the same moment.\n\n**Common mistake:** the fields do not swing along this direction, like the air in a sound wave."
+  },
+  {
+    "title": "The speed of light",
+    "content": "Maxwell calculated the speed from two numbers of electricity and magnetism:\n\n$$c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}} = 3 \\times 10^8\\ \\text{m/s}$$\n\nThis was exactly the measured speed of light! So light must be an electromagnetic wave. 💡\n\nIn glass or water the wave is slower."
+  },
+  {
+    "title": "Three useful formulas",
+    "content": "| Formula | Meaning |\n|---|---|\n| $c = f \\cdot \\lambda$ | speed = frequency × wavelength |\n| $E_0 = c \\cdot B_0$ | the peaks of the two fields belong together |\n| $E = E_0 \\sin(kx - \\omega t)$ | the field at each place and time |\n\n> Example: $f = 100$ MHz. Then $\\lambda = \\dfrac{3 \\times 10^8}{10^8} = 3$ m.\n\nThe magnetic part looks very small: for $E_0 = 120$ N/C it is only $4 \\times 10^{-7}$ T. But both parts carry the same energy."
+  },
+  {
+    "title": "The people who proved it",
+    "content": "- **Heinrich Hertz** made the first radio waves in his laboratory in 1887.\n- **Jagadish Chandra Bose** worked in Calcutta a few years later with waves that were only millimetres long. 🇮🇳\n- **Guglielmo Marconi** sent signals over many kilometres. This was the beginning of radio.\n\nWaves also carry energy and a tiny push. Sunlight presses on everything it meets, but you cannot feel it.\n\n**In the lab:** in Two arrows, multiply the waves per second by the length. Do it for three settings."
+  }
+]

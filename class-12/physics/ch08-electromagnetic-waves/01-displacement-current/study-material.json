@@ -1,0 +1,30 @@
+[
+  {
+    "title": "A hole in the wire",
+    "content": "Charge a capacitor with a battery. A current flows through the wires, but between the two plates there is a **gap**. No charge crosses it. 🔋\n\nA current makes a magnetic field around itself. So we expect: a compass turns at the wire, but not at the gap.\n\nBut the compass at the gap **turns too**! What kind of current is there?"
+  },
+  {
+    "title": "The secret: a changing field",
+    "content": "While the plates are charging, the electric field between them **grows**.\n\nJames Clerk Maxwell had the idea: a changing electric field acts like a current. He called it the **displacement current**, $i_d$.\n\n- wire: charges move, *conduction current* $i_c$\n- gap: the field changes, *displacement current* $i_d$\n\nBoth make a magnetic field in the same way."
+  },
+  {
+    "title": "The formula",
+    "content": "The displacement current depends on how fast the electric flux $\\Phi_E$ changes:\n\n$$i_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$$\n\nBetween flat plates with area $A$ this is $i_d = \\varepsilon_0 A \\frac{dE}{dt}$.\n\n**Example:** larger plates, same current. The field grows more slowly, but over a larger area. So $i_d$ stays the same."
+  },
+  {
+    "title": "No hole any more",
+    "content": "On the plates, the charge is $Q = \\varepsilon_0 E A = \\varepsilon_0 \\Phi_E$. So\n\n$$i_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt} = \\frac{dQ}{dt} = i_c$$\n\nThe displacement current in the gap is exactly as large as the current in the wire.\n\n**Common mistake:** a strong field does not make a displacement current. Only a **changing** field does. In a full capacitor $i_d = 0$."
+  },
+  {
+    "title": "Ampere and Maxwell",
+    "content": "Ampere's law knew only the current of moving charges. Maxwell added the missing part:\n\n$$\\oint \\vec B \\cdot d\\vec l = \\mu_0 \\left( i_c + \\varepsilon_0 \\frac{d\\Phi_E}{dt} \\right)$$\n\nNow the law gives the same result at the wire and at the gap. It is called the **Ampere-Maxwell law**."
+  },
+  {
+    "title": "Inside and outside the plates",
+    "content": "Take round plates with radius $R$ and go outwards from the middle:\n\n| Place | Magnetic field |\n|---|---|\n| middle | 0 |\n| inside, $r < R$ | $B = \\frac{\\mu_0 i\\, r}{2\\pi R^2}$, it grows |\n| edge, $r = R$ | largest |\n| outside, $r > R$ | $B = \\frac{\\mu_0 i}{2\\pi r}$, it falls |\n\nOutside it looks exactly like the field around a wire."
+  },
+  {
+    "title": "Maxwell's four laws",
+    "content": "With the displacement current, four laws describe all of electricity and magnetism:\n\n1. Charges make electric fields (Gauss).\n2. There are no single magnetic poles (Gauss).\n3. A changing **magnetic** field makes an electric field (Faraday).\n4. Currents and a changing **electric** field make a magnetic field (Ampere and Maxwell).\n\nLaws 3 and 4 help each other. That is how light can travel through empty space! 💡\n\n**In the lab:** in Strongest place, find two distances where the field is 5 µT."
+  }
+]

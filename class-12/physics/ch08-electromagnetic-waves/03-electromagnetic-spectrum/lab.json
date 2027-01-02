@@ -1,0 +1,31 @@
+{
+  "slug": "03-electromagnetic-spectrum-c12",
+  "title": "The electromagnetic spectrum: one family, seven jobs",
+  "description": "Walk down the ladder from radio waves to gamma rays, choose the right wave for seven jobs, and find out which waves pass through glass, a hand and lead.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 8,
+    "chapter": "Electromagnetic Waves",
+    "topicNo": 3,
+    "topic": "Electromagnetic spectrum"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Spectrum Explorer",
+    "description": "Knows the seven members of the electromagnetic spectrum, their order and their jobs.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "The long ladder",
+    "Pick the wave",
+    "Who gets through?",
+    "Challenge"
+  ]
+}

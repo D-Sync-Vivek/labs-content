@@ -1,0 +1,31 @@
+{
+  "slug": "01-displacement-current-c12",
+  "title": "Displacement current: the current in the gap",
+  "description": "Charge two plates and see a compass turn where no charge flows, let the electric field grow, and find the place with the strongest magnetic field.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I",
+    "chapterNo": 8,
+    "chapter": "Electromagnetic Waves",
+    "topicNo": 1,
+    "topic": "Displacement current"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html",
+    "framework": "studio"
+  },
+  "badge": {
+    "name": "Gap Jumper",
+    "description": "Can explain the displacement current between the plates of a capacitor and find where its magnetic field is strongest.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Jump the gap",
+    "Growing field",
+    "Strongest place",
+    "Challenge"
+  ]
+}
